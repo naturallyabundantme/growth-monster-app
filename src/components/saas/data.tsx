@@ -304,24 +304,85 @@ export const STEPS = [
   },
 ];
 
-export const TESTIMONIALS = [
+export const CLIENT_LOGOS = [
   {
-    quote:
-      "I used to spend my Sundays building spreadsheets. Now I spend them at the park with my kids while the app handles my entire lead nurture. It is like having a 24/7 sales team that never sleeps.",
-    name: "THIS COULD BE YOU",
-    role: "CEO, Marketing Example",
+    name: "First National",
+    src: "https://assets.cdn.filesafe.space/uDrkCUWr9CIY1iBpi0Qc/media/69ba0c67dac584656fb41454.png",
   },
   {
-    quote:
-      "The anxiety of 'where is the next lead' is gone. I wake up to a dashboard showing exactly how many sales are in my pipeline. The clarity alone changed how I lead my company.",
-    name: "THIS COULD BE YOU",
-    role: "Founder, Example Digital",
+    name: "BuyIt4U",
+    src: "https://vibe.filesafe.space/1778784211345089200/attachments/134f705e-1497-49a0-94d6-638d3e3bbf9a.png",
+  },
+  { name: "Launcha", src: "/launcha-logo.svg" },
+  {
+    name: "Kraft People",
+    src: "https://vibe.filesafe.space/1778784211345089200/attachments/d4d5ca77-92d9-4ece-b67b-b37e84f72fb3.png",
   },
   {
+    name: "The Off-Grid Shop",
+    src: "https://vibe.filesafe.space/1778784211345089200/attachments/1dba6563-c1b3-4ca2-8c01-6c792c697e3c.png",
+  },
+  {
+    name: "Mi Co",
+    src: "https://vibe.filesafe.space/1778784211345089200/attachments/ecdced79-6dfa-4cb0-b196-cd041f032ede.png",
+  },
+  {
+    name: "Ray White",
+    src: "https://assets.cdn.filesafe.space/uDrkCUWr9CIY1iBpi0Qc/media/69ba0c679ab5e26e086ddef0.png",
+  },
+];
+
+export type Testimonial = {
+  name: string;
+  role?: string;
+  quote?: string;
+  poster?: string;
+  video?: string;
+};
+
+export const TESTIMONIALS: Testimonial[] = [
+  {
+    name: "Anna Woodley",
+    role: "Entice Digital Marketing",
+    poster:
+      "https://vibe.filesafe.space/1797392340012962990/assets/3aa95071-9f25-44af-8bbb-eb27c83145fc.png",
+    video:
+      "https://storage.googleapis.com/msgsndr/uDrkCUWr9CIY1iBpi0Qc/media/66878447c12f95ed6eaf8d2b.mp4",
+  },
+  {
+    name: "Marnie Ndour",
+    role: "SpaDigitals",
+    poster:
+      "https://vibe.filesafe.space/1797392340012962990/assets/ff1e7229-7120-4ed5-b5e2-3b2acb0ae19c.png",
+    video:
+      "https://storage.googleapis.com/msgsndr/uDrkCUWr9CIY1iBpi0Qc/media/66878447789b902a06ab2882.mp4",
+  },
+  {
+    name: "Milo",
+    role: "Mi Co. Design & Drafting",
+    poster:
+      "https://vibe.filesafe.space/1777526272359360677/attachments/0069cd14-b43c-4407-bd7f-1d07a5e7d5f0.png",
+    video:
+      "https://assets.cdn.filesafe.space/uDrkCUWr9CIY1iBpi0Qc/media/69f2a590d6968461205293ca.mp4",
+  },
+  {
+    name: "Santosh",
+    poster:
+      "https://vibe.filesafe.space/1797392340012962990/assets/578f0bc8-ac92-4e77-ae74-00be3d36b0c8.png",
+    video:
+      "https://vibe.filesafe.space/1797392340012962990/assets/cfa7082a-2ed5-423f-8b3b-4446e7aadb44.mp4",
+  },
+  {
+    name: "Reisha Terene",
+    role: "Growth sessions client",
     quote:
-      "We replaced a mess of 14 apps with one clean interface. My team is actually happy to log in now, and we close deals faster because the data finally lives in one place.",
-    name: "THIS COULD BE YOU",
-    role: "Operations Lead, Example",
+      "When we first started these sessions I was still very much caught up in the reactiveness... I accept that I am 100% in control of how I allow events, comments, external factors and internal fear-based thinking create my reality. Thanks to you Josh, and your willingness to listen without judgement, and grounding through simple strategies and ways of thinking that have assisted me in getting to the place that I am.",
+  },
+  {
+    name: "Ann-Maree",
+    role: "SelectWise Property Group",
+    quote:
+      "Prachi and the Growth Monster team were exceptional to work with. They immediately stepped in to create a key marketing document I required within an extremely tight timeframe. Despite the 24-hour turnaround request, the final proposal was delivered to a very high professional standard, aligned perfectly with my current branding and marketing direction, and met the brief exactly as requested. I truly appreciated the responsiveness, attention to detail, and efficiency of the entire team.",
   },
 ];
 

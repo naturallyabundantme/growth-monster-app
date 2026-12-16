@@ -10,7 +10,6 @@ import {
 import {
   ArrowRight,
   CircleCheck,
-  Star,
   Sparkles,
   Compass,
   Video,
@@ -32,11 +31,12 @@ import {
   PLANS,
   EXPERT_POINTS,
   STEPS,
-  TESTIMONIALS,
   FAQS,
 } from "./data";
 import { PlanCard } from "./PlanCard";
 import { UsageDialogLink } from "./UsageDisclosure";
+import { ClientLogos } from "./ClientLogos";
+import { Testimonials } from "./Testimonials";
 
 const SectionHeading = ({
   children,
@@ -169,6 +169,8 @@ const SaaSPage = () => (
           </div>
         </div>
       </section>
+
+      <ClientLogos />
 
       {/* Who it's for */}
       <section
@@ -542,52 +544,7 @@ const SaaSPage = () => (
       </section>
 
       {/* Testimonials */}
-      <section className="py-20 lg:py-28">
-        <div className="container mx-auto px-4">
-          <SectionHeading
-            eyebrow="Results"
-            sub="What it feels like on the other side of a system that runs without you."
-          >
-            Growth <span className="text-primary">Monsters</span> agree
-          </SectionHeading>
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
-            {TESTIMONIALS.map((t, i) => (
-              <div
-                key={i}
-                className="rounded-2xl border border-border/60 bg-card p-7 shadow-sm"
-              >
-                <div className="mb-4 flex gap-1">
-                  {[...Array(5)].map((_, s) => (
-                    <Star
-                      key={s}
-                      className="h-4 w-4 fill-primary text-primary"
-                    />
-                  ))}
-                </div>
-                <p className="mb-6 text-base italic leading-relaxed text-foreground">
-                  &ldquo;{t.quote}&rdquo;
-                </p>
-                <div className="flex items-center gap-3">
-                  <img
-                    src={`https://api.dicebear.com/7.x/avataaars/svg?seed=${i + 1}`}
-                    alt={t.name}
-                    width={44}
-                    height={44}
-                    loading="lazy"
-                    className="h-11 w-11 rounded-full border border-border bg-muted"
-                  />
-                  <div>
-                    <p className="text-sm font-bold text-foreground">
-                      {t.name}
-                    </p>
-                    <p className="text-xs text-muted-foreground">{t.role}</p>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Testimonials />
 
       {/* FAQ */}
       <section

@@ -20,7 +20,7 @@ import {
   SIGNUP_LINK,
   DIAGNOSTIC_LINK,
   INTRO_OPTIN_LINK,
-  BONUSES,
+  WHY_US,
   FAQS,
 } from "./data";
 import { UsageDisclosureCard } from "./UsageDisclosure";
@@ -65,7 +65,7 @@ const INTRO_PLANS = [
   },
 ];
 
-const BONUS_ICONS = [GraduationCap, Library, LifeBuoy];
+const WHY_US_ICONS = [GraduationCap, Library, LifeBuoy];
 
 const IntroPricingPage = () => (
   <div className="min-h-screen bg-background text-foreground">
@@ -87,9 +87,9 @@ const IntroPricingPage = () => (
               </span>
             </h1>
             <p className="text-lg leading-relaxed text-muted-foreground">
-              Every CRM feature and every bonus, at a price that lets you test
-              the app properly. No lock-in, no setup fee — and yes, we provide
-              support even on Intro plans.
+              Every CRM feature plus the Learning Hub and Resource Library, at a
+              price that lets you test the app properly. No lock-in, no setup
+              fee — and yes, we provide support even on Intro plans.
             </p>
           </div>
 
@@ -172,23 +172,24 @@ const IntroPricingPage = () => (
         </div>
       </section>
 
-      {/* Bonuses */}
+      {/* Why us */}
       <section className="border-b border-border/40 bg-muted/40 py-20">
         <div className="container mx-auto max-w-5xl px-4">
           <div className="mb-12 text-center">
             <p className="mb-3 text-xs font-bold uppercase tracking-[0.22em] text-primary">
-              Included with every subscription
+              Why us
             </p>
             <h2 className="text-3xl font-extrabold tracking-tight sm:text-4xl">
               You are not just buying software
             </h2>
             <p className="mx-auto mt-3 max-w-2xl text-lg text-muted-foreground">
-              Every Intro plan ships with the same bonuses as our top tiers.
+              Every Intro plan ships with the same Learning Hub, Resource
+              Library and support portal as our top tiers.
             </p>
           </div>
           <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
-            {BONUSES.map((b, i) => {
-              const Icon = BONUS_ICONS[i] ?? GraduationCap;
+            {WHY_US.map((b, i) => {
+              const Icon = WHY_US_ICONS[i] ?? GraduationCap;
               return (
                 <div
                   key={b.name}

@@ -33,7 +33,7 @@ const PLAN_REASONS: Record<PlanId, string> = {
   tester:
     "The cheapest way to test every CRM feature properly. One user, 1,000 contacts, and you can upgrade in a click.",
   starter:
-    "Room for two users and 2,500 contacts, with every CRM feature and every bonus from day one.",
+    "Room for two users and 2,500 contacts, with every CRM feature plus the Learning Hub and Resource Library from day one.",
   professional:
     "Built for a real team: 10 users, 10,000 contacts, unlimited automations, full reporting and an account setup call.",
   expert:

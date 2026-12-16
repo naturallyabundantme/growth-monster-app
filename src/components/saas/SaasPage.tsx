@@ -26,7 +26,7 @@ import {
   FEATURES,
   AI_CHAT,
   PERSONAS,
-  BONUSES,
+  WHY_US,
   PLANS,
   EXPERT_POINTS,
   STEPS,
@@ -283,21 +283,21 @@ const SaaSPage = () => (
         </div>
       </section>
 
-      {/* Bonuses */}
+      {/* Why us */}
       <section
-        id="bonuses"
+        id="why-us"
         className="border-y border-border/40 bg-muted/40 py-20 lg:py-28"
       >
         <div className="container mx-auto px-4">
           <SectionHeading
-            eyebrow="Included with every subscription"
-            sub="Software alone does not grow a business — the playbook does. Every plan, including the Tester plan, ships with these bonuses."
+            eyebrow="Why us"
+            sub="Software alone does not grow a business — the playbook does. Every plan, including the Tester plan, ships with all of this."
           >
-            The bonuses that make it{" "}
-            <span className="italic text-primary">work</span>
+            You are not just buying{" "}
+            <span className="italic text-primary">software</span>
           </SectionHeading>
           <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
-            {BONUSES.map((b) => (
+            {WHY_US.map((b) => (
               <div
                 key={b.name}
                 className="flex flex-col rounded-2xl border-2 border-primary/20 bg-card p-7 shadow-sm"
@@ -339,7 +339,7 @@ const SaaSPage = () => (
         <div className="container mx-auto px-4">
           <SectionHeading
             eyebrow="Pricing"
-            sub="Start where you are. Every tier includes every CRM feature and the bonuses. Move up when the volume — or the ambition — does."
+            sub="Start where you are. Every tier includes every CRM feature plus the Learning Hub, Resource Library and support portal. Move up when the volume — or the ambition — does."
           >
             Simple, transparent{" "}
             <span className="italic text-primary">pricing</span>

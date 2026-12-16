@@ -148,7 +148,7 @@ export const PERSONAS = [
   },
 ];
 
-export const BONUSES = [
+export const WHY_US = [
   {
     icon: GraduationCap,
     name: "Learning Hub",
@@ -324,7 +324,7 @@ export const FAQS = [
   },
   {
     q: "Which plan should I start on?",
-    a: "If you are testing or just starting out, unlock intro pricing and start on Tester or Starter — you still get every CRM feature plus the bonuses. Once you have real volume and a team, Professional ($167/mo) removes the limits. If you want live growth sessions while you build, go Expert ($197/mo).",
+    a: "If you are testing or just starting out, unlock intro pricing and start on Tester or Starter — you still get every CRM feature plus the Learning Hub, Process Resource Library and support portal. Once you have real volume and a team, Professional ($167/mo) removes the limits. If you want live growth sessions while you build, go Expert ($197/mo).",
   },
   {
     q: "What is included in every subscription?",

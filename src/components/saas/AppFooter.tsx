@@ -28,7 +28,7 @@ const PRODUCT_LINKS = [
   ["AI chat", "/#ai"],
   ["Who it's for", "/#who"],
   ["Pricing", "/#pricing"],
-  ["Bonuses", "/#bonuses"],
+  ["Why us", "/#why-us"],
   ["FAQ", "/#faq"],
 ];
 

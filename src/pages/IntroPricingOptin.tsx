@@ -95,7 +95,7 @@ const IntroPricingOptin = () => {
     <div className="flex min-h-screen flex-col bg-background text-foreground">
       <SEOHead
         title="Unlock Intro Pricing | Growth Monster App"
-        description="Enter your details to unlock the Tester and Starter intro plans for the Growth Monster App — every CRM feature and every bonus included."
+        description="Enter your details to unlock the Tester and Starter intro plans for the Growth Monster App — every CRM feature plus the Learning Hub and Resource Library."
         canonical="/intro-pricing-optin"
         noIndex
         ogImage="https://vibe.filesafe.space/1797392340012962990/assets/d93a02a8-8d9a-4eaa-b0e7-996f44e95da0.png"
@@ -119,7 +119,7 @@ const IntroPricingOptin = () => {
             </h1>
             <p className="text-lg text-muted-foreground">
               Enter your details to unlock the Tester and Starter intro plans —
-              every CRM feature, every bonus, included.
+              every CRM feature, plus the Learning Hub and Resource Library.
             </p>
           </div>
 

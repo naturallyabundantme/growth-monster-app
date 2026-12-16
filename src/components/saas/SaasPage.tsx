@@ -172,6 +172,9 @@ const SaaSPage = () => (
 
       <ClientLogos />
 
+      {/* Client results */}
+      <Testimonials />
+
       {/* Who it's for */}
       <section
         id="who"
@@ -542,9 +545,6 @@ const SaaSPage = () => (
           </div>
         </div>
       </section>
-
-      {/* Testimonials */}
-      <Testimonials />
 
       {/* FAQ */}
       <section

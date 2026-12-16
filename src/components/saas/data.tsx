@@ -21,6 +21,7 @@ import {
 } from "lucide-react";
 
 export const SIGNUP_LINK = "https://growthmonster.app";
+export const LOGIN_LINK = "https://my.growthmonster.app";
 export const PRICING_LINK = SIGNUP_LINK;
 export const INTRO_PLANS_LINK = "/intro-pricing";
 export const INTRO_OPTIN_LINK = "/intro-pricing-optin";

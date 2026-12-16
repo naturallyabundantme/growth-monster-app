@@ -9,6 +9,7 @@ import {
 import {
   WAVING_MONSTER,
   SIGNUP_LINK,
+  LOGIN_LINK,
   DIAGNOSTIC_LINK,
   SURVEY_LINK,
 } from "./data";
@@ -64,7 +65,7 @@ export const AppHeader = () => (
           Suitability quiz
         </a>
         <a
-          href={SIGNUP_LINK}
+          href={LOGIN_LINK}
           className="hidden px-2 py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground sm:inline-flex"
         >
           Log in
@@ -120,7 +121,7 @@ export const AppHeader = () => (
               </SheetClose>
               <SheetClose asChild>
                 <a
-                  href={SIGNUP_LINK}
+                  href={LOGIN_LINK}
                   className="rounded-lg px-3 py-3 text-lg font-semibold text-foreground transition-colors hover:bg-accent/60 hover:text-primary"
                 >
                   Log in

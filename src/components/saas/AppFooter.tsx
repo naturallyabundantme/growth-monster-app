@@ -6,6 +6,7 @@ import { SectionLink } from "./SectionLink";
 import {
   WAVING_MONSTER,
   SIGNUP_LINK,
+  LOGIN_LINK,
   INTRO_OPTIN_LINK,
   DIAGNOSTIC_LINK,
   SURVEY_LINK,
@@ -38,6 +39,7 @@ const START_LINKS = [
   ["Suitability survey", SURVEY_LINK],
   ["Intro pricing", INTRO_OPTIN_LINK],
   ["Start 30 days free (Pro & Expert)", SIGNUP_LINK],
+  ["Log in", LOGIN_LINK],
 ];
 
 export const AppFooter = () => (

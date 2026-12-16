@@ -2,6 +2,9 @@ import { Button } from "@/components/ui/button";
 import { CircleCheck, Lock } from "lucide-react";
 import { PLANS, INTRO_OPTIN_LINK } from "./data";
 import { hasIntroAccess } from "@/lib/introAccess";
+import { UsageFeatureButton } from "./UsageDisclosure";
+
+const USAGE_PREFIX = "Usage billed separately";
 
 type Plan = (typeof PLANS)[number];
 
@@ -45,12 +48,18 @@ const PlanCard = ({ plan }: { plan: Plan }) => {
         {locked ? "Unlock to see intro pricing" : `or ${plan.yearly}`}
       </p>
       <ul className="mt-5 flex-1 space-y-2.5">
-        {plan.features.map((f) => (
-          <li key={f} className="flex items-start gap-2 text-sm">
-            <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-            <span className="text-muted-foreground">{f}</span>
-          </li>
-        ))}
+        {plan.features.map((f) =>
+          f.startsWith(USAGE_PREFIX) ? (
+            <li key={f}>
+              <UsageFeatureButton label={f} />
+            </li>
+          ) : (
+            <li key={f} className="flex items-start gap-2 text-sm">
+              <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+              <span className="text-muted-foreground">{f}</span>
+            </li>
+          ),
+        )}
       </ul>
       <Button
         asChild

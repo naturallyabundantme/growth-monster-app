@@ -1,5 +1,7 @@
+import { Fragment } from "react";
 import { Facebook, Instagram, Linkedin } from "lucide-react";
 import { buildUtmUrl } from "@/lib/utm";
+import { UsageDialogLink } from "./UsageDisclosure";
 import {
   WAVING_MONSTER,
   SIGNUP_LINK,
@@ -26,7 +28,6 @@ const PRODUCT_LINKS = [
   ["AI chat", "/#ai"],
   ["Who it's for", "/#who"],
   ["Pricing", "/#pricing"],
-  ["Usage & rates", "/#usage"],
   ["Bonuses", "/#bonuses"],
   ["FAQ", "/#faq"],
 ];
@@ -95,11 +96,23 @@ export const AppFooter = () => (
           </h3>
           <ul className="space-y-2.5 text-sm text-secondary-foreground/70">
             {PRODUCT_LINKS.map(([label, href]) => (
-              <li key={label}>
-                <a href={href} className="transition-colors hover:text-primary">
-                  {label}
-                </a>
-              </li>
+              <Fragment key={label}>
+                <li>
+                  <a
+                    href={href}
+                    className="transition-colors hover:text-primary"
+                  >
+                    {label}
+                  </a>
+                </li>
+                {label === "Pricing" && (
+                  <li>
+                    <UsageDialogLink className="transition-colors hover:text-primary">
+                      Usage &amp; rates
+                    </UsageDialogLink>
+                  </li>
+                )}
+              </Fragment>
             ))}
           </ul>
         </div>

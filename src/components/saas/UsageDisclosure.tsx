@@ -1,4 +1,12 @@
+import { useState, type ReactNode } from "react";
 import { Button } from "@/components/ui/button";
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogHeader,
+  DialogTitle,
+} from "@/components/ui/dialog";
 import {
   ArrowRight,
   CircleCheck,
@@ -59,7 +67,7 @@ const UsageItems = ({ columns }: { columns: "two" | "three" }) => (
     className={
       columns === "three"
         ? "grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3"
-        : "grid grid-cols-1 gap-5 sm:grid-cols-2"
+        : "grid grid-cols-1 gap-4 sm:grid-cols-2"
     }
   >
     {USAGE_ITEMS.map((item) => (
@@ -103,47 +111,54 @@ const RatesButton = ({ className = "" }: { className?: string }) => (
   </Button>
 );
 
-/** Full disclosure section for the homepage pricing flow. */
-export const UsageDisclosure = () => (
-  <section
-    id="usage"
-    className="border-b border-border/40 bg-muted/40 py-20 lg:py-28"
-  >
-    <div className="container mx-auto px-4">
-      <div className="mb-12 text-center">
-        <p className="mb-3 text-xs font-bold uppercase tracking-[0.22em] text-primary">
-          Usage &amp; consumables
-        </p>
-        <h2 className="mb-4 text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl lg:text-5xl">
-          What is <span className="italic text-primary">pay-per-use</span>,
-          exactly
-        </h2>
-        <p className="mx-auto max-w-3xl text-lg leading-relaxed text-muted-foreground">
-          Your plan pays for the software. Anything that costs us money to send
-          or run — messages, calls, numbers, AI — is billed per use at published
-          rates. Here is the full list, so there are no surprises on your
-          invoice.
-        </p>
-      </div>
-
-      <UsageItems columns="three" />
-
-      <div className="mx-auto mt-10 max-w-4xl rounded-2xl border border-primary/15 bg-card p-7">
-        <h3 className="text-lg font-bold text-foreground">
-          How usage billing works
-        </h3>
-        <div className="mt-4">
-          <UsageNotes />
-        </div>
-        <div className="mt-6 flex flex-col items-start gap-3 sm:flex-row sm:items-center">
-          <RatesButton />
-          <p className="text-sm text-muted-foreground">
-            Rates are reviewed regularly and always shown before you send.
+/** The full pay-per-use disclosure, shown on demand in a dialog. */
+export const UsageDialog = ({
+  open,
+  onOpenChange,
+}: {
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+}) => (
+  <Dialog open={open} onOpenChange={onOpenChange}>
+    <DialogContent className="max-h-[88vh] w-[calc(100%-1.5rem)] max-w-3xl gap-0 overflow-y-auto p-0">
+      <div className="border-b border-border/60 bg-muted/50 px-6 py-6 sm:px-8">
+        <DialogHeader>
+          <p className="mb-2 text-xs font-bold uppercase tracking-[0.22em] text-primary">
+            Usage &amp; consumables
           </p>
+          <DialogTitle className="text-2xl font-extrabold tracking-tight text-foreground sm:text-3xl">
+            What is <span className="italic text-primary">pay-per-use</span>,
+            exactly
+          </DialogTitle>
+          <DialogDescription className="mt-2 text-sm leading-relaxed text-muted-foreground">
+            Your plan pays for the software. Anything that costs us money to
+            send or run — messages, calls, numbers, AI — is billed per use at
+            published rates. Here is the full list, so there are no surprises on
+            your invoice.
+          </DialogDescription>
+        </DialogHeader>
+      </div>
+
+      <div className="px-6 py-6 sm:px-8">
+        <UsageItems columns="two" />
+
+        <div className="mt-6 rounded-2xl border border-primary/15 bg-muted/50 p-6">
+          <h3 className="text-base font-bold text-foreground">
+            How usage billing works
+          </h3>
+          <div className="mt-4">
+            <UsageNotes />
+          </div>
+          <div className="mt-5 flex flex-col items-start gap-3">
+            <RatesButton />
+            <p className="text-xs text-muted-foreground">
+              Rates are reviewed regularly and always shown before you send.
+            </p>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </DialogContent>
+  </Dialog>
 );
 
 /** Compact card version for the intro pricing page. */
@@ -199,4 +214,57 @@ export const UsageNote = ({ className = "" }: { className?: string }) => (
   </div>
 );
 
-export default UsageDisclosure;
+/** A plan feature line that opens the pay-per-use disclosure. */
+export const UsageFeatureButton = ({
+  label,
+  className = "",
+}: {
+  label: string;
+  className?: string;
+}) => {
+  const [open, setOpen] = useState(false);
+
+  return (
+    <>
+      <button
+        type="button"
+        onClick={() => setOpen(true)}
+        aria-haspopup="dialog"
+        className={`group flex w-full items-start gap-2 text-left text-sm ${className}`}
+      >
+        <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+        <span className="text-muted-foreground underline decoration-dotted decoration-muted-foreground/50 underline-offset-2 transition-colors group-hover:text-primary group-hover:decoration-primary">
+          {label}
+        </span>
+      </button>
+      <UsageDialog open={open} onOpenChange={setOpen} />
+    </>
+  );
+};
+
+/** Inline text link (e.g. footer) that opens the pay-per-use disclosure. */
+export const UsageDialogLink = ({
+  children,
+  className = "",
+}: {
+  children: ReactNode;
+  className?: string;
+}) => {
+  const [open, setOpen] = useState(false);
+
+  return (
+    <>
+      <button
+        type="button"
+        onClick={() => setOpen(true)}
+        aria-haspopup="dialog"
+        className={className}
+      >
+        {children}
+      </button>
+      <UsageDialog open={open} onOpenChange={setOpen} />
+    </>
+  );
+};
+
+export default UsageDialog;

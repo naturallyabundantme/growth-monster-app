@@ -34,7 +34,7 @@ import {
   FAQS,
 } from "./data";
 import { PlanCard } from "./PlanCard";
-import { UsageDisclosure } from "./UsageDisclosure";
+import { UsageDialogLink } from "./UsageDisclosure";
 
 const SectionHeading = ({
   children,
@@ -365,11 +365,16 @@ const SaaSPage = () => (
               <a href={DIAGNOSTIC_LINK}>Find my plan</a>
             </Button>
           </div>
+
+          <p className="mx-auto mt-6 max-w-3xl text-center text-sm leading-relaxed text-muted-foreground">
+            Every plan price covers the software only.{" "}
+            <UsageDialogLink className="font-bold text-primary underline decoration-dotted underline-offset-2 hover:decoration-solid">
+              See what is billed pay-per-use
+            </UsageDialogLink>{" "}
+            — email, SMS, AI, phone numbers, calls and premium workflow actions.
+          </p>
         </div>
       </section>
-
-      {/* Usage & pay-per-use disclosure */}
-      <UsageDisclosure />
 
       {/* Expert spotlight */}
       <section className="relative overflow-hidden bg-secondary py-20 text-secondary-foreground lg:py-28">

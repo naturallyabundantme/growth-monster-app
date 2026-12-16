@@ -103,7 +103,7 @@ export const AI_CHAT = [
   {
     icon: Wand2,
     name: "AI Builder",
-    desc: "Describe the funnel, form, campaign or automation you need in plain English. The AI Builder assembles it, you review it, then publish.",
+    desc: "AI Builder builds automation workflows. Describe the workflow you need — trigger, steps, follow-up — in plain English, and it assembles the whole thing. Funnels, forms and campaigns too.",
   },
   {
     icon: Bot,
@@ -344,7 +344,7 @@ export const FAQS = [
   },
   {
     q: "Can I run my business from my phone?",
-    a: "Yes — that is what Ask AI, AI Builder and AI Agents are for. Ask AI answers questions about your leads, pipeline and campaigns in chat. AI Builder creates funnels, forms, campaigns and automations from a plain-English description. AI Agents follow up, book appointments and keep records updated on their own. Together they let you run your business on the go, by chat, without opening a laptop.",
+    a: "Yes — that is what Ask AI, AI Builder and AI Agents are for. Ask AI answers questions about your leads, pipeline and campaigns in chat. AI Builder builds automation workflows from a plain-English description, plus funnels, forms and campaigns. AI Agents follow up, book appointments and keep records updated on their own. Together they let you run your business on the go, by chat, without opening a laptop.",
   },
   {
     q: "What does 'pay per use' mean?",

@@ -253,7 +253,7 @@ const SaaSPage = () => (
         <div className="container mx-auto px-4">
           <SectionHeading
             eyebrow="Ask AI · AI Builder · AI Agents"
-            sub="You do not need to be at a desk to run your business. Ask AI answers, AI Builder builds, AI Agents execute — all from one chat thread on your phone."
+            sub="You do not need to be at a desk to run your business. Ask AI answers, AI Builder builds automation workflows, AI Agents execute — all from one chat thread on your phone."
           >
             Run your business{" "}
             <span className="italic text-primary">on the go</span> — by chat

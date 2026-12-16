@@ -1,7 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { CircleCheck, Lock, Sparkles } from "lucide-react";
 import { PLANS, INTRO_OPTIN_LINK } from "./data";
-import { hasIntroAccess } from "@/lib/introAccess";
 import { UsageFeatureButton } from "./UsageDisclosure";
 
 const USAGE_PREFIX = "Usage billed separately";
@@ -58,7 +57,7 @@ const PlanCard = ({ plan }: { plan: Plan }) => (
   </div>
 );
 
-/* Tester and Starter are hidden entirely until the visitor opts in. */
+/* Intro plan pricing never appears on the homepage — only behind the opt-in. */
 const IntroUnlockCard = () => (
   <div className="relative flex flex-col justify-between overflow-hidden rounded-2xl border-2 border-dashed border-primary/40 bg-muted/40 p-6 sm:col-span-2 xl:col-span-2">
     <div className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-primary/10 blur-2xl" />
@@ -69,12 +68,11 @@ const IntroUnlockCard = () => (
       </div>
       <h3 className="flex items-center gap-2 text-lg font-bold text-foreground">
         <Sparkles className="h-4 w-4 text-primary" />
-        Intro plans — Tester &amp; Starter
+        Intro plans
       </h3>
       <p className="mt-2 max-w-md text-sm leading-relaxed text-muted-foreground">
         Two low-cost intro plans sit behind a quick opt-in. Enter your details
-        once and both plans — with pricing — appear here and on the intro
-        pricing page.
+        once and the plans and their pricing open on the intro pricing page.
       </p>
       <ul className="mt-5 grid gap-2 sm:grid-cols-2">
         {[
@@ -102,19 +100,14 @@ const IntroUnlockCard = () => (
   </div>
 );
 
-const PlanGrid = () => {
-  const unlocked = hasIntroAccess();
-  const visiblePlans = PLANS.filter((plan) => unlocked || !plan.locked);
-
-  return (
-    <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-4">
-      {!unlocked && <IntroUnlockCard />}
-      {visiblePlans.map((plan) => (
-        <PlanCard key={plan.id} plan={plan} />
-      ))}
-    </div>
-  );
-};
+const PlanGrid = () => (
+  <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-4">
+    <IntroUnlockCard />
+    {PLANS.filter((plan) => !plan.locked).map((plan) => (
+      <PlanCard key={plan.id} plan={plan} />
+    ))}
+  </div>
+);
 
 export { PlanCard, PlanGrid, IntroUnlockCard };
 export default PlanCard;

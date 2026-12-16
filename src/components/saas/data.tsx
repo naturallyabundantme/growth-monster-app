@@ -113,7 +113,7 @@ export const FEATURES = [
 export const AI_CHAT = [
   {
     icon: MessagesSquare,
-    name: "Ask AI to build lead magnets, opt in pages & more",
+    name: "Ask AI",
     desc: "Build lead magnets, opt-in pages, websites, funnels and campaigns straight from chat. Describe the pages, sections, copy, offer and follow-up you want and Ask AI builds it — then ask it anything about your leads, pipeline and numbers.",
   },
   {
@@ -388,6 +388,7 @@ export const TESTIMONIALS: Testimonial[] = [
   },
   {
     name: "Lainie",
+    role: "Success Session",
     quote: "Very informative and knowledgeable.",
   },
   {
@@ -451,7 +452,7 @@ export const FAQS: { q: string; a: string; lockedA?: string }[] = [
   },
   {
     q: "Can I run my business from my phone?",
-    a: "Yes — that is what Ask AI, AI Builder and AI Agents are for. Ask AI to build lead magnets, opt in pages & more: describe the lead magnet, opt-in page, website, funnel or campaign you need and it builds it in chat, and it answers questions about your leads, pipeline and numbers. AI Builder builds automation workflows from a plain-English description. AI Agents follow up, book appointments and keep records updated on their own. Together they let you run your business on the go, by chat, without opening a laptop.",
+    a: "Yes — that is what Ask AI, AI Builder and AI Agents are for. Ask AI: describe the lead magnet, opt-in page, website, funnel or campaign you need and it builds it in chat, and it answers questions about your leads, pipeline and numbers. AI Builder builds automation workflows from a plain-English description. AI Agents follow up, book appointments and keep records updated on their own. Together they let you run your business on the go, by chat, without opening a laptop.",
   },
   {
     q: "What does 'pay per use' mean?",

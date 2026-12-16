@@ -21,7 +21,6 @@ import {
   SIGNUP_LINK,
   DIAGNOSTIC_LINK,
   SURVEY_LINK,
-  INTRO_OPTIN_LINK,
   WAVING_MONSTER,
   FEATURES,
   MOBILE_FEATURE,
@@ -36,7 +35,6 @@ import { PlanGrid } from "./PlanCard";
 import { UsageDialogLink } from "./UsageDisclosure";
 import { ClientLogos } from "./ClientLogos";
 import { Testimonials } from "./Testimonials";
-import { hasIntroAccess } from "@/lib/introAccess";
 
 const SectionHeading = ({
   children,
@@ -64,13 +62,8 @@ const SectionHeading = ({
   </div>
 );
 
-/* Intro pricing stays off the homepage until the visitor has opted in. */
-const IntroOnly = ({ children }: { children: ReactNode }) =>
-  hasIntroAccess() ? <>{children}</> : null;
-
+/* Intro plan pricing is never shown on the homepage — only behind the opt-in. */
 const SaaSPage = () => {
-  const introUnlocked = hasIntroAccess();
-
   return (
     <div className="min-h-screen bg-background text-foreground">
       <AppHeader />
@@ -133,15 +126,6 @@ const SaaSPage = () => {
                       {t}
                     </div>
                   ))}
-                  <IntroOnly>
-                    <a
-                      href={INTRO_OPTIN_LINK}
-                      className="flex items-center gap-2 text-sm font-semibold text-muted-foreground underline decoration-primary/40 decoration-dotted underline-offset-4 transition-colors hover:text-primary hover:decoration-solid"
-                    >
-                      <CircleCheck className="h-4 w-4 text-primary" />
-                      Intro pricing available
-                    </a>
-                  </IntroOnly>
                 </div>
               </div>
 
@@ -168,17 +152,6 @@ const SaaSPage = () => {
                     tools replaced
                   </p>
                 </div>
-                <IntroOnly>
-                  <a
-                    href={INTRO_OPTIN_LINK}
-                    className="absolute -bottom-10 left-2 hidden rounded-2xl border border-border/60 bg-background px-4 py-3 shadow-xl transition-colors hover:border-primary/50 sm:block"
-                  >
-                    <p className="text-2xl font-black text-primary">Intro</p>
-                    <p className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
-                      pricing available
-                    </p>
-                  </a>
-                </IntroOnly>
               </div>
             </div>
           </div>
@@ -347,11 +320,7 @@ const SaaSPage = () => {
           <div className="container mx-auto px-4">
             <SectionHeading
               eyebrow="Why us"
-              sub={
-                introUnlocked
-                  ? "Software alone does not grow a business — the playbook does. Every plan, including the Tester plan, ships with all of this."
-                  : "Software alone does not grow a business — the playbook does. Every plan ships with all of this."
-              }
+              sub="Software alone does not grow a business — the playbook does. Every plan ships with all of this."
             >
               You are not just buying{" "}
               <span className="italic text-primary">software</span>
@@ -388,9 +357,7 @@ const SaaSPage = () => {
               ))}
             </div>
             <p className="mt-10 text-center text-sm font-semibold text-muted-foreground">
-              {introUnlocked
-                ? "Included on Tester, Starter, Professional and Expert — no upsell, no unlock fee."
-                : "Included on every plan — no upsell, no unlock fee."}
+              Included on every plan — no upsell, no unlock fee.
             </p>
           </div>
         </section>
@@ -412,9 +379,7 @@ const SaaSPage = () => {
               <span className="font-bold text-foreground">
                 30-day free trial on Professional &amp; Expert only.
               </span>{" "}
-              {introUnlocked
-                ? "Tester and Starter are intro plans — paid from day one, cancel anytime."
-                : "Cancel anytime."}
+              Cancel anytime.
             </p>
 
             <div className="mx-auto mt-10 flex max-w-3xl flex-col items-center justify-between gap-4 rounded-2xl border border-border/60 bg-muted/50 p-6 sm:flex-row">
@@ -546,7 +511,7 @@ const SaaSPage = () => {
                     {s.title}
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                    {introUnlocked ? s.body : (s.lockedBody ?? s.body)}
+                    {s.lockedBody ?? s.body}
                   </p>
                 </div>
               ))}
@@ -599,7 +564,7 @@ const SaaSPage = () => {
                     {f.q}
                   </AccordionTrigger>
                   <AccordionContent className="leading-relaxed text-muted-foreground">
-                    {introUnlocked ? f.a : (f.lockedA ?? f.a)}
+                    {f.lockedA ?? f.a}
                   </AccordionContent>
                 </AccordionItem>
               ))}
@@ -639,9 +604,7 @@ const SaaSPage = () => {
                 </Button>
               </div>
               <p className="relative mt-4 text-xs font-semibold text-primary-foreground/70">
-                {introUnlocked
-                  ? "Trial applies to Professional ($167) and Expert ($197) — Tester and Starter are paid from day one."
-                  : "Trial applies to Professional ($167) and Expert ($197)."}
+                Trial applies to Professional ($167) and Expert ($197).
               </p>
               <a
                 href={SURVEY_LINK}

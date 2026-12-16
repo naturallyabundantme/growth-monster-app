@@ -64,7 +64,7 @@ const IntroUnlockCard = () => (
     <div className="relative">
       <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/10 px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-primary">
         <Lock className="h-3 w-3" />
-        Hidden until you opt in
+        Perfect Plans To Get Started
       </div>
       <h3 className="flex items-center gap-2 text-lg font-bold text-foreground">
         <Sparkles className="h-4 w-4 text-primary" />

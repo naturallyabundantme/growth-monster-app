@@ -413,9 +413,8 @@ const SaaSPage = () => {
                   {[
                     "Everything in Professional",
                     "Unlimited users & contacts",
-                    "Priority support · 24/7 portal + lowest usage rates",
+                    "Priority support + lowest usage rates",
                     "1 live growth session every month",
-                    "Learning Hub + Process Resource Library",
                   ].map((f) => (
                     <li key={f} className="flex items-start gap-2 text-sm">
                       <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />

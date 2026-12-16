@@ -335,10 +335,9 @@ export const PLANS = [
     features: [
       "Everything in Professional",
       "Unlimited users & contacts",
-      "Priority support · 24/7 portal",
+      "Priority support",
       "Lowest usage rates (email, SMS, AI)",
       "1 live growth session every month",
-      "Marketing & sales SOPs for your team",
     ],
   },
 ];

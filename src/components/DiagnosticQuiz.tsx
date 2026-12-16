@@ -212,11 +212,11 @@ const PLAN_RANK: PlanId[] = ["expert", "professional", "starter", "tester"];
 const PLAN_REASONS: Record<PlanId, string[]> = {
   tester: [
     "Cheapest way to test every CRM feature properly",
-    "1 user and 1,000 contacts is enough to prove the workflow",
+    "1 user and 1,500 contacts is enough to prove the workflow",
     "Free setup session + free custom website build included",
   ],
   starter: [
-    "Room for 2 users and 2,500 contacts",
+    "Room for 2 users and 3,000 contacts",
     "Every CRM feature from day one",
     "Learning Hub, Resource Library, support portal + free setup session",
   ],

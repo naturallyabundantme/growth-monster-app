@@ -35,7 +35,7 @@ const INTRO_PLANS = [
     link: TESTER_PLAN_LINK,
     features: [
       "All CRM features",
-      "1 user · 1,000 contacts",
+      "1 user · 1,500 contacts",
       "Learning Hub — courses and walkthroughs",
       "Process Resource Library — SOPs and templates",
       "24/7 support portal — ask anything",
@@ -53,7 +53,7 @@ const INTRO_PLANS = [
     link: STARTER_PLAN_LINK,
     features: [
       "All CRM features",
-      "2 users · 2,500 contacts",
+      "2 users · 3,000 contacts",
       "Learning Hub — courses and walkthroughs",
       "Process Resource Library — SOPs and templates",
       "24/7 support portal — ask anything",

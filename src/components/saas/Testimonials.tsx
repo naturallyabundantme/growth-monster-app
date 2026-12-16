@@ -45,16 +45,6 @@ const QuoteCard = ({ testimonial }: { testimonial: Testimonial }) => (
   <figure className="flex h-full flex-col justify-between rounded-2xl border border-border/60 bg-card p-7 shadow-sm">
     <div>
       <Quote className="mb-4 h-7 w-7 shrink-0 text-primary/40" />
-      {testimonial.screenshot && (
-        <div className="mb-4 overflow-hidden rounded-xl border border-border/60 bg-muted/30">
-          <img
-            src={testimonial.screenshot}
-            alt={`${testimonial.name} recommendation`}
-            loading="lazy"
-            className="w-full object-contain"
-          />
-        </div>
-      )}
       <blockquote className="text-base italic leading-relaxed text-foreground">
         &ldquo;{testimonial.quote}&rdquo;
       </blockquote>

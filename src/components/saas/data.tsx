@@ -338,7 +338,6 @@ export type Testimonial = {
   quote?: string;
   poster?: string;
   video?: string;
-  screenshot?: string;
 };
 
 export const TESTIMONIALS: Testimonial[] = [
@@ -379,8 +378,16 @@ export const TESTIMONIALS: Testimonial[] = [
     role: "Community Recommendation",
     quote:
       "Josh has already been super helpful - I highly recommend reaching out",
-    screenshot:
-      "https://vibe.filesafe.space/1797392340012962990/attachments/df8a37c3-16b3-473b-a9fe-2a144d02d305.jpg",
+  },
+  {
+    name: "Lainie",
+    quote: "Very informative and knowledgeable.",
+  },
+  {
+    name: "Cheyne Kilburn",
+    role: "Google Review",
+    quote:
+      "Beautiful little taste of the quality heartfelt work that Kushner does. Even in a short time I was helped gain clarity and perspective and felt so heard. Very grateful for such an experience.",
   },
   {
     name: "Reisha Terene",

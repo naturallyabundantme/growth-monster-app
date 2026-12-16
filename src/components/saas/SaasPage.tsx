@@ -88,9 +88,9 @@ const SaaSPage = () => (
               </h1>
               <p className="mb-8 max-w-xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
                 CRM, funnels, email, SMS, bookings, automations and AI in one
-                place — then build websites, funnels and more from chat with Ask
-                AI, AI Builder and AI Agents. Replace 14+ subscriptions and stop
-                losing leads in the gaps.
+                place — then build lead magnets, opt-in pages, funnels and more
+                from chat with Ask AI, AI Builder and AI Agents. Replace 14+
+                subscriptions and stop losing leads in the gaps.
               </p>
               <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
                 <Button
@@ -294,7 +294,7 @@ const SaaSPage = () => (
         <div className="container mx-auto px-4">
           <SectionHeading
             eyebrow="Ask AI · AI Builder · AI Agents"
-            sub="You do not need to be at a desk to run your business. Ask AI builds websites, funnels and campaigns from a sentence, AI Builder builds automation workflows, AI Agents execute — all from one chat thread on your phone."
+            sub="You do not need to be at a desk to run your business. Ask AI builds lead magnets, opt-in pages, websites, funnels and campaigns from a sentence, AI Builder builds automation workflows, AI Agents execute — all from one chat thread on your phone."
           >
             Run your business{" "}
             <span className="italic text-primary">on the go</span> — by chat

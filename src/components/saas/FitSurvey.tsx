@@ -550,6 +550,16 @@ export const FitSurvey = () => {
               <ArrowRight className="ml-2 h-4 w-4" />
             </Button>
 
+            <p className="text-xs leading-relaxed text-muted-foreground">
+              By opting in you agree to be contacted by{" "}
+              <span className="font-semibold text-foreground">
+                Growth Monster
+              </span>{" "}
+              by email, SMS or phone about the app, your plan and your results.
+              We use cookies and tracking as described in the cookie notice. You
+              can opt out at any time.
+            </p>
+
             <div className="flex items-center justify-center gap-2 text-xs text-muted-foreground">
               <ShieldCheck className="h-4 w-4 text-primary" />
               No spam. Unsubscribe any time.

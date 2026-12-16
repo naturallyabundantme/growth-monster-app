@@ -9,6 +9,7 @@ import IntroPricingOptin from "./pages/IntroPricingOptin";
 import Diagnostic from "./pages/Diagnostic";
 import Survey from "./pages/Survey";
 import NotFound from "./pages/NotFound";
+import { CookieConsent } from "./components/saas/CookieConsent";
 
 const queryClient = new QueryClient();
 
@@ -29,6 +30,7 @@ const App = () => (
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
+      <CookieConsent />
     </TooltipProvider>
   </QueryClientProvider>
 );

@@ -23,7 +23,12 @@ import {
   HONEYPOT_FIELD,
   isHoneypotFilled,
 } from "@/lib/tracking";
-import { PLANS, SIGNUP_LINK, INTRO_OPTIN_LINK, DIAGNOSTIC_LINK } from "./data";
+import {
+  PLANS,
+  INTRO_OPTIN_LINK,
+  DIAGNOSTIC_LINK,
+  planCheckoutLink,
+} from "./data";
 import { NextStepPaths } from "./NextStepPaths";
 import { UsageNote } from "./UsageDisclosure";
 import { SectionLink } from "./SectionLink";
@@ -250,8 +255,16 @@ export const SuitabilitySurvey = () => {
               size="lg"
               className="rounded-full px-8 py-6 text-base font-bold shadow-[0_0_30px_-5px_hsl(var(--primary))]"
             >
-              <a href={isIntro ? INTRO_OPTIN_LINK : SIGNUP_LINK}>
-                {isIntro ? "Unlock intro pricing" : "Start 30-day free trial"}
+              <a
+                href={
+                  introLocked ? INTRO_OPTIN_LINK : planCheckoutLink(topPlan.id)
+                }
+              >
+                {introLocked
+                  ? "Unlock intro pricing"
+                  : isIntro
+                    ? "Select plan — collect payment"
+                    : "Start 30-day free trial"}
                 <ArrowRight className="ml-2 h-5 w-5" />
               </a>
             </Button>

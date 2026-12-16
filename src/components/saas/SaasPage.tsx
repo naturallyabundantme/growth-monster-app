@@ -19,6 +19,7 @@ import { AppHeader } from "./AppHeader";
 import { AppFooter } from "./AppFooter";
 import {
   SIGNUP_LINK,
+  EXPERT_PAYMENT_LINK,
   DIAGNOSTIC_LINK,
   SURVEY_LINK,
   WAVING_MONSTER,
@@ -426,7 +427,7 @@ const SaaSPage = () => {
                   asChild
                   className="mt-7 w-full rounded-full py-6 text-base font-bold shadow-xl shadow-primary/25"
                 >
-                  <a href={SIGNUP_LINK}>
+                  <a href={EXPERT_PAYMENT_LINK}>
                     Start Expert — 30 days free
                     <ArrowRight className="ml-2 h-5 w-5" />
                   </a>

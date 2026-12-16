@@ -22,9 +22,34 @@ import {
   CalendarClock,
 } from "lucide-react";
 
-export const SIGNUP_LINK = "https://growthmonster.app";
+/* Every plan CTA collects payment on that plan's own payment page. */
+export const TESTER_PAYMENT_LINK =
+  "https://link.growthmonster.app/payment-link/6a03ea238c3f15f97515adc4";
+export const STARTER_PAYMENT_LINK =
+  "https://link.growthmonster.app/payment-link/6a46d564d6425bc946847ad4";
+export const PROFESSIONAL_PAYMENT_LINK =
+  "https://link.growthmonster.app/payment-link/6a026303c58f48c13d666a40";
+export const EXPERT_PAYMENT_LINK =
+  "https://link.growthmonster.app/payment-link/684a5a324ad9c93891a6a89d";
+
+/** Default "start trial" CTA — the Professional payment page. */
+export const SIGNUP_LINK = PROFESSIONAL_PAYMENT_LINK;
 export const LOGIN_LINK = "https://my.growthmonster.app";
 export const PRICING_LINK = SIGNUP_LINK;
+
+/** Payment page for a plan id, so quiz and survey results collect payment. */
+export const planCheckoutLink = (id: string) => {
+  switch (id) {
+    case "tester":
+      return TESTER_PAYMENT_LINK;
+    case "starter":
+      return STARTER_PAYMENT_LINK;
+    case "expert":
+      return EXPERT_PAYMENT_LINK;
+    default:
+      return PROFESSIONAL_PAYMENT_LINK;
+  }
+};
 export const INTRO_PLANS_LINK = "/intro-pricing";
 export const INTRO_OPTIN_LINK = "/intro-pricing-optin";
 export const DIAGNOSTIC_LINK = "/diagnostic";
@@ -264,7 +289,7 @@ export const PLANS = [
     highlight: false,
     locked: true,
     cta: "Start with Tester",
-    href: INTRO_OPTIN_LINK,
+    href: TESTER_PAYMENT_LINK,
     features: [
       "All CRM features",
       "1 user · 1,500 contacts",
@@ -286,7 +311,7 @@ export const PLANS = [
     highlight: false,
     locked: true,
     cta: "Start with Starter",
-    href: INTRO_OPTIN_LINK,
+    href: STARTER_PAYMENT_LINK,
     features: [
       "All CRM features",
       "2 users · 3,000 contacts",
@@ -308,7 +333,7 @@ export const PLANS = [
     highlight: false,
     locked: false,
     cta: "Start 30-day trial",
-    href: SIGNUP_LINK,
+    href: PROFESSIONAL_PAYMENT_LINK,
     features: [
       "Everything in Starter",
       "10 users · 10,000 contacts",
@@ -326,7 +351,7 @@ export const PLANS = [
     highlight: true,
     locked: false,
     cta: "Start 30-day trial",
-    href: SIGNUP_LINK,
+    href: EXPERT_PAYMENT_LINK,
     features: [
       "Everything in Professional",
       "Unlimited users & contacts",

@@ -10,19 +10,18 @@ import { AppHeader } from "./AppHeader";
 import { AppFooter } from "./AppFooter";
 import {
   DIAGNOSTIC_LINK,
+  EXPERT_PAYMENT_LINK,
   FAQS,
   NO_BRAINER_EXTRAS,
   NO_BRAINER_HEADLINE,
   NO_BRAINER_SUB,
+  PROFESSIONAL_PAYMENT_LINK,
   SETUP_EXTRAS,
+  STARTER_PAYMENT_LINK,
+  TESTER_PAYMENT_LINK,
 } from "./data";
 import { UsageDialogLink, UsageFeatureButton } from "./UsageDisclosure";
 import { PlanComparison } from "./PlanComparison";
-
-const TESTER_PLAN_LINK =
-  "https://link.growthmonster.app/payment-link/6a03ea238c3f15f97515adc4";
-const STARTER_PLAN_LINK =
-  "https://link.growthmonster.app/payment-link/6a46d564d6425bc946847ad4";
 
 const INTRO_PLANS = [
   {
@@ -31,7 +30,7 @@ const INTRO_PLANS = [
     price: "$7",
     yearly: "$70/year",
     popular: false,
-    link: TESTER_PLAN_LINK,
+    link: TESTER_PAYMENT_LINK,
     features: [
       "All CRM features",
       "1 user · 1,500 contacts",
@@ -49,7 +48,7 @@ const INTRO_PLANS = [
     price: "$27",
     yearly: "$270/year",
     popular: true,
-    link: STARTER_PLAN_LINK,
+    link: STARTER_PAYMENT_LINK,
     features: [
       "All CRM features",
       "2 users · 3,000 contacts",
@@ -280,6 +279,20 @@ const IntroPricingPage = () => {
                 standard plans start with a 30-day free trial. The Tester and
                 Starter intro plans above are paid from day one.
               </p>
+              <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
+                <Button asChild className="rounded-full px-7 py-5 font-bold">
+                  <a href={PROFESSIONAL_PAYMENT_LINK}>
+                    Start Professional — 30 days free
+                  </a>
+                </Button>
+                <Button
+                  asChild
+                  variant="outline"
+                  className="rounded-full border-primary/30 px-7 py-5 font-bold hover:bg-primary/10 hover:text-primary"
+                >
+                  <a href={EXPERT_PAYMENT_LINK}>Start Expert — 30 days free</a>
+                </Button>
+              </div>
             </div>
             <PlanComparison />
           </div>

@@ -15,9 +15,9 @@ import {
 import { hasIntroAccess } from "@/lib/introAccess";
 import {
   PLANS,
-  SIGNUP_LINK,
   INTRO_OPTIN_LINK,
   SURVEY_LINK,
+  planCheckoutLink,
 } from "@/components/saas/data";
 import { NextStepPaths } from "@/components/saas/NextStepPaths";
 import { UsageNote } from "@/components/saas/UsageDisclosure";
@@ -371,10 +371,13 @@ const DiagnosticQuiz = () => {
     const isIntro = topId === "tester" || topId === "starter";
     // Intro plans stay hidden until the visitor opts in — price included.
     const introLocked = isIntro && !hasIntroAccess();
-    const ctaHref = isIntro ? INTRO_OPTIN_LINK : SIGNUP_LINK;
-    const ctaLabel = isIntro
+    // Locked intro plans go to the opt-in; everything else collects payment.
+    const ctaHref = introLocked ? INTRO_OPTIN_LINK : planCheckoutLink(topId);
+    const ctaLabel = introLocked
       ? "Unlock intro pricing"
-      : "Start 30-day free trial";
+      : isIntro
+        ? "Select plan — collect payment"
+        : "Start 30-day free trial";
 
     const verdict =
       fitPct >= 75

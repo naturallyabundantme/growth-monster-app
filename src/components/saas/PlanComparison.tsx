@@ -39,6 +39,9 @@ const COLUMNS: {
   },
 ];
 
+/* Only what actually differs between plans — every plan already includes all
+   CRM features, the Learning Hub, Resource Library, support portal, setup
+   session and free website build, so those rows are not repeated here. */
 const ROWS: { label: string; values: Cell[] }[] = [
   {
     label: "Best for",
@@ -46,18 +49,13 @@ const ROWS: { label: string; values: Cell[] }[] = [
   },
   { label: "Users", values: ["1", "2", "10", "Unlimited"] },
   { label: "Contacts", values: ["1,500", "3,000", "10,000", "Unlimited"] },
-  { label: "All CRM features", values: [true, true, true, true] },
-  { label: "Learning Hub", values: [true, true, true, true] },
-  { label: "Process Resource Library", values: [true, true, true, true] },
-  {
-    label: "24/7 support portal",
-    values: [true, true, true, "Priority"],
-  },
-  { label: "Free setup session", values: [true, true, true, true] },
-  { label: "Free custom website build", values: [true, true, true, true] },
   {
     label: "Automations",
     values: ["Included", "Included", "Unlimited", "Unlimited"],
+  },
+  {
+    label: "Support",
+    values: ["24/7 portal", "24/7 portal", "24/7 portal", "Priority"],
   },
   {
     label: "Usage rates (email, SMS, AI)",

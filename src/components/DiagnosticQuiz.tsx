@@ -17,6 +17,7 @@ import {
   INTRO_OPTIN_LINK,
   SURVEY_LINK,
 } from "@/components/saas/data";
+import { NextStepPaths } from "@/components/saas/NextStepPaths";
 
 type PlanId = "tester" | "starter" | "professional" | "expert";
 
@@ -523,6 +524,9 @@ const DiagnosticQuiz = () => {
               that. Start with the Learning Hub, or talk to us first.
             </p>
           </div>
+
+          {/* Managed vs in-house paths */}
+          <NextStepPaths />
 
           {/* Deeper survey */}
           <div className="rounded-2xl border border-border/60 bg-card p-6 text-center shadow-sm">

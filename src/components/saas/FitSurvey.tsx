@@ -22,6 +22,7 @@ import {
   isHoneypotFilled,
 } from "@/lib/tracking";
 import { PLANS, SIGNUP_LINK, INTRO_OPTIN_LINK, DIAGNOSTIC_LINK } from "./data";
+import { NextStepPaths } from "./NextStepPaths";
 
 type PlanId = "tester" | "starter" | "professional" | "expert";
 
@@ -430,6 +431,8 @@ export const FitSurvey = () => {
             </Button>
           </div>
         </div>
+
+        <NextStepPaths />
 
         <div className="mt-8 flex flex-col items-center justify-center gap-4 text-center sm:flex-row">
           <Button

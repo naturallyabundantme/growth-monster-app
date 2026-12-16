@@ -23,6 +23,8 @@ export const INTRO_PLANS_LINK = "/intro-pricing";
 export const INTRO_OPTIN_LINK = "/intro-pricing-optin";
 export const DIAGNOSTIC_LINK = "/diagnostic";
 export const SURVEY_LINK = "/survey";
+export const MANAGED_CRM_LINK = "https://aigrowthagents.com";
+export const DONE_FOR_YOU_LINK = "https://mygrowthmonster.com";
 export const WAVING_MONSTER =
   "https://storage.googleapis.com/msgsndr/uDrkCUWr9CIY1iBpi0Qc/media/32b0721e-91f9-44c2-90ce-c170959627a0.png";
 

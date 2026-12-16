@@ -16,13 +16,7 @@ import {
 } from "lucide-react";
 import { AppHeader } from "./AppHeader";
 import { AppFooter } from "./AppFooter";
-import {
-  SIGNUP_LINK,
-  DIAGNOSTIC_LINK,
-  INTRO_OPTIN_LINK,
-  WHY_US,
-  FAQS,
-} from "./data";
+import { SIGNUP_LINK, DIAGNOSTIC_LINK, WHY_US, FAQS } from "./data";
 import { UsageDialogLink, UsageFeatureButton } from "./UsageDisclosure";
 import { SectionLink } from "./SectionLink";
 
@@ -293,13 +287,8 @@ const IntroPricingPage = () => {
             </Accordion>
             <p className="mt-8 flex items-center justify-center gap-2 text-center text-sm text-muted-foreground">
               <CircleCheck className="h-4 w-4 text-primary" />
-              Prefer to see the plans in context?{" "}
-              <a
-                href={INTRO_OPTIN_LINK}
-                className="font-semibold text-primary hover:underline"
-              >
-                Unlock intro pricing
-              </a>
+              Questions answered? Pick a plan above — both intro plans are paid
+              from day one and you can cancel any time.
             </p>
           </div>
         </section>

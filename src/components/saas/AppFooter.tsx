@@ -10,6 +10,9 @@ import {
   INTRO_OPTIN_LINK,
   DIAGNOSTIC_LINK,
   SURVEY_LINK,
+  PLANET_WILD_CODE,
+  PLANET_WILD_LINK,
+  PLANET_WILD_LOGO,
 } from "./data";
 
 const FACEBOOK_URL = buildUtmUrl("https://www.facebook.com/growthmonsterorg", {
@@ -31,6 +34,7 @@ const PRODUCT_LINKS = [
   ["Who it's for", "/#who"],
   ["Pricing", "/#pricing"],
   ["Why us", "/#why-us"],
+  ["Giving back", "/#giving-back"],
   ["FAQ", "/#faq"],
 ];
 
@@ -169,7 +173,44 @@ export const AppFooter = () => (
         </div>
       </div>
 
-      <div className="mt-12 border-t border-secondary-foreground/10 pt-6 text-xs leading-relaxed text-secondary-foreground/50">
+      <div className="mt-12 flex flex-col gap-6 border-t border-secondary-foreground/10 pt-8 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex items-center gap-4">
+          <img
+            src={PLANET_WILD_LOGO}
+            alt="PlanetWild logo"
+            loading="lazy"
+            className="h-10 w-auto object-contain"
+          />
+          <p className="text-sm leading-relaxed text-secondary-foreground/70">
+            A proud supporter of{" "}
+            <a
+              href={PLANET_WILD_LINK}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-bold text-primary hover:underline"
+            >
+              PlanetWild.com
+            </a>
+            . Join with code{" "}
+            <span className="font-mono font-bold text-secondary-foreground">
+              {PLANET_WILD_CODE}
+            </span>{" "}
+            to plant more trees.
+          </p>
+        </div>
+        <p className="text-sm leading-relaxed text-secondary-foreground/70">
+          Registered charities use the app free.{" "}
+          <a
+            href="/#giving-back"
+            className="font-bold text-primary hover:underline"
+          >
+            Apply for charity access
+          </a>
+          .
+        </p>
+      </div>
+
+      <div className="mt-8 border-t border-secondary-foreground/10 pt-6 text-xs leading-relaxed text-secondary-foreground/50">
         <p className="max-w-4xl">
           All third-party trademarks (including logos and icons) referenced by
           Growth Monster remain the property of their respective owners. Unless

@@ -37,6 +37,7 @@ import { UsageDialogLink } from "./UsageDisclosure";
 import { ClientLogos } from "./ClientLogos";
 import { Testimonials } from "./Testimonials";
 import { IndustriesSection } from "./IndustriesSection";
+import { GivingBackSection } from "./GivingBackSection";
 
 const SectionHeading = ({
   children,
@@ -364,6 +365,20 @@ const SaaSPage = () => {
               — email, SMS, AI, phone numbers, calls and premium workflow
               actions.
             </p>
+
+            <p className="mx-auto mt-4 max-w-3xl text-center text-sm leading-relaxed text-muted-foreground">
+              <span className="font-bold text-foreground">
+                Registered charities use the app free
+              </span>{" "}
+              — and every plan helps rewild the planet with PlanetWild.{" "}
+              <a
+                href="#giving-back"
+                className="font-bold text-primary underline decoration-dotted underline-offset-2 hover:decoration-solid"
+              >
+                See how we give back
+              </a>
+              .
+            </p>
           </div>
         </section>
 
@@ -498,6 +513,9 @@ const SaaSPage = () => {
             </div>
           </div>
         </section>
+
+        {/* Giving back — PlanetWild rewilding + free for registered charities */}
+        <GivingBackSection />
 
         {/* FAQ */}
         <section

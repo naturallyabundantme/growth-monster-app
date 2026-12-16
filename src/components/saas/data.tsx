@@ -20,7 +20,10 @@ import {
   Smartphone,
   Globe,
   CalendarClock,
+  HeartHandshake,
+  Trees,
 } from "lucide-react";
+import { buildUtmUrl } from "@/lib/utm";
 
 /* Every plan CTA collects payment on that plan's own payment page. */
 export const TESTER_PAYMENT_LINK =
@@ -60,6 +63,61 @@ export const PAY_PER_USE_LINK = "https://go.mygrowth.monster/payperuse";
 /** The 30-day free trial is only available on the two standard plans. */
 export const TRIAL_NOTE =
   "30-day free trial on Professional ($167) and Expert ($197) only — Tester and Starter are paid from day one.";
+
+/* ------------------------------------------------------------------ *
+ * Giving back: registered charities + PlanetWild rewilding partner
+ * ------------------------------------------------------------------ */
+
+/** Our PlanetWild community referral code — plants 12 trees on join. */
+export const PLANET_WILD_CODE = "MZ3JXK";
+export const PLANET_WILD_LINK = buildUtmUrl("https://planetwild.com", {
+  campaign: "planetwild-referral",
+  content: "giving-back",
+  medium: "referral",
+});
+export const PLANET_WILD_LOGO =
+  "https://vibe.filesafe.space/1778784211345089200/attachments/44edf68a-7f0a-47c3-81d1-476f54485b84.png";
+/** Booking link for charity access applications. */
+export const CHARITY_APPLY_LINK =
+  "https://link.growthmonster.app/widget/booking/va3q63hRDonoLgp4AChu";
+
+export const CHARITY_POINTS = [
+  "Full CRM with unlimited contacts",
+  "Donor management & pipeline tracking",
+  "Volunteer booking & scheduling",
+  "Email & SMS campaign automation",
+  "Event registration & ticketing",
+  "Website builder & landing pages",
+];
+
+export const CHARITY_NOTE =
+  "If you are a registered charitable organisation (ACNC registered or equivalent), you qualify for complimentary setup, onboarding, training and ongoing support — at no cost.";
+
+export const PLANET_WILD_POINTS = [
+  "A share of our profits funds ecological restoration",
+  "Join PlanetWild with our code and 12 trees get planted",
+  "Six for you, six for the person you refer",
+];
+
+export const GIVING_BACK_NOTE =
+  "Every Growth Monster plan helps rewild the planet with PlanetWild — and registered charities use the app free.";
+
+export const GIVING_BACK_CARDS = [
+  {
+    icon: Trees,
+    eyebrow: "Growth beyond business",
+    name: "PlanetWild",
+    tagline: "Rewilding the planet with every plan",
+    desc: "A share of our profits funds global initiatives in ecological restoration, mental wellness and education through our partnership with PlanetWild.com. So the subscription you use to grow your business is also putting land, rivers and wildlife back.",
+  },
+  {
+    icon: HeartHandshake,
+    eyebrow: "Growth for good",
+    name: "Free for registered charities",
+    tagline: "The full platform, at no cost",
+    desc: "Every registered charity gets our complete CRM and automation platform free — including onboarding, training and ongoing support.",
+  },
+];
 
 /** Included on every plan, Tester included — no upsell, no unlock fee. */
 export const INCLUDED_EVERY_PLAN = [
@@ -554,5 +612,13 @@ export const FAQS: { q: string; a: string; lockedA?: string }[] = [
   {
     q: "How long does setup take?",
     a: "Most businesses are capturing leads in the app on day one. A full growth system — pipelines, nurture sequences, bookings and reporting — typically takes one to two weeks, and the Learning Hub gives you the exact order to build it in.",
+  },
+  {
+    q: "Do registered charities get the app free?",
+    a: "Yes. Every registered charity gets the complete CRM and automation platform free — including onboarding, training and ongoing support. That covers donor management and pipeline tracking, volunteer booking and scheduling, email and SMS automation, event registration and ticketing, website builder and landing pages, and unlimited contacts. If you are ACNC registered or the equivalent in your country, apply for charity access and we will set you up at no cost.",
+  },
+  {
+    q: "Does using the app help the planet?",
+    a: "Yes. A share of our profits funds ecological restoration, mental wellness and education through our partnership with PlanetWild.com. You can also join PlanetWild yourself with our community code MZ3JXK — they plant 12 trees when you join, six for you and six for your referral.",
   },
 ];

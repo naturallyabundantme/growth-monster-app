@@ -22,6 +22,7 @@ import {
 } from "./data";
 import { UsageDialogLink, UsageFeatureButton } from "./UsageDisclosure";
 import { PlanComparison } from "./PlanComparison";
+import { GivingBackSection } from "./GivingBackSection";
 
 const INTRO_PLANS = [
   {
@@ -297,6 +298,9 @@ const IntroPricingPage = () => {
             <PlanComparison />
           </div>
         </section>
+
+        {/* Giving back — PlanetWild rewilding + free for registered charities */}
+        <GivingBackSection />
 
         {/* FAQ */}
         <section className="border-t border-border/40 bg-muted/40 py-20">

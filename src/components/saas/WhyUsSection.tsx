@@ -111,6 +111,18 @@ export const WhyUsSection = () => (
       <p className="mt-10 text-center text-sm font-semibold text-muted-foreground">
         Included on every plan — Tester included. No upsell, no unlock fee.
       </p>
+
+      <p className="mx-auto mt-4 max-w-3xl text-center text-sm leading-relaxed text-muted-foreground">
+        And it does not stop at your business: every plan helps rewild the
+        planet with{" "}
+        <a
+          href="#giving-back"
+          className="font-bold text-primary underline decoration-dotted underline-offset-2 hover:decoration-solid"
+        >
+          PlanetWild
+        </a>
+        , and registered charities use the app free.
+      </p>
     </div>
   </section>
 );

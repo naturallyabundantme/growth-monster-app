@@ -24,14 +24,14 @@ const NAV = [
 
 export const AppHeader = () => (
   <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/70">
-    <div className="container mx-auto flex h-20 items-center justify-between gap-4 px-4">
-      <a href="/" className="flex shrink-0 items-center gap-2.5">
+    <div className="container mx-auto flex h-16 items-center justify-between gap-2 px-4 sm:h-20 sm:gap-4">
+      <a href="/" className="flex min-w-0 items-center gap-1.5 sm:gap-2.5">
         <img
           src={WAVING_MONSTER}
           alt="Growth Monster logo"
-          className="h-11 w-11 object-contain drop-shadow-[0_0_12px_rgba(6,226,122,0.35)]"
+          className="h-9 w-9 shrink-0 object-contain drop-shadow-[0_0_12px_rgba(6,226,122,0.35)] sm:h-11 sm:w-11"
         />
-        <span className="font-display text-xl font-extrabold uppercase tracking-tight text-foreground sm:text-2xl">
+        <span className="min-w-0 truncate font-display text-sm font-extrabold uppercase tracking-tight text-foreground sm:text-2xl">
           Growth<span className="text-primary">Monster</span>
           <span className="ml-2 hidden rounded-full border border-border/70 px-2 py-0.5 align-middle text-[10px] font-bold tracking-[0.18em] text-muted-foreground sm:inline-block">
             App
@@ -54,7 +54,7 @@ export const AppHeader = () => (
         ))}
       </nav>
 
-      <div className="flex items-center gap-2 sm:gap-3">
+      <div className="flex shrink-0 items-center gap-1.5 sm:gap-3">
         <a
           href={DIAGNOSTIC_LINK}
           className="hidden items-center gap-1.5 rounded-full px-3 py-2 text-sm font-semibold text-muted-foreground transition-colors hover:text-primary md:inline-flex"
@@ -70,9 +70,15 @@ export const AppHeader = () => (
         </a>
         <Button
           asChild
-          className="h-11 rounded-full px-5 text-sm font-bold shadow-lg shadow-primary/25"
+          className="h-10 rounded-full px-3 text-xs font-bold shadow-lg shadow-primary/25 sm:h-11 sm:px-5 sm:text-sm"
         >
-          <a href={SIGNUP_LINK}>Start 30 Days Free</a>
+          <a href={SIGNUP_LINK}>
+            <span className="min-[360px]:hidden">Start</span>
+            <span className="hidden min-[360px]:inline sm:hidden">
+              Start free
+            </span>
+            <span className="hidden sm:inline">Start 30 Days Free</span>
+          </a>
         </Button>
 
         <Sheet>

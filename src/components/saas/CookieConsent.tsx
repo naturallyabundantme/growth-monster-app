@@ -45,7 +45,7 @@ export const CookieConsent = () => {
   if (!open) return null;
 
   return (
-    <div className="fixed inset-x-0 bottom-0 z-[60] p-3 sm:p-6">
+    <div className="fixed inset-x-0 bottom-0 z-[100000000] p-3 sm:p-6">
       <div
         role="dialog"
         aria-labelledby="cookie-consent-title"

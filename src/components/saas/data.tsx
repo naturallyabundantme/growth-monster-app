@@ -109,13 +109,13 @@ export const FEATURES = [
 export const AI_CHAT = [
   {
     icon: MessagesSquare,
-    name: "Ask AI",
-    desc: "Ask what actually happened in your business today — new leads, missed calls, pipeline value, which campaign is converting — and get a straight answer in the chat.",
+    name: "Ask AI for website, funnels & more",
+    desc: "Build websites, funnels, forms and campaigns straight from chat. Describe the pages, sections, copy, offer and follow-up you want and Ask AI builds it — then ask it anything about your leads, pipeline and numbers.",
   },
   {
     icon: Wand2,
     name: "AI Builder",
-    desc: "AI Builder builds automation workflows. Describe the workflow you need — trigger, steps, follow-up — in plain English, and it assembles the whole thing. Funnels, forms and campaigns too.",
+    desc: "AI Builder builds automation workflows. Describe the workflow you need — trigger, steps, follow-up — in plain English, and it assembles the whole thing, ready to run.",
   },
   {
     icon: Bot,
@@ -356,7 +356,7 @@ export const FAQS = [
   },
   {
     q: "Can I run my business from my phone?",
-    a: "Yes — that is what Ask AI, AI Builder and AI Agents are for. Ask AI answers questions about your leads, pipeline and campaigns in chat. AI Builder builds automation workflows from a plain-English description, plus funnels, forms and campaigns. AI Agents follow up, book appointments and keep records updated on their own. Together they let you run your business on the go, by chat, without opening a laptop.",
+    a: "Yes — that is what Ask AI, AI Builder and AI Agents are for. Ask AI for website, funnels & more: describe the website, funnel, form or campaign you need and it builds it in chat, and it answers questions about your leads, pipeline and numbers. AI Builder builds automation workflows from a plain-English description. AI Agents follow up, book appointments and keep records updated on their own. Together they let you run your business on the go, by chat, without opening a laptop.",
   },
   {
     q: "What does 'pay per use' mean?",

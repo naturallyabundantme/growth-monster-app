@@ -37,7 +37,7 @@ const PLAN_REASONS: Record<PlanId, string> = {
   professional:
     "Built for a real team: 10 users, 10,000 contacts, unlimited automations, full reporting and an account setup call.",
   expert:
-    "Unlimited users and contacts, priority support, lowest usage rates and live 1-1 business growth sessions.",
+    "Unlimited users and contacts, priority support, lowest usage rates and live growth sessions every month.",
 };
 
 interface Choice {

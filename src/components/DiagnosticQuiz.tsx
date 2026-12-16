@@ -195,7 +195,7 @@ const QUESTIONS: Question[] = [
         fit: 2,
       },
       {
-        label: "I want live 1-1 coaching",
+        label: "I want live growth sessions",
         hint: "Expert plan, $197/mo",
         scores: { expert: 3 },
         fit: 2,
@@ -224,7 +224,7 @@ const PLAN_REASONS: Record<PlanId, string[]> = {
   ],
   expert: [
     "Unlimited users and contacts",
-    "Live 1-1 business growth sessions",
+    "Live growth sessions, every month",
     "Priority support and lowest usage rates",
   ],
 };

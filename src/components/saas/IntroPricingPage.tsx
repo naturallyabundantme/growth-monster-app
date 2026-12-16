@@ -223,8 +223,8 @@ const IntroPricingPage = () => (
               Need more power?
             </h3>
             <p className="mx-auto mt-2 max-w-xl text-muted-foreground">
-              Higher limits, unlimited users, priority support and live 1-1
-              growth sessions live on our standard plans.
+              Higher limits, unlimited users, priority support and live growth
+              sessions every month live on our standard plans.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <Button

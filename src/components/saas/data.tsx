@@ -15,6 +15,8 @@ import {
   Briefcase,
   Megaphone,
   Video,
+  MessagesSquare,
+  Wand2,
 } from "lucide-react";
 
 export const SIGNUP_LINK = "https://growthmonster.app";
@@ -89,6 +91,24 @@ export const FEATURES = [
     icon: MessageSquare,
     title: "Surveys & Forms",
     desc: "Capture the insights that matter with dynamic forms, surveys and lead-qualifying questions.",
+  },
+];
+
+export const AI_CHAT = [
+  {
+    icon: MessagesSquare,
+    name: "Ask AI",
+    desc: "Ask what actually happened in your business today — new leads, missed calls, pipeline value, which campaign is converting — and get a straight answer in the chat.",
+  },
+  {
+    icon: Wand2,
+    name: "AI Builder",
+    desc: "Describe the funnel, form, campaign or automation you need in plain English. The AI Builder assembles it, you review it, then publish.",
+  },
+  {
+    icon: Bot,
+    name: "AI Agents",
+    desc: "Agents work your leads for you: they follow up, answer questions, book appointments and keep every record updated while you are away from the desk.",
   },
 ];
 
@@ -231,7 +251,7 @@ export const PLANS = [
     name: "Expert",
     price: "$197",
     yearly: "$1,970/year",
-    bestFor: "Scale + live 1-1 coaching",
+    bestFor: "Scale + live growth sessions",
     badge: "Most popular",
     highlight: true,
     locked: false,
@@ -242,7 +262,7 @@ export const PLANS = [
       "Unlimited users & contacts",
       "Priority support",
       "Lowest usage rates (email, SMS, AI)",
-      "Live 1-1 business growth sessions",
+      "Live growth sessions, every month",
       "Marketing & sales SOPs for your team",
     ],
   },
@@ -264,7 +284,7 @@ export const STEPS = [
   },
   {
     title: "Pick your plan",
-    body: "Unlock intro pricing to test the waters, move up as you grow, or go Expert for unlimited scale plus live 1-1 coaching.",
+    body: "Unlock intro pricing to test the waters, move up as you grow, or go Expert for unlimited scale plus live growth sessions.",
   },
   {
     title: "Build your growth system",
@@ -304,15 +324,15 @@ export const FAQS = [
   },
   {
     q: "Which plan should I start on?",
-    a: "If you are testing or just starting out, unlock intro pricing and start on Tester or Starter — you still get every CRM feature plus the bonuses. Once you have real volume and a team, Professional ($167/mo) removes the limits. If you want live 1-1 coaching while you build, go Expert ($197/mo).",
+    a: "If you are testing or just starting out, unlock intro pricing and start on Tester or Starter — you still get every CRM feature plus the bonuses. Once you have real volume and a team, Professional ($167/mo) removes the limits. If you want live growth sessions while you build, go Expert ($197/mo).",
   },
   {
     q: "What is included in every subscription?",
     a: "Every plan — including the Tester plan — includes the Learning Hub (courses and walkthroughs), the Process Resource Library (SOPs, templates and workflow blueprints) and the 24/7 Support Portal.",
   },
   {
-    q: "What are the live 1-1 business growth sessions?",
-    a: "Expert subscribers ($197/mo) get live 1-1 sessions where we coach you on how to architect and engineer your own self-improving growth system inside your business — using your real pipelines, funnels, automations and numbers, not generic theory.",
+    q: "What are the live growth sessions?",
+    a: "Expert subscribers ($197/mo) get live growth sessions every month where we coach you on how to architect and engineer your own self-improving growth system inside your business — using your real pipelines, funnels, automations and numbers, not generic theory.",
   },
   {
     q: "How do I know if the app is a good fit for my business?",
@@ -321,6 +341,10 @@ export const FAQS = [
   {
     q: "Do I need to be technical to use it?",
     a: "No. Everything is point-and-click, and the Learning Hub walks you through each system step by step. If you would rather not build it yourself, the Expert sessions and our done-for-you add-ons exist for exactly that reason.",
+  },
+  {
+    q: "Can I run my business from my phone?",
+    a: "Yes — that is what Ask AI, AI Builder and AI Agents are for. Ask AI answers questions about your leads, pipeline and campaigns in chat. AI Builder creates funnels, forms, campaigns and automations from a plain-English description. AI Agents follow up, book appointments and keep records updated on their own. Together they let you run your business on the go, by chat, without opening a laptop.",
   },
   {
     q: "What does 'pay per use' mean?",

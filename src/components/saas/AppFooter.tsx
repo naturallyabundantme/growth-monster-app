@@ -23,6 +23,7 @@ const LINKEDIN_URL = buildUtmUrl(
 
 const PRODUCT_LINKS = [
   ["Features", "/#features"],
+  ["AI chat", "/#ai"],
   ["Who it's for", "/#who"],
   ["Pricing", "/#pricing"],
   ["Usage & rates", "/#usage"],
@@ -54,8 +55,8 @@ export const AppFooter = () => (
           </a>
           <p className="mt-4 max-w-md text-sm leading-relaxed text-secondary-foreground/70">
             One app to run and grow your business — CRM, funnels, email, SMS,
-            bookings, automations and AI, plus the training and live coaching to
-            actually use it.
+            bookings, automations and AI you can run by chat, plus the training
+            and live growth sessions to actually use it.
           </p>
           <div className="mt-6 flex items-center gap-4">
             <a

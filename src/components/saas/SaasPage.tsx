@@ -24,6 +24,7 @@ import {
   SURVEY_LINK,
   WAVING_MONSTER,
   FEATURES,
+  AI_CHAT,
   PERSONAS,
   BONUSES,
   PLANS,
@@ -85,8 +86,9 @@ const SaaSPage = () => (
               </h1>
               <p className="mb-8 max-w-xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
                 CRM, funnels, email, SMS, bookings, automations and AI in one
-                place. Replace 14+ subscriptions, stop losing leads in the gaps,
-                and get the training and live coaching to actually use it.
+                place — then run the whole thing from chat with Ask AI, AI
+                Builder and AI Agents. Replace 14+ subscriptions and stop losing
+                leads in the gaps.
               </p>
               <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
                 <Button
@@ -246,6 +248,41 @@ const SaaSPage = () => (
         </div>
       </section>
 
+      {/* Run it from chat */}
+      <section id="ai" className="border-t border-border/40 py-20 lg:py-28">
+        <div className="container mx-auto px-4">
+          <SectionHeading
+            eyebrow="Ask AI · AI Builder · AI Agents"
+            sub="You do not need to be at a desk to run your business. Ask AI answers, AI Builder builds, AI Agents execute — all from one chat thread on your phone."
+          >
+            Run your business{" "}
+            <span className="italic text-primary">on the go</span> — by chat
+          </SectionHeading>
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+            {AI_CHAT.map((a) => (
+              <div
+                key={a.name}
+                className="flex flex-col rounded-2xl border border-primary/20 bg-card p-7 shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg"
+              >
+                <div className="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                  <a.icon className="h-6 w-6" />
+                </div>
+                <h3 className="text-xl font-bold tracking-tight text-foreground">
+                  {a.name}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  {a.desc}
+                </p>
+              </div>
+            ))}
+          </div>
+          <p className="mx-auto mt-10 max-w-2xl text-center text-sm font-semibold text-muted-foreground">
+            Ask a question, describe what you need, or hand the follow-up to an
+            agent. The work keeps moving whether you are at your desk or not.
+          </p>
+        </div>
+      </section>
+
       {/* Bonuses */}
       <section
         id="bonuses"
@@ -345,14 +382,14 @@ const SaaSPage = () => (
                 Expert · $197/mo
               </div>
               <h2 className="mt-6 text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl lg:text-5xl">
-                Live 1-1 growth sessions,{" "}
+                Live growth sessions,{" "}
                 <span className="text-primary">every month</span>.
               </h2>
               <p className="mt-5 max-w-xl text-lg leading-relaxed text-secondary-foreground/75">
-                The Expert subscription is not just software. You get live 1-1
-                business growth sessions where we coach you on how to architect
-                and engineer your own self-improving growth system — inside your
-                business, with your numbers.
+                The Expert subscription is not just software. You get live
+                growth sessions every month where we coach you on how to
+                architect and engineer your own self-improving growth system —
+                inside your business, with your numbers.
               </p>
               <ul className="mt-8 grid gap-3 sm:grid-cols-2">
                 {EXPERT_POINTS.map((point) => (
@@ -384,7 +421,7 @@ const SaaSPage = () => (
                   "Everything in Professional",
                   "Unlimited users & contacts",
                   "Priority support + lowest usage rates",
-                  "Live 1-1 business growth sessions",
+                  "Live growth sessions, every month",
                   "Learning Hub + Process Resource Library",
                 ].map((f) => (
                   <li key={f} className="flex items-start gap-2 text-sm">

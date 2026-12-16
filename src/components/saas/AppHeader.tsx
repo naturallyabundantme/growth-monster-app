@@ -15,6 +15,7 @@ import {
 
 const NAV = [
   ["Features", "/#features"],
+  ["AI chat", "/#ai"],
   ["Who it's for", "/#who"],
   ["Pricing", "/#pricing"],
   ["Bonuses", "/#bonuses"],

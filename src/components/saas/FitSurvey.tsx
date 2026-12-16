@@ -23,6 +23,7 @@ import {
 } from "@/lib/tracking";
 import { PLANS, SIGNUP_LINK, INTRO_OPTIN_LINK, DIAGNOSTIC_LINK } from "./data";
 import { NextStepPaths } from "./NextStepPaths";
+import { UsageNote } from "./UsageDisclosure";
 
 type PlanId = "tester" | "starter" | "professional" | "expert";
 
@@ -431,6 +432,8 @@ export const FitSurvey = () => {
             </Button>
           </div>
         </div>
+
+        <UsageNote className="mt-6" />
 
         <NextStepPaths />
 

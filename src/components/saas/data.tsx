@@ -25,6 +25,7 @@ export const DIAGNOSTIC_LINK = "/diagnostic";
 export const SURVEY_LINK = "/survey";
 export const MANAGED_CRM_LINK = "https://aigrowthagents.com";
 export const DONE_FOR_YOU_LINK = "https://mygrowthmonster.com";
+export const PAY_PER_USE_LINK = "https://go.mygrowth.monster/payperuse";
 export const WAVING_MONSTER =
   "https://storage.googleapis.com/msgsndr/uDrkCUWr9CIY1iBpi0Qc/media/32b0721e-91f9-44c2-90ce-c170959627a0.png";
 
@@ -181,7 +182,7 @@ export const PLANS = [
       "24/7 support portal",
       "Learning Hub ($5,000+ value)",
       "Process Resource Library ($997 value)",
-      "Pay-per-use email, SMS & AI",
+      "Usage billed separately: email, SMS, AI",
     ],
   },
   {
@@ -201,7 +202,7 @@ export const PLANS = [
       "24/7 support portal",
       "Learning Hub ($5,000+ value)",
       "Process Resource Library ($997 value)",
-      "Pay-per-use email, SMS & AI",
+      "Usage billed separately: email, SMS, AI",
     ],
   },
   {
@@ -220,6 +221,7 @@ export const PLANS = [
       "Bookings, pipelines & social calendar",
       "Website builder and funnels",
       "Unlimited automations",
+      "Standard usage rates (email, SMS, AI)",
       "Account setup call ($997 value)",
       "Learning Hub + Resource Library",
     ],
@@ -239,7 +241,7 @@ export const PLANS = [
       "Everything in Professional",
       "Unlimited users & contacts",
       "Priority support",
-      "Lowest pay-per-use rates",
+      "Lowest usage rates (email, SMS, AI)",
       "Live 1-1 business growth sessions",
       "Marketing & sales SOPs for your team",
     ],
@@ -322,7 +324,11 @@ export const FAQS = [
   },
   {
     q: "What does 'pay per use' mean?",
-    a: "High-volume services like SMS, calls, email and AI usage are billed at competitive per-use rates instead of inflating your subscription. Professional plans include standard rates; Expert plans unlock our lowest rates.",
+    a: "Your subscription pays for the software. Anything that costs real money to send or run is billed per use at published rates: business phone numbers, SMS and MMS, email sends beyond your allowance, AI usage, call minutes, voicemail and recordings, and premium workflow actions. Professional plans pay standard usage rates; Expert plans unlock our lowest rates. Nothing is bundled into a fake 'unlimited' promise, and you are only billed for what you actually use.",
+  },
+  {
+    q: "What is not included in my subscription?",
+    a: "Ad spend and consumables. Ad spend goes straight to the ad platforms — we never mark it up. Consumables are the usage-based items above (numbers, SMS, email, AI, calls, premium workflow actions), billed per use and itemised on your monthly invoice. Every plan's software features, Learning Hub, Process Resource Library and support portal are included in the subscription price.",
   },
   {
     q: "Can I change or cancel my plan?",

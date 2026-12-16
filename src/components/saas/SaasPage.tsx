@@ -33,6 +33,7 @@ import {
   FAQS,
 } from "./data";
 import { PlanCard } from "./PlanCard";
+import { UsageDisclosure } from "./UsageDisclosure";
 
 const SectionHeading = ({
   children,
@@ -329,6 +330,9 @@ const SaaSPage = () => (
           </div>
         </div>
       </section>
+
+      {/* Usage & pay-per-use disclosure */}
+      <UsageDisclosure />
 
       {/* Expert spotlight */}
       <section className="relative overflow-hidden bg-secondary py-20 text-secondary-foreground lg:py-28">

@@ -18,6 +18,7 @@ import {
   SURVEY_LINK,
 } from "@/components/saas/data";
 import { NextStepPaths } from "@/components/saas/NextStepPaths";
+import { UsageNote } from "@/components/saas/UsageDisclosure";
 
 type PlanId = "tester" | "starter" | "professional" | "expert";
 
@@ -479,6 +480,8 @@ const DiagnosticQuiz = () => {
               </Button>
             </div>
           </div>
+
+          <UsageNote className="mb-6" />
 
           {/* Other options */}
           {others.length > 0 && (

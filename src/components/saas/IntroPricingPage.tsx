@@ -23,12 +23,12 @@ import {
   BONUSES,
   FAQS,
 } from "./data";
+import { UsageDisclosureCard } from "./UsageDisclosure";
 
 const TESTER_PLAN_LINK =
   "https://link.growthmonster.app/payment-link/6a03ea238c3f15f97515adc4";
 const STARTER_PLAN_LINK =
   "https://link.growthmonster.app/payment-link/6a46d564d6425bc946847ad4";
-const PAY_PER_USE_LINK = "https://go.mygrowth.monster/payperuse";
 
 const INTRO_PLANS = [
   {
@@ -216,26 +216,7 @@ const IntroPricingPage = () => (
       {/* Additional costs */}
       <section className="py-20">
         <div className="container mx-auto max-w-3xl px-4">
-          <div className="rounded-2xl border border-primary/15 bg-muted/60 p-8">
-            <h2 className="text-2xl font-bold text-foreground">
-              Additional costs &amp; consumables
-            </h2>
-            <h3 className="mt-1 text-lg font-semibold text-primary">
-              Transparent usage billing
-            </h3>
-            <p className="mt-4 text-muted-foreground">
-              Plans do not include ad spend or consumables. Consumables are
-              usage-based charges for business phone numbers, SMS, emails, AI
-              usage, premium workflows and related services.
-            </p>
-            <Button
-              asChild
-              variant="outline"
-              className="mt-6 rounded-full border-primary font-bold text-primary hover:bg-primary hover:text-primary-foreground"
-            >
-              <a href={PAY_PER_USE_LINK}>View current pay-per-use rates</a>
-            </Button>
-          </div>
+          <UsageDisclosureCard />
 
           <div className="mt-8 text-center">
             <h3 className="text-xl font-bold text-foreground">

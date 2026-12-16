@@ -25,6 +25,7 @@ const PRODUCT_LINKS = [
   ["Features", "/#features"],
   ["Who it's for", "/#who"],
   ["Pricing", "/#pricing"],
+  ["Usage & rates", "/#usage"],
   ["Bonuses", "/#bonuses"],
   ["FAQ", "/#faq"],
 ];

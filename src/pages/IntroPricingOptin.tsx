@@ -154,6 +154,10 @@ const IntroPricingOptin = () => {
               Your name and email unlocks the Tester and Starter intro plans,
               plus the Learning Hub and Resource Library.
             </p>
+            <p className="text-sm text-muted-foreground">
+              One step — submit once and intro pricing stays unlocked in this
+              browser, so you can come back to it any time.
+            </p>
           </div>
 
           <div className="rounded-2xl border-2 border-border/50 bg-card p-6 shadow-xl sm:p-8">

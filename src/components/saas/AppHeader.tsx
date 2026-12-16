@@ -12,6 +12,7 @@ import {
   DIAGNOSTIC_LINK,
   SURVEY_LINK,
 } from "./data";
+import { SectionLink } from "./SectionLink";
 
 const NAV = [
   ["Features", "/#features"],
@@ -44,13 +45,13 @@ export const AppHeader = () => (
         className="hidden items-center justify-center gap-1 lg:flex"
       >
         {NAV.map(([label, href]) => (
-          <a
+          <SectionLink
             key={label}
             href={href}
             className="rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-accent/50 hover:text-foreground"
           >
             {label}
-          </a>
+          </SectionLink>
         ))}
       </nav>
 
@@ -95,12 +96,12 @@ export const AppHeader = () => (
             <nav className="mt-8 flex flex-col gap-1 pb-8">
               {NAV.map(([label, href]) => (
                 <SheetClose asChild key={label}>
-                  <a
+                  <SectionLink
                     href={href}
                     className="rounded-lg px-3 py-3 text-lg font-semibold text-foreground transition-colors hover:bg-accent/60 hover:text-primary"
                   >
                     {label}
-                  </a>
+                  </SectionLink>
                 </SheetClose>
               ))}
               <div className="my-3 border-t border-border/60" />

@@ -2,6 +2,7 @@ import { Fragment } from "react";
 import { Facebook, Instagram, Linkedin } from "lucide-react";
 import { buildUtmUrl } from "@/lib/utm";
 import { UsageDialogLink } from "./UsageDisclosure";
+import { SectionLink } from "./SectionLink";
 import {
   WAVING_MONSTER,
   SIGNUP_LINK,
@@ -98,12 +99,12 @@ export const AppFooter = () => (
             {PRODUCT_LINKS.map(([label, href]) => (
               <Fragment key={label}>
                 <li>
-                  <a
+                  <SectionLink
                     href={href}
                     className="transition-colors hover:text-primary"
                   >
                     {label}
-                  </a>
+                  </SectionLink>
                 </li>
                 {label === "Pricing" && (
                   <li>

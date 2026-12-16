@@ -26,6 +26,7 @@ import {
 import { PLANS, SIGNUP_LINK, INTRO_OPTIN_LINK, DIAGNOSTIC_LINK } from "./data";
 import { NextStepPaths } from "./NextStepPaths";
 import { UsageNote } from "./UsageDisclosure";
+import { SectionLink } from "./SectionLink";
 
 type PlanId = "tester" | "starter" | "professional" | "expert";
 
@@ -439,7 +440,7 @@ export const SuitabilitySurvey = () => {
               variant="outline"
               className="rounded-full border-primary/25 px-8 py-6 text-base font-bold hover:bg-primary/10 hover:text-primary"
             >
-              <a href="/#pricing">Compare all plans</a>
+              <SectionLink href="/#pricing">Compare all plans</SectionLink>
             </Button>
           </div>
         </div>

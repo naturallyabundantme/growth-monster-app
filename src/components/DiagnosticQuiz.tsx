@@ -21,6 +21,7 @@ import {
 } from "@/components/saas/data";
 import { NextStepPaths } from "@/components/saas/NextStepPaths";
 import { UsageNote } from "@/components/saas/UsageDisclosure";
+import { SectionLink } from "@/components/saas/SectionLink";
 
 type PlanId = "tester" | "starter" | "professional" | "expert";
 
@@ -487,7 +488,7 @@ const DiagnosticQuiz = () => {
                 variant="outline"
                 className="rounded-full border-primary/25 px-8 py-6 text-base font-bold hover:bg-primary/10 hover:text-primary"
               >
-                <a href="/#pricing">Compare all plans</a>
+                <SectionLink href="/#pricing">Compare all plans</SectionLink>
               </Button>
             </div>
           </div>
@@ -503,7 +504,7 @@ const DiagnosticQuiz = () => {
               <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {others.map(({ id, plan }) =>
                   plan ? (
-                    <a
+                    <SectionLink
                       key={id}
                       href="/#pricing"
                       className="group rounded-2xl border border-border/60 bg-card p-5 transition-all hover:border-primary/30 hover:shadow-md"
@@ -526,7 +527,7 @@ const DiagnosticQuiz = () => {
                       <p className="mt-1 text-xs text-muted-foreground">
                         {plan.bestFor}
                       </p>
-                    </a>
+                    </SectionLink>
                   ) : null,
                 )}
               </div>

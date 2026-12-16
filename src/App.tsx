@@ -10,6 +10,7 @@ import Diagnostic from "./pages/Diagnostic";
 import Survey from "./pages/Survey";
 import NotFound from "./pages/NotFound";
 import { CookieConsent } from "./components/saas/CookieConsent";
+import { ScrollToHash } from "./components/saas/SectionLink";
 
 const queryClient = new QueryClient();
 
@@ -19,6 +20,7 @@ const App = () => (
       <Toaster />
       <Sonner />
       <BrowserRouter>
+        <ScrollToHash />
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/saas" element={<Navigate to="/" replace />} />

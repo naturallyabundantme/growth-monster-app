@@ -1,6 +1,7 @@
 import { SuitabilitySurvey } from "@/components/saas/SuitabilitySurvey";
 import { SEOHead } from "@/components/SEOHead";
 import { FlowHeader } from "@/components/saas/FlowHeader";
+import { SectionLink } from "@/components/saas/SectionLink";
 
 const Survey = () => (
   <div className="min-h-screen bg-background text-foreground">
@@ -25,12 +26,12 @@ const Survey = () => (
     <div className="border-t border-border/40 py-8 text-center text-xs text-muted-foreground">
       <p>
         Growth Monster App · Intro pricing available ·{" "}
-        <a
+        <SectionLink
           href="/#pricing"
           className="font-semibold text-primary hover:underline"
         >
           See all plans
-        </a>
+        </SectionLink>
       </p>
     </div>
   </div>

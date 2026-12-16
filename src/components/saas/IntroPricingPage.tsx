@@ -24,6 +24,7 @@ import {
   FAQS,
 } from "./data";
 import { UsageDialogLink, UsageFeatureButton } from "./UsageDisclosure";
+import { SectionLink } from "./SectionLink";
 
 const TESTER_PLAN_LINK =
   "https://link.growthmonster.app/payment-link/6a03ea238c3f15f97515adc4";
@@ -253,7 +254,9 @@ const IntroPricingPage = () => {
                   variant="outline"
                   className="rounded-full font-semibold"
                 >
-                  <a href="/#pricing">Compare standard plans</a>
+                  <SectionLink href="/#pricing">
+                    Compare standard plans
+                  </SectionLink>
                 </Button>
                 <Button asChild className="rounded-full font-bold">
                   <a href={SIGNUP_LINK}>

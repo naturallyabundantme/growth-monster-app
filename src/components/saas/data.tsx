@@ -375,7 +375,7 @@ export const TESTIMONIALS: Testimonial[] = [
   },
   {
     name: "Daniel Fuerst",
-    role: "Community Recommendation",
+    role: "NeuralScoops",
     quote:
       "Josh has already been super helpful - I highly recommend reaching out",
   },

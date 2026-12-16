@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import {
   Accordion,
@@ -67,225 +68,252 @@ const INTRO_PLANS = [
 
 const WHY_US_ICONS = [GraduationCap, Library, LifeBuoy];
 
-const IntroPricingPage = () => (
-  <div className="min-h-screen bg-background text-foreground">
-    <AppHeader />
+const IntroPricingPage = () => {
+  const [usageOpen, setUsageOpen] = useState(false);
 
-    <main>
-      {/* Hero + plans */}
-      <section className="relative overflow-hidden border-b border-border/40 pb-20 pt-16 lg:pt-24">
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_70%_60%_at_50%_-10%,hsl(var(--primary)/0.16),transparent)]" />
-        <div className="container relative z-10 mx-auto max-w-5xl px-4">
-          <div className="mx-auto mb-14 max-w-2xl text-center">
-            <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/10 px-4 py-1.5 text-sm font-semibold text-primary">
-              Intro pricing
-            </div>
-            <h1 className="mb-4 text-4xl font-extrabold tracking-tight sm:text-5xl">
-              Start from{" "}
-              <span className="bg-gradient-to-r from-primary to-primary/60 bg-clip-text italic text-transparent">
-                $7/month
-              </span>
-            </h1>
-            <p className="text-lg leading-relaxed text-muted-foreground">
-              Every CRM feature plus the Learning Hub and Resource Library, at a
-              price that lets you test the app properly. No lock-in, no setup
-              fee — and every plan, Intro included, gives you the support
-              portal. Ask your questions 24/7.
-            </p>
-          </div>
+  const openUsage = () => {
+    setUsageOpen(true);
+    requestAnimationFrame(() => {
+      document
+        .getElementById("usage")
+        ?.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  };
 
-          <div className="mx-auto grid max-w-4xl gap-8 md:grid-cols-2">
-            {INTRO_PLANS.map((plan) => (
-              <div
-                key={plan.name}
-                className={
-                  plan.popular
-                    ? "relative flex flex-col rounded-2xl border-2 border-primary bg-card shadow-2xl shadow-primary/10"
-                    : "relative flex flex-col rounded-2xl border-2 border-border/50 bg-card shadow-sm transition-all hover:shadow-lg"
-                }
-              >
-                {plan.popular && (
-                  <div className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-primary px-4 py-1 text-xs font-bold uppercase tracking-wider text-primary-foreground">
-                    Best for beginners
-                  </div>
-                )}
-                <div className="flex flex-col p-8 pb-0">
-                  <h2 className="text-2xl font-bold tracking-tight text-foreground">
-                    {plan.name}
-                  </h2>
-                  <p className="text-sm text-muted-foreground">
-                    {plan.tagline}
-                  </p>
-                  <div className="mt-4 flex items-baseline gap-2">
-                    <span className="text-4xl font-black text-foreground">
-                      {plan.price}
-                    </span>
-                    <span className="text-muted-foreground">/month</span>
-                  </div>
-                  <p className="text-sm text-muted-foreground">
-                    or {plan.yearly}
-                  </p>
-                </div>
-                <ul className="flex-1 space-y-3 px-8 py-6">
-                  {plan.features.map((f) => (
-                    <li key={f} className="flex items-start gap-3">
-                      <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                      <span className="text-sm text-muted-foreground">{f}</span>
-                    </li>
-                  ))}
-                </ul>
-                <div className="p-8 pt-0">
-                  <Button
-                    asChild
-                    variant={plan.popular ? "default" : "outline"}
-                    className={
-                      plan.popular
-                        ? "w-full rounded-full py-6 font-bold shadow-lg shadow-primary/25"
-                        : "w-full rounded-full border-primary/20 py-6 font-bold hover:bg-primary/10 hover:text-primary"
-                    }
-                  >
-                    <a href={plan.link}>Select plan</a>
-                  </Button>
-                </div>
+  return (
+    <div className="min-h-screen bg-background text-foreground">
+      <AppHeader />
+
+      <main>
+        {/* Hero + plans */}
+        <section className="relative overflow-hidden border-b border-border/40 pb-20 pt-16 lg:pt-24">
+          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_70%_60%_at_50%_-10%,hsl(var(--primary)/0.16),transparent)]" />
+          <div className="container relative z-10 mx-auto max-w-5xl px-4">
+            <div className="mx-auto mb-14 max-w-2xl text-center">
+              <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/10 px-4 py-1.5 text-sm font-semibold text-primary">
+                Intro pricing
               </div>
-            ))}
-          </div>
+              <h1 className="mb-4 text-4xl font-extrabold tracking-tight sm:text-5xl">
+                Start from{" "}
+                <span className="bg-gradient-to-r from-primary to-primary/60 bg-clip-text italic text-transparent">
+                  $7/month
+                </span>
+              </h1>
+              <p className="text-lg leading-relaxed text-muted-foreground">
+                Every CRM feature plus the Learning Hub and Resource Library, at
+                a price that lets you test the app properly. No lock-in, no
+                setup fee — and every plan, Intro included, gives you the
+                support portal. Ask your questions 24/7.
+              </p>
+            </div>
 
-          <div className="mx-auto mt-10 flex max-w-4xl flex-col items-center justify-between gap-4 rounded-2xl border border-border/60 bg-muted/50 p-6 sm:flex-row">
-            <p className="text-sm leading-relaxed text-muted-foreground">
-              <span className="font-bold text-foreground">
-                Not sure which tier?
-              </span>{" "}
-              The suitability quiz matches your role, team size and budget to a
-              plan in 60 seconds.
-            </p>
-            <Button
-              asChild
-              variant="outline"
-              className="shrink-0 rounded-full border-primary/30 font-bold hover:bg-primary/10 hover:text-primary"
-            >
-              <a href={DIAGNOSTIC_LINK}>
-                <Compass className="mr-2 h-4 w-4" />
-                Find my plan
-              </a>
-            </Button>
-          </div>
-        </div>
-      </section>
-
-      {/* Why us */}
-      <section className="border-b border-border/40 bg-muted/40 py-20">
-        <div className="container mx-auto max-w-5xl px-4">
-          <div className="mb-12 text-center">
-            <p className="mb-3 text-xs font-bold uppercase tracking-[0.22em] text-primary">
-              Why us
-            </p>
-            <h2 className="text-3xl font-extrabold tracking-tight sm:text-4xl">
-              You are not just buying software
-            </h2>
-            <p className="mx-auto mt-3 max-w-2xl text-lg text-muted-foreground">
-              Every Intro plan ships with the same Learning Hub, Resource
-              Library and 24/7 support portal as our top tiers — ask your
-              questions any time, day or night.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
-            {WHY_US.map((b, i) => {
-              const Icon = WHY_US_ICONS[i] ?? GraduationCap;
-              return (
+            <div className="mx-auto grid max-w-4xl gap-8 md:grid-cols-2">
+              {INTRO_PLANS.map((plan) => (
                 <div
-                  key={b.name}
-                  className="rounded-2xl border border-border/60 bg-card p-6 shadow-sm"
+                  key={plan.name}
+                  className={
+                    plan.popular
+                      ? "relative flex flex-col rounded-2xl border-2 border-primary bg-card shadow-2xl shadow-primary/10"
+                      : "relative flex flex-col rounded-2xl border-2 border-border/50 bg-card shadow-sm transition-all hover:shadow-lg"
+                  }
                 >
-                  <div className="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-xl bg-primary/10 text-primary">
-                    <Icon className="h-5 w-5" />
+                  {plan.popular && (
+                    <div className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-primary px-4 py-1 text-xs font-bold uppercase tracking-wider text-primary-foreground">
+                      Best for beginners
+                    </div>
+                  )}
+                  <div className="flex flex-col p-8 pb-0">
+                    <h2 className="text-2xl font-bold tracking-tight text-foreground">
+                      {plan.name}
+                    </h2>
+                    <p className="text-sm text-muted-foreground">
+                      {plan.tagline}
+                    </p>
+                    <div className="mt-4 flex items-baseline gap-2">
+                      <span className="text-4xl font-black text-foreground">
+                        {plan.price}
+                      </span>
+                      <span className="text-muted-foreground">/month</span>
+                    </div>
+                    <p className="text-sm text-muted-foreground">
+                      or {plan.yearly}
+                    </p>
                   </div>
-                  <h3 className="text-lg font-bold text-foreground">
-                    {b.name}
-                  </h3>
-                  <p className="mt-1 text-xs font-bold uppercase tracking-wider text-primary">
-                    {b.value}
-                  </p>
-                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                    {b.desc}
-                  </p>
+                  <ul className="flex-1 space-y-3 px-8 py-6">
+                    {plan.features.map((f) => (
+                      <li key={f} className="flex items-start gap-3">
+                        <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
+                        {f.startsWith("*Pay-per-use") ? (
+                          <button
+                            type="button"
+                            onClick={openUsage}
+                            aria-expanded={usageOpen}
+                            aria-controls="usage"
+                            className="text-left text-sm text-muted-foreground underline decoration-dotted decoration-muted-foreground/60 underline-offset-2 transition-colors hover:text-primary hover:decoration-primary"
+                          >
+                            {f}
+                          </button>
+                        ) : (
+                          <span className="text-sm text-muted-foreground">
+                            {f}
+                          </span>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                  <div className="p-8 pt-0">
+                    <Button
+                      asChild
+                      variant={plan.popular ? "default" : "outline"}
+                      className={
+                        plan.popular
+                          ? "w-full rounded-full py-6 font-bold shadow-lg shadow-primary/25"
+                          : "w-full rounded-full border-primary/20 py-6 font-bold hover:bg-primary/10 hover:text-primary"
+                      }
+                    >
+                      <a href={plan.link}>Select plan</a>
+                    </Button>
+                  </div>
                 </div>
-              );
-            })}
-          </div>
-        </div>
-      </section>
+              ))}
+            </div>
 
-      {/* Additional costs */}
-      <section className="py-20">
-        <div className="container mx-auto max-w-3xl px-4">
-          <UsageDisclosureCard />
-
-          <div className="mt-8 text-center">
-            <h3 className="text-xl font-bold text-foreground">
-              Need more power?
-            </h3>
-            <p className="mx-auto mt-2 max-w-xl text-muted-foreground">
-              Higher limits, unlimited users, priority support and live growth
-              sessions every month live on our standard plans.
-            </p>
-            <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <div className="mx-auto mt-10 flex max-w-4xl flex-col items-center justify-between gap-4 rounded-2xl border border-border/60 bg-muted/50 p-6 sm:flex-row">
+              <p className="text-sm leading-relaxed text-muted-foreground">
+                <span className="font-bold text-foreground">
+                  Not sure which tier?
+                </span>{" "}
+                The suitability quiz matches your role, team size and budget to
+                a plan in 60 seconds.
+              </p>
               <Button
                 asChild
                 variant="outline"
-                className="rounded-full font-semibold"
+                className="shrink-0 rounded-full border-primary/30 font-bold hover:bg-primary/10 hover:text-primary"
               >
-                <a href="/#pricing">Compare standard plans</a>
-              </Button>
-              <Button asChild className="rounded-full font-bold">
-                <a href={SIGNUP_LINK}>
-                  Start 30 days free
-                  <ArrowRight className="ml-2 h-4 w-4" />
+                <a href={DIAGNOSTIC_LINK}>
+                  <Compass className="mr-2 h-4 w-4" />
+                  Find my plan
                 </a>
               </Button>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* FAQ */}
-      <section className="border-t border-border/40 bg-muted/40 py-20">
-        <div className="container mx-auto max-w-3xl px-4">
-          <h2 className="mb-10 text-center text-3xl font-extrabold tracking-tight sm:text-4xl">
-            Questions before you start
-          </h2>
-          <Accordion type="single" collapsible className="w-full space-y-3">
-            {FAQS.slice(0, 6).map((f, i) => (
-              <AccordionItem
-                key={i}
-                value={`faq-${i}`}
-                className="rounded-xl border border-border/60 bg-card px-5"
+        {/* Why us */}
+        <section className="border-b border-border/40 bg-muted/40 py-20">
+          <div className="container mx-auto max-w-5xl px-4">
+            <div className="mb-12 text-center">
+              <p className="mb-3 text-xs font-bold uppercase tracking-[0.22em] text-primary">
+                Why us
+              </p>
+              <h2 className="text-3xl font-extrabold tracking-tight sm:text-4xl">
+                You are not just buying software
+              </h2>
+              <p className="mx-auto mt-3 max-w-2xl text-lg text-muted-foreground">
+                Every Intro plan ships with the same Learning Hub, Resource
+                Library and 24/7 support portal as our top tiers — ask your
+                questions any time, day or night.
+              </p>
+            </div>
+            <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+              {WHY_US.map((b, i) => {
+                const Icon = WHY_US_ICONS[i] ?? GraduationCap;
+                return (
+                  <div
+                    key={b.name}
+                    className="rounded-2xl border border-border/60 bg-card p-6 shadow-sm"
+                  >
+                    <div className="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                      <Icon className="h-5 w-5" />
+                    </div>
+                    <h3 className="text-lg font-bold text-foreground">
+                      {b.name}
+                    </h3>
+                    <p className="mt-1 text-xs font-bold uppercase tracking-wider text-primary">
+                      {b.value}
+                    </p>
+                    <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                      {b.desc}
+                    </p>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
+        {/* Additional costs */}
+        <section className="py-20">
+          <div className="container mx-auto max-w-3xl px-4">
+            <UsageDisclosureCard open={usageOpen} onOpenChange={setUsageOpen} />
+
+            <div className="mt-8 text-center">
+              <h3 className="text-xl font-bold text-foreground">
+                Need more power?
+              </h3>
+              <p className="mx-auto mt-2 max-w-xl text-muted-foreground">
+                Higher limits, unlimited users, priority support and live growth
+                sessions every month live on our standard plans.
+              </p>
+              <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
+                <Button
+                  asChild
+                  variant="outline"
+                  className="rounded-full font-semibold"
+                >
+                  <a href="/#pricing">Compare standard plans</a>
+                </Button>
+                <Button asChild className="rounded-full font-bold">
+                  <a href={SIGNUP_LINK}>
+                    Start 30 days free
+                    <ArrowRight className="ml-2 h-4 w-4" />
+                  </a>
+                </Button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* FAQ */}
+        <section className="border-t border-border/40 bg-muted/40 py-20">
+          <div className="container mx-auto max-w-3xl px-4">
+            <h2 className="mb-10 text-center text-3xl font-extrabold tracking-tight sm:text-4xl">
+              Questions before you start
+            </h2>
+            <Accordion type="single" collapsible className="w-full space-y-3">
+              {FAQS.slice(0, 6).map((f, i) => (
+                <AccordionItem
+                  key={i}
+                  value={`faq-${i}`}
+                  className="rounded-xl border border-border/60 bg-card px-5"
+                >
+                  <AccordionTrigger className="text-left text-base font-semibold hover:text-primary">
+                    {f.q}
+                  </AccordionTrigger>
+                  <AccordionContent className="leading-relaxed text-muted-foreground">
+                    {f.a}
+                  </AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
+            <p className="mt-8 flex items-center justify-center gap-2 text-center text-sm text-muted-foreground">
+              <CircleCheck className="h-4 w-4 text-primary" />
+              Prefer to see the plans in context?{" "}
+              <a
+                href={INTRO_OPTIN_LINK}
+                className="font-semibold text-primary hover:underline"
               >
-                <AccordionTrigger className="text-left text-base font-semibold hover:text-primary">
-                  {f.q}
-                </AccordionTrigger>
-                <AccordionContent className="leading-relaxed text-muted-foreground">
-                  {f.a}
-                </AccordionContent>
-              </AccordionItem>
-            ))}
-          </Accordion>
-          <p className="mt-8 flex items-center justify-center gap-2 text-center text-sm text-muted-foreground">
-            <CircleCheck className="h-4 w-4 text-primary" />
-            Prefer to see the plans in context?{" "}
-            <a
-              href={INTRO_OPTIN_LINK}
-              className="font-semibold text-primary hover:underline"
-            >
-              Unlock intro pricing
-            </a>
-          </p>
-        </div>
-      </section>
-    </main>
+                Unlock intro pricing
+              </a>
+            </p>
+          </div>
+        </section>
+      </main>
 
-    <AppFooter />
-  </div>
-);
+      <AppFooter />
+    </div>
+  );
+};
 
 export default IntroPricingPage;

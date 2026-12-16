@@ -168,15 +168,27 @@ export const UsageDialog = ({
 );
 
 /** Collapsible disclosure for the intro pricing page — closed until clicked. */
-export const UsageDisclosureCard = () => {
-  const [open, setOpen] = useState(false);
+export const UsageDisclosureCard = ({
+  open: openProp,
+  onOpenChange,
+}: {
+  open?: boolean;
+  onOpenChange?: (open: boolean) => void;
+} = {}) => {
+  const [internalOpen, setInternalOpen] = useState(false);
+  const open = openProp ?? internalOpen;
+
+  const setOpen = (next: boolean) => {
+    setInternalOpen(next);
+    onOpenChange?.(next);
+  };
 
   return (
     <Collapsible
       open={open}
       onOpenChange={setOpen}
       id="usage"
-      className="rounded-2xl border border-primary/15 bg-muted/60"
+      className="scroll-mt-24 rounded-2xl border border-primary/15 bg-muted/60"
     >
       <CollapsibleTrigger className="group flex w-full items-start justify-between gap-4 p-6 text-left sm:p-8">
         <div>

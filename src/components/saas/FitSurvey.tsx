@@ -12,7 +12,9 @@ import {
   ShieldCheck,
   RotateCcw,
   Sparkles,
+  Lock,
 } from "lucide-react";
+import { hasIntroAccess } from "@/lib/introAccess";
 import {
   postTrackingEvent,
   getTrackingSessionId,
@@ -354,6 +356,8 @@ export const FitSurvey = () => {
     const { ranked, fitPct } = scoreAnswers();
     const topPlan = PLANS.find((p) => p.id === ranked[0]) ?? PLANS[0];
     const isIntro = topPlan.id === "tester" || topPlan.id === "starter";
+    // Intro plans stay hidden until the visitor opts in — price included.
+    const introLocked = isIntro && !hasIntroAccess();
 
     return (
       <div className="mx-auto w-full max-w-3xl px-4 py-16">
@@ -390,12 +394,19 @@ export const FitSurvey = () => {
             <h2 className="text-2xl font-bold text-foreground md:text-3xl">
               {topPlan.name}
             </h2>
-            <div className="flex items-baseline gap-1">
-              <span className="text-3xl font-black text-foreground">
-                {topPlan.price}
+            {introLocked ? (
+              <span className="inline-flex items-center gap-2 rounded-full border border-border/60 bg-muted px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-muted-foreground">
+                <Lock className="h-3.5 w-3.5" />
+                Pricing after opt-in
               </span>
-              <span className="text-sm text-muted-foreground">/month</span>
-            </div>
+            ) : (
+              <div className="flex items-baseline gap-1">
+                <span className="text-3xl font-black text-foreground">
+                  {topPlan.price}
+                </span>
+                <span className="text-sm text-muted-foreground">/month</span>
+              </div>
+            )}
           </div>
           <p className="mt-1 text-sm font-semibold text-primary">
             {topPlan.bestFor}

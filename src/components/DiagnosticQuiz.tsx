@@ -10,7 +10,9 @@ import {
   CircleCheck,
   AlertCircle,
   ClipboardCheck,
+  Lock,
 } from "lucide-react";
+import { hasIntroAccess } from "@/lib/introAccess";
 import {
   PLANS,
   SIGNUP_LINK,
@@ -366,6 +368,8 @@ const DiagnosticQuiz = () => {
       score: planScores[id],
     }));
     const isIntro = topId === "tester" || topId === "starter";
+    // Intro plans stay hidden until the visitor opts in — price included.
+    const introLocked = isIntro && !hasIntroAccess();
     const ctaHref = isIntro ? INTRO_OPTIN_LINK : SIGNUP_LINK;
     const ctaLabel = isIntro
       ? "Unlock intro pricing"
@@ -435,12 +439,19 @@ const DiagnosticQuiz = () => {
               <h2 className="text-2xl font-bold text-foreground md:text-3xl">
                 {topPlan.name}
               </h2>
-              <div className="flex items-baseline gap-1">
-                <span className="text-3xl font-black text-foreground">
-                  {topPlan.price}
+              {introLocked ? (
+                <span className="inline-flex items-center gap-2 rounded-full border border-border/60 bg-muted px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-muted-foreground">
+                  <Lock className="h-3.5 w-3.5" />
+                  Pricing after opt-in
                 </span>
-                <span className="text-sm text-muted-foreground">/month</span>
-              </div>
+              ) : (
+                <div className="flex items-baseline gap-1">
+                  <span className="text-3xl font-black text-foreground">
+                    {topPlan.price}
+                  </span>
+                  <span className="text-sm text-muted-foreground">/month</span>
+                </div>
+              )}
             </div>
             <p className="mt-1 text-sm font-semibold text-primary">
               {topPlan.bestFor}
@@ -501,9 +512,16 @@ const DiagnosticQuiz = () => {
                         <h4 className="font-bold text-foreground group-hover:text-primary">
                           {plan.name}
                         </h4>
-                        <span className="text-sm font-bold text-foreground">
-                          {plan.price}/mo
-                        </span>
+                        {plan.locked && !hasIntroAccess() ? (
+                          <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider text-muted-foreground">
+                            <Lock className="h-3 w-3" />
+                            Opt-in
+                          </span>
+                        ) : (
+                          <span className="text-sm font-bold text-foreground">
+                            {plan.price}/mo
+                          </span>
+                        )}
                       </div>
                       <p className="mt-1 text-xs text-muted-foreground">
                         {plan.bestFor}

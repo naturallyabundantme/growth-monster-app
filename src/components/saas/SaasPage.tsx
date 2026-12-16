@@ -28,12 +28,11 @@ import {
   AI_CHAT,
   PERSONAS,
   WHY_US,
-  PLANS,
   EXPERT_POINTS,
   STEPS,
   FAQS,
 } from "./data";
-import { PlanCard } from "./PlanCard";
+import { PlanGrid } from "./PlanCard";
 import { UsageDialogLink } from "./UsageDisclosure";
 import { ClientLogos } from "./ClientLogos";
 import { Testimonials } from "./Testimonials";
@@ -386,11 +385,7 @@ const SaaSPage = () => (
             <span className="italic text-primary">pricing</span>
           </SectionHeading>
 
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-4">
-            {PLANS.map((plan) => (
-              <PlanCard key={plan.id} plan={plan} />
-            ))}
-          </div>
+          <PlanGrid />
 
           <div className="mx-auto mt-10 flex max-w-3xl flex-col items-center justify-between gap-4 rounded-2xl border border-border/60 bg-muted/50 p-6 sm:flex-row">
             <p className="text-sm leading-relaxed text-muted-foreground">

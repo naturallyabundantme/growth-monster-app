@@ -29,6 +29,9 @@ export const SURVEY_LINK = "/survey";
 export const MANAGED_CRM_LINK = "https://aigrowthagents.com";
 export const DONE_FOR_YOU_LINK = "https://mygrowthmonster.com";
 export const PAY_PER_USE_LINK = "https://go.mygrowth.monster/payperuse";
+/** The 30-day free trial is only available on the two standard plans. */
+export const TRIAL_NOTE =
+  "30-day free trial on Professional ($167) and Expert ($197) only — Tester and Starter are paid from day one.";
 export const WAVING_MONSTER =
   "https://storage.googleapis.com/msgsndr/uDrkCUWr9CIY1iBpi0Qc/media/32b0721e-91f9-44c2-90ce-c170959627a0.png";
 
@@ -416,6 +419,10 @@ export const FAQS = [
   {
     q: "Which plan should I start on?",
     a: "If you are testing or just starting out, unlock intro pricing and start on Tester or Starter — you still get every CRM feature plus the Learning Hub, Process Resource Library and support portal. Once you have real volume and a team, Professional ($167/mo) removes the limits. If you want live growth sessions while you build, go Expert ($197/mo).",
+  },
+  {
+    q: "Is there a free trial?",
+    a: "Yes — the 30-day free trial applies to the Professional ($167/mo) and Expert ($197/mo) plans. The Tester ($7/mo) and Starter ($27/mo) intro plans are already priced as intro plans, so they are paid from day one and do not include a trial. You can cancel any plan at any time.",
   },
   {
     q: "What is included in every subscription?",

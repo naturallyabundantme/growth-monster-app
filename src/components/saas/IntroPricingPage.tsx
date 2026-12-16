@@ -243,7 +243,9 @@ const IntroPricingPage = () => {
               </h3>
               <p className="mx-auto mt-2 max-w-xl text-muted-foreground">
                 Higher limits, unlimited users, priority support and live growth
-                sessions every month live on our standard plans.
+                sessions every month live on our standard plans — and both
+                standard plans start with a 30-day free trial. The Tester and
+                Starter intro plans above are paid from day one.
               </p>
               <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
                 <Button

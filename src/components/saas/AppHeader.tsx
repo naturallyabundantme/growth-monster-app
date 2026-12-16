@@ -75,9 +75,9 @@ export const AppHeader = () => (
           <a href={SIGNUP_LINK}>
             <span className="min-[360px]:hidden">Start</span>
             <span className="hidden min-[360px]:inline sm:hidden">
-              Start free
+              Get started
             </span>
-            <span className="hidden sm:inline">Start 30 Days Free</span>
+            <span className="hidden sm:inline">Get started</span>
           </a>
         </Button>
 
@@ -133,7 +133,7 @@ export const AppHeader = () => (
                   href={SIGNUP_LINK}
                   className="mt-4 inline-flex w-full items-center justify-center rounded-full bg-primary px-6 py-3.5 text-base font-bold text-primary-foreground shadow-lg shadow-primary/25"
                 >
-                  Start 30 Days Free
+                  Get started
                 </a>
               </SheetClose>
             </nav>

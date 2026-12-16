@@ -97,7 +97,7 @@ const SaaSPage = () => (
                   className="h-14 rounded-full px-8 text-base font-bold shadow-xl shadow-primary/25"
                 >
                   <a href={SIGNUP_LINK}>
-                    Start 30 Days Free
+                    Start 30 days free
                     <ArrowRight className="ml-2 h-5 w-5" />
                   </a>
                 </Button>
@@ -113,7 +113,10 @@ const SaaSPage = () => (
                 </Button>
               </div>
               <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3">
-                {["30-day free trial", "Cancel anytime"].map((t) => (
+                {[
+                  "30-day free trial on Professional & Expert",
+                  "Cancel anytime",
+                ].map((t) => (
                   <div
                     key={t}
                     className="flex items-center gap-2 text-sm font-semibold text-muted-foreground"
@@ -387,6 +390,14 @@ const SaaSPage = () => (
 
           <PlanGrid />
 
+          <p className="mx-auto mt-6 max-w-3xl text-center text-sm leading-relaxed text-muted-foreground">
+            <span className="font-bold text-foreground">
+              30-day free trial on Professional &amp; Expert only.
+            </span>{" "}
+            Tester ($7) and Starter ($27) are intro plans — paid from day one,
+            cancel anytime.
+          </p>
+
           <div className="mx-auto mt-10 flex max-w-3xl flex-col items-center justify-between gap-4 rounded-2xl border border-border/60 bg-muted/50 p-6 sm:flex-row">
             <p className="text-sm leading-relaxed text-muted-foreground">
               <span className="font-bold text-foreground">Not sure yet?</span>{" "}
@@ -602,9 +613,13 @@ const SaaSPage = () => (
                 variant="outline"
                 className="h-14 rounded-full border-2 border-primary-foreground/40 bg-transparent px-8 text-base font-bold text-primary-foreground hover:bg-primary-foreground hover:text-primary"
               >
-                <a href={SIGNUP_LINK}>Start 30 Days Free</a>
+                <a href={SIGNUP_LINK}>Start 30 days free</a>
               </Button>
             </div>
+            <p className="relative mt-4 text-xs font-semibold text-primary-foreground/70">
+              Trial applies to Professional ($167) and Expert ($197) — Tester
+              and Starter are paid from day one.
+            </p>
             <a
               href={SURVEY_LINK}
               className="relative mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-primary-foreground/80 underline-offset-4 hover:text-primary-foreground hover:underline"

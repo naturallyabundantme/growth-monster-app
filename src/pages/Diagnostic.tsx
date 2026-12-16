@@ -1,42 +1,40 @@
 import { DiagnosticQuiz } from "@/components/DiagnosticQuiz";
 import { SEOHead } from "@/components/SEOHead";
-import { ArrowLeft } from "lucide-react";
+import { FlowHeader } from "@/components/saas/FlowHeader";
 
-const Diagnostic = () => {
-  return (
-    <>
-      <SEOHead
-        title="Growth Diagnostic Quiz | Growth Monster"
-        description="Take our free 5-question diagnostic quiz to discover which Growth Monster offer fits your business stage and growth goals."
-        canonical="/diagnostic"
-        schemaJson={{
-          "@context": "https://schema.org",
-          "@type": "WebApplication",
-          name: "Growth Monster Diagnostic Quiz",
-          description:
-            "Free 5-question diagnostic quiz that matches your business stage and goals to the right Growth Monster offer.",
-          url: "https://growthmonster.org/diagnostic",
-          applicationCategory: "BusinessApplication",
-          offers: {
-            "@type": "Offer",
-            price: "0",
-            priceCurrency: "USD",
-          },
-        }}
-      />
-      <div className="min-h-screen bg-background">
-        <div className="absolute top-6 left-4 md:left-6 z-50">
-          <a
-            href="/"
-            className="inline-flex items-center gap-2 text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
-          >
-            <ArrowLeft className="h-4 w-4" /> Back to Home
-          </a>
-        </div>
-        <DiagnosticQuiz />
-      </div>
-    </>
-  );
-};
+const Diagnostic = () => (
+  <div className="min-h-screen bg-background text-foreground">
+    <SEOHead
+      title="Is the Growth Monster App Right for You? | Fit Quiz"
+      description="Take the free 60-second fit quiz. Six questions on your role, team, bottleneck and budget, then an honest plan recommendation and fit score."
+      canonical="/diagnostic"
+      ogImage="https://vibe.filesafe.space/1797392340012962990/assets/d93a02a8-8d9a-4eaa-b0e7-996f44e95da0.png"
+      schemaJson={{
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        name: "Growth Monster App Fit Quiz",
+        description:
+          "Free six-question quiz that scores how well the Growth Monster App fits your role, team size, bottleneck and budget, and recommends a plan.",
+        url: "https://growthmonster.org/diagnostic",
+        applicationCategory: "BusinessApplication",
+        offers: {
+          "@type": "Offer",
+          price: "0",
+          priceCurrency: "USD",
+        },
+      }}
+    />
+    <FlowHeader backLabel="Back to the app" />
+    <DiagnosticQuiz />
+    <div className="border-t border-border/40 py-8 text-center text-xs text-muted-foreground">
+      <p>
+        Growth Monster App · Plans from $7/mo ·{" "}
+        <a href="/#pricing" className="font-semibold text-primary hover:underline">
+          See all plans
+        </a>
+      </p>
+    </div>
+  </div>
+);
 
 export default Diagnostic;

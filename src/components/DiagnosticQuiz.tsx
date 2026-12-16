@@ -5,22 +5,26 @@ import {
   ArrowRight,
   RotateCcw,
   Sparkles,
-  Rocket,
   Compass,
   CheckCircle2,
+  CircleCheck,
+  AlertCircle,
+  ClipboardCheck,
 } from "lucide-react";
 import {
-  LEAD_GEN_OFFER_URL,
-  AUTOMATION_OFFER_URL,
-  REAL_ESTATE_LEADS_URL,
-  MANAGED_AGENTS_URL,
-  MEMBERSHIP_URL,
-} from "@/lib/utm";
-import { trackDiagnosticResult } from "@/lib/tracking";
+  PLANS,
+  SIGNUP_LINK,
+  INTRO_OPTIN_LINK,
+  SURVEY_LINK,
+} from "@/components/saas/data";
+
+type PlanId = "tester" | "starter" | "professional" | "expert";
 
 interface AnswerOption {
   label: string;
-  scores: Record<string, number>;
+  hint?: string;
+  scores: Partial<Record<PlanId, number>>;
+  fit: number;
 }
 
 interface Question {
@@ -30,327 +34,202 @@ interface Question {
   options: AnswerOption[];
 }
 
-interface Offer {
-  name: string;
-  tagline: string;
-  description: string;
-  cta: string;
-  href: string;
-  external?: boolean;
-}
-
 const QUESTIONS: Question[] = [
   {
-    id: "stage",
-    title: "Where are you in your business journey?",
-    subtitle: "There's no wrong answer — just where you are right now.",
+    id: "role",
+    title: "Which best describes your role?",
+    subtitle: "The app is built for three kinds of growth people.",
     options: [
       {
-        label: "Just starting out",
-        scores: {
-          "growth-audit": 3,
-          roadmap: 2,
-          "custom-website": 2,
-          "intro-pricing": 2,
-          membership: 2,
-        },
+        label: "Entrepreneur or founder",
+        hint: "You are the whole growth team",
+        scores: { tester: 2, starter: 2, professional: 1 },
+        fit: 2,
       },
       {
-        label: "Early stage — some revenue, still figuring things out",
-        scores: {
-          "growth-audit": 2,
-          roadmap: 2,
-          challenge: 3,
-          membership: 2,
-        },
+        label: "Business development manager",
+        hint: "You are measured on pipeline",
+        scores: { professional: 2, expert: 1 },
+        fit: 2,
       },
       {
-        label: "Established — consistent revenue, ready to scale",
-        scores: {
-          accelerator: 3,
-          "funnel-audit": 2,
-          "ad-audit": 2,
-          "lead-gen": 2,
-          "growth-system": 2,
-        },
+        label: "Marketing manager",
+        hint: "You need to prove campaign return",
+        scores: { professional: 2, expert: 1 },
+        fit: 2,
       },
       {
-        label: "Scaling fast — strong revenue, need better systems",
-        scores: {
-          accelerator: 3,
-          saas: 3,
-          "lead-gen": 2,
-          "growth-system": 2,
-          "managed-agents": 2,
-        },
+        label: "Operations or team lead",
+        hint: "You keep the systems running",
+        scores: { starter: 1, professional: 2 },
+        fit: 1,
       },
     ],
   },
   {
-    id: "challenge",
-    title: "What's your biggest challenge right now?",
+    id: "team",
+    title: "How many people will use it?",
     options: [
       {
-        label: "Not getting enough leads",
-        scores: {
-          "ad-audit": 3,
-          challenge: 2,
-          "growth-audit": 1,
-          "lead-gen": 2,
-        },
+        label: "Just me",
+        scores: { tester: 3, starter: 2 },
+        fit: 2,
       },
       {
-        label: "Getting leads but they're not converting",
-        scores: {
-          "funnel-audit": 3,
-          "growth-audit": 2,
-          "growth-system": 1,
-        },
+        label: "2 – 5 people",
+        scores: { starter: 3, professional: 1 },
+        fit: 2,
       },
       {
-        label: "Drowning in manual work and follow-up",
-        scores: { saas: 3, accelerator: 1, "growth-system": 2 },
+        label: "6 – 20 people",
+        scores: { professional: 3 },
+        fit: 2,
       },
       {
-        label: "No clear strategy or plan",
-        scores: { roadmap: 3, "growth-audit": 2 },
-      },
-      {
-        label: "Need a proper website",
-        scores: { "custom-website": 3 },
+        label: "More than 20",
+        scores: { expert: 3, professional: 1 },
+        fit: 2,
       },
     ],
   },
   {
-    id: "revenue",
-    title: "What's your current monthly revenue?",
-    subtitle: "This helps us match you with offers that fit your budget.",
+    id: "stack",
+    title: "How do you manage leads and follow-up today?",
     options: [
       {
-        label: "Pre-revenue / just starting",
-        scores: {
-          "growth-audit": 3,
-          challenge: 2,
-          "intro-pricing": 2,
-          membership: 2,
-        },
+        label: "Spreadsheets, inbox and memory",
+        hint: "Nothing is really connected",
+        scores: { tester: 2, starter: 2 },
+        fit: 2,
       },
       {
-        label: "$1k – $5k",
-        scores: {
-          roadmap: 2,
-          challenge: 2,
-          "growth-audit": 1,
-          membership: 2,
-        },
+        label: "A patchwork of 5+ tools",
+        hint: "They do not talk to each other",
+        scores: { professional: 3 },
+        fit: 3,
       },
       {
-        label: "$5k – $25k",
-        scores: {
-          accelerator: 2,
-          "funnel-audit": 2,
-          "ad-audit": 2,
-          "lead-gen": 2,
-          "growth-system": 2,
-        },
+        label: "One CRM, but it is not automated",
+        scores: { professional: 2, expert: 1 },
+        fit: 2,
       },
       {
-        label: "$25k+",
-        scores: {
-          accelerator: 3,
-          saas: 2,
-          "lead-gen": 2,
-          "growth-system": 2,
-          "managed-agents": 2,
-        },
+        label: "Mostly automated already",
+        scores: { expert: 3 },
+        fit: 1,
       },
     ],
   },
   {
-    id: "ads",
-    title: "Are you running paid ads?",
+    id: "bottleneck",
+    title: "What is costing you the most growth right now?",
     options: [
       {
-        label: "No, not yet",
-        scores: {
-          "growth-audit": 2,
-          roadmap: 1,
-          "custom-website": 1,
-        },
+        label: "Not enough leads",
+        scores: { professional: 2, expert: 1 },
+        fit: 2,
       },
       {
-        label: "Yes, but not sure if they're working",
-        scores: { "ad-audit": 3, "lead-gen": 1 },
+        label: "Leads slip through follow-up",
+        scores: { starter: 2, professional: 2 },
+        fit: 3,
       },
       {
-        label: "Yes, and they're profitable — want more",
-        scores: {
-          accelerator: 2,
-          "ad-audit": 1,
-          "lead-gen": 2,
-          "managed-agents": 1,
-        },
+        label: "Too many disconnected tools",
+        scores: { professional: 3 },
+        fit: 3,
       },
       {
-        label: "No, I focus on organic content",
-        scores: { "funnel-audit": 2, challenge: 1 },
+        label: "No visibility into what is working",
+        scores: { professional: 2, expert: 2 },
+        fit: 3,
+      },
+      {
+        label: "No time to build the systems",
+        scores: { expert: 3 },
+        fit: 2,
       },
     ],
   },
   {
-    id: "priority",
-    title: "What would help you most right now?",
+    id: "budget",
+    title: "What monthly software spend feels right?",
+    subtitle: "Be honest — a plan you resent is a plan you cancel.",
     options: [
       {
-        label: "A clear 90-day growth plan",
-        scores: { roadmap: 3 },
+        label: "Under $30",
+        scores: { tester: 3, starter: 1 },
+        fit: 2,
       },
       {
-        label: "More qualified leads",
-        scores: { "ad-audit": 2, challenge: 1, "lead-gen": 2 },
+        label: "$30 – $100",
+        scores: { starter: 3 },
+        fit: 2,
       },
       {
-        label: "Automating my CRM & follow-up",
-        scores: { saas: 3, "growth-system": 1 },
+        label: "$100 – $200",
+        scores: { professional: 2, expert: 2 },
+        fit: 2,
       },
       {
-        label: "Finding & fixing my funnel's biggest leak",
-        scores: { "funnel-audit": 3 },
+        label: "$200+",
+        scores: { expert: 3 },
+        fit: 1,
+      },
+    ],
+  },
+  {
+    id: "help",
+    title: "How much hands-on help do you want?",
+    options: [
+      {
+        label: "I will figure it out myself",
+        scores: { tester: 2, starter: 2 },
+        fit: 2,
       },
       {
-        label: "Having everything built for me",
-        scores: {
-          accelerator: 3,
-          "lead-gen": 2,
-          "growth-system": 2,
-          "managed-agents": 1,
-        },
+        label: "Give me templates and SOPs",
+        scores: { starter: 2, professional: 2 },
+        fit: 2,
+      },
+      {
+        label: "I want live 1-1 coaching",
+        hint: "Expert plan, $197/mo",
+        scores: { expert: 3 },
+        fit: 2,
       },
     ],
   },
 ];
 
-const OFFERS: Record<string, Offer> = {
-  "growth-audit": {
-    name: "Growth Audit",
-    tagline: "Free 1-Hour Diagnostic Session",
-    description:
-      "A focused diagnostic on what's stopping your growth. We review your funnel from click to close and build a clear path forward — completely free.",
-    cta: "Book Your Growth Audit",
-    href: "/growth-audit",
-  },
-  roadmap: {
-    name: "Growth Roadmap",
-    tagline: "Your 90-Day Growth Blueprint",
-    description:
-      "A guided session to map your 3 pillars, define your goals, assign KPIs, and build a 90-day plan you can execute immediately.",
-    cta: "Build Your Roadmap",
-    href: "/roadmap-optin",
-  },
-  challenge: {
-    name: "Client Growth Challenge",
-    tagline: "5-Day Sprint to More Clients",
-    description:
-      "A focused 5-day challenge to kickstart your client acquisition with proven daily actions and accountability.",
-    cta: "Join the Challenge",
-    href: "/challenge-optin",
-  },
-  "ad-audit": {
-    name: "Ad Performance Audit",
-    tagline: "Keep, Monitor, or Kill Your Ads",
-    description:
-      "Upload your ad performance CSV and instantly see which ads to keep, which to monitor, and which to kill — based on your target KPIs.",
-    cta: "Audit Your Ads",
-    href: "/ad-audit-optin",
-  },
-  "funnel-audit": {
-    name: "Funnel Audit",
-    tagline: "Find Your Biggest Funnel Leak",
-    description:
-      "Track every stage of your funnel — from ad clicks to closed deals — and get prioritised recommendations for maximum ROI.",
-    cta: "Audit Your Funnel",
-    href: "/funnel-audit-optin",
-  },
-  accelerator: {
-    name: "The Accelerator",
-    tagline: "We Build Your Growth Machine With You",
-    description:
-      "Our done-with-you programme where we build your lead generation, automations, and sales systems alongside you for scalable growth.",
-    cta: "Explore the Accelerator",
-    href: "/accelerator-optin",
-  },
-  "custom-website": {
-    name: "Custom Website",
-    tagline: "Free With Any Subscription — From $7/mo",
-    description:
-      "Get a custom-built website included with your Growth Monster subscription. Starting at just $7/month.",
-    cta: "Get Your Website",
-    href: "/custom-website",
-  },
-  saas: {
-    name: "Growth App",
-    tagline: "Your All-in-One Growth Platform",
-    description:
-      "CRM, automations, pipelines, and analytics in one platform built specifically for service-based business growth.",
-    cta: "Explore the Growth App",
-    href: "/saas",
-  },
-  "intro-pricing": {
-    name: "Intro Pricing",
-    tagline: "Start From Just $7/Month",
-    description:
-      "Get started with Growth Monster at intro pricing — the Tester plan is just $7/mo and the Starter plan is $27/mo.",
-    cta: "View Intro Pricing",
-    href: "/intro-pricing-optin",
-  },
-  "lead-gen": {
-    name: "Lead Generation",
-    tagline: "Done-For-You Profitable Leads",
-    description:
-      "We build and run your lead generation engine — profitable leads delivered to your pipeline so you can focus on closing.",
-    cta: "Explore Lead Generation",
-    href: LEAD_GEN_OFFER_URL,
-    external: true,
-  },
-  "growth-system": {
-    name: "Growth System",
-    tagline: "Your Automated Growth Machine",
-    description:
-      "A complete done-for-you automation system — CRM, follow-up sequences, pipelines, and integrations built and managed for you.",
-    cta: "Explore the Growth System",
-    href: AUTOMATION_OFFER_URL,
-    external: true,
-  },
-  "managed-agents": {
-    name: "Managed Agents",
-    tagline: "AI Agents Running Your Growth",
-    description:
-      "Let our managed AI agents handle lead outreach, follow-up, and scheduling so your team stays focused on revenue.",
-    cta: "Explore Managed Agents",
-    href: MANAGED_AGENTS_URL,
-    external: true,
-  },
-  "real-estate": {
-    name: "Real Estate Pay Per Deal",
-    tagline: "Pay Only For Closed Deals",
-    description:
-      "Exclusive real estate leads on a pay-per-deal basis — you only pay when deals close. Built for agents who want results, not risk.",
-    cta: "Explore Pay Per Deal",
-    href: REAL_ESTATE_LEADS_URL,
-    external: true,
-  },
-  membership: {
-    name: "Growth Membership",
-    tagline: "Community, Training & Tools",
-    description:
-      "Join the Growth Monster membership for community support, training, templates, and the tools to build your growth machine yourself.",
-    cta: "Join the Membership",
-    href: MEMBERSHIP_URL,
-    external: true,
-  },
+const PLAN_RANK: PlanId[] = ["expert", "professional", "starter", "tester"];
+
+const PLAN_REASONS: Record<PlanId, string[]> = {
+  tester: [
+    "Cheapest way to test every CRM feature properly",
+    "1 user and 1,000 contacts is enough to prove the workflow",
+    "Upgrade in one click when you outgrow it",
+  ],
+  starter: [
+    "Room for 2 users and 2,500 contacts",
+    "Every CRM feature from day one",
+    "Learning Hub and Resource Library included",
+  ],
+  professional: [
+    "10 users and 10,000 contacts",
+    "Unlimited automations and full reporting",
+    "Account setup call included ($997 value)",
+  ],
+  expert: [
+    "Unlimited users and contacts",
+    "Live 1-1 business growth sessions",
+    "Priority support and lowest usage rates",
+  ],
 };
 
-export const DiagnosticQuiz = () => {
+const MAX_FIT = QUESTIONS.length * 3;
+
+const DiagnosticQuiz = () => {
   const [step, setStep] = useState(0);
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [selected, setSelected] = useState<number | null>(null);
@@ -359,20 +238,7 @@ export const DiagnosticQuiz = () => {
   const isWelcome = step === 0;
   const isResults = step > totalSteps;
   const currentQuestion = !isWelcome && !isResults ? QUESTIONS[step - 1] : null;
-
-  const calculateScores = (): Record<string, number> => {
-    const s: Record<string, number> = {};
-    for (const [qId, optIdx] of Object.entries(answers)) {
-      const q = QUESTIONS.find((qq) => qq.id === qId);
-      if (!q) continue;
-      const opt = q.options[optIdx];
-      if (!opt) continue;
-      for (const [offerId, pts] of Object.entries(opt.scores)) {
-        s[offerId] = (s[offerId] || 0) + pts;
-      }
-    }
-    return s;
-  };
+  const progress = Math.min(100, Math.round((step / totalSteps) * 100));
 
   const handleAnswer = (optionIndex: number) => {
     if (!currentQuestion) return;
@@ -381,7 +247,7 @@ export const DiagnosticQuiz = () => {
     setTimeout(() => {
       setStep(step + 1);
       setSelected(null);
-    }, 250);
+    }, 220);
   };
 
   const goBack = () => {
@@ -393,11 +259,11 @@ export const DiagnosticQuiz = () => {
     }
     setStep(prevStep);
     const prevQuestion = QUESTIONS[prevStep - 1];
-    if (prevQuestion && answers[prevQuestion.id] !== undefined) {
-      setSelected(answers[prevQuestion.id]);
-    } else {
-      setSelected(null);
-    }
+    setSelected(
+      prevQuestion && answers[prevQuestion.id] !== undefined
+        ? answers[prevQuestion.id]
+        : null,
+    );
   };
 
   const reset = () => {
@@ -406,48 +272,80 @@ export const DiagnosticQuiz = () => {
     setSelected(null);
   };
 
-  /* Welcome screen */
+  const scoreAnswers = () => {
+    const planScores: Record<PlanId, number> = {
+      tester: 0,
+      starter: 0,
+      professional: 0,
+      expert: 0,
+    };
+    let fitPoints = 0;
+
+    for (const [qId, optIdx] of Object.entries(answers)) {
+      const question = QUESTIONS.find((q) => q.id === qId);
+      const option = question?.options[optIdx];
+      if (!option) continue;
+      fitPoints += option.fit;
+      for (const [planId, pts] of Object.entries(option.scores)) {
+        planScores[planId as PlanId] += pts ?? 0;
+      }
+    }
+
+    const ranked = (Object.keys(planScores) as PlanId[]).sort((a, b) => {
+      if (planScores[b] !== planScores[a]) return planScores[b] - planScores[a];
+      return PLAN_RANK.indexOf(a) - PLAN_RANK.indexOf(b);
+    });
+
+    return {
+      planScores,
+      ranked,
+      fitPct: Math.round((fitPoints / MAX_FIT) * 100),
+    };
+  };
+
+  /* Welcome */
   if (isWelcome) {
     return (
-      <div className="min-h-screen flex items-center justify-center px-4 py-20 relative overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_80%_at_50%_0%,hsl(var(--primary)/0.12),transparent)] pointer-events-none" />
-        <div className="max-w-2xl text-center relative z-10">
-          <div className="inline-flex items-center justify-center px-4 py-1.5 mb-8 text-sm font-medium rounded-full bg-primary/10 text-primary border border-primary/20 backdrop-blur-sm">
-            <Compass className="w-4 h-4 mr-2" />
-            Growth Monster Diagnostic
+      <div className="relative flex min-h-[80vh] items-center justify-center overflow-hidden px-4 py-16">
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_80%_80%_at_50%_0%,hsl(var(--primary)/0.14),transparent)]" />
+        <div className="relative z-10 max-w-2xl text-center">
+          <div className="mb-8 inline-flex items-center justify-center rounded-full border border-primary/25 bg-primary/10 px-4 py-1.5 text-sm font-semibold text-primary">
+            <Compass className="mr-2 h-4 w-4" />
+            Growth Monster App fit quiz
           </div>
-          <h1 className="text-4xl md:text-6xl font-bold mb-6 tracking-tight text-foreground">
-            Find Your{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-primary/60">
-              Perfect Growth Fit
+          <h1 className="mb-6 text-4xl font-extrabold tracking-tight text-foreground md:text-6xl">
+            Is the app{" "}
+            <span className="bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent">
+              right for you
             </span>
+            ?
           </h1>
-          <p className="text-lg md:text-xl text-muted-foreground mb-10 leading-relaxed max-w-xl mx-auto">
-            Answer 5 quick questions about your business and goals, and we'll
-            match you with the Growth Monster offer that fits where you are
-            right now.
+          <p className="mx-auto mb-10 max-w-xl text-lg leading-relaxed text-muted-foreground md:text-xl">
+            Six questions about your role, team and bottleneck. You get a plan
+            recommendation and an honest fit score — including when the app is
+            not the answer.
           </p>
           <Button
             size="lg"
             onClick={() => setStep(1)}
-            className="rounded-full text-base px-8 py-6 shadow-[0_0_30px_-5px_hsl(var(--primary))] hover:shadow-[0_0_40px_-5px_hsl(var(--primary))] transition-all font-semibold"
+            className="rounded-full px-8 py-6 text-base font-bold shadow-[0_0_30px_-5px_hsl(var(--primary))] transition-all hover:shadow-[0_0_40px_-5px_hsl(var(--primary))]"
           >
-            Start the Quiz
+            Start the quiz
             <ArrowRight className="ml-2 h-5 w-5" />
           </Button>
           <div className="mt-10 flex flex-wrap items-center justify-center gap-4 text-sm text-muted-foreground">
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="h-4 w-4 text-primary" /> Takes 60 seconds
+              <CheckCircle2 className="h-4 w-4 text-primary" /> 60 seconds
             </span>
-            <span className="w-1.5 h-1.5 rounded-full bg-primary/50" />
+            <span className="h-1.5 w-1.5 rounded-full bg-primary/50" />
             <span className="flex items-center gap-1.5">
               <CheckCircle2 className="h-4 w-4 text-primary" /> No email
               required
             </span>
-            <span className="w-1.5 h-1.5 rounded-full bg-primary/50" />
+            <span className="h-1.5 w-1.5 rounded-full bg-primary/50" />
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="h-4 w-4 text-primary" /> Personalised
-              results
+              <CheckCircle2 className="h-4 w-4 text-primary" /> Honest
+              recommendation
             </span>
           </div>
         </div>
@@ -455,136 +353,207 @@ export const DiagnosticQuiz = () => {
     );
   }
 
-  /* Results screen */
+  /* Results */
   if (isResults) {
-    const scores = calculateScores();
-    const results = Object.entries(scores)
-      .filter(([id]) => OFFERS[id])
-      .sort((a, b) => b[1] - a[1]);
-    const top = results[0];
-    const secondary = results.slice(1, 4);
-    const topOffer = top ? OFFERS[top[0]] : null;
+    const { planScores, ranked, fitPct } = scoreAnswers();
+    const topId = ranked[0];
+    const topPlan = PLANS.find((p) => p.id === topId) ?? PLANS[0];
+    const others = ranked.slice(1, 3).map((id) => ({
+      id,
+      plan: PLANS.find((p) => p.id === id),
+      score: planScores[id],
+    }));
+    const isIntro = topId === "tester" || topId === "starter";
+    const ctaHref = isIntro ? INTRO_OPTIN_LINK : SIGNUP_LINK;
+    const ctaLabel = isIntro
+      ? "Unlock intro pricing"
+      : "Start 30-day free trial";
+
+    const verdict =
+      fitPct >= 75
+        ? {
+            label: "Strong fit",
+            tone: "text-primary",
+            body: "The app matches how you already need to work. You are mostly missing one system to run it all from.",
+          }
+        : fitPct >= 50
+          ? {
+              label: "Good fit",
+              tone: "text-primary",
+              body: "You will get value quickly, as long as you are willing to move leads and follow-up into one place.",
+            }
+          : {
+              label: "Worth a conversation",
+              tone: "text-destructive",
+              body: "Software will not fix a process nobody follows. Start with the Learning Hub, or book a session before you commit.",
+            };
 
     return (
-      <div className="min-h-screen flex items-center justify-center px-4 py-20 relative overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_80%_at_50%_0%,hsl(var(--primary)/0.12),transparent)] pointer-events-none" />
-        <div className="max-w-3xl w-full relative z-10">
-          <div className="text-center mb-12">
-            <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-primary/10 mb-6 shadow-[0_0_30px_-8px_hsl(var(--primary))]">
-              <Rocket className="w-8 h-8 text-primary" />
+      <div className="relative flex items-center justify-center overflow-hidden px-4 py-16">
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_80%_80%_at_50%_0%,hsl(var(--primary)/0.12),transparent)]" />
+        <div className="relative z-10 w-full max-w-3xl">
+          <div className="mb-10 text-center">
+            <div className="mx-auto mb-6 inline-flex h-16 w-16 items-center justify-center rounded-2xl bg-primary/10 shadow-[0_0_30px_-8px_hsl(var(--primary))]">
+              <Sparkles className="h-8 w-8 text-primary" />
             </div>
-            <h1 className="text-3xl md:text-5xl font-bold mb-4 tracking-tight text-foreground">
-              Your Recommended{" "}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-primary/60">
-                Growth Path
+            <h1 className="mb-3 text-3xl font-extrabold tracking-tight text-foreground md:text-5xl">
+              Your recommended{" "}
+              <span className="bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent">
+                plan
               </span>
             </h1>
-            <p className="text-lg text-muted-foreground max-w-xl mx-auto">
-              Based on where you are and what you want to achieve, here's the
-              offer we'd start with.
+            <p className="mx-auto max-w-xl text-lg text-muted-foreground">
+              Based on your role, team size, bottleneck and budget — here is
+              where we would start.
             </p>
           </div>
 
-          {topOffer && (
-            <div className="rounded-3xl border-2 border-primary/30 bg-gradient-to-br from-primary/5 to-transparent p-8 md:p-10 mb-8 shadow-lg">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary text-primary-foreground text-xs font-bold uppercase tracking-wider mb-4">
-                <Sparkles className="w-3.5 h-3.5" /> Best Match
-              </div>
-              <h2 className="text-2xl md:text-3xl font-bold mb-2 text-foreground">
-                {topOffer.name}
+          {/* Fit score */}
+          <div className="mb-6 rounded-2xl border border-border/60 bg-card p-6 shadow-sm">
+            <div className="mb-2 flex items-center justify-between">
+              <span className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
+                Fit score
+              </span>
+              <span className={`text-sm font-bold ${verdict.tone}`}>
+                {fitPct}% · {verdict.label}
+              </span>
+            </div>
+            <Progress value={fitPct} className="h-2" />
+            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+              {verdict.body}
+            </p>
+          </div>
+
+          {/* Recommended plan */}
+          <div className="mb-6 rounded-3xl border-2 border-primary/30 bg-gradient-to-br from-primary/5 to-transparent p-7 shadow-lg md:p-9">
+            <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-primary px-3 py-1 text-xs font-bold uppercase tracking-wider text-primary-foreground">
+              <Sparkles className="h-3.5 w-3.5" /> Best match
+            </div>
+            <div className="flex flex-wrap items-baseline justify-between gap-3">
+              <h2 className="text-2xl font-bold text-foreground md:text-3xl">
+                {topPlan.name}
               </h2>
-              <p className="text-primary font-semibold mb-4">
-                {topOffer.tagline}
-              </p>
-              <p className="text-muted-foreground leading-relaxed mb-8 max-w-2xl">
-                {topOffer.description}
-              </p>
+              <div className="flex items-baseline gap-1">
+                <span className="text-3xl font-black text-foreground">
+                  {topPlan.price}
+                </span>
+                <span className="text-sm text-muted-foreground">/month</span>
+              </div>
+            </div>
+            <p className="mt-1 text-sm font-semibold text-primary">
+              {topPlan.bestFor}
+            </p>
+            <ul className="mt-5 space-y-2.5">
+              {PLAN_REASONS[topId].map((r) => (
+                <li key={r} className="flex items-start gap-2 text-sm">
+                  <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                  <span className="text-muted-foreground">{r}</span>
+                </li>
+              ))}
+              <li className="flex items-start gap-2 text-sm">
+                <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                <span className="text-muted-foreground">
+                  Learning Hub + Process Resource Library included
+                </span>
+              </li>
+            </ul>
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row">
               <Button
                 asChild
                 size="lg"
-                className="rounded-full text-base px-8 py-6 font-semibold shadow-[0_0_30px_-5px_hsl(var(--primary))]"
+                className="rounded-full px-8 py-6 text-base font-bold shadow-[0_0_30px_-5px_hsl(var(--primary))]"
               >
-                <a
-                  href={topOffer.href}
-                  onClick={() =>
-                    trackDiagnosticResult(top[0], topOffer.name, topOffer.href)
-                  }
-                  {...(topOffer.external
-                    ? { target: "_blank", rel: "noopener noreferrer" }
-                    : {})}
-                >
-                  {topOffer.cta}
+                <a href={ctaHref}>
+                  {ctaLabel}
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </a>
               </Button>
+              <Button
+                asChild
+                size="lg"
+                variant="outline"
+                className="rounded-full border-primary/25 px-8 py-6 text-base font-bold hover:bg-primary/10 hover:text-primary"
+              >
+                <a href="/#pricing">Compare all plans</a>
+              </Button>
             </div>
-          )}
+          </div>
 
-          {secondary.length > 0 && (
-            <div className="mb-12">
-              <h3 className="text-lg font-bold text-foreground mb-6 text-center">
-                Also Worth Exploring
+          {/* Other options */}
+          {others.length > 0 && (
+            <div className="mb-6">
+              <h3 className="mb-4 text-center text-sm font-bold uppercase tracking-wider text-muted-foreground">
+                Also worth considering
               </h3>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                {secondary.map(([id]) => {
-                  const offer = OFFERS[id];
-                  return (
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                {others.map(({ id, plan }) =>
+                  plan ? (
                     <a
                       key={id}
-                      href={offer.href}
-                      onClick={() =>
-                        trackDiagnosticResult(id, offer.name, offer.href)
-                      }
-                      {...(offer.external
-                        ? { target: "_blank", rel: "noopener noreferrer" }
-                        : {})}
-                      className="block p-6 rounded-2xl bg-secondary/5 border border-border/50 hover:border-primary/30 hover:bg-secondary/10 transition-all group"
+                      href="/#pricing"
+                      className="group rounded-2xl border border-border/60 bg-card p-5 transition-all hover:border-primary/30 hover:shadow-md"
                     >
-                      <h4 className="font-bold mb-1 text-foreground group-hover:text-primary transition-colors">
-                        {offer.name}
-                      </h4>
-                      <p className="text-sm text-muted-foreground mb-3">
-                        {offer.tagline}
+                      <div className="flex items-baseline justify-between">
+                        <h4 className="font-bold text-foreground group-hover:text-primary">
+                          {plan.name}
+                        </h4>
+                        <span className="text-sm font-bold text-foreground">
+                          {plan.price}/mo
+                        </span>
+                      </div>
+                      <p className="mt-1 text-xs text-muted-foreground">
+                        {plan.bestFor}
                       </p>
-                      <span className="text-sm font-semibold text-primary inline-flex items-center gap-1">
-                        Learn more{" "}
-                        <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
-                      </span>
                     </a>
-                  );
-                })}
+                  ) : null,
+                )}
               </div>
             </div>
           )}
 
-          <div className="text-center">
-            <p className="text-sm text-muted-foreground mb-4">
-              Still not sure? Book a free Growth Audit and we'll help you
-              decide.
+          {/* Honest note */}
+          <div className="mb-8 flex items-start gap-3 rounded-2xl border border-border/60 bg-muted/50 p-5">
+            <AlertCircle className="mt-0.5 h-5 w-5 shrink-0 text-muted-foreground" />
+            <p className="text-sm leading-relaxed text-muted-foreground">
+              <span className="font-bold text-foreground">
+                When the app is not the right fit:
+              </span>{" "}
+              if you need a fully bespoke enterprise build, or you are not ready
+              to move leads and follow-up into one system, no software will fix
+              that. Start with the Learning Hub, or talk to us first.
             </p>
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <Button asChild variant="outline" className="rounded-full px-6">
-                <a
-                  href="/growth-audit"
-                  onClick={() =>
-                    trackDiagnosticResult(
-                      "growth-audit-fallback",
-                      "Book a Growth Audit",
-                      "/growth-audit",
-                    )
-                  }
-                >
-                  Book a Growth Audit
-                </a>
-              </Button>
-              <Button
-                variant="ghost"
-                onClick={reset}
-                className="rounded-full text-muted-foreground hover:text-foreground"
-              >
-                <RotateCcw className="mr-2 h-4 w-4" /> Retake Quiz
-              </Button>
-            </div>
+          </div>
+
+          {/* Deeper survey */}
+          <div className="rounded-2xl border border-border/60 bg-card p-6 text-center shadow-sm">
+            <h3 className="text-lg font-bold text-foreground">
+              Want a more tailored answer?
+            </h3>
+            <p className="mx-auto mt-2 max-w-lg text-sm text-muted-foreground">
+              The 2-minute survey looks at your industry, goals and timeline,
+              then sends you a written recommendation.
+            </p>
+            <Button
+              asChild
+              variant="outline"
+              className="mt-5 rounded-full border-primary/25 font-bold hover:bg-primary/10 hover:text-primary"
+            >
+              <a href={SURVEY_LINK}>
+                <ClipboardCheck className="mr-2 h-4 w-4" />
+                Take the fit survey
+              </a>
+            </Button>
+          </div>
+
+          <div className="mt-8 text-center">
+            <Button
+              variant="ghost"
+              onClick={reset}
+              className="text-muted-foreground hover:text-foreground"
+            >
+              <RotateCcw className="mr-2 h-4 w-4" />
+              Retake the quiz
+            </Button>
           </div>
         </div>
       </div>
@@ -592,20 +561,16 @@ export const DiagnosticQuiz = () => {
   }
 
   /* Question screen */
-  const progress = (step / totalSteps) * 100;
-
   return (
-    <div className="min-h-screen flex items-center justify-center px-4 py-20 relative overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_80%_at_50%_0%,hsl(var(--primary)/0.08),transparent)] pointer-events-none" />
-      <div className="max-w-2xl w-full relative z-10">
+    <div className="relative flex items-center justify-center overflow-hidden px-4 py-16">
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_80%_80%_at_50%_0%,hsl(var(--primary)/0.1),transparent)]" />
+      <div className="relative z-10 w-full max-w-2xl">
         <div className="mb-10">
-          <div className="flex items-center justify-between mb-3">
+          <div className="mb-3 flex items-center justify-between">
             <span className="text-sm font-semibold text-muted-foreground">
               Question {step} of {totalSteps}
             </span>
-            <span className="text-sm text-muted-foreground">
-              {Math.round(progress)}%
-            </span>
+            <span className="text-sm text-muted-foreground">{progress}%</span>
           </div>
           <Progress value={progress} className="h-2" />
         </div>
@@ -615,11 +580,11 @@ export const DiagnosticQuiz = () => {
             key={step}
             className="animate-in fade-in slide-in-from-bottom-4 duration-300"
           >
-            <h2 className="text-2xl md:text-4xl font-bold mb-3 tracking-tight text-foreground">
+            <h2 className="mb-3 text-2xl font-bold tracking-tight text-foreground md:text-4xl">
               {currentQuestion.title}
             </h2>
             {currentQuestion.subtitle && (
-              <p className="text-base text-muted-foreground mb-8">
+              <p className="mb-8 text-base text-muted-foreground">
                 {currentQuestion.subtitle}
               </p>
             )}
@@ -629,21 +594,28 @@ export const DiagnosticQuiz = () => {
                 <button
                   key={i}
                   onClick={() => handleAnswer(i)}
-                  className={`w-full text-left p-5 rounded-2xl border-2 transition-all duration-200 group ${
+                  className={`group w-full rounded-2xl border-2 p-5 text-left transition-all duration-200 ${
                     selected === i
-                      ? "border-primary bg-primary/10 scale-[0.99]"
-                      : "border-border/50 bg-secondary/5 hover:border-primary/40 hover:bg-primary/5"
+                      ? "scale-[0.99] border-primary bg-primary/10"
+                      : "border-border/50 bg-card hover:border-primary/40 hover:bg-primary/5"
                   }`}
                 >
-                  <div className="flex items-center justify-between">
-                    <span className="text-base font-medium text-foreground pr-4">
-                      {option.label}
-                    </span>
+                  <div className="flex items-center justify-between gap-4">
+                    <div>
+                      <span className="block text-base font-medium text-foreground">
+                        {option.label}
+                      </span>
+                      {option.hint && (
+                        <span className="mt-0.5 block text-sm text-muted-foreground">
+                          {option.hint}
+                        </span>
+                      )}
+                    </div>
                     <ArrowRight
-                      className={`w-5 h-5 flex-shrink-0 transition-all ${
+                      className={`h-5 w-5 shrink-0 transition-all ${
                         selected === i
                           ? "text-primary"
-                          : "text-muted-foreground/40 group-hover:text-primary/60 group-hover:translate-x-1"
+                          : "text-muted-foreground/40 group-hover:translate-x-1 group-hover:text-primary/60"
                       }`}
                     />
                   </div>
@@ -653,18 +625,19 @@ export const DiagnosticQuiz = () => {
           </div>
         )}
 
-        {step >= 1 && (
-          <div className="mt-10 text-center">
-            <Button
-              variant="ghost"
-              onClick={goBack}
-              className="text-muted-foreground hover:text-foreground"
-            >
-              ← Back
-            </Button>
-          </div>
-        )}
+        <div className="mt-10 text-center">
+          <Button
+            variant="ghost"
+            onClick={goBack}
+            className="text-muted-foreground hover:text-foreground"
+          >
+            ← Back
+          </Button>
+        </div>
       </div>
     </div>
   );
 };
+
+export { DiagnosticQuiz };
+export default DiagnosticQuiz;

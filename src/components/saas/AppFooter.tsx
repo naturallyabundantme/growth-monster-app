@@ -1,0 +1,151 @@
+import { Facebook, Instagram, Linkedin } from "lucide-react";
+import { buildUtmUrl } from "@/lib/utm";
+import {
+  WAVING_MONSTER,
+  SIGNUP_LINK,
+  INTRO_OPTIN_LINK,
+  DIAGNOSTIC_LINK,
+  SURVEY_LINK,
+} from "./data";
+
+const FACEBOOK_URL = buildUtmUrl("https://www.facebook.com/growthmonsterorg", {
+  campaign: "footer-social",
+  content: "facebook",
+});
+const INSTAGRAM_URL = buildUtmUrl(
+  "https://www.instagram.com/growthmonsterorg",
+  { campaign: "footer-social", content: "instagram" },
+);
+const LINKEDIN_URL = buildUtmUrl(
+  "https://www.linkedin.com/company/growthmonsterorg",
+  { campaign: "footer-social", content: "linkedin" },
+);
+
+const PRODUCT_LINKS = [
+  ["Features", "/#features"],
+  ["Who it's for", "/#who"],
+  ["Pricing", "/#pricing"],
+  ["Bonuses", "/#bonuses"],
+  ["FAQ", "/#faq"],
+];
+
+const START_LINKS = [
+  ["Fit quiz", DIAGNOSTIC_LINK],
+  ["Fit survey", SURVEY_LINK],
+  ["Intro pricing", INTRO_OPTIN_LINK],
+  ["Start 30 days free", SIGNUP_LINK],
+];
+
+export const AppFooter = () => (
+  <footer className="border-t border-border/40 bg-secondary pb-10 pt-16 text-secondary-foreground">
+    <div className="container mx-auto px-4">
+      <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
+        <div className="lg:col-span-2">
+          <a href="/" className="flex items-center gap-2.5">
+            <img
+              src={WAVING_MONSTER}
+              alt="Growth Monster logo"
+              className="h-10 w-10 object-contain"
+            />
+            <span className="font-display text-xl font-extrabold uppercase tracking-tight text-secondary-foreground">
+              Growth<span className="text-primary">Monster</span>
+            </span>
+          </a>
+          <p className="mt-4 max-w-md text-sm leading-relaxed text-secondary-foreground/70">
+            One app to run and grow your business — CRM, funnels, email, SMS,
+            bookings, automations and AI, plus the training and live coaching to
+            actually use it.
+          </p>
+          <div className="mt-6 flex items-center gap-4">
+            <a
+              href={FACEBOOK_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Growth Monster on Facebook"
+              className="text-secondary-foreground/70 transition-colors hover:text-primary"
+            >
+              <Facebook className="h-5 w-5" />
+            </a>
+            <a
+              href={INSTAGRAM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Growth Monster on Instagram"
+              className="text-secondary-foreground/70 transition-colors hover:text-primary"
+            >
+              <Instagram className="h-5 w-5" />
+            </a>
+            <a
+              href={LINKEDIN_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Growth Monster on LinkedIn"
+              className="text-secondary-foreground/70 transition-colors hover:text-primary"
+            >
+              <Linkedin className="h-5 w-5" />
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 className="mb-4 text-sm font-bold uppercase tracking-[0.18em] text-secondary-foreground">
+            The app
+          </h3>
+          <ul className="space-y-2.5 text-sm text-secondary-foreground/70">
+            {PRODUCT_LINKS.map(([label, href]) => (
+              <li key={label}>
+                <a href={href} className="transition-colors hover:text-primary">
+                  {label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div>
+          <h3 className="mb-4 text-sm font-bold uppercase tracking-[0.18em] text-secondary-foreground">
+            Get started
+          </h3>
+          <ul className="space-y-2.5 text-sm text-secondary-foreground/70">
+            {START_LINKS.map(([label, href]) => (
+              <li key={label}>
+                <a href={href} className="transition-colors hover:text-primary">
+                  {label}
+                </a>
+              </li>
+            ))}
+            <li>
+              <a href="#" className="transition-colors hover:text-primary">
+                Privacy policy
+              </a>
+            </li>
+            <li>
+              <a href="#" className="transition-colors hover:text-primary">
+                Terms of service
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div className="mt-12 border-t border-secondary-foreground/10 pt-6 text-xs leading-relaxed text-secondary-foreground/50">
+        <p className="max-w-4xl">
+          All third-party trademarks (including logos and icons) referenced by
+          Growth Monster remain the property of their respective owners. Unless
+          specifically identified as such, Growth Monster&apos;s use of
+          third-party trademarks does not indicate any relationship,
+          sponsorship, or endorsement between Growth Monster and the owners of
+          these trademarks.
+        </p>
+        <p className="mt-4 flex flex-col justify-between gap-2 sm:flex-row">
+          <span>
+            © {new Date().getFullYear()} Growth Monster. All rights reserved.
+          </span>
+          <span>Made with monster love in Australia, the Philippines & India.</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+);
+
+export default AppFooter;

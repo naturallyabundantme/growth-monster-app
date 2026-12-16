@@ -8,11 +8,21 @@ import {
   CalendarCheck,
   Star,
   Sparkles,
+  GraduationCap,
+  Library,
+  LifeBuoy,
+  Rocket,
+  Briefcase,
+  Megaphone,
+  Video,
 } from "lucide-react";
 
 export const SIGNUP_LINK = "https://growthmonster.app";
 export const PRICING_LINK = SIGNUP_LINK;
 export const INTRO_PLANS_LINK = "/intro-pricing";
+export const INTRO_OPTIN_LINK = "/intro-pricing-optin";
+export const DIAGNOSTIC_LINK = "/diagnostic";
+export const SURVEY_LINK = "/survey";
 export const WAVING_MONSTER =
   "https://storage.googleapis.com/msgsndr/uDrkCUWr9CIY1iBpi0Qc/media/32b0721e-91f9-44c2-90ce-c170959627a0.png";
 
@@ -20,81 +30,256 @@ export const FEATURES = [
   {
     icon: Bot,
     title: "Email Marketing",
-    desc: "Set up advanced email campaigns, send out relationship building nurturing emails and lots more.",
+    desc: "Set up advanced email campaigns, send relationship-building nurture emails and lots more.",
   },
   {
     icon: MessageSquare,
     title: "SMS Marketing",
-    desc: "Highest open rates known in marketing. Instant delivery and higher response rates.",
+    desc: "The highest open rates in marketing. Instant delivery and far higher response rates.",
   },
   {
     icon: Zap,
     title: "Sales Funnels",
-    desc: "Build high-converting landing pages and personalized customer journeys that drive engagement.",
+    desc: "Build high-converting landing pages and personalised customer journeys that drive engagement.",
   },
   {
     icon: ShieldCheck,
     title: "Website Builder",
-    desc: "Showcase yourself online with a branded website, blog, and custom portfolio.",
+    desc: "Showcase your business online with a branded website, blog and custom portfolio.",
   },
   {
     icon: CalendarCheck,
     title: "Bookings & Appointments",
-    desc: "Effortlessly coordinate your schedule and boost team efficiency with calendar booking software.",
+    desc: "Effortlessly coordinate your calendar and boost team efficiency with built-in booking software.",
   },
   {
     icon: Users,
     title: "CRM & Pipeline",
-    desc: "The single source of truth for your business contact and relationship information.",
+    desc: "One source of truth for every contact, conversation and deal in your business.",
   },
   {
     icon: ChartLine,
     title: "Tracking & Analytics",
-    desc: "Translate vast quantities of data into actionable insights to reduce guesswork.",
+    desc: "Turn data into decisions with real-time dashboards on leads, pipeline and revenue.",
   },
   {
     icon: Star,
     title: "Reputation Management",
-    desc: "Collect reviews and manage your online reputation to attract and retain customers.",
+    desc: "Collect reviews automatically and manage your online reputation to win more customers.",
   },
   {
     icon: Bot,
     title: "Business Automations",
-    desc: "Program repetitive tasks once and let them run. No more manual low-value tasks.",
+    desc: "Program repetitive tasks once and let them run. No more manual low-value work.",
   },
   {
     icon: Sparkles,
     title: "AI Content Creation",
-    desc: "Quickly write blogs, emails, and social posts or create high-quality images in minutes.",
+    desc: "Write blogs, emails and social posts — or create high-quality images — in minutes.",
   },
   {
     icon: Users,
     title: "Courses & Memberships",
-    desc: "Host your portfolio, courses, and communities to build trust and predictable revenue.",
+    desc: "Host courses, memberships and communities to build trust and predictable revenue.",
   },
   {
     icon: MessageSquare,
     title: "Surveys & Forms",
-    desc: "Key for dynamic lead generation and enhancing customer interaction through insights.",
+    desc: "Capture the insights that matter with dynamic forms, surveys and lead-qualifying questions.",
+  },
+];
+
+export const PERSONAS = [
+  {
+    icon: Rocket,
+    title: "Entrepreneurs & founders",
+    line: "You are the whole growth team.",
+    body: "You wear every hat and need one system that captures leads, follows up automatically and shows you what is actually working — without hiring an ops person first.",
+    bullets: [
+      "Replace 14+ subscriptions with one bill",
+      "Follow-up that runs while you sleep",
+      "One dashboard for pipeline and revenue",
+    ],
+  },
+  {
+    icon: Briefcase,
+    title: "Business development managers",
+    line: "You are judged on pipeline, not activity.",
+    body: "Every enquiry needs to be logged, nurtured and pushed to a next step automatically — with reporting you can defend in a board meeting.",
+    bullets: [
+      "Every lead scored, tagged and assigned",
+      "Pipelines that move themselves forward",
+      "Attribution and forecasts you can trust",
+    ],
+  },
+  {
+    icon: Megaphone,
+    title: "Marketing managers",
+    line: "You need proof your campaigns work.",
+    body: "Funnels, email, SMS and reporting in one place, so you can launch fast and show exactly what each campaign returns — not just clicks.",
+    bullets: [
+      "Funnels, email and SMS in one builder",
+      "AI content and image generation",
+      "Campaign-to-revenue reporting",
+    ],
+  },
+];
+
+export const BONUSES = [
+  {
+    icon: GraduationCap,
+    name: "Learning Hub",
+    value: "$5,000+ value",
+    desc: "Step-by-step courses on the exact systems we use: lead capture, nurture, pipelines, automation and reporting. Watch it, copy it, implement it.",
+    bullets: [
+      "On-demand courses and walkthroughs",
+      "Beginner to advanced automation tracks",
+      "New training added every month",
+    ],
+  },
+  {
+    icon: Library,
+    name: "Process Resource Library",
+    value: "$997 value",
+    desc: "Plug-and-play SOPs, templates, checklists and workflow blueprints for marketing, sales and operations — so your team runs the same playbook every time.",
+    bullets: [
+      "Ready-to-use SOPs and templates",
+      "Campaign and funnel blueprints",
+      "Team onboarding checklists",
+    ],
+  },
+  {
+    icon: LifeBuoy,
+    name: "24/7 Support Portal",
+    value: "$997 value",
+    desc: "Real humans plus a searchable knowledge base, included on every plan — even the $7 Tester plan. You are never left alone with a broken automation.",
+    bullets: [
+      "Support on every subscription tier",
+      "Searchable help centre and guides",
+      "Priority queue on Expert plans",
+    ],
+  },
+];
+
+export const PLANS = [
+  {
+    id: "tester",
+    name: "Tester Intro",
+    price: "$7",
+    yearly: "$70/year",
+    bestFor: "Just testing the waters",
+    badge: null as string | null,
+    highlight: false,
+    cta: "Start with Tester",
+    href: INTRO_OPTIN_LINK,
+    features: [
+      "All CRM features",
+      "1 user · 1,000 contacts",
+      "24/7 support portal",
+      "Learning Hub ($5,000+ value)",
+      "Process Resource Library ($997 value)",
+      "Pay-per-use email, SMS & AI",
+    ],
+  },
+  {
+    id: "starter",
+    name: "Starter Intro",
+    price: "$27",
+    yearly: "$270/year",
+    bestFor: "Ready to start building",
+    badge: "Best for beginners",
+    highlight: false,
+    cta: "Start with Starter",
+    href: INTRO_OPTIN_LINK,
+    features: [
+      "All CRM features",
+      "2 users · 2,500 contacts",
+      "24/7 support portal",
+      "Learning Hub ($5,000+ value)",
+      "Process Resource Library ($997 value)",
+      "Pay-per-use email, SMS & AI",
+    ],
+  },
+  {
+    id: "professional",
+    name: "Professional",
+    price: "$167",
+    yearly: "$1,670/year",
+    bestFor: "Established teams with real volume",
+    badge: null,
+    highlight: false,
+    cta: "Start 30-day trial",
+    href: SIGNUP_LINK,
+    features: [
+      "10 users · 10,000 contacts",
+      "Bookings, pipelines & social calendar",
+      "Website builder and funnels",
+      "Unlimited automations",
+      "Account setup call ($997 value)",
+      "Learning Hub + Resource Library",
+    ],
+  },
+  {
+    id: "expert",
+    name: "Expert",
+    price: "$197",
+    yearly: "$1,970/year",
+    bestFor: "Scale + live 1-1 coaching",
+    badge: "Most popular",
+    highlight: true,
+    cta: "Start 30-day trial",
+    href: SIGNUP_LINK,
+    features: [
+      "Everything in Professional",
+      "Unlimited users & contacts",
+      "Priority support",
+      "Lowest pay-per-use rates",
+      "Live 1-1 business growth sessions",
+      "Marketing & sales SOPs for your team",
+    ],
+  },
+];
+
+export const EXPERT_POINTS = [
+  "Architect your own self-improving growth system",
+  "Review live pipelines, funnels and automations with a coach",
+  "Turn your numbers into a 90-day growth plan",
+  "Build SOPs your team can actually follow",
+  "Fix what is leaking before you spend more on ads",
+  "Accountability, so the work actually gets done",
+];
+
+export const STEPS = [
+  {
+    title: "Check your fit",
+    body: "Take the 60-second quiz or the deeper survey. You get an honest recommendation — including when the app is not the right answer for you.",
+  },
+  {
+    title: "Pick your plan",
+    body: "Start at $7/mo to test the waters, move up as you grow, or go Expert for unlimited scale plus live 1-1 coaching.",
+  },
+  {
+    title: "Build your growth system",
+    body: "Import your leads, switch on the automations, then follow the Learning Hub and Process Resource Library to run it like an operator.",
   },
 ];
 
 export const TESTIMONIALS = [
   {
     quote:
-      "I used to spend my Sundays building spreadsheets. Now, I spend them at the park with my kids while Growth Monster handles my entire lead nurture. It's like having a 24/7 sales team that never sleeps.",
+      "I used to spend my Sundays building spreadsheets. Now I spend them at the park with my kids while the app handles my entire lead nurture. It is like having a 24/7 sales team that never sleeps.",
     name: "THIS COULD BE YOU",
     role: "CEO, Marketing Example",
   },
   {
     quote:
-      "The anxiety of 'where is the next lead' is gone. I wake up every morning to a dashboard showing exactly how many sales are in my pipeline. The clarity alone has changed how I lead my company.",
+      "The anxiety of 'where is the next lead' is gone. I wake up to a dashboard showing exactly how many sales are in my pipeline. The clarity alone changed how I lead my company.",
     name: "THIS COULD BE YOU",
     role: "Founder, Example Digital",
   },
   {
     quote:
-      "We replaced a mess of 14 apps with one clean interface. My team is actually happy to log in now. We're closing deals 3x faster because the data is finally in one place.",
+      "We replaced a mess of 14 apps with one clean interface. My team is actually happy to log in now, and we close deals faster because the data finally lives in one place.",
     name: "THIS COULD BE YOU",
     role: "Operations Lead, Example",
   },
@@ -102,97 +287,43 @@ export const TESTIMONIALS = [
 
 export const FAQS = [
   {
-    q: "Why Growth Monster App is so valuable",
-    a: "Growth Monster replaces 14+ separate software subscriptions — your CRM, email, SMS, funnels, website builder, bookings, automations and AI tools — with one integrated platform. That means one login, one bill and one data source instead of a patchwork of disconnected tools.",
+    q: "What exactly is the Growth Monster App?",
+    a: "It is one integrated platform that replaces 14+ separate subscriptions — CRM, email, SMS, funnels, website builder, bookings, automations, surveys and AI tools — with a single login, a single bill and a single database.",
   },
   {
-    q: "What is an AI conversational bot",
-    a: "An AI conversational bot chats with your leads and customers automatically — answering common questions, qualifying enquiries and booking appointments 24/7, so no lead goes unanswered even outside business hours.",
+    q: "Who is the app built for?",
+    a: "Entrepreneurs and founders who are doing everything themselves, business development managers who are measured on pipeline, and marketing managers who need to prove campaign return. If your business generates leads and follows them up, the app is built for you.",
   },
   {
-    q: "What is business automation",
-    a: "Business automation means programming repetitive tasks once — follow-ups, reminders, review requests, pipeline updates — and letting the system run them for you. It frees your team from low-value manual work so they can focus on selling and serving.",
+    q: "Which plan should I start on?",
+    a: "If you are testing or just starting out, start on Tester ($7/mo) or Starter ($27/mo) — you still get every CRM feature plus the bonuses. Once you have real volume and a team, Professional ($167/mo) removes the limits. If you want live 1-1 coaching while you build, go Expert ($197/mo).",
   },
   {
-    q: "What is an all in one marketing and sales software",
-    a: "It's a single platform that handles your entire customer journey: attracting leads with ads and funnels, capturing and nurturing them with email and SMS, converting them with pipelines and bookings, and retaining them with automations — all connected to one database.",
+    q: "What is included in every subscription?",
+    a: "Every plan — including the $7 Tester plan — includes the Learning Hub (courses and walkthroughs), the Process Resource Library (SOPs, templates and workflow blueprints) and the 24/7 Support Portal.",
   },
   {
-    q: "What is Pay Per Use",
-    a: "Some high-volume services like SMS, calls and email are billed per use at very competitive rates rather than inflating your subscription. Professional plans include standard rates; Expert plans unlock our lowest Pay-Per-Use rates.",
+    q: "What are the live 1-1 business growth sessions?",
+    a: "Expert subscribers ($197/mo) get live 1-1 sessions where we coach you on how to architect and engineer your own self-improving growth system inside your business — using your real pipelines, funnels, automations and numbers, not generic theory.",
   },
   {
-    q: "Upgrading and Downgrading Plans",
-    a: "You can upgrade or downgrade your plan at any time from your account settings. Changes take effect immediately, and you'll only ever pay the difference or receive credit for the remainder of your cycle.",
+    q: "How do I know if the app is a good fit for my business?",
+    a: "Take the fit quiz or the survey. They are built to give you an honest answer. The app is a strong fit when you want one system for leads, follow-up and reporting and you are willing to change how you work. It is a poor fit if you need a fully bespoke enterprise build, or if you want software to fix a process nobody follows.",
   },
   {
-    q: "Why use Growth Monster App",
-    a: "Because juggling 14+ subscriptions costs more, creates data silos and wastes time switching between apps. Growth Monster brings data, automation and AI together in one place so you work smarter, not harder.",
+    q: "Do I need to be technical to use it?",
+    a: "No. Everything is point-and-click, and the Learning Hub walks you through each system step by step. If you would rather not build it yourself, the Expert sessions and our done-for-you add-ons exist for exactly that reason.",
   },
   {
-    q: "What is a Growth Partner",
-    a: "A Growth Partner is more than a software vendor — we work alongside you with proven strategies, systems and support to make sure the platform actually grows your business, not just runs in the background.",
+    q: "What does 'pay per use' mean?",
+    a: "High-volume services like SMS, calls, email and AI usage are billed at competitive per-use rates instead of inflating your subscription. Professional plans include standard rates; Expert plans unlock our lowest rates.",
   },
   {
-    q: "What is an Automation Agency",
-    a: "An Automation Agency designs and builds the workflows that run your business — lead follow-up, onboarding, booking and reporting — so your operations run on autopilot. Our addon team does exactly that, done for you.",
+    q: "Can I change or cancel my plan?",
+    a: "Yes. Upgrade or downgrade any time from your account settings — changes take effect immediately and you only pay the difference or receive credit for the remainder of your cycle.",
   },
   {
-    q: "We follow permaculture principles, but why",
-    a: "Permaculture is about designing self-sustaining systems that produce more with less waste. We apply the same thinking to business growth: build systems and automations that keep working long-term rather than constantly chasing short-term fixes.",
-  },
-  {
-    q: "What type of support is available",
-    a: "Every plan includes our support portal, learning hub, and resource library. Expert members also get priority support and access to a Success Consultant for one-on-one guidance.",
-  },
-  {
-    q: "How does the CRM help with Lead Generation?",
-    a: "Every lead from your ads, website, forms and chats lands in one database — automatically tagged, scored and added to nurture sequences — so no enquiry slips through the cracks and every lead gets followed up.",
-  },
-  {
-    q: "Can I manage all my messages in one place?",
-    a: "Yes. SMS, email, Facebook and web chat conversations all flow into one unified inbox, so you and your team can reply to every customer from a single screen.",
-  },
-  {
-    q: "How does Pipeline Management work?",
-    a: "Drag-and-drop pipelines let you visualise every opportunity by stage — from new enquiry to closed won — with automated stage moves, reminders and follow-ups so deals keep moving.",
-  },
-  {
-    q: "What kind of Reporting and Analytics are included?",
-    a: "Track calls, appointments, pipeline value, campaign performance and revenue attribution in real-time dashboards — so decisions are driven by data, not guesswork.",
-  },
-  {
-    q: "What AI features are included in Growth Monster App?",
-    a: "AI content creation for blogs, emails and social posts, AI image generation, a conversational AI bot for your website, and an AI advertising assistant — all built into the platform you already use.",
-  },
-];
-
-export const ADDONS = [
-  {
-    icon: Zap,
-    title: "Business Automation Consulting",
-    tagline: "Profitable Decision Making Frameworks",
-    pros: [
-      "Smarter Strategies To Save Time",
-      "Grounded In Behavioural Science",
-      "Data Driven Growth Recommendations",
-      "Team / VA SOPs with Templates",
-    ],
-    cons: ["Making Unprofitable Decisions", "Using The Wrong Information"],
-  },
-  {
-    icon: MessageSquare,
-    title: "DFY Business Automations",
-    tagline: "Custom Automation Design",
-    pros: [
-      "Done For You Automation Build Out",
-      "Ongoing Automation Management",
-      "Advanced AI Agents Optimisation",
-      "AI Advertising Assistant",
-    ],
-    cons: [
-      "Wasting Time Doing Repetitive Tasks",
-      "Incorrect Automation Optimisation",
-    ],
+    q: "How long does setup take?",
+    a: "Most businesses are capturing leads in the app on day one. A full growth system — pipelines, nurture sequences, bookings and reporting — typically takes one to two weeks, and the Learning Hub gives you the exact order to build it in.",
   },
 ];

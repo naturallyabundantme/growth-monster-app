@@ -206,3 +206,14 @@ export const isValidOptinSubmission = (
   if (/^[\s\W\d]+$/.test(n)) return false;
   return true;
 };
+
+// Name + email variant, for forms that deliberately do not ask for a phone
+// number (intro pricing gate, fit survey).
+export const isValidNameAndEmail = (name: string, email: string): boolean => {
+  const n = (name || "").trim();
+  const e = (email || "").trim();
+  if (!n || !e) return false;
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e)) return false;
+  if (/^[\s\W\d]+$/.test(n)) return false;
+  return true;
+};

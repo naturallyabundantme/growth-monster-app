@@ -11,235 +11,228 @@ import {
   ArrowRight,
   CircleCheck,
   Star,
-  PlayCircle,
-  CalendarCheck,
+  Sparkles,
+  Compass,
+  Video,
+  ClipboardCheck,
 } from "lucide-react";
+import { AppHeader } from "./AppHeader";
+import { AppFooter } from "./AppFooter";
 import {
   SIGNUP_LINK,
-  PRICING_LINK,
-  INTRO_PLANS_LINK,
+  INTRO_OPTIN_LINK,
+  DIAGNOSTIC_LINK,
+  SURVEY_LINK,
   WAVING_MONSTER,
   FEATURES,
+  PERSONAS,
+  BONUSES,
+  PLANS,
+  EXPERT_POINTS,
+  STEPS,
   TESTIMONIALS,
   FAQS,
-  ADDONS,
 } from "./data";
-import { Charity } from "@/components/Charity";
 
 const SectionHeading = ({
   children,
   sub,
+  eyebrow,
 }: {
   children: ReactNode;
   sub?: string;
+  eyebrow?: string;
 }) => (
-  <div className="mb-16 text-center">
-    <h2 className="mb-4 text-3xl font-bold tracking-tight text-foreground sm:text-4xl lg:text-5xl">
+  <div className="mb-14 text-center">
+    {eyebrow && (
+      <p className="mb-3 text-xs font-bold uppercase tracking-[0.22em] text-primary">
+        {eyebrow}
+      </p>
+    )}
+    <h2 className="mb-4 text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl lg:text-5xl">
       {children}
     </h2>
     {sub && (
-      <p className="mx-auto max-w-3xl text-lg text-muted-foreground">{sub}</p>
+      <p className="mx-auto max-w-3xl text-lg leading-relaxed text-muted-foreground">
+        {sub}
+      </p>
     )}
   </div>
 );
 
 const SaaSPage = () => (
   <div className="min-h-screen bg-background text-foreground">
-    {/* Header */}
-    <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur">
-      <div className="container mx-auto flex h-20 items-center justify-between px-4">
-        <a href="/" className="flex items-center gap-2">
-          <img
-            src={WAVING_MONSTER}
-            alt="Growth Monster Logo"
-            className="h-12 w-12 object-contain drop-shadow-[0_0_12px_rgba(6,226,122,0.35)]"
-          />
-          <span className="font-display text-2xl font-extrabold uppercase tracking-tight text-foreground">
-            Growth<span className="text-primary">Monster</span>
-          </span>
-        </a>
-        <nav
-          aria-label="Main"
-          className="hidden items-center justify-center gap-1 md:flex"
-        >
-          {[
-            ["Features", "#features"],
-            ["Pricing", "#pricing"],
-            ["FAQ", "#faq"],
-          ].map(([label, href]) => (
-            <a
-              key={label}
-              href={href}
-              className="rounded-md px-4 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-accent/40 hover:text-foreground"
-            >
-              {label}
-            </a>
-          ))}
-        </nav>
-        <div className="flex items-center gap-4">
-          <a
-            href={SIGNUP_LINK}
-            className="hidden px-4 py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground sm:inline-flex"
-          >
-            Log in
-          </a>
-          <Button
-            asChild
-            className="h-11 rounded-full px-6 font-bold shadow-lg shadow-primary/25"
-          >
-            <a href="#pricing">30 Days Free</a>
-          </Button>
-        </div>
-      </div>
-    </header>
+    <AppHeader />
 
-    <main className="flex-1">
+    <main>
       {/* Hero */}
-      <section className="relative overflow-hidden border-b border-border/40 pb-24 pt-16 lg:pb-40 lg:pt-32">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_80%_at_50%_-20%,hsl(var(--primary)/0.15),transparent)]" />
+      <section className="relative overflow-hidden border-b border-border/40 pb-20 pt-14 lg:pb-28 lg:pt-20">
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_80%_70%_at_50%_-10%,hsl(var(--primary)/0.18),transparent)]" />
         <div className="container relative z-10 mx-auto px-4">
-          <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
+          <div className="grid grid-cols-1 items-center gap-14 lg:grid-cols-[1.05fr_0.95fr]">
             <div className="max-w-2xl">
-              <div className="mb-6 inline-flex items-center rounded-full border border-primary/20 bg-primary/10 px-4 py-1 text-sm font-medium text-primary">
-                Tame Your Growth Monster
+              <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/10 px-4 py-1.5 text-sm font-semibold text-primary">
+                <Sparkles className="h-4 w-4" />
+                The Growth Monster App
               </div>
-              <h1 className="mb-6 text-5xl font-extrabold tracking-tight text-foreground sm:text-6xl lg:text-7xl">
-                Cancel{" "}
+              <h1 className="mb-6 text-4xl font-extrabold leading-[1.05] tracking-tight text-foreground sm:text-5xl lg:text-6xl">
+                One app to run — and{" "}
                 <span className="bg-gradient-to-r from-primary to-primary/60 bg-clip-text italic text-transparent">
-                  14+ Subscriptions
+                  grow
                 </span>{" "}
-                &amp; Scale Faster
+                — your entire business.
               </h1>
-              <p className="mb-8 text-xl leading-relaxed text-muted-foreground">
-                Make your life a lot easier with our all-in-one integrated Sales
-                &amp; Marketing CRM. No need to switch or zap between apps. Work
-                smarter with Data, Automation &amp; AI all in one place.
+              <p className="mb-8 max-w-xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
+                CRM, funnels, email, SMS, bookings, automations and AI in one
+                place. Replace 14+ subscriptions, stop losing leads in the gaps,
+                and get the training and live coaching to actually use it.
               </p>
-              <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
+              <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
                 <Button
                   asChild
-                  className="h-16 rounded-full px-10 text-xl font-bold shadow-xl shadow-primary/25"
+                  className="h-14 rounded-full px-8 text-base font-bold shadow-xl shadow-primary/25"
                 >
-                  <a href="#pricing">
-                    30 Days Free
-                    <ArrowRight className="ml-2 h-6 w-6" />
+                  <a href={SIGNUP_LINK}>
+                    Start 30 Days Free
+                    <ArrowRight className="ml-2 h-5 w-5" />
                   </a>
                 </Button>
                 <Button
                   asChild
                   variant="outline"
-                  className="h-16 rounded-full border-2 px-10 text-xl font-bold border-border hover:bg-primary/10 hover:text-primary"
+                  className="h-14 rounded-full border-2 border-border px-8 text-base font-bold hover:bg-primary/10 hover:text-primary"
                 >
-                  <a href="#pricing">Sign Up Now</a>
+                  <a href={DIAGNOSTIC_LINK}>
+                    <Compass className="mr-2 h-5 w-5" />
+                    Take the 60-second fit quiz
+                  </a>
                 </Button>
               </div>
-              <div className="mt-10 flex flex-wrap gap-x-8 gap-y-4">
+              <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3">
                 {[
-                  "Credit Card Required",
-                  "30-Day Free Trial",
-                  "Cancel Anytime",
+                  "Plans from $7/mo",
+                  "30-day free trial",
+                  "Cancel anytime",
                 ].map((t) => (
                   <div
                     key={t}
                     className="flex items-center gap-2 text-sm font-semibold text-muted-foreground"
                   >
-                    <CircleCheck className="h-5 w-5 text-primary" />
+                    <CircleCheck className="h-4 w-4 text-primary" />
                     {t}
                   </div>
                 ))}
               </div>
             </div>
-            <div className="relative lg:ml-auto">
-              <div className="absolute -right-24 -top-24 h-96 w-96 rounded-full bg-primary/20 blur-3xl" />
-              <div className="relative rounded-2xl border border-border/50 bg-card p-4 shadow-2xl">
+
+            <div className="relative mx-auto w-full max-w-md lg:ml-auto">
+              <div className="absolute -right-16 -top-16 h-72 w-72 rounded-full bg-primary/20 blur-3xl" />
+              <div className="relative overflow-hidden rounded-3xl border border-border/60 bg-card p-5 shadow-2xl">
                 <img
                   src={WAVING_MONSTER}
-                  alt="Growth Monster Mascot"
-                  className="mx-auto h-auto w-full max-w-md"
+                  alt="Growth Monster mascot waving"
+                  className="mx-auto h-auto w-full max-w-sm"
                 />
-                <div className="absolute -bottom-6 -left-6 rounded-xl border border-border/50 bg-background p-6 shadow-xl md:-left-12">
-                  <div className="flex items-center gap-4">
-                    <div className="flex -space-x-2">
-                      {[11, 12, 13, 14].map((seed) => (
-                        <img
-                          key={seed}
-                          src={`https://api.dicebear.com/7.x/avataaars/svg?seed=${seed}`}
-                          alt="User"
-                          width={36}
-                          height={36}
-                          className="h-10 w-10 rounded-full border-2 border-background bg-muted"
-                        />
-                      ))}
-                    </div>
-                    <div>
-                      <p className="text-sm font-bold uppercase tracking-tight text-primary">
-                        Daily Business
-                      </p>
-                      <p className="text-xs text-muted-foreground">
-                        Growth Engine
-                      </p>
-                    </div>
-                  </div>
+                <div className="mt-2 rounded-2xl border border-border/60 bg-muted/60 px-4 py-3">
+                  <p className="text-xs font-bold uppercase tracking-[0.18em] text-primary">
+                    One login · one bill · one database
+                  </p>
+                  <p className="mt-1 text-sm text-muted-foreground">
+                    Everything your growth runs on, in a single app.
+                  </p>
                 </div>
+              </div>
+              <div className="absolute -left-4 top-8 hidden rounded-2xl border border-border/60 bg-background px-4 py-3 shadow-xl sm:block">
+                <p className="text-2xl font-black text-primary">14+</p>
+                <p className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
+                  tools replaced
+                </p>
+              </div>
+              <div className="absolute -bottom-5 right-2 hidden rounded-2xl border border-border/60 bg-background px-4 py-3 shadow-xl sm:block">
+                <p className="text-2xl font-black text-primary">$7</p>
+                <p className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
+                  to get started
+                </p>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Stats band */}
-      <section className="border-y border-border/40 bg-muted/30 py-16">
+      {/* Who it's for */}
+      <section id="who" className="border-b border-border/40 bg-muted/40 py-20 lg:py-28">
         <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 gap-12 md:grid-cols-3">
-            {[
-              { n: "23x", t: "More Likely to Acquire Customers" },
-              { n: "6x", t: "More Likely to Retain Customers" },
-              { n: "19x", t: "More Likely to be Profitable" },
-            ].map((s) => (
-              <div key={s.n} className="text-center">
-                <div className="mb-2 text-4xl font-black text-primary">
-                  {s.n}
+          <SectionHeading
+            eyebrow="Who it's for"
+            sub="Three kinds of people get the most out of the app. If you recognise yourself below, the fit quiz will confirm it in under a minute."
+          >
+            Built for the people who{" "}
+            <span className="italic text-primary">carry growth</span>
+          </SectionHeading>
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+            {PERSONAS.map((p) => (
+              <div
+                key={p.title}
+                className="flex flex-col rounded-2xl border border-border/60 bg-card p-7 shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg"
+              >
+                <div className="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                  <p.icon className="h-6 w-6" />
                 </div>
-                <p className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
-                  {s.t}
+                <h3 className="text-xl font-bold tracking-tight text-foreground">
+                  {p.title}
+                </h3>
+                <p className="mt-1 text-sm font-semibold text-primary">
+                  {p.line}
                 </p>
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                  {p.body}
+                </p>
+                <ul className="mt-5 flex-1 space-y-2">
+                  {p.bullets.map((b) => (
+                    <li key={b} className="flex items-start gap-2 text-sm">
+                      <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                      <span className="text-muted-foreground">{b}</span>
+                    </li>
+                  ))}
+                </ul>
+                <a
+                  href={DIAGNOSTIC_LINK}
+                  className="mt-6 inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:underline"
+                >
+                  Check your fit
+                  <ArrowRight className="h-4 w-4" />
+                </a>
               </div>
             ))}
-          </div>
-          <div className="mt-12 text-center text-sm font-semibold uppercase tracking-[0.2em] text-muted-foreground/60">
-            Data-Driven Growth for Modern Organisations
           </div>
         </div>
       </section>
 
       {/* Features */}
-      <section id="features" className="bg-muted/40 py-24 lg:py-32">
+      <section id="features" className="py-20 lg:py-28">
         <div className="container mx-auto px-4">
-          <SectionHeading sub="Replace 14+ Business Software Subscriptions with GROWTH MONSTER. Everything you need to work smarter, not harder.">
-            All-In-One Business{" "}
-            <span className="italic text-primary">Growth</span> Features
+          <SectionHeading
+            eyebrow="What's inside"
+            sub="Replace 14+ business software subscriptions with one app. Everything you need to work smarter, not harder."
+          >
+            All-in-one business{" "}
+            <span className="italic text-primary">growth</span> features
           </SectionHeading>
-          <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {FEATURES.map((f) => (
               <Card
                 key={f.title}
-                className="group relative cursor-pointer overflow-hidden border-none bg-card shadow-lg transition-all hover:-translate-y-1 hover:shadow-xl"
+                className="group relative overflow-hidden border border-border/60 bg-card shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg"
               >
                 <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 transition-opacity group-hover:opacity-100" />
-                <CardContent className="flex flex-col space-y-1.5 p-6">
-                  <div className="mb-4 flex items-center justify-between">
-                    <div className="inline-flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
-                      <f.icon className="h-6 w-6" />
-                    </div>
-                    <div className="flex items-center gap-1 text-sm font-medium text-primary opacity-0 transition-opacity group-hover:opacity-100">
-                      <PlayCircle className="h-4 w-4" />
-                      <span>Watch demo</span>
-                    </div>
+                <CardContent className="relative flex flex-col p-6">
+                  <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
+                    <f.icon className="h-6 w-6" />
                   </div>
-                  <h3 className="text-xl font-bold tracking-tight">
+                  <h3 className="text-lg font-bold tracking-tight text-foreground">
                     {f.title}
                   </h3>
-                  <p className="text-base leading-relaxed text-muted-foreground">
+                  <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
                     {f.desc}
                   </p>
                 </CardContent>
@@ -249,17 +242,281 @@ const SaaSPage = () => (
         </div>
       </section>
 
-      {/* Testimonials */}
-      <section className="py-24 lg:py-32">
+      {/* Bonuses */}
+      <section
+        id="bonuses"
+        className="border-y border-border/40 bg-muted/40 py-20 lg:py-28"
+      >
         <div className="container mx-auto px-4">
-          <SectionHeading sub="Unleash your growth potential.">
-            Growth <span className="text-primary">Monsters</span> Agree
+          <SectionHeading
+            eyebrow="Included with every subscription"
+            sub="Software alone does not grow a business — the playbook does. Every plan, including the $7 Tester plan, ships with these bonuses."
+          >
+            The bonuses that make it{" "}
+            <span className="italic text-primary">work</span>
           </SectionHeading>
-          <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+            {BONUSES.map((b) => (
+              <div
+                key={b.name}
+                className="flex flex-col rounded-2xl border-2 border-primary/20 bg-card p-7 shadow-sm"
+              >
+                <div className="mb-5 flex items-center justify-between">
+                  <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                    <b.icon className="h-6 w-6" />
+                  </div>
+                  <span className="rounded-full bg-primary/10 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-primary">
+                    {b.value}
+                  </span>
+                </div>
+                <h3 className="text-xl font-bold tracking-tight text-foreground">
+                  {b.name}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  {b.desc}
+                </p>
+                <ul className="mt-5 flex-1 space-y-2">
+                  {b.bullets.map((x) => (
+                    <li key={x} className="flex items-start gap-2 text-sm">
+                      <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                      <span className="text-muted-foreground">{x}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+          <p className="mt-10 text-center text-sm font-semibold text-muted-foreground">
+            Included on Tester, Starter, Professional and Expert — no upsell, no
+            unlock fee.
+          </p>
+        </div>
+      </section>
+
+      {/* Pricing */}
+      <section id="pricing" className="py-20 lg:py-28">
+        <div className="container mx-auto px-4">
+          <SectionHeading
+            eyebrow="Pricing"
+            sub="Start where you are. Every tier includes every CRM feature and the bonuses. Move up when the volume — or the ambition — does."
+          >
+            Simple, transparent{" "}
+            <span className="italic text-primary">pricing</span>
+          </SectionHeading>
+
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-4">
+            {PLANS.map((plan) => (
+              <div
+                key={plan.id}
+                className={
+                  plan.highlight
+                    ? "relative flex flex-col rounded-2xl border-2 border-primary bg-card p-6 shadow-2xl shadow-primary/10"
+                    : "relative flex flex-col rounded-2xl border border-border/60 bg-card p-6 shadow-sm transition-shadow hover:shadow-lg"
+                }
+              >
+                {plan.badge && (
+                  <div className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-primary px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-primary-foreground">
+                    {plan.badge}
+                  </div>
+                )}
+                <h3 className="text-lg font-bold text-foreground">
+                  {plan.name}
+                </h3>
+                <p className="mt-1 min-h-[2.5rem] text-xs leading-relaxed text-muted-foreground">
+                  {plan.bestFor}
+                </p>
+                <div className="mt-3 flex items-baseline gap-1">
+                  <span className="text-4xl font-black text-foreground">
+                    {plan.price}
+                  </span>
+                  <span className="text-sm text-muted-foreground">/month</span>
+                </div>
+                <p className="text-xs text-muted-foreground">
+                  or {plan.yearly}
+                </p>
+                <ul className="mt-5 flex-1 space-y-2.5">
+                  {plan.features.map((f) => (
+                    <li key={f} className="flex items-start gap-2 text-sm">
+                      <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                      <span className="text-muted-foreground">{f}</span>
+                    </li>
+                  ))}
+                </ul>
+                <Button
+                  asChild
+                  variant={plan.highlight ? "default" : "outline"}
+                  className={
+                    plan.highlight
+                      ? "mt-6 w-full rounded-full py-5 font-bold shadow-lg shadow-primary/25"
+                      : "mt-6 w-full rounded-full border-primary/20 py-5 font-bold hover:bg-primary/10 hover:text-primary"
+                  }
+                >
+                  <a href={plan.href}>{plan.cta}</a>
+                </Button>
+              </div>
+            ))}
+          </div>
+
+          <div className="mx-auto mt-10 flex max-w-3xl flex-col items-center justify-between gap-4 rounded-2xl border border-border/60 bg-muted/50 p-6 sm:flex-row">
+            <p className="text-sm leading-relaxed text-muted-foreground">
+              <span className="font-bold text-foreground">Not sure yet?</span>{" "}
+              The fit quiz recommends a tier based on your role, team size and
+              budget — and tells you honestly if the app is not right for you.
+            </p>
+            <Button
+              asChild
+              variant="outline"
+              className="shrink-0 rounded-full border-primary/30 font-bold hover:bg-primary/10 hover:text-primary"
+            >
+              <a href={DIAGNOSTIC_LINK}>Find my plan</a>
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* Expert spotlight */}
+      <section className="relative overflow-hidden bg-secondary py-20 text-secondary-foreground lg:py-28">
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_60%_at_85%_0%,hsl(var(--primary)/0.28),transparent)]" />
+        <div className="container relative z-10 mx-auto px-4">
+          <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-[1.15fr_0.85fr]">
+            <div>
+              <div className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.18em] text-primary">
+                <Video className="h-3.5 w-3.5" />
+                Expert · $197/mo
+              </div>
+              <h2 className="mt-6 text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl lg:text-5xl">
+                Live 1-1 growth sessions,{" "}
+                <span className="text-primary">every month</span>.
+              </h2>
+              <p className="mt-5 max-w-xl text-lg leading-relaxed text-secondary-foreground/75">
+                The Expert subscription is not just software. You get live 1-1
+                business growth sessions where we coach you on how to architect
+                and engineer your own self-improving growth system — inside your
+                business, with your numbers.
+              </p>
+              <ul className="mt-8 grid gap-3 sm:grid-cols-2">
+                {EXPERT_POINTS.map((point) => (
+                  <li key={point} className="flex items-start gap-2 text-sm">
+                    <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                    <span className="text-secondary-foreground/80">
+                      {point}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="rounded-3xl border border-secondary-foreground/15 bg-background/5 p-7 backdrop-blur">
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-primary">
+                Expert plan
+              </p>
+              <div className="mt-3 flex items-baseline gap-2">
+                <span className="text-5xl font-black text-secondary-foreground">
+                  $197
+                </span>
+                <span className="text-secondary-foreground/60">/month</span>
+              </div>
+              <p className="mt-1 text-sm text-secondary-foreground/60">
+                or $1,970/year · 30-day free trial
+              </p>
+              <ul className="mt-6 space-y-3">
+                {[
+                  "Everything in Professional",
+                  "Unlimited users & contacts",
+                  "Priority support + lowest usage rates",
+                  "Live 1-1 business growth sessions",
+                  "Learning Hub + Process Resource Library",
+                ].map((f) => (
+                  <li key={f} className="flex items-start gap-2 text-sm">
+                    <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                    <span className="text-secondary-foreground/80">{f}</span>
+                  </li>
+                ))}
+              </ul>
+              <Button
+                asChild
+                className="mt-7 w-full rounded-full py-6 text-base font-bold shadow-xl shadow-primary/25"
+              >
+                <a href={SIGNUP_LINK}>
+                  Start Expert — 30 days free
+                  <ArrowRight className="ml-2 h-5 w-5" />
+                </a>
+              </Button>
+              <a
+                href="#pricing"
+                className="mt-4 block text-center text-sm font-semibold text-secondary-foreground/60 transition-colors hover:text-primary"
+              >
+                Compare all plans
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* How it works */}
+      <section className="border-b border-border/40 bg-muted/40 py-20 lg:py-28">
+        <div className="container mx-auto px-4">
+          <SectionHeading
+            eyebrow="How it works"
+            sub="No 40-page proposal, no discovery call you cannot get out of. Three steps, and you can start today."
+          >
+            From curious to{" "}
+            <span className="italic text-primary">compounding</span>
+          </SectionHeading>
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+            {STEPS.map((s, i) => (
+              <div
+                key={s.title}
+                className="relative rounded-2xl border border-border/60 bg-card p-7 shadow-sm"
+              >
+                <div className="mb-5 flex h-11 w-11 items-center justify-center rounded-full bg-primary text-lg font-black text-primary-foreground">
+                  {i + 1}
+                </div>
+                <h3 className="text-lg font-bold text-foreground">{s.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  {s.body}
+                </p>
+              </div>
+            ))}
+          </div>
+          <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <Button
+              asChild
+              className="rounded-full px-7 py-5 font-bold shadow-lg shadow-primary/20"
+            >
+              <a href={DIAGNOSTIC_LINK}>
+                <Compass className="mr-2 h-4 w-4" />
+                Take the fit quiz
+              </a>
+            </Button>
+            <Button
+              asChild
+              variant="outline"
+              className="rounded-full border-primary/20 px-7 py-5 font-bold hover:bg-primary/10 hover:text-primary"
+            >
+              <a href={SURVEY_LINK}>
+                <ClipboardCheck className="mr-2 h-4 w-4" />
+                Take the deeper survey
+              </a>
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* Testimonials */}
+      <section className="py-20 lg:py-28">
+        <div className="container mx-auto px-4">
+          <SectionHeading
+            eyebrow="Results"
+            sub="What it feels like on the other side of a system that runs without you."
+          >
+            Growth <span className="text-primary">Monsters</span> agree
+          </SectionHeading>
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
             {TESTIMONIALS.map((t, i) => (
               <div
                 key={i}
-                className="rounded-2xl border border-border/50 bg-card p-8 shadow-sm"
+                className="rounded-2xl border border-border/60 bg-card p-7 shadow-sm"
               >
                 <div className="mb-4 flex gap-1">
                   {[...Array(5)].map((_, s) => (
@@ -269,20 +526,23 @@ const SaaSPage = () => (
                     />
                   ))}
                 </div>
-                <p className="mb-6 text-lg italic text-foreground">
-                  "{t.quote}"
+                <p className="mb-6 text-base italic leading-relaxed text-foreground">
+                  &ldquo;{t.quote}&rdquo;
                 </p>
-                <div className="flex items-center gap-4">
+                <div className="flex items-center gap-3">
                   <img
                     src={`https://api.dicebear.com/7.x/avataaars/svg?seed=${i + 1}`}
                     alt={t.name}
-                    width={46}
-                    height={46}
-                    className="h-12 w-12 rounded-full border bg-muted"
+                    width={44}
+                    height={44}
+                    loading="lazy"
+                    className="h-11 w-11 rounded-full border border-border bg-muted"
                   />
                   <div>
-                    <p className="font-bold">{t.name}</p>
-                    <p className="text-sm text-muted-foreground">{t.role}</p>
+                    <p className="text-sm font-bold text-foreground">
+                      {t.name}
+                    </p>
+                    <p className="text-xs text-muted-foreground">{t.role}</p>
                   </div>
                 </div>
               </div>
@@ -291,203 +551,30 @@ const SaaSPage = () => (
         </div>
       </section>
 
-      {/* Pricing */}
-      <section
-        id="pricing"
-        className="border-y border-border/40 bg-muted/40 py-24 lg:py-32"
-      >
-        <div className="container mx-auto px-4">
-          <SectionHeading sub="Choose the level of growth that fits your business. No hidden fees, no monster surprises.">
-            Simple, Transparent <span className="text-primary">Pricing</span>
-          </SectionHeading>
-          <div className="mx-auto grid max-w-4xl grid-cols-1 items-stretch gap-8 md:grid-cols-2">
-            <div className="relative flex flex-col rounded-2xl border border-border/50 bg-card p-8 shadow-sm transition-all hover:shadow-lg">
-              <h3 className="text-2xl font-bold text-foreground">
-                Professional
-              </h3>
-              <p className="mt-2 text-sm text-muted-foreground">
-                Perfect for agents getting started. Full feature access.
-              </p>
-              <div className="mt-6 flex items-baseline gap-2">
-                <span className="text-4xl font-black text-foreground">
-                  $167
-                </span>
-                <span className="text-muted-foreground">/month</span>
-              </div>
-              <p className="text-sm font-medium text-muted-foreground">
-                or $1670/year
-              </p>
-              <ul className="mt-6 flex-1 space-y-3">
-                {[
-                  "10,000 Contacts & 10 Users",
-                  "Online Bookings & Pipelines",
-                  "Social Media Calendar",
-                  "Website Builder",
-                  "Nurture & Close Leads",
-                  "Unlimited Websites & Automations",
-                  "Account Setup Call (Value $997)",
-                  "Learning Hub ($5,000 Value)",
-                  "Support Portal ($997 Value)",
-                  "Resource Library ($997 Value)",
-                ].map((f) => (
-                  <li key={f} className="flex items-start gap-2 text-sm">
-                    <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                    <span className="text-muted-foreground">{f}</span>
-                  </li>
-                ))}
-              </ul>
-              <Button
-                asChild
-                variant="outline"
-                className="mt-8 w-full rounded-full border-primary/20 py-6 font-bold hover:bg-primary/10 hover:text-primary"
-              >
-                <a href={PRICING_LINK}>Sign Up - 30 Day Free Trial</a>
-              </Button>
-            </div>
-
-            <div className="relative flex flex-col rounded-2xl border-2 border-primary bg-card p-8 shadow-2xl shadow-primary/10">
-              <div className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-primary px-4 py-1 text-xs font-bold uppercase tracking-wider text-primary-foreground">
-                Most Popular
-              </div>
-              <h3 className="text-2xl font-bold text-foreground">Expert</h3>
-              <p className="mt-2 text-sm text-muted-foreground">
-                For established teams and high-volume growth.
-              </p>
-              <div className="mt-6 flex items-baseline gap-2">
-                <span className="text-4xl font-black text-foreground">
-                  $197
-                </span>
-                <span className="text-muted-foreground">/month</span>
-              </div>
-              <p className="text-sm font-medium text-muted-foreground">
-                or $1970/year
-              </p>
-              <ul className="mt-6 flex-1 space-y-3">
-                {[
-                  "Everything in Professional +",
-                  "Unlimited Contacts & Users",
-                  "Priority Support",
-                  "Lowest Pay-Per-Use Rates",
-                  "Success Consultant Access",
-                  "Marketing & Sales SOPs",
-                ].map((f) => (
-                  <li key={f} className="flex items-start gap-2 text-sm">
-                    <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                    <span className="text-muted-foreground">{f}</span>
-                  </li>
-                ))}
-              </ul>
-              <Button
-                asChild
-                className="mt-8 w-full rounded-full py-6 font-bold shadow-lg shadow-primary/25"
-              >
-                <a href={PRICING_LINK}>Sign Up - 30 Day Free Trial</a>
-              </Button>
-            </div>
-          </div>
-
-          <div className="mx-auto mt-12 max-w-4xl rounded-2xl border border-border/50 bg-card p-8 text-center shadow-sm">
-            <h3 className="text-xl font-bold text-foreground">
-              Just Starting Out?
-            </h3>
-            <p className="mx-auto mt-3 max-w-2xl text-sm text-muted-foreground">
-              Our{" "}
-              <a
-                href={INTRO_PLANS_LINK}
-                className="font-semibold text-primary hover:underline"
-              >
-                Intro Plans
-              </a>{" "}
-              are perfect for newbies &amp; beginners. They are cheap, but
-              perfect for testing our all-in-one CRM automation software. And
-              yes, we provide support even on our Intro plans!
-            </p>
-            <Button
-              asChild
-              variant="outline"
-              className="mt-6 rounded-full border-primary/20 px-6 font-semibold hover:bg-primary/10 hover:text-primary"
-            >
-              <a href={INTRO_PLANS_LINK}>Check Out Intro Plans</a>
-            </Button>
-          </div>
-        </div>
-      </section>
-
-      {/* Addons */}
-      <section className="py-24">
-        <div className="container mx-auto px-4">
-          <SectionHeading sub="Our exciting addons are designed specially to help you grow your business working smarter with data, technology and systems.">
-            Proven <span className="italic text-primary">Strategies</span> &amp;
-            Systems
-          </SectionHeading>
-          <div className="mx-auto grid max-w-4xl grid-cols-1 gap-8 md:grid-cols-2">
-            {ADDONS.map((c) => (
-              <div
-                key={c.title}
-                className="flex flex-col rounded-2xl border border-border/50 bg-card p-8 shadow-sm transition-all hover:shadow-lg"
-              >
-                <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-primary/10 text-primary">
-                  <c.icon className="h-6 w-6" />
-                </div>
-                <h3 className="text-xl font-bold text-foreground">{c.title}</h3>
-                <p className="mb-5 mt-1 text-sm font-semibold text-primary">
-                  {c.tagline}
-                </p>
-                <ul className="flex-1 space-y-2.5">
-                  {c.pros.map((p) => (
-                    <li key={p} className="flex items-start gap-2 text-sm">
-                      <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                      <span className="text-muted-foreground">{p}</span>
-                    </li>
-                  ))}
-                  {c.cons.map((p) => (
-                    <li key={p} className="flex items-start gap-2 text-sm">
-                      <span
-                        aria-hidden="true"
-                        className="mt-0.5 shrink-0 font-bold text-destructive"
-                      >
-                        ✕
-                      </span>
-                      <span className="text-muted-foreground line-through decoration-destructive/60">
-                        {p}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-                <Button
-                  asChild
-                  variant="outline"
-                  className="mt-6 w-full rounded-full border-primary/20 py-5 font-bold hover:bg-primary/10 hover:text-primary"
-                >
-                  <a href={SIGNUP_LINK}>Book A Chat Today</a>
-                </Button>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Charity Programme */}
-      <Charity />
-
       {/* FAQ */}
-      <section id="faq" className="border-y border-border/40 bg-muted/40 py-24">
+      <section
+        id="faq"
+        className="border-y border-border/40 bg-muted/40 py-20 lg:py-28"
+      >
         <div className="container mx-auto max-w-3xl px-4">
-          <SectionHeading sub="Everything you need to know about taming your Growth Monster.">
-            Frequently Asked{" "}
-            <span className="italic text-primary">Questions</span>
+          <SectionHeading
+            eyebrow="FAQ"
+            sub="The honest answers, including the ones that might talk you out of it."
+          >
+            Frequently asked{" "}
+            <span className="italic text-primary">questions</span>
           </SectionHeading>
           <Accordion type="single" collapsible className="w-full space-y-3">
             {FAQS.map((f, i) => (
               <AccordionItem
                 key={i}
                 value={`faq-${i}`}
-                className="rounded-xl border border-border/50 bg-card px-4"
+                className="rounded-xl border border-border/60 bg-card px-5"
               >
-                <AccordionTrigger className="text-left font-semibold text-base hover:text-primary">
+                <AccordionTrigger className="text-left text-base font-semibold hover:text-primary">
                   {f.q}
                 </AccordionTrigger>
-                <AccordionContent className="text-muted-foreground leading-relaxed">
+                <AccordionContent className="leading-relaxed text-muted-foreground">
                   {f.a}
                 </AccordionContent>
               </AccordionItem>
@@ -497,94 +584,49 @@ const SaaSPage = () => (
       </section>
 
       {/* Final CTA */}
-      <section className="py-24">
+      <section className="py-20 lg:py-28">
         <div className="container mx-auto px-4">
           <div className="relative mx-auto max-w-4xl overflow-hidden rounded-3xl bg-gradient-to-br from-primary to-primary/70 p-10 text-center shadow-2xl shadow-primary/25 md:p-16">
-            <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-background/10 blur-2xl" />
-            <h2 className="mb-4 text-3xl font-extrabold tracking-tight text-primary-foreground sm:text-4xl lg:text-5xl">
-              Ready to Work Smarter with Data, AI &amp; Automations?
+            <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-background/20 blur-2xl" />
+            <h2 className="relative mb-4 text-3xl font-extrabold tracking-tight text-primary-foreground sm:text-4xl lg:text-5xl">
+              Not sure if the app fits your business?
             </h2>
-            <p className="mx-auto mb-8 max-w-xl text-lg text-primary-foreground/90">
-              Unleash your daily business growth engine and reclaim your time.
-              Start your 30-day free trial today.
+            <p className="relative mx-auto mb-8 max-w-xl text-lg text-primary-foreground/80">
+              Find out in 60 seconds. The quiz scores your role, team size,
+              bottleneck and budget against every plan — then tells you where to
+              start, or whether to wait.
             </p>
-            <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
-              {["30 Days Free", "Sign Up Now"].map((label) => (
-                <Button
-                  key={label}
-                  asChild
-                  variant="outline"
-                  className="h-14 rounded-full border-2 border-primary-foreground/40 bg-transparent px-10 text-lg font-bold text-primary-foreground hover:bg-primary-foreground hover:text-primary"
-                >
-                  <a href="#pricing">{label}</a>
-                </Button>
-              ))}
+            <div className="relative flex flex-col items-center justify-center gap-3 sm:flex-row">
+              <Button
+                asChild
+                className="h-14 rounded-full bg-primary-foreground px-8 text-base font-bold text-primary hover:bg-primary-foreground/90"
+              >
+                <a href={DIAGNOSTIC_LINK}>
+                  Take the fit quiz
+                  <ArrowRight className="ml-2 h-5 w-5" />
+                </a>
+              </Button>
+              <Button
+                asChild
+                variant="outline"
+                className="h-14 rounded-full border-2 border-primary-foreground/40 bg-transparent px-8 text-base font-bold text-primary-foreground hover:bg-primary-foreground hover:text-primary"
+              >
+                <a href={SIGNUP_LINK}>Start 30 Days Free</a>
+              </Button>
             </div>
+            <a
+              href={SURVEY_LINK}
+              className="relative mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-primary-foreground/80 underline-offset-4 hover:text-primary-foreground hover:underline"
+            >
+              Prefer a deeper look? Take the 2-minute fit survey
+              <ArrowRight className="h-4 w-4" />
+            </a>
           </div>
         </div>
       </section>
     </main>
 
-    {/* Footer */}
-    <footer className="border-t border-border/40 bg-muted/40 py-16">
-      <div className="container mx-auto px-4">
-        <div className="grid grid-cols-1 gap-10 md:grid-cols-3">
-          <div className="md:col-span-2">
-            <div className="flex items-center gap-2">
-              <img
-                src={WAVING_MONSTER}
-                alt="Growth Monster Logo"
-                className="h-10 w-10 object-contain"
-              />
-              <span className="font-display text-xl font-extrabold uppercase tracking-tight text-foreground">
-                Growth<span className="text-primary">Monster</span>
-              </span>
-            </div>
-            <p className="mt-4 max-w-md text-sm leading-relaxed text-muted-foreground">
-              Tame your Growth Monster with multi-channel marketing automations.
-              The all-in-one integrated Sales &amp; Marketing CRM for modern
-              businesses.
-            </p>
-          </div>
-          <div>
-            <h4 className="mb-4 text-sm font-bold uppercase tracking-wider text-foreground">
-              Product
-            </h4>
-            <ul className="space-y-2 text-sm text-muted-foreground">
-              <li>
-                <a href="#features" className="hover:text-primary">
-                  Features
-                </a>
-              </li>
-              <li>
-                <a href="#pricing" className="hover:text-primary">
-                  Pricing
-                </a>
-              </li>
-              <li>
-                <a href="#faq" className="hover:text-primary">
-                  FAQ
-                </a>
-              </li>
-            </ul>
-          </div>
-        </div>
-        <div className="mt-12 border-t border-border/40 pt-8 text-center text-sm text-muted-foreground">
-          © 2026 Growth Monster. All rights reserved. Built with monster love.
-        </div>
-      </div>
-    </footer>
-
-    {/* Floating Book a Demo */}
-    <Button
-      asChild
-      className="fixed bottom-6 left-6 z-40 hidden rounded-full shadow-2xl shadow-primary/30 lg:inline-flex"
-    >
-      <a href={SIGNUP_LINK}>
-        <CalendarCheck className="mr-2 h-5 w-5" />
-        Book a Demo
-      </a>
-    </Button>
+    <AppFooter />
   </div>
 );
 

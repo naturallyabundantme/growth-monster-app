@@ -81,7 +81,7 @@ const IntroUnlockCard = () => (
           "All CRM features",
           "Learning Hub ($5,000+ value)",
           "Process Resource Library ($997 value)",
-          "24/7 support portal",
+          "24/7 support portal — ask anything",
         ].map((f) => (
           <li key={f} className="flex items-start gap-2 text-sm">
             <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />

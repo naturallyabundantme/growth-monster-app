@@ -187,11 +187,11 @@ export const WHY_US = [
     icon: LifeBuoy,
     name: "24/7 Support Portal",
     value: "$997 value",
-    desc: "Real humans plus a searchable knowledge base, included on every plan — even the Tester plan. You are never left alone with a broken automation.",
+    desc: "Every plan — Tester, Starter, Professional and Expert — gives you the support portal. Ask your questions 24/7 and get answers from real humans plus a searchable knowledge base, so you are never left alone with a broken automation.",
     bullets: [
-      "Support on every subscription tier",
+      "Ask your questions 24/7",
+      "Included on every plan, Tester included",
       "Searchable help centre and guides",
-      "Priority queue on Expert plans",
     ],
   },
 ];
@@ -211,7 +211,7 @@ export const PLANS = [
     features: [
       "All CRM features",
       "1 user · 1,000 contacts",
-      "24/7 support portal",
+      "24/7 support portal — ask anything",
       "Learning Hub ($5,000+ value)",
       "Process Resource Library ($997 value)",
       "Usage billed separately: email, SMS, AI",
@@ -231,7 +231,7 @@ export const PLANS = [
     features: [
       "All CRM features",
       "2 users · 2,500 contacts",
-      "24/7 support portal",
+      "24/7 support portal — ask anything",
       "Learning Hub ($5,000+ value)",
       "Process Resource Library ($997 value)",
       "Usage billed separately: email, SMS, AI",
@@ -253,6 +253,7 @@ export const PLANS = [
       "Bookings, pipelines & social calendar",
       "Website builder and funnels",
       "Unlimited automations",
+      "24/7 support portal — ask anything",
       "Standard usage rates (email, SMS, AI)",
       "Account setup call ($997 value)",
       "Learning Hub + Resource Library",
@@ -272,7 +273,7 @@ export const PLANS = [
     features: [
       "Everything in Professional",
       "Unlimited users & contacts",
-      "Priority support",
+      "Priority support · 24/7 portal",
       "Lowest usage rates (email, SMS, AI)",
       "Live growth sessions, every month",
       "Marketing & sales SOPs for your team",
@@ -418,7 +419,7 @@ export const FAQS = [
   },
   {
     q: "What is included in every subscription?",
-    a: "Every plan — including the Tester plan — includes the Learning Hub (courses and walkthroughs), the Process Resource Library (SOPs, templates and workflow blueprints) and the 24/7 Support Portal.",
+    a: "Every plan — including the Tester plan — includes the Learning Hub (courses and walkthroughs), the Process Resource Library (SOPs, templates and workflow blueprints) and the 24/7 Support Portal, where you can ask your questions any time and get answers from real humans plus the knowledge base.",
   },
   {
     q: "What are the live growth sessions?",

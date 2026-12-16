@@ -41,7 +41,7 @@ const INTRO_PLANS = [
     features: [
       "All CRM features",
       "1 user · 1,000 contacts",
-      "24/7 support portal",
+      "24/7 support portal — ask anything",
       "Learning Hub ($5,000+ value)",
       "Process Resource Library ($997 value)",
       "*Pay-per-use email, SMS, AI, etc.",
@@ -57,7 +57,7 @@ const INTRO_PLANS = [
     features: [
       "All CRM features",
       "2 users · 2,500 contacts",
-      "24/7 support portal",
+      "24/7 support portal — ask anything",
       "Learning Hub ($5,000+ value)",
       "Process Resource Library ($997 value)",
       "*Pay-per-use email, SMS, AI, etc.",
@@ -89,7 +89,8 @@ const IntroPricingPage = () => (
             <p className="text-lg leading-relaxed text-muted-foreground">
               Every CRM feature plus the Learning Hub and Resource Library, at a
               price that lets you test the app properly. No lock-in, no setup
-              fee — and yes, we provide support even on Intro plans.
+              fee — and every plan, Intro included, gives you the support
+              portal. Ask your questions 24/7.
             </p>
           </div>
 
@@ -184,7 +185,8 @@ const IntroPricingPage = () => (
             </h2>
             <p className="mx-auto mt-3 max-w-2xl text-lg text-muted-foreground">
               Every Intro plan ships with the same Learning Hub, Resource
-              Library and support portal as our top tiers.
+              Library and 24/7 support portal as our top tiers — ask your
+              questions any time, day or night.
             </p>
           </div>
           <div className="grid grid-cols-1 gap-6 md:grid-cols-3">

@@ -293,7 +293,7 @@ const IntroPricingOptin = () => {
                   </span>
                   <span className="flex items-center gap-1.5">
                     <LifeBuoy className="h-4 w-4 text-primary" />
-                    24/7 support
+                    Support portal · ask 24/7
                   </span>
                 </div>
               </>

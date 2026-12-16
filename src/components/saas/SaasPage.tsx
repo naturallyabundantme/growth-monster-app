@@ -379,7 +379,7 @@ const SaaSPage = () => (
         <div className="container mx-auto px-4">
           <SectionHeading
             eyebrow="Pricing"
-            sub="Start where you are. Every tier includes every CRM feature plus the Learning Hub, Resource Library and support portal. Move up when the volume — or the ambition — does."
+            sub="Start where you are. Every tier includes every CRM feature plus the Learning Hub, Resource Library and the support portal — ask your questions 24/7. Move up when the volume — or the ambition — does."
           >
             Simple, transparent{" "}
             <span className="italic text-primary">pricing</span>
@@ -462,7 +462,7 @@ const SaaSPage = () => (
                 {[
                   "Everything in Professional",
                   "Unlimited users & contacts",
-                  "Priority support + lowest usage rates",
+                  "Priority support · 24/7 portal + lowest usage rates",
                   "Live growth sessions, every month",
                   "Learning Hub + Process Resource Library",
                 ].map((f) => (

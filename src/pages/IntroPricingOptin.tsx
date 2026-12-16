@@ -10,14 +10,17 @@ import {
   GraduationCap,
   Library,
   LifeBuoy,
+  AlertCircle,
 } from "lucide-react";
 import {
   postTrackingEvent,
   getTrackingSessionId,
   TRACKING_IDS,
-  isValidNameAndEmail,
   HONEYPOT_FIELD,
   isHoneypotFilled,
+  isValidEmail,
+  isValidFullName,
+  emailsMatch,
 } from "@/lib/tracking";
 import { grantIntroAccess } from "@/lib/introAccess";
 import { SEOHead } from "@/components/SEOHead";
@@ -25,11 +28,43 @@ import { FlowHeader } from "@/components/saas/FlowHeader";
 
 const INTRO_PRICING_URL = "/intro-pricing";
 
+type FieldErrors = {
+  name?: string;
+  email?: string;
+  confirmEmail?: string;
+};
+
 const IntroPricingOptin = () => {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
+  const [confirmEmail, setConfirmEmail] = useState("");
+  const [errors, setErrors] = useState<FieldErrors>({});
   const [submitted, setSubmitted] = useState(false);
   const [honeypot, setHoneypot] = useState("");
+
+  const validate = (): FieldErrors => {
+    const next: FieldErrors = {};
+
+    if (!name.trim()) {
+      next.name = "Enter your full name.";
+    } else if (!isValidFullName(name)) {
+      next.name = "Enter your first and last name.";
+    }
+
+    if (!email.trim()) {
+      next.email = "Enter your email address.";
+    } else if (!isValidEmail(email)) {
+      next.email = "That email address does not look right.";
+    }
+
+    if (!confirmEmail.trim()) {
+      next.confirmEmail = "Type your email address again to verify it.";
+    } else if (!emailsMatch(email, confirmEmail)) {
+      next.confirmEmail = "The two email addresses do not match.";
+    }
+
+    return next;
+  };
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -44,8 +79,13 @@ const IntroPricingOptin = () => {
       return;
     }
 
-    // Block empty or invalid submissions from ever hitting the CRM.
-    if (!isValidNameAndEmail(name, email)) return;
+    // Double verification: full name + the same email typed twice.
+    const found = validate();
+    if (Object.keys(found).length > 0) {
+      setErrors(found);
+      return;
+    }
+    setErrors({});
 
     const trimmedName = name.trim();
     const firstSpace = trimmedName.indexOf(" ");
@@ -60,7 +100,7 @@ const IntroPricingOptin = () => {
       formData: {
         first_name: firstName,
         last_name: lastName,
-        email: email.trim(),
+        email: email.trim().toLowerCase(),
       },
       formLabels: {
         first_name: "First Name",
@@ -90,6 +130,9 @@ const IntroPricingOptin = () => {
       window.location.href = INTRO_PRICING_URL;
     }, 1200);
   };
+
+  const clearError = (field: keyof FieldErrors) =>
+    setErrors((prev) => ({ ...prev, [field]: undefined }));
 
   return (
     <div className="flex min-h-screen flex-col bg-background text-foreground">
@@ -128,14 +171,14 @@ const IntroPricingOptin = () => {
               <div className="space-y-3 py-8 text-center">
                 <CheckCircle2 className="mx-auto h-12 w-12 animate-bounce text-primary" />
                 <h2 className="text-lg font-bold text-foreground">
-                  Pricing unlocked! Redirecting…
+                  Verified — pricing unlocked!
                 </h2>
                 <p className="text-sm text-muted-foreground">
                   Taking you straight to the intro plans.
                 </p>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="space-y-5">
+              <form onSubmit={handleSubmit} noValidate className="space-y-5">
                 {/* Honeypot — hidden from humans, bots fill it */}
                 <div
                   aria-hidden="true"
@@ -158,12 +201,29 @@ const IntroPricingOptin = () => {
                   <Input
                     id="intro-name"
                     type="text"
-                    placeholder="Enter your full name"
+                    autoComplete="name"
+                    placeholder="First and last name"
                     value={name}
-                    onChange={(e) => setName(e.target.value)}
+                    onChange={(e) => {
+                      setName(e.target.value);
+                      clearError("name");
+                    }}
                     required
+                    aria-invalid={Boolean(errors.name)}
+                    aria-describedby={
+                      errors.name ? "intro-name-error" : undefined
+                    }
                     className="rounded-lg border-border bg-background focus:border-primary"
                   />
+                  {errors.name && (
+                    <p
+                      id="intro-name-error"
+                      className="flex items-start gap-1.5 text-xs font-semibold text-destructive"
+                    >
+                      <AlertCircle className="mt-0.5 h-3.5 w-3.5 shrink-0" />
+                      {errors.name}
+                    </p>
+                  )}
                 </div>
 
                 <div className="space-y-1.5">
@@ -176,19 +236,82 @@ const IntroPricingOptin = () => {
                   <Input
                     id="intro-email"
                     type="email"
+                    autoComplete="email"
                     placeholder="you@company.com"
                     value={email}
-                    onChange={(e) => setEmail(e.target.value)}
+                    onChange={(e) => {
+                      setEmail(e.target.value);
+                      clearError("email");
+                      clearError("confirmEmail");
+                    }}
                     required
+                    aria-invalid={Boolean(errors.email)}
+                    aria-describedby={
+                      errors.email ? "intro-email-error" : undefined
+                    }
                     className="rounded-lg border-border bg-background focus:border-primary"
                   />
+                  {errors.email && (
+                    <p
+                      id="intro-email-error"
+                      className="flex items-start gap-1.5 text-xs font-semibold text-destructive"
+                    >
+                      <AlertCircle className="mt-0.5 h-3.5 w-3.5 shrink-0" />
+                      {errors.email}
+                    </p>
+                  )}
+                </div>
+
+                <div className="space-y-1.5">
+                  <Label
+                    htmlFor="intro-email-confirm"
+                    className="text-sm font-semibold"
+                  >
+                    Confirm email
+                  </Label>
+                  <Input
+                    id="intro-email-confirm"
+                    type="email"
+                    autoComplete="email"
+                    placeholder="Type your email again"
+                    value={confirmEmail}
+                    onChange={(e) => {
+                      setConfirmEmail(e.target.value);
+                      clearError("confirmEmail");
+                    }}
+                    required
+                    aria-invalid={Boolean(errors.confirmEmail)}
+                    aria-describedby={
+                      errors.confirmEmail
+                        ? "intro-email-confirm-error"
+                        : "intro-email-confirm-hint"
+                    }
+                    className="rounded-lg border-border bg-background focus:border-primary"
+                  />
+                  {errors.confirmEmail ? (
+                    <p
+                      id="intro-email-confirm-error"
+                      className="flex items-start gap-1.5 text-xs font-semibold text-destructive"
+                    >
+                      <AlertCircle className="mt-0.5 h-3.5 w-3.5 shrink-0" />
+                      {errors.confirmEmail}
+                    </p>
+                  ) : (
+                    <p
+                      id="intro-email-confirm-hint"
+                      className="text-xs text-muted-foreground"
+                    >
+                      We ask twice so your details are verified and your plan
+                      link reaches the right inbox.
+                    </p>
+                  )}
                 </div>
 
                 <Button
                   type="submit"
                   className="w-full rounded-lg py-6 font-display text-base font-bold shadow-lg shadow-primary/20"
                 >
-                  Reveal pricing
+                  Verify &amp; reveal pricing
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Button>
 

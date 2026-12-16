@@ -217,3 +217,20 @@ export const isValidNameAndEmail = (name: string, email: string): boolean => {
   if (/^[\s\W\d]+$/.test(n)) return false;
   return true;
 };
+
+export const isValidEmail = (email: string): boolean =>
+  /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test((email || "").trim());
+
+// Double verification: the visitor must give a real first AND last name, then
+// type the same email address twice. Typos are the most common reason a lead
+// never receives what they asked for.
+export const isValidFullName = (name: string): boolean => {
+  const n = (name || "").trim();
+  if (!n) return false;
+  if (/^[\s\W\d]+$/.test(n)) return false;
+  return n.split(/\s+/).filter(Boolean).length >= 2;
+};
+
+export const emailsMatch = (email: string, confirmEmail: string): boolean =>
+  (email || "").trim().toLowerCase() ===
+  (confirmEmail || "").trim().toLowerCase();

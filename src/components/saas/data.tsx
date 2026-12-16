@@ -17,6 +17,7 @@ import {
   Video,
   MessagesSquare,
   Wand2,
+  Smartphone,
 } from "lucide-react";
 
 export const SIGNUP_LINK = "https://growthmonster.app";
@@ -30,6 +31,17 @@ export const DONE_FOR_YOU_LINK = "https://mygrowthmonster.com";
 export const PAY_PER_USE_LINK = "https://go.mygrowth.monster/payperuse";
 export const WAVING_MONSTER =
   "https://storage.googleapis.com/msgsndr/uDrkCUWr9CIY1iBpi0Qc/media/32b0721e-91f9-44c2-90ce-c170959627a0.png";
+
+export const MOBILE_FEATURE = {
+  icon: Smartphone,
+  title: "Mobile app — run it on the go",
+  desc: "The full app in your pocket. Check new leads, reply to conversations, move deals through the pipeline, book appointments and ask AI a question between meetings — no laptop, no catching up later.",
+  bullets: [
+    "Push alerts the moment a lead comes in",
+    "Reply to email and SMS from your phone",
+    "Ask AI for today's numbers, anywhere",
+  ],
+};
 
 export const FEATURES = [
   {

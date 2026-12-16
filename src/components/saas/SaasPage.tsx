@@ -24,6 +24,7 @@ import {
   SURVEY_LINK,
   WAVING_MONSTER,
   FEATURES,
+  MOBILE_FEATURE,
   AI_CHAT,
   PERSONAS,
   WHY_US,
@@ -224,6 +225,34 @@ const SaaSPage = () => (
             All-in-one business{" "}
             <span className="italic text-primary">growth</span> features
           </SectionHeading>
+
+          <div className="mb-6 flex flex-col gap-6 rounded-2xl border-2 border-primary/25 bg-card p-7 shadow-sm md:flex-row md:items-center">
+            <div className="flex flex-1 items-start gap-5">
+              <div className="inline-flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-primary text-primary-foreground">
+                <MOBILE_FEATURE.icon className="h-7 w-7" />
+              </div>
+              <div>
+                <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-primary">
+                  Mobile app
+                </p>
+                <h3 className="mt-1 text-xl font-bold tracking-tight text-foreground">
+                  {MOBILE_FEATURE.title}
+                </h3>
+                <p className="mt-2 max-w-xl text-sm leading-relaxed text-muted-foreground">
+                  {MOBILE_FEATURE.desc}
+                </p>
+              </div>
+            </div>
+            <ul className="flex-1 space-y-2 md:max-w-xs">
+              {MOBILE_FEATURE.bullets.map((b) => (
+                <li key={b} className="flex items-start gap-2 text-sm">
+                  <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                  <span className="text-muted-foreground">{b}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
             {FEATURES.map((f) => (
               <Card

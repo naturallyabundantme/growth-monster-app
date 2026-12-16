@@ -42,11 +42,23 @@ const VideoCard = ({
 );
 
 const QuoteCard = ({ testimonial }: { testimonial: Testimonial }) => (
-  <figure className="flex h-full flex-col rounded-2xl border border-border/60 bg-card p-7 shadow-sm">
-    <Quote className="mb-4 h-7 w-7 shrink-0 text-primary/40" />
-    <blockquote className="flex-1 text-base italic leading-relaxed text-foreground">
-      &ldquo;{testimonial.quote}&rdquo;
-    </blockquote>
+  <figure className="flex h-full flex-col justify-between rounded-2xl border border-border/60 bg-card p-7 shadow-sm">
+    <div>
+      <Quote className="mb-4 h-7 w-7 shrink-0 text-primary/40" />
+      {testimonial.screenshot && (
+        <div className="mb-4 overflow-hidden rounded-xl border border-border/60 bg-muted/30">
+          <img
+            src={testimonial.screenshot}
+            alt={`${testimonial.name} recommendation`}
+            loading="lazy"
+            className="w-full object-contain"
+          />
+        </div>
+      )}
+      <blockquote className="text-base italic leading-relaxed text-foreground">
+        &ldquo;{testimonial.quote}&rdquo;
+      </blockquote>
+    </div>
     <figcaption className="mt-6 border-t border-border/60 pt-4">
       <p className="text-sm font-bold text-foreground">{testimonial.name}</p>
       {testimonial.role && (
@@ -85,7 +97,7 @@ export const Testimonials = () => {
           ))}
         </div>
 
-        <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2">
+        <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
           {QUOTE_TESTIMONIALS.map((t) => (
             <QuoteCard key={t.name} testimonial={t} />
           ))}

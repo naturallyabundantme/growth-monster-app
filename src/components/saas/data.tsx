@@ -338,6 +338,7 @@ export type Testimonial = {
   quote?: string;
   poster?: string;
   video?: string;
+  screenshot?: string;
 };
 
 export const TESTIMONIALS: Testimonial[] = [
@@ -367,14 +368,23 @@ export const TESTIMONIALS: Testimonial[] = [
   },
   {
     name: "Santosh",
+    role: "Entrepreneur",
     poster:
       "https://vibe.filesafe.space/1797392340012962990/assets/578f0bc8-ac92-4e77-ae74-00be3d36b0c8.png",
     video:
       "https://vibe.filesafe.space/1797392340012962990/assets/cfa7082a-2ed5-423f-8b3b-4446e7aadb44.mp4",
   },
   {
+    name: "Daniel Fuerst",
+    role: "Community Recommendation",
+    quote:
+      "Josh has already been super helpful - I highly recommend reaching out",
+    screenshot:
+      "https://vibe.filesafe.space/1797392340012962990/attachments/df8a37c3-16b3-473b-a9fe-2a144d02d305.jpg",
+  },
+  {
     name: "Reisha Terene",
-    role: "Growth sessions client",
+    role: "Holistic Growth Client",
     quote:
       "When we first started these sessions I was still very much caught up in the reactiveness... I accept that I am 100% in control of how I allow events, comments, external factors and internal fear-based thinking create my reality. Thanks to you Josh, and your willingness to listen without judgement, and grounding through simple strategies and ways of thinking that have assisted me in getting to the place that I am.",
   },

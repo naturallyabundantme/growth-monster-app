@@ -5,11 +5,10 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { ArrowRight, Check, CircleCheck, Compass } from "lucide-react";
+import { Check, CircleCheck, Compass } from "lucide-react";
 import { AppHeader } from "./AppHeader";
 import { AppFooter } from "./AppFooter";
 import {
-  SIGNUP_LINK,
   DIAGNOSTIC_LINK,
   FAQS,
   NO_BRAINER_EXTRAS,
@@ -18,7 +17,7 @@ import {
   SETUP_EXTRAS,
 } from "./data";
 import { UsageDialogLink, UsageFeatureButton } from "./UsageDisclosure";
-import { SectionLink } from "./SectionLink";
+import { PlanComparison } from "./PlanComparison";
 
 const TESTER_PLAN_LINK =
   "https://link.growthmonster.app/payment-link/6a03ea238c3f15f97515adc4";
@@ -268,9 +267,9 @@ const IntroPricingPage = () => {
           </div>
         </section>
 
-        {/* Need more power? */}
+        {/* Need more power? + hidden plan comparison */}
         <section className="py-20">
-          <div className="container mx-auto max-w-3xl px-4">
+          <div className="container mx-auto max-w-4xl px-4">
             <div className="text-center">
               <h3 className="text-xl font-bold text-foreground">
                 Need more power?
@@ -281,24 +280,8 @@ const IntroPricingPage = () => {
                 standard plans start with a 30-day free trial. The Tester and
                 Starter intro plans above are paid from day one.
               </p>
-              <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
-                <Button
-                  asChild
-                  variant="outline"
-                  className="rounded-full font-semibold"
-                >
-                  <SectionLink href="/#pricing">
-                    Compare standard plans
-                  </SectionLink>
-                </Button>
-                <Button asChild className="rounded-full font-bold">
-                  <a href={SIGNUP_LINK}>
-                    Start 30 days free
-                    <ArrowRight className="ml-2 h-4 w-4" />
-                  </a>
-                </Button>
-              </div>
             </div>
+            <PlanComparison />
           </div>
         </section>
 

@@ -213,21 +213,21 @@ const PLAN_REASONS: Record<PlanId, string[]> = {
   tester: [
     "Cheapest way to test every CRM feature properly",
     "1 user and 1,000 contacts is enough to prove the workflow",
-    "Upgrade in one click when you outgrow it",
+    "Free setup session + free custom website build included",
   ],
   starter: [
     "Room for 2 users and 2,500 contacts",
     "Every CRM feature from day one",
-    "Learning Hub and Resource Library included",
+    "Learning Hub, Resource Library, support portal + free setup session",
   ],
   professional: [
     "10 users and 10,000 contacts",
     "Unlimited automations and full reporting",
-    "Account setup call included ($997 value)",
+    "Free setup session + free custom website build",
   ],
   expert: [
     "Unlimited users and contacts",
-    "Live growth sessions, every month",
+    "1 live growth session every month",
     "Priority support and lowest usage rates",
   ],
 };
@@ -467,7 +467,14 @@ const DiagnosticQuiz = () => {
               <li className="flex items-start gap-2 text-sm">
                 <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
                 <span className="text-muted-foreground">
-                  Learning Hub + Process Resource Library included
+                  Learning Hub, Resource Library, support portal + free setup
+                  session included
+                </span>
+              </li>
+              <li className="flex items-start gap-2 text-sm">
+                <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                <span className="text-muted-foreground">
+                  Free custom website build — ask on your setup session
                 </span>
               </li>
             </ul>

@@ -30,6 +30,7 @@ import {
   EXPERT_POINTS,
   STEPS,
   FAQS,
+  INCLUDED_EVERY_PLAN,
 } from "./data";
 import { PlanGrid } from "./PlanCard";
 import { UsageDialogLink } from "./UsageDisclosure";
@@ -320,12 +321,12 @@ const SaaSPage = () => {
           <div className="container mx-auto px-4">
             <SectionHeading
               eyebrow="Why us"
-              sub="Software alone does not grow a business — the playbook does. Every plan ships with all of this."
+              sub="Software alone does not grow a business — the playbook does. Every plan, Tester included, ships with all of this."
             >
               You are not just buying{" "}
               <span className="italic text-primary">software</span>
             </SectionHeading>
-            <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {WHY_US.map((b) => (
                 <div
                   key={b.name}
@@ -357,7 +358,8 @@ const SaaSPage = () => {
               ))}
             </div>
             <p className="mt-10 text-center text-sm font-semibold text-muted-foreground">
-              Included on every plan — no upsell, no unlock fee.
+              Included on every plan — Tester included. No upsell, no unlock
+              fee.
             </p>
           </div>
         </section>
@@ -367,11 +369,32 @@ const SaaSPage = () => {
           <div className="container mx-auto px-4">
             <SectionHeading
               eyebrow="Pricing"
-              sub="Start where you are. Every tier includes every CRM feature plus the Learning Hub, Resource Library and the support portal — ask your questions 24/7. Move up when the volume — or the ambition — does."
+              sub="Start where you are. Every tier includes every CRM feature plus the Learning Hub, Resource Library, 24/7 support portal, a free setup session and a free custom website build. Move up when the volume — or the ambition — does."
             >
               Simple, transparent{" "}
               <span className="italic text-primary">pricing</span>
             </SectionHeading>
+
+            <div className="mb-8 rounded-2xl border border-primary/25 bg-primary/5 p-6">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-primary">
+                Included in every plan — Tester included
+              </p>
+              <ul className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+                {INCLUDED_EVERY_PLAN.map((item) => (
+                  <li key={item} className="flex items-start gap-2 text-sm">
+                    <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                    <span className="font-semibold text-foreground">
+                      {item}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
+                Every plan includes a free setup session to get you off to a
+                great start — and a free custom website build. Just ask about
+                the website on your free setup session.
+              </p>
+            </div>
 
             <PlanGrid />
 
@@ -420,14 +443,16 @@ const SaaSPage = () => {
                   Expert · $197/mo
                 </div>
                 <h2 className="mt-6 text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl lg:text-5xl">
-                  Live growth sessions,{" "}
+                  One live growth session,{" "}
                   <span className="text-primary">every month</span>.
                 </h2>
                 <p className="mt-5 max-w-xl text-lg leading-relaxed text-secondary-foreground/75">
-                  The Expert subscription is not just software. You get live
-                  growth sessions every month where we coach you on how to
+                  The Expert subscription is not just software. It includes one
+                  live growth session every month where we coach you on how to
                   architect and engineer your own self-improving growth system —
-                  inside your business, with your numbers.
+                  inside your business, with your numbers. Plus everything every
+                  other plan gets: Learning Hub, Resource Library, support
+                  portal, free setup session and a free custom website build.
                 </p>
                 <ul className="mt-8 grid gap-3 sm:grid-cols-2">
                   {EXPERT_POINTS.map((point) => (
@@ -459,7 +484,7 @@ const SaaSPage = () => {
                     "Everything in Professional",
                     "Unlimited users & contacts",
                     "Priority support · 24/7 portal + lowest usage rates",
-                    "Live growth sessions, every month",
+                    "1 live growth session every month",
                     "Learning Hub + Process Resource Library",
                   ].map((f) => (
                     <li key={f} className="flex items-start gap-2 text-sm">

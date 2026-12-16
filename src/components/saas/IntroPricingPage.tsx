@@ -13,6 +13,8 @@ import {
   Library,
   LifeBuoy,
   Compass,
+  CalendarClock,
+  Globe,
 } from "lucide-react";
 import { AppHeader } from "./AppHeader";
 import { AppFooter } from "./AppFooter";
@@ -36,9 +38,9 @@ const INTRO_PLANS = [
     features: [
       "All CRM features",
       "1 user · 1,000 contacts",
-      "24/7 support portal — ask anything",
-      "Learning Hub ($5,000+ value)",
-      "Process Resource Library ($997 value)",
+      "Learning Hub + Resource Library + 24/7 support portal",
+      "Free setup session to get you started",
+      "Free custom website build — ask on your setup session",
       "*Pay-per-use email, SMS, AI, etc.",
     ],
   },
@@ -52,15 +54,15 @@ const INTRO_PLANS = [
     features: [
       "All CRM features",
       "2 users · 2,500 contacts",
-      "24/7 support portal — ask anything",
-      "Learning Hub ($5,000+ value)",
-      "Process Resource Library ($997 value)",
+      "Learning Hub + Resource Library + 24/7 support portal",
+      "Free setup session to get you started",
+      "Free custom website build — ask on your setup session",
       "*Pay-per-use email, SMS, AI, etc.",
     ],
   },
 ];
 
-const WHY_US_ICONS = [GraduationCap, Library, LifeBuoy];
+const WHY_US_ICONS = [GraduationCap, Library, LifeBuoy, CalendarClock, Globe];
 
 const IntroPricingPage = () => {
   return (
@@ -83,10 +85,11 @@ const IntroPricingPage = () => {
                 </span>
               </h1>
               <p className="text-lg leading-relaxed text-muted-foreground">
-                Every CRM feature plus the Learning Hub and Resource Library, at
-                a price that lets you test the app properly. No lock-in, no
-                setup fee — and every plan, Intro included, gives you the
-                support portal. Ask your questions 24/7.
+                Every CRM feature plus the Learning Hub, Resource Library and
+                24/7 support portal, at a price that lets you test the app
+                properly. Every plan also includes a free setup session and a
+                free custom website build — just ask about the website on your
+                setup session. No lock-in, no setup fee.
               </p>
             </div>
 
@@ -197,12 +200,12 @@ const IntroPricingPage = () => {
                 You are not just buying software
               </h2>
               <p className="mx-auto mt-3 max-w-2xl text-lg text-muted-foreground">
-                Every Intro plan ships with the same Learning Hub, Resource
-                Library and 24/7 support portal as our top tiers — ask your
-                questions any time, day or night.
+                Every plan — Intro plans included — ships with the same Learning
+                Hub, Resource Library, 24/7 support portal, free setup session
+                and free custom website build as our top tiers.
               </p>
             </div>
-            <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {WHY_US.map((b, i) => {
                 const Icon = WHY_US_ICONS[i] ?? GraduationCap;
                 return (

@@ -77,9 +77,10 @@ const IntroUnlockCard = () => (
       <ul className="mt-5 grid gap-2 sm:grid-cols-2">
         {[
           "All CRM features",
-          "Learning Hub ($5,000+ value)",
-          "Process Resource Library ($997 value)",
+          "Learning Hub + Resource Library",
           "24/7 support portal — ask anything",
+          "Free setup session",
+          "Free custom website build",
         ].map((f) => (
           <li key={f} className="flex items-start gap-2 text-sm">
             <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />

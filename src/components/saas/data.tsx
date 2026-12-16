@@ -18,6 +18,8 @@ import {
   MessagesSquare,
   Wand2,
   Smartphone,
+  Globe,
+  CalendarClock,
 } from "lucide-react";
 
 export const SIGNUP_LINK = "https://growthmonster.app";
@@ -33,6 +35,18 @@ export const PAY_PER_USE_LINK = "https://go.mygrowth.monster/payperuse";
 /** The 30-day free trial is only available on the two standard plans. */
 export const TRIAL_NOTE =
   "30-day free trial on Professional ($167) and Expert ($197) only — Tester and Starter are paid from day one.";
+
+/** Included on every plan, Tester included — no upsell, no unlock fee. */
+export const INCLUDED_EVERY_PLAN = [
+  "Learning Hub",
+  "Process Resource Library",
+  "24/7 support portal",
+  "Free setup session",
+  "Free custom website build",
+];
+
+export const INCLUDED_EVERY_PLAN_NOTE =
+  "Every plan — Tester included — comes with the Learning Hub, the Process Resource Library, the 24/7 support portal, a free setup session to get you off to a great start, and a free custom website build. Just ask about the website on your free setup session.";
 export const WAVING_MONSTER =
   "https://storage.googleapis.com/msgsndr/uDrkCUWr9CIY1iBpi0Qc/media/32b0721e-91f9-44c2-90ce-c170959627a0.png";
 
@@ -198,6 +212,28 @@ export const WHY_US = [
       "Searchable help centre and guides",
     ],
   },
+  {
+    icon: CalendarClock,
+    name: "Free setup session",
+    value: "Included",
+    desc: "Every plan includes a free setup session with our team to get you off to a great start — we help you connect your domain, import your leads and switch on your first automations, so you are not starting from a blank screen.",
+    bullets: [
+      "Included on every plan, Tester included",
+      "Live help getting your account set up",
+      "Your first automations switched on with you",
+    ],
+  },
+  {
+    icon: Globe,
+    name: "Free custom website build",
+    value: "Included",
+    desc: "Every plan comes with a free custom website build. Just ask about it on your free setup session and we will build your site inside the app — branded, mobile-ready and connected to your funnels and forms.",
+    bullets: [
+      "Included on every plan, Tester included",
+      "Ask about it on your free setup session",
+      "Built in the app, connected to your funnels",
+    ],
+  },
 ];
 
 export const PLANS = [
@@ -215,9 +251,9 @@ export const PLANS = [
     features: [
       "All CRM features",
       "1 user · 1,000 contacts",
-      "24/7 support portal — ask anything",
-      "Learning Hub ($5,000+ value)",
-      "Process Resource Library ($997 value)",
+      "Learning Hub + Resource Library + 24/7 support portal",
+      "Free setup session to get you started",
+      "Free custom website build — ask on your setup session",
       "Usage billed separately: email, SMS, AI",
     ],
   },
@@ -235,9 +271,9 @@ export const PLANS = [
     features: [
       "All CRM features",
       "2 users · 2,500 contacts",
-      "24/7 support portal — ask anything",
-      "Learning Hub ($5,000+ value)",
-      "Process Resource Library ($997 value)",
+      "Learning Hub + Resource Library + 24/7 support portal",
+      "Free setup session to get you started",
+      "Free custom website build — ask on your setup session",
       "Usage billed separately: email, SMS, AI",
     ],
   },
@@ -257,10 +293,9 @@ export const PLANS = [
       "Bookings, pipelines & social calendar",
       "Website builder and funnels",
       "Unlimited automations",
-      "24/7 support portal — ask anything",
+      "Learning Hub + Resource Library + 24/7 support portal",
+      "Free setup session + free custom website build",
       "Standard usage rates (email, SMS, AI)",
-      "Account setup call ($997 value)",
-      "Learning Hub + Resource Library",
     ],
   },
   {
@@ -279,7 +314,7 @@ export const PLANS = [
       "Unlimited users & contacts",
       "Priority support · 24/7 portal",
       "Lowest usage rates (email, SMS, AI)",
-      "Live growth sessions, every month",
+      "1 live growth session every month",
       "Marketing & sales SOPs for your team",
     ],
   },
@@ -434,13 +469,21 @@ export const FAQS: { q: string; a: string; lockedA?: string }[] = [
   },
   {
     q: "What is included in every subscription?",
-    a: "Every plan — including the Tester plan — includes the Learning Hub (courses and walkthroughs), the Process Resource Library (SOPs, templates and workflow blueprints) and the 24/7 Support Portal, where you can ask your questions any time and get answers from real humans plus the knowledge base.",
+    a: "Every plan — Tester included — comes with the same core inclusions: the Learning Hub (courses and walkthroughs), the Process Resource Library (SOPs, templates and workflow blueprints), the 24/7 Support Portal where you can ask your questions any time, a free setup session to get you off to a great start, and a free custom website build. Just ask about the website on your free setup session.",
     lockedA:
-      "Every plan includes the Learning Hub (courses and walkthroughs), the Process Resource Library (SOPs, templates and workflow blueprints) and the 24/7 Support Portal, where you can ask your questions any time and get answers from real humans plus the knowledge base.",
+      "Every plan comes with the same core inclusions: the Learning Hub (courses and walkthroughs), the Process Resource Library (SOPs, templates and workflow blueprints), the 24/7 Support Portal where you can ask your questions any time, a free setup session to get you off to a great start, and a free custom website build. Just ask about the website on your free setup session.",
+  },
+  {
+    q: "Do I get a website built for me?",
+    a: "Yes. Every plan includes a free custom website build. Ask about it on your free setup session and we will build your site inside the app — branded, mobile-ready and connected to your funnels, forms and booking calendar. It is included in the plan price, on Tester and Starter too.",
+  },
+  {
+    q: "What is the free setup session?",
+    a: "Every plan includes a free setup session with our team. We help you connect your domain, import your leads, set up your pipeline and switch on your first automations — so you start with a working system instead of a blank account. It is included on every plan, Tester included.",
   },
   {
     q: "What are the live growth sessions?",
-    a: "Expert subscribers ($197/mo) get live growth sessions every month where we coach you on how to architect and engineer your own self-improving growth system inside your business — using your real pipelines, funnels, automations and numbers, not generic theory.",
+    a: "The Expert plan ($197/mo) includes one live growth session every month, where we coach you on how to architect and engineer your own self-improving growth system inside your business — using your real pipelines, funnels, automations and numbers, not generic theory.",
   },
   {
     q: "How do I know if the app is suitable for my business?",

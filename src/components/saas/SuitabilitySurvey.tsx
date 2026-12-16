@@ -34,13 +34,13 @@ const PLAN_RANK: PlanId[] = ["expert", "professional", "starter", "tester"];
 
 const PLAN_REASONS: Record<PlanId, string> = {
   tester:
-    "The cheapest way to test every CRM feature properly. One user, 1,000 contacts, and you can upgrade in a click.",
+    "The cheapest way to test every CRM feature properly. One user, 1,000 contacts, plus a free setup session and a free custom website build.",
   starter:
-    "Room for two users and 2,500 contacts, with every CRM feature plus the Learning Hub and Resource Library from day one.",
+    "Room for two users and 2,500 contacts, with every CRM feature plus the Learning Hub, Resource Library, support portal, free setup session and free custom website build from day one.",
   professional:
-    "Built for a real team: 10 users, 10,000 contacts, unlimited automations, full reporting and an account setup call.",
+    "Built for a real team: 10 users, 10,000 contacts, unlimited automations, full reporting, a free setup session and a free custom website build.",
   expert:
-    "Unlimited users and contacts, priority support, lowest usage rates and live growth sessions every month.",
+    "Unlimited users and contacts, priority support, lowest usage rates and one live growth session every month.",
 };
 
 interface Choice {

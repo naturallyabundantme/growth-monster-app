@@ -38,6 +38,8 @@ import { ClientLogos } from "./ClientLogos";
 import { Testimonials } from "./Testimonials";
 import { IndustriesSection } from "./IndustriesSection";
 import { GivingBackSection } from "./GivingBackSection";
+import { PlanComparison } from "./PlanComparison";
+import { SectionLink } from "./SectionLink";
 
 const SectionHeading = ({
   children,
@@ -379,6 +381,13 @@ const SaaSPage = () => {
               </a>
               .
             </p>
+
+            {/* Hidden dropdown comparison — opens from any "Compare all plans" link */}
+            <PlanComparison
+              lockedIntro
+              showSignup={false}
+              className="mx-auto mt-8 max-w-3xl"
+            />
           </div>
         </section>
 
@@ -451,12 +460,12 @@ const SaaSPage = () => {
                     <ArrowRight className="ml-2 h-5 w-5" />
                   </a>
                 </Button>
-                <a
-                  href="#pricing"
+                <SectionLink
+                  href="/#compare-plans"
                   className="mt-4 block text-center text-sm font-semibold text-secondary-foreground/60 transition-colors hover:text-primary"
                 >
                   Compare all plans
-                </a>
+                </SectionLink>
               </div>
             </div>
           </div>

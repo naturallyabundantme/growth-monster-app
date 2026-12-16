@@ -18,6 +18,8 @@ export const scrollToSection = (
   if (!id) return false;
   const el = document.getElementById(id);
   if (!el) return false;
+  // Collapsible sections (e.g. the plan comparison) listen for this and open.
+  window.dispatchEvent(new CustomEvent("gm:section", { detail: { id } }));
   const header = document.querySelector("header");
   const offset = (header?.getBoundingClientRect().height ?? 0) + HEADER_GAP;
   const top = Math.max(

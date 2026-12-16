@@ -498,7 +498,9 @@ const DiagnosticQuiz = () => {
                 variant="outline"
                 className="rounded-full border-primary/25 px-8 py-6 text-base font-bold hover:bg-primary/10 hover:text-primary"
               >
-                <SectionLink href="/#pricing">Compare all plans</SectionLink>
+                <SectionLink href="/#compare-plans">
+                  Compare all plans
+                </SectionLink>
               </Button>
             </div>
           </div>

@@ -126,7 +126,7 @@ export const INDUSTRIES: Industry[] = [
     ],
     planId: "starter",
     planReason:
-      "Most coaches start on Starter — one user, 3,000 contacts and every CRM feature, including bookings and automations. Move to Professional when you add a VA or a second offer, or go Expert if you want a live session every month to architect the system with you.",
+      "Most coaches start on Starter — two users, 3,000 contacts and every CRM feature, including bookings and automations. Move to Professional when you add a VA or a second offer, or go Expert if you want a live session every month to architect the system with you.",
     first30Days: [
       "Every enquiry answered in minutes, not days",
       "Reminders switched on for every booked call",

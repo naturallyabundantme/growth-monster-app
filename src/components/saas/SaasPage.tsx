@@ -394,8 +394,8 @@ const SaaSPage = () => (
             <span className="font-bold text-foreground">
               30-day free trial on Professional &amp; Expert only.
             </span>{" "}
-            Tester ($7) and Starter ($27) are intro plans — paid from day one,
-            cancel anytime.
+            Tester and Starter are intro plans — paid from day one, cancel
+            anytime. Their pricing unlocks after a quick opt-in.
           </p>
 
           <div className="mx-auto mt-10 flex max-w-3xl flex-col items-center justify-between gap-4 rounded-2xl border border-border/60 bg-muted/50 p-6 sm:flex-row">

@@ -9,7 +9,7 @@ const Index = () => (
   <>
     <SEOHead
       title="Growth Monster App — One App to Run & Grow Your Business"
-      description="The all-in-one growth app: CRM, funnels, email, SMS, bookings, automations and AI. Run it from chat with Ask AI, AI Builder and AI Agents. Intro pricing from $7/mo, live growth sessions on Expert."
+      description="The all-in-one growth app: CRM, funnels, email, SMS, bookings, automations and AI. Run it from chat with Ask AI, AI Builder and AI Agents. Intro pricing unlocks after a quick opt-in, live growth sessions on Expert."
       canonical="/"
       ogImage={OG_IMAGE}
       schemaJson={[

@@ -422,7 +422,7 @@ export const FAQS = [
   },
   {
     q: "Is there a free trial?",
-    a: "Yes — the 30-day free trial applies to the Professional ($167/mo) and Expert ($197/mo) plans. The Tester ($7/mo) and Starter ($27/mo) intro plans are already priced as intro plans, so they are paid from day one and do not include a trial. You can cancel any plan at any time.",
+    a: "Yes — the 30-day free trial applies to the Professional ($167/mo) and Expert ($197/mo) plans. The Tester and Starter intro plans are already priced as intro plans, so they are paid from day one and do not include a trial — their pricing unlocks after a quick opt-in. You can cancel any plan at any time.",
   },
   {
     q: "What is included in every subscription?",

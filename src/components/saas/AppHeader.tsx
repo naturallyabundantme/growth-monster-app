@@ -30,13 +30,13 @@ export const AppHeader = () => (
         <img
           src={WAVING_MONSTER}
           alt="Growth Monster logo"
-          className="h-9 w-9 shrink-0 object-contain drop-shadow-[0_0_12px_rgba(6,226,122,0.35)] sm:h-11 sm:w-11"
+          className="h-8 w-8 shrink-0 object-contain drop-shadow-[0_0_12px_rgba(6,226,122,0.35)] min-[360px]:h-9 min-[360px]:w-9 sm:h-11 sm:w-11"
         />
-        <span className="min-w-0 truncate font-display text-sm font-extrabold uppercase tracking-tight text-foreground sm:text-2xl">
+        <span className="min-w-0 truncate font-display text-[11px] font-extrabold uppercase tracking-tight text-foreground min-[360px]:text-sm sm:text-2xl">
           Growth<span className="text-primary">Monster</span>
-          <span className="ml-2 hidden rounded-full border border-border/70 px-2 py-0.5 align-middle text-[10px] font-bold tracking-[0.18em] text-muted-foreground sm:inline-block">
-            App
-          </span>
+        </span>
+        <span className="shrink-0 rounded-full border border-border/70 px-1 py-0.5 text-[8px] font-bold tracking-[0.1em] text-muted-foreground min-[360px]:px-1.5 min-[360px]:text-[9px] min-[360px]:tracking-[0.14em] sm:px-2 sm:text-[10px] sm:tracking-[0.18em]">
+          App
         </span>
       </a>
 
@@ -74,10 +74,7 @@ export const AppHeader = () => (
           className="h-10 rounded-full px-3 text-xs font-bold shadow-lg shadow-primary/25 sm:h-11 sm:px-5 sm:text-sm"
         >
           <a href={SIGNUP_LINK}>
-            <span className="min-[360px]:hidden">Start</span>
-            <span className="hidden min-[360px]:inline sm:hidden">
-              Get started
-            </span>
+            <span className="sm:hidden">Start</span>
             <span className="hidden sm:inline">Get started</span>
           </a>
         </Button>

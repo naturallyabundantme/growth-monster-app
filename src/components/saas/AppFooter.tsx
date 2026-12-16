@@ -34,6 +34,14 @@ const PRODUCT_LINKS = [
   ["FAQ", "/#faq"],
 ];
 
+const INDUSTRY_LINKS = [
+  ["Coaches & consultants", "/industries/coaches-consultants"],
+  ["Professional services", "/industries/professional-services"],
+  ["Trade services", "/industries/trade-services"],
+  ["Product businesses", "/industries/product-businesses"],
+  ["Service businesses", "/industries/service-businesses"],
+];
+
 const START_LINKS = [
   ["Suitability quiz", DIAGNOSTIC_LINK],
   ["Suitability survey", SURVEY_LINK],
@@ -45,7 +53,7 @@ const START_LINKS = [
 export const AppFooter = () => (
   <footer className="border-t border-border/40 bg-secondary pb-10 pt-16 text-secondary-foreground">
     <div className="container mx-auto px-4">
-      <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
+      <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-5">
         <div className="lg:col-span-2">
           <a href="/" className="flex items-center gap-2.5">
             <img
@@ -116,6 +124,21 @@ export const AppFooter = () => (
                   </li>
                 )}
               </Fragment>
+            ))}
+          </ul>
+        </div>
+
+        <div>
+          <h3 className="mb-4 text-sm font-bold uppercase tracking-[0.18em] text-secondary-foreground">
+            Industries
+          </h3>
+          <ul className="space-y-2.5 text-sm text-secondary-foreground/70">
+            {INDUSTRY_LINKS.map(([label, href]) => (
+              <li key={label}>
+                <a href={href} className="transition-colors hover:text-primary">
+                  {label}
+                </a>
+              </li>
             ))}
           </ul>
         </div>

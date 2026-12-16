@@ -36,6 +36,7 @@ import { PlanGrid } from "./PlanCard";
 import { UsageDialogLink } from "./UsageDisclosure";
 import { ClientLogos } from "./ClientLogos";
 import { Testimonials } from "./Testimonials";
+import { IndustriesSection } from "./IndustriesSection";
 
 const SectionHeading = ({
   children,
@@ -214,6 +215,9 @@ const SaaSPage = () => {
             </div>
           </div>
         </section>
+
+        {/* Industry playbooks */}
+        <IndustriesSection />
 
         {/* Features */}
         <section id="features" className="py-20 lg:py-28">

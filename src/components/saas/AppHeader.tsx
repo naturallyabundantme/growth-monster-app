@@ -14,11 +14,13 @@ import {
   SURVEY_LINK,
 } from "./data";
 import { SectionLink } from "./SectionLink";
+import { INDUSTRIES } from "./industries";
 
 const NAV = [
   ["Features", "/#features"],
   ["AI chat", "/#ai"],
   ["Who it's for", "/#who"],
+  ["Industries", "/#industries"],
   ["Pricing", "/#pricing"],
   ["Why us", "/#why-us"],
   ["FAQ", "/#faq"],
@@ -43,7 +45,7 @@ export const AppHeader = () => (
 
       <nav
         aria-label="Main"
-        className="hidden items-center justify-center gap-1 lg:flex"
+        className="hidden items-center justify-center gap-1 xl:flex"
       >
         {NAV.map(([label, href]) => (
           <SectionLink
@@ -81,7 +83,7 @@ export const AppHeader = () => (
         </Button>
 
         <Sheet>
-          <SheetTrigger asChild className="lg:hidden">
+          <SheetTrigger asChild className="xl:hidden">
             <Button variant="ghost" size="icon" className="h-10 w-10">
               <Menu className="h-5 w-5" />
               <span className="sr-only">Open menu</span>
@@ -100,6 +102,19 @@ export const AppHeader = () => (
                   >
                     {label}
                   </SectionLink>
+                </SheetClose>
+              ))}
+              <p className="mt-4 px-3 text-[10px] font-bold uppercase tracking-[0.18em] text-muted-foreground">
+                Industry playbooks
+              </p>
+              {INDUSTRIES.map((industry) => (
+                <SheetClose asChild key={industry.slug}>
+                  <a
+                    href={`/industries/${industry.slug}`}
+                    className="rounded-lg px-3 py-2 text-sm font-semibold text-muted-foreground transition-colors hover:bg-accent/60 hover:text-primary"
+                  >
+                    {industry.navLabel}
+                  </a>
                 </SheetClose>
               ))}
               <div className="my-3 border-t border-border/60" />

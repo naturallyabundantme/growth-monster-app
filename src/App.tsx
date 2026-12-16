@@ -8,6 +8,7 @@ import IntroPricing from "./pages/IntroPricing";
 import IntroPricingOptin from "./pages/IntroPricingOptin";
 import Diagnostic from "./pages/Diagnostic";
 import Survey from "./pages/Survey";
+import Industry from "./pages/Industry";
 import NotFound from "./pages/NotFound";
 import { CookieConsent } from "./components/saas/CookieConsent";
 import { ScrollToHash } from "./components/saas/SectionLink";
@@ -28,6 +29,7 @@ const App = () => (
           <Route path="/intro-pricing" element={<IntroPricing />} />
           <Route path="/diagnostic" element={<Diagnostic />} />
           <Route path="/survey" element={<Survey />} />
+          <Route path="/industries/:slug" element={<Industry />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

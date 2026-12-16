@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import {
   Accordion,
@@ -24,7 +23,7 @@ import {
   WHY_US,
   FAQS,
 } from "./data";
-import { UsageDisclosureCard } from "./UsageDisclosure";
+import { UsageDialogLink, UsageFeatureButton } from "./UsageDisclosure";
 
 const TESTER_PLAN_LINK =
   "https://link.growthmonster.app/payment-link/6a03ea238c3f15f97515adc4";
@@ -69,17 +68,6 @@ const INTRO_PLANS = [
 const WHY_US_ICONS = [GraduationCap, Library, LifeBuoy];
 
 const IntroPricingPage = () => {
-  const [usageOpen, setUsageOpen] = useState(false);
-
-  const openUsage = () => {
-    setUsageOpen(true);
-    requestAnimationFrame(() => {
-      document
-        .getElementById("usage")
-        ?.scrollIntoView({ behavior: "smooth", block: "start" });
-    });
-  };
-
   return (
     <div className="min-h-screen bg-background text-foreground">
       <AppHeader />
@@ -140,26 +128,20 @@ const IntroPricingPage = () => {
                     </p>
                   </div>
                   <ul className="flex-1 space-y-3 px-8 py-6">
-                    {plan.features.map((f) => (
-                      <li key={f} className="flex items-start gap-3">
-                        <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                        {f.startsWith("*Pay-per-use") ? (
-                          <button
-                            type="button"
-                            onClick={openUsage}
-                            aria-expanded={usageOpen}
-                            aria-controls="usage"
-                            className="text-left text-sm text-muted-foreground underline decoration-dotted decoration-muted-foreground/60 underline-offset-2 transition-colors hover:text-primary hover:decoration-primary"
-                          >
-                            {f}
-                          </button>
-                        ) : (
+                    {plan.features.map((f) =>
+                      f.startsWith("*Pay-per-use") ? (
+                        <li key={f}>
+                          <UsageFeatureButton label={f} />
+                        </li>
+                      ) : (
+                        <li key={f} className="flex items-start gap-3">
+                          <Check className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
                           <span className="text-sm text-muted-foreground">
                             {f}
                           </span>
-                        )}
-                      </li>
-                    ))}
+                        </li>
+                      ),
+                    )}
                   </ul>
                   <div className="p-8 pt-0">
                     <Button
@@ -177,6 +159,15 @@ const IntroPricingPage = () => {
                 </div>
               ))}
             </div>
+
+            <p className="mx-auto mt-8 max-w-3xl text-center text-sm leading-relaxed text-muted-foreground">
+              Every plan price covers the software only.{" "}
+              <UsageDialogLink className="font-bold text-primary underline decoration-dotted underline-offset-2 hover:decoration-solid">
+                See what is billed pay-per-use
+              </UsageDialogLink>{" "}
+              — email, SMS, AI, phone numbers, calls and premium workflow
+              actions.
+            </p>
 
             <div className="mx-auto mt-10 flex max-w-4xl flex-col items-center justify-between gap-4 rounded-2xl border border-border/60 bg-muted/50 p-6 sm:flex-row">
               <p className="text-sm leading-relaxed text-muted-foreground">
@@ -243,12 +234,10 @@ const IntroPricingPage = () => {
           </div>
         </section>
 
-        {/* Additional costs */}
+        {/* Need more power? */}
         <section className="py-20">
           <div className="container mx-auto max-w-3xl px-4">
-            <UsageDisclosureCard open={usageOpen} onOpenChange={setUsageOpen} />
-
-            <div className="mt-8 text-center">
+            <div className="text-center">
               <h3 className="text-xl font-bold text-foreground">
                 Need more power?
               </h3>

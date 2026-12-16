@@ -8,13 +8,7 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog";
 import {
-  Collapsible,
-  CollapsibleContent,
-  CollapsibleTrigger,
-} from "@/components/ui/collapsible";
-import {
   ArrowRight,
-  ChevronDown,
   CircleCheck,
   Info,
   Mail,
@@ -166,64 +160,6 @@ export const UsageDialog = ({
     </DialogContent>
   </Dialog>
 );
-
-/** Collapsible disclosure for the intro pricing page — closed until clicked. */
-export const UsageDisclosureCard = ({
-  open: openProp,
-  onOpenChange,
-}: {
-  open?: boolean;
-  onOpenChange?: (open: boolean) => void;
-} = {}) => {
-  const [internalOpen, setInternalOpen] = useState(false);
-  const open = openProp ?? internalOpen;
-
-  const setOpen = (next: boolean) => {
-    setInternalOpen(next);
-    onOpenChange?.(next);
-  };
-
-  return (
-    <Collapsible
-      open={open}
-      onOpenChange={setOpen}
-      id="usage"
-      className="scroll-mt-24 rounded-2xl border border-primary/15 bg-muted/60"
-    >
-      <CollapsibleTrigger className="group flex w-full items-start justify-between gap-4 p-6 text-left sm:p-8">
-        <div>
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-primary">
-            Usage &amp; consumables
-          </p>
-          <h2 className="mt-2 text-2xl font-bold text-foreground">
-            Additional costs &amp; consumables
-          </h2>
-          <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-            Intro plans do not include ad spend or consumables. Click to see
-            every usage-based charge — phone numbers, SMS, email, AI, calls and
-            premium workflow actions — and how they are billed.
-          </p>
-        </div>
-        <span className="mt-1 inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-primary/25 bg-primary/10 text-primary transition-colors group-hover:bg-primary/20">
-          <ChevronDown
-            className={`h-4 w-4 transition-transform duration-200 ${
-              open ? "rotate-180" : ""
-            }`}
-          />
-        </span>
-      </CollapsibleTrigger>
-      <CollapsibleContent className="px-6 pb-6 sm:px-8 sm:pb-8">
-        <div className="border-t border-border/60 pt-6">
-          <UsageItems columns="two" />
-          <div className="mt-6">
-            <UsageNotes />
-          </div>
-          <RatesButton className="mt-6" />
-        </div>
-      </CollapsibleContent>
-    </Collapsible>
-  );
-};
 
 /** One-line reminder for quiz and survey results. */
 export const UsageNote = ({ className = "" }: { className?: string }) => (

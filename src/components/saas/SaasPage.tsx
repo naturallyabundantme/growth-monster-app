@@ -31,7 +31,6 @@ import {
   FAQS,
 } from "./data";
 import { WhyUsSection } from "./WhyUsSection";
-import { PlanInclusions } from "./PlanInclusions";
 import { PlanGrid } from "./PlanCard";
 import { UsageDialogLink } from "./UsageDisclosure";
 import { ClientLogos } from "./ClientLogos";
@@ -326,8 +325,6 @@ const SaaSPage = () => {
               Simple, transparent{" "}
               <span className="italic text-primary">pricing</span>
             </SectionHeading>
-
-            <PlanInclusions />
 
             <PlanGrid />
 

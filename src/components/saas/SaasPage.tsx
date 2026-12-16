@@ -108,7 +108,7 @@ const SaaSPage = () => (
                 >
                   <a href={DIAGNOSTIC_LINK}>
                     <Compass className="mr-2 h-5 w-5" />
-                    Take the 60-second fit quiz
+                    Take the 60-second suitability quiz
                   </a>
                 </Button>
               </div>
@@ -182,7 +182,7 @@ const SaaSPage = () => (
         <div className="container mx-auto px-4">
           <SectionHeading
             eyebrow="Who it's for"
-            sub="Three kinds of people get the most out of the app. If you recognise yourself below, the fit quiz will confirm it in under a minute."
+            sub="Three kinds of people get the most out of the app. If you recognise yourself below, the suitability quiz will confirm it in under a minute."
           >
             Built for the people who{" "}
             <span className="italic text-primary">carry growth</span>
@@ -217,7 +217,7 @@ const SaaSPage = () => (
                   href={DIAGNOSTIC_LINK}
                   className="mt-6 inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:underline"
                 >
-                  Check your fit
+                  Check your suitability
                   <ArrowRight className="h-4 w-4" />
                 </a>
               </div>
@@ -390,8 +390,9 @@ const SaaSPage = () => (
           <div className="mx-auto mt-10 flex max-w-3xl flex-col items-center justify-between gap-4 rounded-2xl border border-border/60 bg-muted/50 p-6 sm:flex-row">
             <p className="text-sm leading-relaxed text-muted-foreground">
               <span className="font-bold text-foreground">Not sure yet?</span>{" "}
-              The fit quiz recommends a tier based on your role, team size and
-              budget — and tells you honestly if the app is not right for you.
+              The suitability quiz recommends a tier based on your role, team
+              size and budget — and tells you honestly if the app is not right
+              for you.
             </p>
             <Button
               asChild
@@ -524,7 +525,7 @@ const SaaSPage = () => (
             >
               <a href={DIAGNOSTIC_LINK}>
                 <Compass className="mr-2 h-4 w-4" />
-                Take the fit quiz
+                Take the suitability quiz
               </a>
             </Button>
             <Button
@@ -579,7 +580,7 @@ const SaaSPage = () => (
           <div className="relative mx-auto max-w-4xl overflow-hidden rounded-3xl bg-gradient-to-br from-primary to-primary/70 p-10 text-center shadow-2xl shadow-primary/25 md:p-16">
             <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-background/20 blur-2xl" />
             <h2 className="relative mb-4 text-3xl font-extrabold tracking-tight text-primary-foreground sm:text-4xl lg:text-5xl">
-              Not sure if the app fits your business?
+              Not sure if the app suits your business?
             </h2>
             <p className="relative mx-auto mb-8 max-w-xl text-lg text-primary-foreground/80">
               Find out in 60 seconds. The quiz scores your role, team size,
@@ -592,7 +593,7 @@ const SaaSPage = () => (
                 className="h-14 rounded-full bg-primary-foreground px-8 text-base font-bold text-primary hover:bg-primary-foreground/90"
               >
                 <a href={DIAGNOSTIC_LINK}>
-                  Take the fit quiz
+                  Take the suitability quiz
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </a>
               </Button>
@@ -608,7 +609,7 @@ const SaaSPage = () => (
               href={SURVEY_LINK}
               className="relative mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-primary-foreground/80 underline-offset-4 hover:text-primary-foreground hover:underline"
             >
-              Prefer a deeper look? Take the 2-minute fit survey
+              Prefer a deeper look? Take the 2-minute suitability survey
               <ArrowRight className="h-4 w-4" />
             </a>
           </div>

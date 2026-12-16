@@ -33,8 +33,8 @@ const PRODUCT_LINKS = [
 ];
 
 const START_LINKS = [
-  ["Fit quiz", DIAGNOSTIC_LINK],
-  ["Fit survey", SURVEY_LINK],
+  ["Suitability quiz", DIAGNOSTIC_LINK],
+  ["Suitability survey", SURVEY_LINK],
   ["Intro pricing", INTRO_OPTIN_LINK],
   ["Start 30 days free", SIGNUP_LINK],
 ];

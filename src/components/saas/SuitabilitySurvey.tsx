@@ -184,10 +184,10 @@ const CUSTOM_FIELD_LABELS = {
   timeline: "Implementation Timeline",
   budget: "Monthly Budget",
   plan: "Recommended Plan",
-  fitScore: "Fit Score",
+  fitScore: "Suitability Score",
 };
 
-export const FitSurvey = () => {
+export const SuitabilitySurvey = () => {
   const [step, setStep] = useState(0);
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [industry, setIndustry] = useState("");
@@ -296,7 +296,7 @@ export const FitSurvey = () => {
             : "desktop",
           source: "ai_studio",
           projectId: TRACKING_IDS.projectId,
-          formName: "App Fit Survey",
+          formName: "App Suitability Survey",
         },
       },
       {
@@ -379,7 +379,7 @@ export const FitSurvey = () => {
         <div className="mb-6 rounded-2xl border border-border/60 bg-card p-6 shadow-sm">
           <div className="mb-2 flex items-center justify-between">
             <span className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
-              Fit score
+              Suitability score
             </span>
             <span className="text-sm font-bold text-primary">{fitPct}%</span>
           </div>
@@ -666,4 +666,4 @@ export const FitSurvey = () => {
   );
 };
 
-export default FitSurvey;
+export default SuitabilitySurvey;

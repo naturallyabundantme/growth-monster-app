@@ -155,8 +155,8 @@ const IntroPricingPage = () => (
               <span className="font-bold text-foreground">
                 Not sure which tier?
               </span>{" "}
-              The fit quiz matches your role, team size and budget to a plan in
-              60 seconds.
+              The suitability quiz matches your role, team size and budget to a
+              plan in 60 seconds.
             </p>
             <Button
               asChild

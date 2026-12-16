@@ -291,7 +291,7 @@ export const EXPERT_POINTS = [
 
 export const STEPS = [
   {
-    title: "Check your fit",
+    title: "Check your suitability",
     body: "Take the 60-second quiz or the deeper survey. You get an honest recommendation — including when the app is not the right answer for you.",
   },
   {
@@ -425,8 +425,8 @@ export const FAQS = [
     a: "Expert subscribers ($197/mo) get live growth sessions every month where we coach you on how to architect and engineer your own self-improving growth system inside your business — using your real pipelines, funnels, automations and numbers, not generic theory.",
   },
   {
-    q: "How do I know if the app is a good fit for my business?",
-    a: "Take the fit quiz or the survey. They are built to give you an honest answer. The app is a strong fit when you want one system for leads, follow-up and reporting and you are willing to change how you work. It is a poor fit if you need a fully bespoke enterprise build, or if you want software to fix a process nobody follows.",
+    q: "How do I know if the app is suitable for my business?",
+    a: "Take the suitability quiz or the survey. They are built to give you an honest answer. The app is a strong match when you want one system for leads, follow-up and reporting and you are willing to change how you work. It is a poor match if you need a fully bespoke enterprise build, or if you want software to fix a process nobody follows.",
   },
   {
     q: "Do I need to be technical to use it?",

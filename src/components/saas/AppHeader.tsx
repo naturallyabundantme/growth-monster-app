@@ -60,7 +60,7 @@ export const AppHeader = () => (
           className="hidden items-center gap-1.5 rounded-full px-3 py-2 text-sm font-semibold text-muted-foreground transition-colors hover:text-primary md:inline-flex"
         >
           <Compass className="h-4 w-4" />
-          Fit quiz
+          Suitability quiz
         </a>
         <a
           href={SIGNUP_LINK}
@@ -103,7 +103,7 @@ export const AppHeader = () => (
                   href={DIAGNOSTIC_LINK}
                   className="rounded-lg px-3 py-3 text-lg font-semibold text-foreground transition-colors hover:bg-accent/60 hover:text-primary"
                 >
-                  Fit quiz
+                  Suitability quiz
                 </a>
               </SheetClose>
               <SheetClose asChild>
@@ -111,7 +111,7 @@ export const AppHeader = () => (
                   href={SURVEY_LINK}
                   className="rounded-lg px-3 py-3 text-lg font-semibold text-foreground transition-colors hover:bg-accent/60 hover:text-primary"
                 >
-                  Fit survey
+                  Suitability survey
                 </a>
               </SheetClose>
               <SheetClose asChild>

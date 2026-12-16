@@ -354,7 +354,7 @@ const IntroPricingOptin = () => {
               href="/diagnostic"
               className="font-semibold text-primary hover:underline"
             >
-              Take the fit quiz first
+              Take the suitability quiz first
             </a>
           </p>
         </div>

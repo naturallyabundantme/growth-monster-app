@@ -208,7 +208,7 @@ export const isValidOptinSubmission = (
 };
 
 // Name + email variant, for forms that deliberately do not ask for a phone
-// number (intro pricing gate, fit survey).
+// number (intro pricing gate, suitability survey).
 export const isValidNameAndEmail = (name: string, email: string): boolean => {
   const n = (name || "").trim();
   const e = (email || "").trim();

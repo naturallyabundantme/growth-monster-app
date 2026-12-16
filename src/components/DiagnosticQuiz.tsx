@@ -315,7 +315,7 @@ const DiagnosticQuiz = () => {
         <div className="relative z-10 max-w-2xl text-center">
           <div className="mb-8 inline-flex items-center justify-center rounded-full border border-primary/25 bg-primary/10 px-4 py-1.5 text-sm font-semibold text-primary">
             <Compass className="mr-2 h-4 w-4" />
-            Growth Monster App fit quiz
+            Growth Monster App suitability quiz
           </div>
           <h1 className="mb-6 text-4xl font-extrabold tracking-tight text-foreground md:text-6xl">
             Is the app{" "}
@@ -326,8 +326,8 @@ const DiagnosticQuiz = () => {
           </h1>
           <p className="mx-auto mb-10 max-w-xl text-lg leading-relaxed text-muted-foreground md:text-xl">
             Six questions about your role, team and bottleneck. You get a plan
-            recommendation and an honest fit score — including when the app is
-            not the answer.
+            recommendation and an honest suitability score — including when the
+            app is not the answer.
           </p>
           <Button
             size="lg"
@@ -378,13 +378,13 @@ const DiagnosticQuiz = () => {
     const verdict =
       fitPct >= 75
         ? {
-            label: "Strong fit",
+            label: "Strong suitability",
             tone: "text-primary",
             body: "The app matches how you already need to work. You are mostly missing one system to run it all from.",
           }
         : fitPct >= 50
           ? {
-              label: "Good fit",
+              label: "Good suitability",
               tone: "text-primary",
               body: "You will get value quickly, as long as you are willing to move leads and follow-up into one place.",
             }
@@ -414,11 +414,11 @@ const DiagnosticQuiz = () => {
             </p>
           </div>
 
-          {/* Fit score */}
+          {/* Suitability score */}
           <div className="mb-6 rounded-2xl border border-border/60 bg-card p-6 shadow-sm">
             <div className="mb-2 flex items-center justify-between">
               <span className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
-                Fit score
+                Suitability score
               </span>
               <span className={`text-sm font-bold ${verdict.tone}`}>
                 {fitPct}% · {verdict.label}
@@ -538,7 +538,7 @@ const DiagnosticQuiz = () => {
             <AlertCircle className="mt-0.5 h-5 w-5 shrink-0 text-muted-foreground" />
             <p className="text-sm leading-relaxed text-muted-foreground">
               <span className="font-bold text-foreground">
-                When the app is not the right fit:
+                When the app is not suitable:
               </span>{" "}
               if you need a fully bespoke enterprise build, or you are not ready
               to move leads and follow-up into one system, no software will fix
@@ -565,7 +565,7 @@ const DiagnosticQuiz = () => {
             >
               <a href={SURVEY_LINK}>
                 <ClipboardCheck className="mr-2 h-4 w-4" />
-                Take the fit survey
+                Take the suitability survey
               </a>
             </Button>
           </div>

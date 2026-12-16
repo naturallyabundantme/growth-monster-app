@@ -22,6 +22,7 @@ import {
   SIGNUP_LINK,
   DIAGNOSTIC_LINK,
   SURVEY_LINK,
+  INTRO_OPTIN_LINK,
   WAVING_MONSTER,
   FEATURES,
   MOBILE_FEATURE,
@@ -113,11 +114,7 @@ const SaaSPage = () => (
                 </Button>
               </div>
               <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3">
-                {[
-                  "Intro pricing available",
-                  "30-day free trial",
-                  "Cancel anytime",
-                ].map((t) => (
+                {["30-day free trial", "Cancel anytime"].map((t) => (
                   <div
                     key={t}
                     className="flex items-center gap-2 text-sm font-semibold text-muted-foreground"
@@ -126,6 +123,13 @@ const SaaSPage = () => (
                     {t}
                   </div>
                 ))}
+                <a
+                  href={INTRO_OPTIN_LINK}
+                  className="flex items-center gap-2 text-sm font-semibold text-muted-foreground underline decoration-primary/40 decoration-dotted underline-offset-4 transition-colors hover:text-primary hover:decoration-solid"
+                >
+                  <CircleCheck className="h-4 w-4 text-primary" />
+                  Intro pricing available
+                </a>
               </div>
             </div>
 
@@ -152,12 +156,15 @@ const SaaSPage = () => (
                   tools replaced
                 </p>
               </div>
-              <div className="absolute -bottom-5 left-2 hidden rounded-2xl border border-border/60 bg-background px-4 py-3 shadow-xl sm:block">
+              <a
+                href={INTRO_OPTIN_LINK}
+                className="absolute -bottom-10 left-2 hidden rounded-2xl border border-border/60 bg-background px-4 py-3 shadow-xl transition-colors hover:border-primary/50 sm:block"
+              >
                 <p className="text-2xl font-black text-primary">Intro</p>
                 <p className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
                   pricing available
                 </p>
-              </div>
+              </a>
             </div>
           </div>
         </div>

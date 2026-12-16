@@ -294,7 +294,7 @@ export const EXPERT_POINTS = [
   "Accountability, so the work actually gets done",
 ];
 
-export const STEPS = [
+export const STEPS: { title: string; body: string; lockedBody?: string }[] = [
   {
     title: "Check your suitability",
     body: "Take the 60-second quiz or the deeper survey. You get an honest recommendation — including when the app is not the right answer for you.",
@@ -302,6 +302,8 @@ export const STEPS = [
   {
     title: "Pick your plan",
     body: "Unlock intro pricing to test the waters, move up as you grow, or go Expert for unlimited scale plus live growth sessions.",
+    lockedBody:
+      "Start on Professional as your volume grows, or go Expert for unlimited scale plus live growth sessions.",
   },
   {
     title: "Build your growth system",
@@ -408,7 +410,7 @@ export const TESTIMONIALS: Testimonial[] = [
   },
 ];
 
-export const FAQS = [
+export const FAQS: { q: string; a: string; lockedA?: string }[] = [
   {
     q: "What exactly is the Growth Monster App?",
     a: "It is one integrated platform that replaces 14+ separate subscriptions — CRM, email, SMS, funnels, website builder, bookings, automations, surveys and AI tools — with a single login, a single bill and a single database.",
@@ -420,14 +422,20 @@ export const FAQS = [
   {
     q: "Which plan should I start on?",
     a: "If you are testing or just starting out, unlock intro pricing and start on Tester or Starter — you still get every CRM feature plus the Learning Hub, Process Resource Library and support portal. Once you have real volume and a team, Professional ($167/mo) removes the limits. If you want live growth sessions while you build, go Expert ($197/mo).",
+    lockedA:
+      "Once you have real volume and a team, Professional ($167/mo) removes the limits and includes every CRM feature plus the Learning Hub, Process Resource Library and support portal. If you want live growth sessions while you build, go Expert ($197/mo).",
   },
   {
     q: "Is there a free trial?",
     a: "Yes — the 30-day free trial applies to the Professional ($167/mo) and Expert ($197/mo) plans. The Tester and Starter intro plans are already priced as intro plans, so they are paid from day one and do not include a trial — their pricing unlocks after a quick opt-in. You can cancel any plan at any time.",
+    lockedA:
+      "Yes — the 30-day free trial applies to the Professional ($167/mo) and Expert ($197/mo) plans. You can cancel any plan at any time.",
   },
   {
     q: "What is included in every subscription?",
     a: "Every plan — including the Tester plan — includes the Learning Hub (courses and walkthroughs), the Process Resource Library (SOPs, templates and workflow blueprints) and the 24/7 Support Portal, where you can ask your questions any time and get answers from real humans plus the knowledge base.",
+    lockedA:
+      "Every plan includes the Learning Hub (courses and walkthroughs), the Process Resource Library (SOPs, templates and workflow blueprints) and the 24/7 Support Portal, where you can ask your questions any time and get answers from real humans plus the knowledge base.",
   },
   {
     q: "What are the live growth sessions?",

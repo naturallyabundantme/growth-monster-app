@@ -29,7 +29,10 @@ const Diagnostic = () => (
     <div className="border-t border-border/40 py-8 text-center text-xs text-muted-foreground">
       <p>
         Growth Monster App · Plans from $7/mo ·{" "}
-        <a href="/#pricing" className="font-semibold text-primary hover:underline">
+        <a
+          href="/#pricing"
+          className="font-semibold text-primary hover:underline"
+        >
           See all plans
         </a>
       </p>

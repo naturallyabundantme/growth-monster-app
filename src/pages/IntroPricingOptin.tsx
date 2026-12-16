@@ -227,9 +227,7 @@ const IntroPricingOptin = () => {
       </main>
 
       <footer className="border-t border-border/40 bg-muted/40 py-6 text-center text-xs text-muted-foreground">
-        <p>
-          © {new Date().getFullYear()} Growth Monster. All rights reserved.
-        </p>
+        <p>© {new Date().getFullYear()} Growth Monster. All rights reserved.</p>
       </footer>
     </div>
   );

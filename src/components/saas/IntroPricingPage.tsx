@@ -233,9 +233,7 @@ const IntroPricingPage = () => (
               variant="outline"
               className="mt-6 rounded-full border-primary font-bold text-primary hover:bg-primary hover:text-primary-foreground"
             >
-              <a href={PAY_PER_USE_LINK}>
-                View current pay-per-use rates
-              </a>
+              <a href={PAY_PER_USE_LINK}>View current pay-per-use rates</a>
             </Button>
           </div>
 

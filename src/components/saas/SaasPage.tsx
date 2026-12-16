@@ -148,7 +148,7 @@ const SaaSPage = () => (
                   tools replaced
                 </p>
               </div>
-              <div className="absolute -bottom-5 right-2 hidden rounded-2xl border border-border/60 bg-background px-4 py-3 shadow-xl sm:block">
+              <div className="absolute -bottom-5 left-2 hidden rounded-2xl border border-border/60 bg-background px-4 py-3 shadow-xl sm:block">
                 <p className="text-2xl font-black text-primary">$7</p>
                 <p className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
                   to get started
@@ -160,7 +160,10 @@ const SaaSPage = () => (
       </section>
 
       {/* Who it's for */}
-      <section id="who" className="border-b border-border/40 bg-muted/40 py-20 lg:py-28">
+      <section
+        id="who"
+        className="border-b border-border/40 bg-muted/40 py-20 lg:py-28"
+      >
         <div className="container mx-auto px-4">
           <SectionHeading
             eyebrow="Who it's for"

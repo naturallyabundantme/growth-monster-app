@@ -141,7 +141,9 @@ export const AppFooter = () => (
           <span>
             © {new Date().getFullYear()} Growth Monster. All rights reserved.
           </span>
-          <span>Made with monster love in Australia, the Philippines & India.</span>
+          <span>
+            Made with monster love in Australia, the Philippines & India.
+          </span>
         </p>
       </div>
     </div>

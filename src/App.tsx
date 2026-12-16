@@ -2,27 +2,12 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import { Layout } from "./components/Layout";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import Index from "./pages/Index";
-import Accelerator from "./pages/Accelerator";
-import AcceleratorOptin from "./pages/AcceleratorOptin";
-import RoadmapOptin from "./pages/RoadmapOptin";
-import Roadmap from "./pages/Roadmap";
-import ChallengeOptin from "./pages/ChallengeOptin";
-import Challenge from "./pages/Challenge";
-import AdAuditOptin from "./pages/AdAuditOptin";
-import AdAudit from "./pages/AdAudit";
-import FunnelAuditOptin from "./pages/FunnelAuditOptin";
-import FunnelAudit from "./pages/FunnelAudit";
-import GrowthAudit from "./pages/GrowthAudit";
-import CustomWebsite from "./pages/CustomWebsite";
-import Saas from "./pages/Saas";
-import IntroPricingOptin from "./pages/IntroPricingOptin";
 import IntroPricing from "./pages/IntroPricing";
+import IntroPricingOptin from "./pages/IntroPricingOptin";
 import Diagnostic from "./pages/Diagnostic";
-import GrowthPlan from "./pages/GrowthPlan";
-import ProcessPage from "./pages/Process";
+import Survey from "./pages/Survey";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -34,48 +19,14 @@ const App = () => (
       <Sonner />
       <BrowserRouter>
         <Routes>
-          <Route
-            path="/"
-            element={
-              <Layout>
-                <Index />
-              </Layout>
-            }
-          />
-          <Route path="/accelerator" element={<Accelerator />} />
-          <Route path="/accelerator-optin" element={<AcceleratorOptin />} />
-          <Route path="/roadmap-optin" element={<RoadmapOptin />} />
-          <Route path="/roadmap" element={<Roadmap />} />
-          <Route path="/challenge-optin" element={<ChallengeOptin />} />
-          <Route path="/challenge" element={<Challenge />} />
-          <Route path="/ad-audit-optin" element={<AdAuditOptin />} />
-          <Route path="/ad-audit" element={<AdAudit />} />
-          <Route path="/funnel-audit-optin" element={<FunnelAuditOptin />} />
-          <Route path="/funnel-audit" element={<FunnelAudit />} />
-          <Route path="/growth-audit" element={<GrowthAudit />} />
-          <Route path="/custom-website" element={<CustomWebsite />} />
-          <Route path="/saas" element={<Saas />} />
+          <Route path="/" element={<Index />} />
+          <Route path="/saas" element={<Navigate to="/" replace />} />
           <Route path="/intro-pricing-optin" element={<IntroPricingOptin />} />
           <Route path="/intro-pricing" element={<IntroPricing />} />
           <Route path="/diagnostic" element={<Diagnostic />} />
-          <Route path="/process" element={<ProcessPage />} />
-          <Route
-            path="/growth-plan"
-            element={
-              <Layout>
-                <GrowthPlan />
-              </Layout>
-            }
-          />
+          <Route path="/survey" element={<Survey />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
-          <Route
-            path="*"
-            element={
-              <Layout>
-                <NotFound />
-              </Layout>
-            }
-          />
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
     </TooltipProvider>

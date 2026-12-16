@@ -6,7 +6,12 @@ import {
   SheetTrigger,
   SheetClose,
 } from "@/components/ui/sheet";
-import { WAVING_MONSTER, SIGNUP_LINK, DIAGNOSTIC_LINK, SURVEY_LINK } from "./data";
+import {
+  WAVING_MONSTER,
+  SIGNUP_LINK,
+  DIAGNOSTIC_LINK,
+  SURVEY_LINK,
+} from "./data";
 
 const NAV = [
   ["Features", "/#features"],

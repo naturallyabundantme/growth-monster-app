@@ -6,22 +6,17 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://growthmonster.org/accelerator</loc>
+    <loc>https://growthmonster.org/diagnostic</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://growthmonster.org/roadmap</loc>
+    <loc>https://growthmonster.org/survey</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://growthmonster.org/challenge</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://growthmonster.org/growth-audit</loc>
+    <loc>https://growthmonster.org/intro-pricing</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

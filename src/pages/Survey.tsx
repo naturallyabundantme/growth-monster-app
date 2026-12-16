@@ -1,0 +1,39 @@
+import { FitSurvey } from "@/components/saas/FitSurvey";
+import { SEOHead } from "@/components/SEOHead";
+import { FlowHeader } from "@/components/saas/FlowHeader";
+
+const Survey = () => (
+  <div className="min-h-screen bg-background text-foreground">
+    <SEOHead
+      title="Growth Monster App Fit Survey | Get a Plan Recommendation"
+      description="A 2-minute survey on your role, team, industry, goals and timeline. Get a written plan recommendation and an honest fit score for the Growth Monster App."
+      canonical="/survey"
+      ogImage="https://vibe.filesafe.space/1797392340012962990/assets/d93a02a8-8d9a-4eaa-b0e7-996f44e95da0.png"
+      schemaJson={{
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        name: "Growth Monster App Fit Survey",
+        description:
+          "Two-minute survey that recommends a Growth Monster App plan based on role, team size, industry, goals and timeline.",
+        url: "https://growthmonster.org/survey",
+        applicationCategory: "BusinessApplication",
+        offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+      }}
+    />
+    <FlowHeader backLabel="Back to the app" />
+    <FitSurvey />
+    <div className="border-t border-border/40 py-8 text-center text-xs text-muted-foreground">
+      <p>
+        Growth Monster App · Plans from $7/mo ·{" "}
+        <a
+          href="/#pricing"
+          className="font-semibold text-primary hover:underline"
+        >
+          See all plans
+        </a>
+      </p>
+    </div>
+  </div>
+);
+
+export default Survey;

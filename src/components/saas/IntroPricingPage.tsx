@@ -5,20 +5,18 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import {
-  ArrowRight,
-  Check,
-  CircleCheck,
-  GraduationCap,
-  Library,
-  LifeBuoy,
-  Compass,
-  CalendarClock,
-  Globe,
-} from "lucide-react";
+import { ArrowRight, Check, CircleCheck, Compass } from "lucide-react";
 import { AppHeader } from "./AppHeader";
 import { AppFooter } from "./AppFooter";
-import { SIGNUP_LINK, DIAGNOSTIC_LINK, WHY_US, FAQS } from "./data";
+import {
+  SIGNUP_LINK,
+  DIAGNOSTIC_LINK,
+  FAQS,
+  NO_BRAINER_EXTRAS,
+  NO_BRAINER_HEADLINE,
+  NO_BRAINER_SUB,
+  SETUP_EXTRAS,
+} from "./data";
 import { UsageDialogLink, UsageFeatureButton } from "./UsageDisclosure";
 import { SectionLink } from "./SectionLink";
 
@@ -38,7 +36,9 @@ const INTRO_PLANS = [
     features: [
       "All CRM features",
       "1 user · 1,000 contacts",
-      "Learning Hub + Resource Library + 24/7 support portal",
+      "Learning Hub — courses and walkthroughs",
+      "Process Resource Library — SOPs and templates",
+      "24/7 support portal — ask anything",
       "Free setup session to get you started",
       "Free custom website build — ask on your setup session",
       "*Pay-per-use email, SMS, AI, etc.",
@@ -54,15 +54,15 @@ const INTRO_PLANS = [
     features: [
       "All CRM features",
       "2 users · 2,500 contacts",
-      "Learning Hub + Resource Library + 24/7 support portal",
+      "Learning Hub — courses and walkthroughs",
+      "Process Resource Library — SOPs and templates",
+      "24/7 support portal — ask anything",
       "Free setup session to get you started",
       "Free custom website build — ask on your setup session",
       "*Pay-per-use email, SMS, AI, etc.",
     ],
   },
 ];
-
-const WHY_US_ICONS = [GraduationCap, Library, LifeBuoy, CalendarClock, Globe];
 
 const IntroPricingPage = () => {
   return (
@@ -189,7 +189,7 @@ const IntroPricingPage = () => {
           </div>
         </section>
 
-        {/* Why us */}
+        {/* Why us — the three no-brainer extras, kept separate */}
         <section className="border-b border-border/40 bg-muted/40 py-20">
           <div className="container mx-auto max-w-5xl px-4">
             <div className="mb-12 text-center">
@@ -200,34 +200,70 @@ const IntroPricingPage = () => {
                 You are not just buying software
               </h2>
               <p className="mx-auto mt-3 max-w-2xl text-lg text-muted-foreground">
-                Every plan — Intro plans included — ships with the same Learning
-                Hub, Resource Library, 24/7 support portal, free setup session
-                and free custom website build as our top tiers.
+                {NO_BRAINER_SUB}
               </p>
             </div>
-            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {WHY_US.map((b, i) => {
-                const Icon = WHY_US_ICONS[i] ?? GraduationCap;
-                return (
+
+            <div className="rounded-3xl border-2 border-primary/25 bg-card p-6 shadow-sm sm:p-8">
+              <p className="mb-2 text-xs font-bold uppercase tracking-[0.22em] text-primary">
+                The no-brainer extras
+              </p>
+              <h3 className="text-2xl font-extrabold tracking-tight text-foreground">
+                {NO_BRAINER_HEADLINE}
+              </h3>
+              <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-3">
+                {NO_BRAINER_EXTRAS.map((b) => (
                   <div
                     key={b.name}
-                    className="rounded-2xl border border-border/60 bg-card p-6 shadow-sm"
+                    className="flex flex-col rounded-2xl border border-primary/20 bg-primary/5 p-6"
                   >
-                    <div className="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-xl bg-primary/10 text-primary">
-                      <Icon className="h-5 w-5" />
+                    <div className="mb-4 flex items-center justify-between gap-2">
+                      <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-primary text-primary-foreground">
+                        <b.icon className="h-5 w-5" />
+                      </div>
+                      <span className="whitespace-nowrap rounded-full bg-background px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-primary">
+                        {b.value}
+                      </span>
                     </div>
-                    <h3 className="text-lg font-bold text-foreground">
+                    <h4 className="text-lg font-bold text-foreground">
                       {b.name}
-                    </h3>
+                    </h4>
                     <p className="mt-1 text-xs font-bold uppercase tracking-wider text-primary">
-                      {b.value}
+                      {b.tagline}
                     </p>
                     <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
                       {b.desc}
                     </p>
                   </div>
-                );
-              })}
+                ))}
+              </div>
+            </div>
+
+            <div className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2">
+              {SETUP_EXTRAS.map((b) => (
+                <div
+                  key={b.name}
+                  className="rounded-2xl border border-border/60 bg-card p-6 shadow-sm"
+                >
+                  <div className="mb-4 flex items-center justify-between gap-2">
+                    <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                      <b.icon className="h-5 w-5" />
+                    </div>
+                    <span className="rounded-full bg-primary/10 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-primary">
+                      {b.value}
+                    </span>
+                  </div>
+                  <h4 className="text-lg font-bold text-foreground">
+                    {b.name}
+                  </h4>
+                  <p className="mt-1 text-xs font-bold uppercase tracking-wider text-primary">
+                    {b.tagline}
+                  </p>
+                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                    {b.desc}
+                  </p>
+                </div>
+              ))}
             </div>
           </div>
         </section>

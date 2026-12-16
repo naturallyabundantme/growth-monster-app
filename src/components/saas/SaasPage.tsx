@@ -26,12 +26,12 @@ import {
   MOBILE_FEATURE,
   AI_CHAT,
   PERSONAS,
-  WHY_US,
   EXPERT_POINTS,
   STEPS,
   FAQS,
-  INCLUDED_EVERY_PLAN,
 } from "./data";
+import { WhyUsSection } from "./WhyUsSection";
+import { PlanInclusions } from "./PlanInclusions";
 import { PlanGrid } from "./PlanCard";
 import { UsageDialogLink } from "./UsageDisclosure";
 import { ClientLogos } from "./ClientLogos";
@@ -314,87 +314,20 @@ const SaaSPage = () => {
         </section>
 
         {/* Why us */}
-        <section
-          id="why-us"
-          className="border-y border-border/40 bg-muted/40 py-20 lg:py-28"
-        >
-          <div className="container mx-auto px-4">
-            <SectionHeading
-              eyebrow="Why us"
-              sub="Software alone does not grow a business — the playbook does. Every plan, Tester included, ships with all of this."
-            >
-              You are not just buying{" "}
-              <span className="italic text-primary">software</span>
-            </SectionHeading>
-            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {WHY_US.map((b) => (
-                <div
-                  key={b.name}
-                  className="flex flex-col rounded-2xl border-2 border-primary/20 bg-card p-7 shadow-sm"
-                >
-                  <div className="mb-5 flex items-center justify-between">
-                    <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
-                      <b.icon className="h-6 w-6" />
-                    </div>
-                    <span className="rounded-full bg-primary/10 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-primary">
-                      {b.value}
-                    </span>
-                  </div>
-                  <h3 className="text-xl font-bold tracking-tight text-foreground">
-                    {b.name}
-                  </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                    {b.desc}
-                  </p>
-                  <ul className="mt-5 flex-1 space-y-2">
-                    {b.bullets.map((x) => (
-                      <li key={x} className="flex items-start gap-2 text-sm">
-                        <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                        <span className="text-muted-foreground">{x}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </div>
-            <p className="mt-10 text-center text-sm font-semibold text-muted-foreground">
-              Included on every plan — Tester included. No upsell, no unlock
-              fee.
-            </p>
-          </div>
-        </section>
+        <WhyUsSection />
 
         {/* Pricing */}
         <section id="pricing" className="py-20 lg:py-28">
           <div className="container mx-auto px-4">
             <SectionHeading
               eyebrow="Pricing"
-              sub="Start where you are. Every tier includes every CRM feature plus the Learning Hub, Resource Library, 24/7 support portal, a free setup session and a free custom website build. Move up when the volume — or the ambition — does."
+              sub="Start where you are. Every tier includes every CRM feature, the three no-brainer extras — Learning Hub, Process Resource Library and 24/7 support portal — plus a free setup session and a free custom website build. Move up when the volume — or the ambition — does."
             >
               Simple, transparent{" "}
               <span className="italic text-primary">pricing</span>
             </SectionHeading>
 
-            <div className="mb-8 rounded-2xl border border-primary/25 bg-primary/5 p-6">
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-primary">
-                Included in every plan — Tester included
-              </p>
-              <ul className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
-                {INCLUDED_EVERY_PLAN.map((item) => (
-                  <li key={item} className="flex items-start gap-2 text-sm">
-                    <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                    <span className="font-semibold text-foreground">
-                      {item}
-                    </span>
-                  </li>
-                ))}
-              </ul>
-              <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-                Every plan includes a free setup session to get you off to a
-                great start — and a free custom website build. Just ask about
-                the website on your free setup session.
-              </p>
-            </div>
+            <PlanInclusions />
 
             <PlanGrid />
 

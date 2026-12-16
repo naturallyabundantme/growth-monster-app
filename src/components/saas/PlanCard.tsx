@@ -77,7 +77,8 @@ const IntroUnlockCard = () => (
       <ul className="mt-5 grid gap-2 sm:grid-cols-2">
         {[
           "All CRM features",
-          "Learning Hub + Resource Library",
+          "Learning Hub",
+          "Process Resource Library",
           "24/7 support portal — ask anything",
           "Free setup session",
           "Free custom website build",

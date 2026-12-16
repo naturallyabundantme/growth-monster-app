@@ -38,9 +38,6 @@ export const TRIAL_NOTE =
 
 /** Included on every plan, Tester included — no upsell, no unlock fee. */
 export const INCLUDED_EVERY_PLAN = [
-  "Learning Hub",
-  "Process Resource Library",
-  "24/7 support portal",
   "Free setup session",
   "Free custom website build",
 ];
@@ -178,12 +175,17 @@ export const PERSONAS = [
   },
 ];
 
-export const WHY_US = [
+/**
+ * The three extras that make the app a no-brainer. Kept separate from the
+ * setup/website inclusions so they can be presented as their own value block.
+ */
+export const NO_BRAINER_EXTRAS = [
   {
     icon: GraduationCap,
     name: "Learning Hub",
+    tagline: "The playbook behind the software",
     value: "$5,000+ value",
-    desc: "Step-by-step courses on the exact systems we use: lead capture, nurture, pipelines, automation and reporting. Watch it, copy it, implement it.",
+    desc: "Step-by-step courses on the exact systems we run: lead capture, nurture, pipelines, automation and reporting. Watch it, copy it, implement it — so you are never guessing what to do next.",
     bullets: [
       "On-demand courses and walkthroughs",
       "Beginner to advanced automation tracks",
@@ -193,8 +195,9 @@ export const WHY_US = [
   {
     icon: Library,
     name: "Process Resource Library",
+    tagline: "SOPs you can run tomorrow morning",
     value: "$997 value",
-    desc: "Plug-and-play SOPs, templates, checklists and workflow blueprints for marketing, sales and operations — so your team runs the same playbook every time.",
+    desc: "Plug-and-play SOPs, templates, checklists and workflow blueprints for marketing, sales and operations — the same playbook our team uses, ready to drop straight into your business.",
     bullets: [
       "Ready-to-use SOPs and templates",
       "Campaign and funnel blueprints",
@@ -204,17 +207,27 @@ export const WHY_US = [
   {
     icon: LifeBuoy,
     name: "24/7 Support Portal",
-    value: "$997 value",
-    desc: "Every plan — Tester, Starter, Professional and Expert — gives you the support portal. Ask your questions 24/7 and get answers from real humans plus a searchable knowledge base, so you are never left alone with a broken automation.",
+    tagline: "Never stuck, never waiting",
+    value: "Included",
+    desc: "Ask your questions any time, day or night and get answers from real humans plus a searchable knowledge base. No ticket queue, no waiting for business hours, no broken automation left running.",
     bullets: [
       "Ask your questions 24/7",
+      "Real humans plus a searchable help centre",
       "Included on every plan, Tester included",
-      "Searchable help centre and guides",
     ],
   },
+];
+
+export const NO_BRAINER_HEADLINE = "Three extras no other app bundles in";
+export const NO_BRAINER_SUB =
+  "Most software sells you a login and leaves you to figure the rest out. These three come with every plan — Tester included — and they are why ambitious, growth-minded businesses stop comparing and just start.";
+
+/** Also included on every plan, alongside the three extras above. */
+export const SETUP_EXTRAS = [
   {
     icon: CalendarClock,
     name: "Free setup session",
+    tagline: "Off to a great start",
     value: "Included",
     desc: "Every plan includes a free setup session with our team to get you off to a great start — we help you connect your domain, import your leads and switch on your first automations, so you are not starting from a blank screen.",
     bullets: [
@@ -226,6 +239,7 @@ export const WHY_US = [
   {
     icon: Globe,
     name: "Free custom website build",
+    tagline: "Ask on your setup session",
     value: "Included",
     desc: "Every plan comes with a free custom website build. Just ask about it on your free setup session and we will build your site inside the app — branded, mobile-ready and connected to your funnels and forms.",
     bullets: [
@@ -235,6 +249,9 @@ export const WHY_US = [
     ],
   },
 ];
+
+/** Everything included on every plan, extras first. */
+export const WHY_US = [...NO_BRAINER_EXTRAS, ...SETUP_EXTRAS];
 
 export const PLANS = [
   {
@@ -251,7 +268,9 @@ export const PLANS = [
     features: [
       "All CRM features",
       "1 user · 1,000 contacts",
-      "Learning Hub + Resource Library + 24/7 support portal",
+      "Learning Hub — courses and walkthroughs",
+      "Process Resource Library — SOPs and templates",
+      "24/7 support portal — ask anything",
       "Free setup session to get you started",
       "Free custom website build — ask on your setup session",
       "Usage billed separately: email, SMS, AI",
@@ -271,7 +290,9 @@ export const PLANS = [
     features: [
       "All CRM features",
       "2 users · 2,500 contacts",
-      "Learning Hub + Resource Library + 24/7 support portal",
+      "Learning Hub — courses and walkthroughs",
+      "Process Resource Library — SOPs and templates",
+      "24/7 support portal — ask anything",
       "Free setup session to get you started",
       "Free custom website build — ask on your setup session",
       "Usage billed separately: email, SMS, AI",
@@ -293,7 +314,9 @@ export const PLANS = [
       "Bookings, pipelines & social calendar",
       "Website builder and funnels",
       "Unlimited automations",
-      "Learning Hub + Resource Library + 24/7 support portal",
+      "Learning Hub — courses and walkthroughs",
+      "Process Resource Library — SOPs and templates",
+      "24/7 support portal — ask anything",
       "Free setup session + free custom website build",
       "Standard usage rates (email, SMS, AI)",
     ],
@@ -469,9 +492,9 @@ export const FAQS: { q: string; a: string; lockedA?: string }[] = [
   },
   {
     q: "What is included in every subscription?",
-    a: "Every plan — Tester included — comes with the same core inclusions: the Learning Hub (courses and walkthroughs), the Process Resource Library (SOPs, templates and workflow blueprints), the 24/7 Support Portal where you can ask your questions any time, a free setup session to get you off to a great start, and a free custom website build. Just ask about the website on your free setup session.",
+    a: "Three extras come with every plan — Tester included: the Learning Hub (courses and walkthroughs), the Process Resource Library (SOPs, templates and workflow blueprints) and the 24/7 Support Portal where you can ask your questions any time. On top of those, every plan includes a free setup session to get you off to a great start and a free custom website build — just ask about the website on your setup session.",
     lockedA:
-      "Every plan comes with the same core inclusions: the Learning Hub (courses and walkthroughs), the Process Resource Library (SOPs, templates and workflow blueprints), the 24/7 Support Portal where you can ask your questions any time, a free setup session to get you off to a great start, and a free custom website build. Just ask about the website on your free setup session.",
+      "Three extras come with every plan: the Learning Hub (courses and walkthroughs), the Process Resource Library (SOPs, templates and workflow blueprints) and the 24/7 Support Portal where you can ask your questions any time. On top of those, every plan includes a free setup session to get you off to a great start and a free custom website build — just ask about the website on your setup session.",
   },
   {
     q: "Do I get a website built for me?",

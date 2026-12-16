@@ -28,7 +28,7 @@ const Diagnostic = () => (
     <DiagnosticQuiz />
     <div className="border-t border-border/40 py-8 text-center text-xs text-muted-foreground">
       <p>
-        Growth Monster App · Plans from $7/mo ·{" "}
+        Growth Monster App · Intro pricing available ·{" "}
         <a
           href="/#pricing"
           className="font-semibold text-primary hover:underline"

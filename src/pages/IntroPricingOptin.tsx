@@ -19,6 +19,7 @@ import {
   HONEYPOT_FIELD,
   isHoneypotFilled,
 } from "@/lib/tracking";
+import { grantIntroAccess } from "@/lib/introAccess";
 import { SEOHead } from "@/components/SEOHead";
 import { FlowHeader } from "@/components/saas/FlowHeader";
 
@@ -36,7 +37,7 @@ const IntroPricingOptin = () => {
     // Honeypot: a bot filled the hidden field — pretend success, never send.
     if (isHoneypotFilled(honeypot)) {
       setSubmitted(true);
-      sessionStorage.setItem("intro_pricing_access", "granted");
+      grantIntroAccess();
       setTimeout(() => {
         window.location.href = INTRO_PRICING_URL;
       }, 1200);
@@ -84,7 +85,7 @@ const IntroPricingOptin = () => {
     });
 
     setSubmitted(true);
-    sessionStorage.setItem("intro_pricing_access", "granted");
+    grantIntroAccess();
     setTimeout(() => {
       window.location.href = INTRO_PRICING_URL;
     }, 1200);
@@ -94,7 +95,7 @@ const IntroPricingOptin = () => {
     <div className="flex min-h-screen flex-col bg-background text-foreground">
       <SEOHead
         title="Unlock Intro Pricing | Growth Monster App"
-        description="Enter your details to reveal our lowest monthly rates for the Growth Monster App — $7 and $27 plans with every CRM feature and every bonus included."
+        description="Enter your details to unlock the Tester and Starter intro plans for the Growth Monster App — every CRM feature and every bonus included."
         canonical="/intro-pricing-optin"
         noIndex
         ogImage="https://vibe.filesafe.space/1797392340012962990/assets/d93a02a8-8d9a-4eaa-b0e7-996f44e95da0.png"
@@ -117,8 +118,8 @@ const IntroPricingOptin = () => {
               </span>
             </h1>
             <p className="text-lg text-muted-foreground">
-              Enter your details to reveal our lowest monthly rates — every CRM
-              feature, every bonus, from $7/month.
+              Enter your details to unlock the Tester and Starter intro plans —
+              every CRM feature, every bonus, included.
             </p>
           </div>
 

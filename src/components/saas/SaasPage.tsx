@@ -20,7 +20,6 @@ import { AppHeader } from "./AppHeader";
 import { AppFooter } from "./AppFooter";
 import {
   SIGNUP_LINK,
-  INTRO_OPTIN_LINK,
   DIAGNOSTIC_LINK,
   SURVEY_LINK,
   WAVING_MONSTER,
@@ -33,6 +32,7 @@ import {
   TESTIMONIALS,
   FAQS,
 } from "./data";
+import { PlanCard } from "./PlanCard";
 
 const SectionHeading = ({
   children,
@@ -110,7 +110,7 @@ const SaaSPage = () => (
               </div>
               <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3">
                 {[
-                  "Plans from $7/mo",
+                  "Intro pricing available",
                   "30-day free trial",
                   "Cancel anytime",
                 ].map((t) => (
@@ -149,9 +149,9 @@ const SaaSPage = () => (
                 </p>
               </div>
               <div className="absolute -bottom-5 left-2 hidden rounded-2xl border border-border/60 bg-background px-4 py-3 shadow-xl sm:block">
-                <p className="text-2xl font-black text-primary">$7</p>
+                <p className="text-2xl font-black text-primary">Intro</p>
                 <p className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
-                  to get started
+                  pricing available
                 </p>
               </div>
             </div>
@@ -253,7 +253,7 @@ const SaaSPage = () => (
         <div className="container mx-auto px-4">
           <SectionHeading
             eyebrow="Included with every subscription"
-            sub="Software alone does not grow a business — the playbook does. Every plan, including the $7 Tester plan, ships with these bonuses."
+            sub="Software alone does not grow a business — the playbook does. Every plan, including the Tester plan, ships with these bonuses."
           >
             The bonuses that make it{" "}
             <span className="italic text-primary">work</span>
@@ -309,54 +309,7 @@ const SaaSPage = () => (
 
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-4">
             {PLANS.map((plan) => (
-              <div
-                key={plan.id}
-                className={
-                  plan.highlight
-                    ? "relative flex flex-col rounded-2xl border-2 border-primary bg-card p-6 shadow-2xl shadow-primary/10"
-                    : "relative flex flex-col rounded-2xl border border-border/60 bg-card p-6 shadow-sm transition-shadow hover:shadow-lg"
-                }
-              >
-                {plan.badge && (
-                  <div className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-primary px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-primary-foreground">
-                    {plan.badge}
-                  </div>
-                )}
-                <h3 className="text-lg font-bold text-foreground">
-                  {plan.name}
-                </h3>
-                <p className="mt-1 min-h-[2.5rem] text-xs leading-relaxed text-muted-foreground">
-                  {plan.bestFor}
-                </p>
-                <div className="mt-3 flex items-baseline gap-1">
-                  <span className="text-4xl font-black text-foreground">
-                    {plan.price}
-                  </span>
-                  <span className="text-sm text-muted-foreground">/month</span>
-                </div>
-                <p className="text-xs text-muted-foreground">
-                  or {plan.yearly}
-                </p>
-                <ul className="mt-5 flex-1 space-y-2.5">
-                  {plan.features.map((f) => (
-                    <li key={f} className="flex items-start gap-2 text-sm">
-                      <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                      <span className="text-muted-foreground">{f}</span>
-                    </li>
-                  ))}
-                </ul>
-                <Button
-                  asChild
-                  variant={plan.highlight ? "default" : "outline"}
-                  className={
-                    plan.highlight
-                      ? "mt-6 w-full rounded-full py-5 font-bold shadow-lg shadow-primary/25"
-                      : "mt-6 w-full rounded-full border-primary/20 py-5 font-bold hover:bg-primary/10 hover:text-primary"
-                  }
-                >
-                  <a href={plan.href}>{plan.cta}</a>
-                </Button>
-              </div>
+              <PlanCard key={plan.id} plan={plan} />
             ))}
           </div>
 

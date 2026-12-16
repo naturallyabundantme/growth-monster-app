@@ -154,7 +154,7 @@ export const BONUSES = [
     icon: LifeBuoy,
     name: "24/7 Support Portal",
     value: "$997 value",
-    desc: "Real humans plus a searchable knowledge base, included on every plan — even the $7 Tester plan. You are never left alone with a broken automation.",
+    desc: "Real humans plus a searchable knowledge base, included on every plan — even the Tester plan. You are never left alone with a broken automation.",
     bullets: [
       "Support on every subscription tier",
       "Searchable help centre and guides",
@@ -172,6 +172,7 @@ export const PLANS = [
     bestFor: "Just testing the waters",
     badge: null as string | null,
     highlight: false,
+    locked: true,
     cta: "Start with Tester",
     href: INTRO_OPTIN_LINK,
     features: [
@@ -191,6 +192,7 @@ export const PLANS = [
     bestFor: "Ready to start building",
     badge: "Best for beginners",
     highlight: false,
+    locked: true,
     cta: "Start with Starter",
     href: INTRO_OPTIN_LINK,
     features: [
@@ -210,6 +212,7 @@ export const PLANS = [
     bestFor: "Established teams with real volume",
     badge: null,
     highlight: false,
+    locked: false,
     cta: "Start 30-day trial",
     href: SIGNUP_LINK,
     features: [
@@ -229,6 +232,7 @@ export const PLANS = [
     bestFor: "Scale + live 1-1 coaching",
     badge: "Most popular",
     highlight: true,
+    locked: false,
     cta: "Start 30-day trial",
     href: SIGNUP_LINK,
     features: [
@@ -258,7 +262,7 @@ export const STEPS = [
   },
   {
     title: "Pick your plan",
-    body: "Start at $7/mo to test the waters, move up as you grow, or go Expert for unlimited scale plus live 1-1 coaching.",
+    body: "Unlock intro pricing to test the waters, move up as you grow, or go Expert for unlimited scale plus live 1-1 coaching.",
   },
   {
     title: "Build your growth system",
@@ -298,11 +302,11 @@ export const FAQS = [
   },
   {
     q: "Which plan should I start on?",
-    a: "If you are testing or just starting out, start on Tester ($7/mo) or Starter ($27/mo) — you still get every CRM feature plus the bonuses. Once you have real volume and a team, Professional ($167/mo) removes the limits. If you want live 1-1 coaching while you build, go Expert ($197/mo).",
+    a: "If you are testing or just starting out, unlock intro pricing and start on Tester or Starter — you still get every CRM feature plus the bonuses. Once you have real volume and a team, Professional ($167/mo) removes the limits. If you want live 1-1 coaching while you build, go Expert ($197/mo).",
   },
   {
     q: "What is included in every subscription?",
-    a: "Every plan — including the $7 Tester plan — includes the Learning Hub (courses and walkthroughs), the Process Resource Library (SOPs, templates and workflow blueprints) and the 24/7 Support Portal.",
+    a: "Every plan — including the Tester plan — includes the Learning Hub (courses and walkthroughs), the Process Resource Library (SOPs, templates and workflow blueprints) and the 24/7 Support Portal.",
   },
   {
     q: "What are the live 1-1 business growth sessions?",

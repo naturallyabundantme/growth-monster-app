@@ -33,7 +33,7 @@ const PRODUCT_LINKS = [
   ["AI chat", "/#ai"],
   ["Who it's for", "/#who"],
   ["Pricing", "/#pricing"],
-  ["No Tech Overwhelm", "/#managed-crm"],
+  ["Reduce Marketing Anxiety", "/#managed-crm"],
   ["Why us", "/#why-us"],
   ["Giving back", "/#giving-back"],
   ["FAQ", "/#faq"],

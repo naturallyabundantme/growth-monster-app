@@ -119,6 +119,49 @@ export const GIVING_BACK_CARDS = [
   },
 ];
 
+/* ------------------------------------------------------------------ *
+ * Managed CRM — done-for-you service, quoted separately from the app
+ * ------------------------------------------------------------------ */
+
+/** Booking calendar for growth-audit calls. */
+export const GROWTH_AUDIT_LINK =
+  "https://link.growthmonster.app/widget/booking/va3q63hRDonoLgp4AChu";
+
+export const MANAGED_CRM_OFFERS = [
+  {
+    icon: Briefcase,
+    name: "Managed CRM",
+    price: "From $1,997/mo",
+    tagline: "We build it and run it",
+    desc: "Our team runs the Growth Monster App as your growth department — pipelines, automations, campaigns and reporting, all inside your own account.",
+    bullets: [
+      "Pipelines, automations and campaigns built and maintained for you",
+      "A named growth operator working inside your account",
+      "Weekly reporting on leads, pipeline and revenue",
+      "You own the account, the data and everything we build",
+    ],
+  },
+  {
+    icon: Megaphone,
+    name: "Lead generation add-on",
+    price: "From $1,997/mo",
+    tagline: "More of the right conversations",
+    desc: "An add-on to managed CRM: we build the offers, landing pages and outbound sequences that fill the pipeline, then qualify every lead with AI agents before it reaches you.",
+    bullets: [
+      "Offer, landing page and funnel built for you",
+      "Paid and outbound sequences managed end to end",
+      "AI agents qualify and book leads into your calendar",
+      "Reported against booked appointments, not clicks",
+    ],
+  },
+];
+
+export const MANAGED_CRM_NOTE =
+  "Managed CRM and the lead generation add-on are services priced separately from your app subscription — from $1,997/mo each. Nothing is added to your plan without a signed scope.";
+
+export const GROWTH_AUDIT_NOTE =
+  "Managed CRM is not right for every business, so we never quote it cold. Book a growth audit and we will review your funnel, follow-up and numbers, then tell you honestly whether managed CRM — and lead generation — genuinely makes sense for you, or whether the app on its own is the better answer.";
+
 /** Included on every plan, Tester included — no upsell, no unlock fee. */
 export const INCLUDED_EVERY_PLAN = [
   "Free setup session",

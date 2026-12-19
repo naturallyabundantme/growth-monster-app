@@ -1,0 +1,110 @@
+import { Button } from "@/components/ui/button";
+import { ArrowRight, CircleCheck, Compass } from "lucide-react";
+import {
+  GROWTH_AUDIT_LINK,
+  GROWTH_AUDIT_NOTE,
+  MANAGED_CRM_NOTE,
+  MANAGED_CRM_OFFERS,
+} from "./data";
+
+/**
+ * The done-for-you side of the business: managed CRM and the lead generation
+ * add-on, both quoted separately from the app subscription, both gated behind a
+ * growth audit so nobody buys a service that does not fit.
+ */
+export const ManagedCrmSection = () => (
+  <section
+    id="managed-crm"
+    className="border-b border-border/40 py-20 lg:py-28"
+  >
+    <div className="container mx-auto px-4">
+      <div className="mb-14 text-center">
+        <p className="mb-3 text-xs font-bold uppercase tracking-[0.22em] text-primary">
+          Managed CRM
+        </p>
+        <h2 className="mb-4 text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl lg:text-5xl">
+          The app is the tool.{" "}
+          <span className="italic text-primary">We can be the team.</span>
+        </h2>
+        <p className="mx-auto max-w-3xl text-lg leading-relaxed text-muted-foreground">
+          If you would rather not build and run the system yourself, we do it
+          for you — and add lead generation on top when the pipeline needs more
+          at the top.
+        </p>
+      </div>
+
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
+        {MANAGED_CRM_OFFERS.map((offer) => (
+          <div
+            key={offer.name}
+            className="flex flex-col rounded-3xl border border-border/60 bg-card p-7 shadow-sm sm:p-9"
+          >
+            <div className="mb-6 flex items-start justify-between gap-4">
+              <div className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                <offer.icon className="h-6 w-6" />
+              </div>
+              <div className="text-right">
+                <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-muted-foreground">
+                  {offer.tagline}
+                </p>
+                <p className="mt-1 text-2xl font-black tracking-tight text-foreground">
+                  {offer.price}
+                </p>
+              </div>
+            </div>
+            <h3 className="text-2xl font-extrabold tracking-tight text-foreground">
+              {offer.name}
+            </h3>
+            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+              {offer.desc}
+            </p>
+            <ul className="mt-5 flex-1 space-y-2">
+              {offer.bullets.map((bullet) => (
+                <li key={bullet} className="flex items-start gap-2 text-sm">
+                  <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                  <span className="text-muted-foreground">{bullet}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+
+      <p className="mx-auto mt-6 max-w-3xl text-center text-xs leading-relaxed text-muted-foreground">
+        {MANAGED_CRM_NOTE}
+      </p>
+
+      <div className="mt-10 rounded-3xl border-2 border-primary/25 bg-primary/5 p-7 sm:p-9">
+        <div className="grid gap-6 lg:grid-cols-[1fr_auto] lg:items-center">
+          <div>
+            <div className="inline-flex items-center gap-2 rounded-full border border-primary/25 bg-background px-3 py-1 text-[11px] font-bold uppercase tracking-[0.18em] text-primary">
+              <Compass className="h-3.5 w-3.5" />
+              Step one
+            </div>
+            <h3 className="mt-4 text-2xl font-extrabold tracking-tight text-foreground sm:text-3xl">
+              Book a growth audit first
+            </h3>
+            <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+              {GROWTH_AUDIT_NOTE}
+            </p>
+          </div>
+          <Button
+            asChild
+            className="h-14 rounded-full px-8 text-base font-bold shadow-xl shadow-primary/25"
+          >
+            <a
+              href={GROWTH_AUDIT_LINK}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Book a growth audit
+              <ArrowRight className="ml-2 h-5 w-5" />
+            </a>
+          </Button>
+        </div>
+      </div>
+    </div>
+  </section>
+);
+
+export default ManagedCrmSection;

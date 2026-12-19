@@ -38,6 +38,7 @@ import { ClientLogos } from "./ClientLogos";
 import { Testimonials } from "./Testimonials";
 import { IndustriesSection } from "./IndustriesSection";
 import { GivingBackSection } from "./GivingBackSection";
+import { ManagedCrmSection } from "./ManagedCrmSection";
 import { PlanComparison } from "./PlanComparison";
 import { SectionLink } from "./SectionLink";
 
@@ -470,6 +471,9 @@ const SaaSPage = () => {
             </div>
           </div>
         </section>
+
+        {/* Managed CRM — done-for-you service, quoted after a growth audit */}
+        <ManagedCrmSection />
 
         {/* How it works */}
         <section className="border-b border-border/40 bg-muted/40 py-20 lg:py-28">

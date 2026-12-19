@@ -185,7 +185,7 @@ export const QUESTIONS: Question[] = [
         fit: 2,
       },
       {
-        label: "Run it for me — Reduce Marketing Anxiety",
+        label: "Run it for me — Reduce Marketing Overwhelm",
         hint: "Managed service, from $1,997/mo",
         scores: { professional: 2, expert: 1 },
         addOns: { managed: 3 },

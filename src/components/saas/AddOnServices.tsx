@@ -15,7 +15,7 @@ type AddOnServicesProps = {
 };
 
 /**
- * Reduce Marketing Anxiety and Consistent Lead Flow, shown at the end of the quiz so
+ * Reduce Marketing Overwhelm and Consistent Lead Flow, shown at the end of the quiz so
  * people can see the services that sit on top of their plan — each one quoted
  * only after a growth audit.
  */

@@ -66,6 +66,20 @@ export const ManagedCrmSection = () => (
                 </li>
               ))}
             </ul>
+            <Button
+              asChild
+              variant="outline"
+              className="mt-7 w-full rounded-full border-2 border-primary/30 py-6 text-base font-bold hover:bg-primary/10 hover:text-primary"
+            >
+              <a
+                href={GROWTH_AUDIT_LINK}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Book an audit
+                <ArrowRight className="ml-2 h-4 w-4" />
+              </a>
+            </Button>
           </div>
         ))}
       </div>

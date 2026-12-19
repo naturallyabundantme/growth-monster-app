@@ -185,7 +185,7 @@ export const QUESTIONS: Question[] = [
         fit: 2,
       },
       {
-        label: "Run it for me — Managed CRM + Automation",
+        label: "Run it for me — No Tech Overwhelm",
         hint: "Managed service, from $1,997/mo",
         scores: { professional: 2, expert: 1 },
         addOns: { managed: 3 },
@@ -196,7 +196,8 @@ export const QUESTIONS: Question[] = [
   {
     id: "leadgen",
     title: "Do you need more leads at the top of the funnel?",
-    subtitle: "This is what decides whether Need Lead? is worth quoting.",
+    subtitle:
+      "This is what decides whether Consistent Lead Flow is worth quoting.",
     options: [
       {
         label: "No — we already get enough enquiries",
@@ -206,7 +207,7 @@ export const QUESTIONS: Question[] = [
       },
       {
         label: "Yes — we need more qualified leads",
-        hint: "Need Lead?, from $1,997/mo",
+        hint: "Consistent Lead Flow, from $1,997/mo",
         scores: { professional: 1, expert: 1 },
         addOns: { leadgen: 3 },
         fit: 2,

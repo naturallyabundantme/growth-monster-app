@@ -131,7 +131,7 @@ export const MANAGED_CRM_OFFERS = [
   {
     id: "managed",
     icon: Briefcase,
-    name: "Managed CRM + Automation",
+    name: "No Tech Overwhelm",
     price: "From $1,997/mo",
     tagline: "We build it and run it",
     desc: "Our team runs the Growth Monster App as your growth department — pipelines, automations, campaigns and reporting, all inside your own account.",
@@ -145,10 +145,10 @@ export const MANAGED_CRM_OFFERS = [
   {
     id: "leadgen",
     icon: Megaphone,
-    name: "Need Lead?",
+    name: "Consistent Lead Flow",
     price: "From $1,997/mo",
     tagline: "More of the right conversations",
-    desc: "An add-on to Managed CRM + Automation: we build the offers, landing pages and outbound sequences that fill the pipeline, then qualify every lead with AI agents before it reaches you.",
+    desc: "An add-on to No Tech Overwhelm: we build the offers, landing pages and outbound sequences that fill the pipeline, then qualify every lead with AI agents before it reaches you.",
     bullets: [
       "Offer, landing page and funnel built for you",
       "Paid and outbound sequences managed end to end",
@@ -159,10 +159,10 @@ export const MANAGED_CRM_OFFERS = [
 ];
 
 export const MANAGED_CRM_NOTE =
-  "Managed CRM + Automation and Need Lead? are services priced separately from your app subscription — from $1,997/mo each. Nothing is added to your plan without a signed scope.";
+  "No Tech Overwhelm and Consistent Lead Flow are services priced separately from your app subscription — from $1,997/mo each. Nothing is added to your plan without a signed scope.";
 
 export const GROWTH_AUDIT_NOTE =
-  "Managed CRM + Automation is not right for every business, so we never quote it cold. Book a growth audit and we will review your funnel, follow-up and numbers, then tell you honestly whether Managed CRM + Automation — and Need Lead? — genuinely makes sense for you, or whether the app on its own is the better answer.";
+  "No Tech Overwhelm is not right for every business, so we never quote it cold. Book a growth audit and we will review your funnel, follow-up and numbers, then tell you honestly whether No Tech Overwhelm — and Consistent Lead Flow — genuinely makes sense for you, or whether the app on its own is the better answer.";
 
 /** Included on every plan, Tester included — no upsell, no unlock fee. */
 export const INCLUDED_EVERY_PLAN = [

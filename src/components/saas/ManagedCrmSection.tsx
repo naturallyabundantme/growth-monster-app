@@ -20,7 +20,7 @@ export const ManagedCrmSection = () => (
     <div className="container mx-auto px-4">
       <div className="mb-14 text-center">
         <p className="mb-3 text-xs font-bold uppercase tracking-[0.22em] text-primary">
-          Managed CRM + Automation
+          No Tech Overwhelm
         </p>
         <h2 className="mb-4 text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl lg:text-5xl">
           The app is the tool.{" "}
@@ -28,8 +28,8 @@ export const ManagedCrmSection = () => (
         </h2>
         <p className="mx-auto max-w-3xl text-lg leading-relaxed text-muted-foreground">
           If you would rather not build and run the system yourself, we do it
-          for you — and add Need Lead? on top when the pipeline needs more at
-          the top.
+          for you — and add Consistent Lead Flow on top when the pipeline needs
+          more at the top.
         </p>
       </div>
 

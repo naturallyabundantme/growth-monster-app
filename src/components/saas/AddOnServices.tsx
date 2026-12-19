@@ -15,7 +15,7 @@ type AddOnServicesProps = {
 };
 
 /**
- * Managed CRM + Automation and Need Lead?, shown at the end of the quiz so
+ * No Tech Overwhelm and Consistent Lead Flow, shown at the end of the quiz so
  * people can see the services that sit on top of their plan — each one quoted
  * only after a growth audit.
  */

@@ -329,7 +329,7 @@ const DiagnosticQuiz = () => {
           {/* Managed vs in-house paths */}
           <NextStepPaths />
 
-          {/* Paid add-ons: managed CRM and lead generation */}
+          {/* Paid add-ons: Managed CRM + Automation and Need Lead? */}
           <AddOnServices recommended={addOns} className="mb-6" />
 
           {/* Deeper survey */}

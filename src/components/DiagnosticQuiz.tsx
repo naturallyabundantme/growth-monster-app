@@ -20,219 +20,14 @@ import {
   planCheckoutLink,
 } from "@/components/saas/data";
 import { NextStepPaths } from "@/components/saas/NextStepPaths";
+import { AddOnServices } from "@/components/saas/AddOnServices";
 import { UsageNote } from "@/components/saas/UsageDisclosure";
 import { SectionLink } from "@/components/saas/SectionLink";
-
-type PlanId = "tester" | "starter" | "professional" | "expert";
-
-interface AnswerOption {
-  label: string;
-  hint?: string;
-  scores: Partial<Record<PlanId, number>>;
-  fit: number;
-}
-
-interface Question {
-  id: string;
-  title: string;
-  subtitle?: string;
-  options: AnswerOption[];
-}
-
-const QUESTIONS: Question[] = [
-  {
-    id: "role",
-    title: "Which best describes your role?",
-    subtitle: "The app is built for three kinds of growth people.",
-    options: [
-      {
-        label: "Entrepreneur or founder",
-        hint: "You are the whole growth team",
-        scores: { tester: 2, starter: 2, professional: 1 },
-        fit: 2,
-      },
-      {
-        label: "Business development manager",
-        hint: "You are measured on pipeline",
-        scores: { professional: 2, expert: 1 },
-        fit: 2,
-      },
-      {
-        label: "Marketing manager",
-        hint: "You need to prove campaign return",
-        scores: { professional: 2, expert: 1 },
-        fit: 2,
-      },
-      {
-        label: "Operations or team lead",
-        hint: "You keep the systems running",
-        scores: { starter: 1, professional: 2 },
-        fit: 1,
-      },
-    ],
-  },
-  {
-    id: "team",
-    title: "How many people will use it?",
-    options: [
-      {
-        label: "Just me",
-        scores: { tester: 3, starter: 2 },
-        fit: 2,
-      },
-      {
-        label: "2 – 5 people",
-        scores: { starter: 3, professional: 1 },
-        fit: 2,
-      },
-      {
-        label: "6 – 20 people",
-        scores: { professional: 3 },
-        fit: 2,
-      },
-      {
-        label: "More than 20",
-        scores: { expert: 3, professional: 1 },
-        fit: 2,
-      },
-    ],
-  },
-  {
-    id: "stack",
-    title: "How do you manage leads and follow-up today?",
-    options: [
-      {
-        label: "Spreadsheets, inbox and memory",
-        hint: "Nothing is really connected",
-        scores: { tester: 2, starter: 2 },
-        fit: 2,
-      },
-      {
-        label: "A patchwork of 5+ tools",
-        hint: "They do not talk to each other",
-        scores: { professional: 3 },
-        fit: 3,
-      },
-      {
-        label: "One CRM, but it is not automated",
-        scores: { professional: 2, expert: 1 },
-        fit: 2,
-      },
-      {
-        label: "Mostly automated already",
-        scores: { expert: 3 },
-        fit: 1,
-      },
-    ],
-  },
-  {
-    id: "bottleneck",
-    title: "What is costing you the most growth right now?",
-    options: [
-      {
-        label: "Not enough leads",
-        scores: { professional: 2, expert: 1 },
-        fit: 2,
-      },
-      {
-        label: "Leads slip through follow-up",
-        scores: { starter: 2, professional: 2 },
-        fit: 3,
-      },
-      {
-        label: "Too many disconnected tools",
-        scores: { professional: 3 },
-        fit: 3,
-      },
-      {
-        label: "No visibility into what is working",
-        scores: { professional: 2, expert: 2 },
-        fit: 3,
-      },
-      {
-        label: "No time to build the systems",
-        scores: { expert: 3 },
-        fit: 2,
-      },
-    ],
-  },
-  {
-    id: "budget",
-    title: "What monthly software spend feels right?",
-    subtitle: "Be honest — a plan you resent is a plan you cancel.",
-    options: [
-      {
-        label: "Under $30",
-        scores: { tester: 3, starter: 1 },
-        fit: 2,
-      },
-      {
-        label: "$30 – $100",
-        scores: { starter: 3 },
-        fit: 2,
-      },
-      {
-        label: "$100 – $200",
-        scores: { professional: 2, expert: 2 },
-        fit: 2,
-      },
-      {
-        label: "$200+",
-        scores: { expert: 3 },
-        fit: 1,
-      },
-    ],
-  },
-  {
-    id: "help",
-    title: "How much hands-on help do you want?",
-    options: [
-      {
-        label: "I will figure it out myself",
-        scores: { tester: 2, starter: 2 },
-        fit: 2,
-      },
-      {
-        label: "Give me templates and SOPs",
-        scores: { starter: 2, professional: 2 },
-        fit: 2,
-      },
-      {
-        label: "I want live growth sessions",
-        hint: "Expert plan, $197/mo",
-        scores: { expert: 3 },
-        fit: 2,
-      },
-    ],
-  },
-];
-
-const PLAN_RANK: PlanId[] = ["expert", "professional", "starter", "tester"];
-
-const PLAN_REASONS: Record<PlanId, string[]> = {
-  tester: [
-    "Cheapest way to test every CRM feature properly",
-    "1 user and 1,500 contacts is enough to prove the workflow",
-    "Free setup session + free custom website build included",
-  ],
-  starter: [
-    "Room for 2 users and 3,000 contacts",
-    "Every CRM feature from day one",
-    "Learning Hub, Resource Library, support portal + free setup session",
-  ],
-  professional: [
-    "10 users and 10,000 contacts",
-    "Unlimited automations and full reporting",
-    "Free setup session + free custom website build",
-  ],
-  expert: [
-    "Unlimited users and contacts",
-    "1 live growth session every month",
-    "Priority support and lowest usage rates",
-  ],
-};
-
-const MAX_FIT = QUESTIONS.length * 3;
+import {
+  QUESTIONS,
+  PLAN_REASONS,
+  scoreQuiz,
+} from "@/components/saas/quizLogic";
 
 const DiagnosticQuiz = () => {
   const [step, setStep] = useState(0);
@@ -277,36 +72,7 @@ const DiagnosticQuiz = () => {
     setSelected(null);
   };
 
-  const scoreAnswers = () => {
-    const planScores: Record<PlanId, number> = {
-      tester: 0,
-      starter: 0,
-      professional: 0,
-      expert: 0,
-    };
-    let fitPoints = 0;
-
-    for (const [qId, optIdx] of Object.entries(answers)) {
-      const question = QUESTIONS.find((q) => q.id === qId);
-      const option = question?.options[optIdx];
-      if (!option) continue;
-      fitPoints += option.fit;
-      for (const [planId, pts] of Object.entries(option.scores)) {
-        planScores[planId as PlanId] += pts ?? 0;
-      }
-    }
-
-    const ranked = (Object.keys(planScores) as PlanId[]).sort((a, b) => {
-      if (planScores[b] !== planScores[a]) return planScores[b] - planScores[a];
-      return PLAN_RANK.indexOf(a) - PLAN_RANK.indexOf(b);
-    });
-
-    return {
-      planScores,
-      ranked,
-      fitPct: Math.round((fitPoints / MAX_FIT) * 100),
-    };
-  };
+  const scoreAnswers = () => scoreQuiz(answers);
 
   /* Welcome */
   if (isWelcome) {
@@ -326,9 +92,10 @@ const DiagnosticQuiz = () => {
             ?
           </h1>
           <p className="mx-auto mb-10 max-w-xl text-lg leading-relaxed text-muted-foreground md:text-xl">
-            Six questions about your role, team and bottleneck. You get a plan
-            recommendation and an honest suitability score — including when the
-            app is not the answer.
+            Seven questions about your role, team, bottleneck and how much help
+            you want. You get a plan recommendation, the add-on services that
+            fit, and an honest suitability score — including when the app is not
+            the answer.
           </p>
           <Button
             size="lg"
@@ -360,7 +127,7 @@ const DiagnosticQuiz = () => {
 
   /* Results */
   if (isResults) {
-    const { planScores, ranked, fitPct } = scoreAnswers();
+    const { planScores, ranked, fitPct, addOns } = scoreAnswers();
     const topId = ranked[0];
     const topPlan = PLANS.find((p) => p.id === topId) ?? PLANS[0];
     const others = ranked.slice(1, 3).map((id) => ({
@@ -413,8 +180,8 @@ const DiagnosticQuiz = () => {
               </span>
             </h1>
             <p className="mx-auto max-w-xl text-lg text-muted-foreground">
-              Based on your role, team size, bottleneck and budget — here is
-              where we would start.
+              Based on your role, team size, bottleneck, budget and how much
+              help you want — here is where we would start.
             </p>
           </div>
 
@@ -561,6 +328,9 @@ const DiagnosticQuiz = () => {
 
           {/* Managed vs in-house paths */}
           <NextStepPaths />
+
+          {/* Paid add-ons: managed CRM and lead generation */}
+          <AddOnServices recommended={addOns} className="mb-6" />
 
           {/* Deeper survey */}
           <div className="rounded-2xl border border-border/60 bg-card p-6 text-center shadow-sm">

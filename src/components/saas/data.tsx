@@ -129,6 +129,7 @@ export const GROWTH_AUDIT_LINK =
 
 export const MANAGED_CRM_OFFERS = [
   {
+    id: "managed",
     icon: Briefcase,
     name: "Managed CRM",
     price: "From $1,997/mo",
@@ -142,6 +143,7 @@ export const MANAGED_CRM_OFFERS = [
     ],
   },
   {
+    id: "leadgen",
     icon: Megaphone,
     name: "Lead generation add-on",
     price: "From $1,997/mo",

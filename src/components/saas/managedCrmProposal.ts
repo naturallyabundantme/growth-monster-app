@@ -170,7 +170,7 @@ export const PROPOSAL_COMPARISON_COLUMNS: ProposalComparisonColumn[] = [
     unit: "/mo",
     annual: "$23,964",
     savings: "$12,000/year",
-    cta: "Book a walkthrough",
+    cta: "Book a 60-minute growth audit",
   },
 ];
 
@@ -313,7 +313,7 @@ export const PROPOSAL_GUARANTEE_POINTS = [
 ];
 
 export const PROPOSAL_CLOSING =
-  "Questions? Reply directly or book a 15-minute walkthrough.";
+  "Questions? Reply directly or book a 60-minute growth audit.";
 
 /** Small icon exports used by the proposal page. */
 export const PROPOSAL_ICONS = {

@@ -54,7 +54,7 @@ export const GrowthAddonCard = ({ className = "" }: { className?: string }) => (
         href={GROWTH_AUDIT_LINK}
         className="font-semibold text-primary underline decoration-dotted underline-offset-2 hover:decoration-solid"
       >
-        Book a 15-minute walkthrough
+        Book a 60-minute growth audit
       </a>
     </p>
   </div>

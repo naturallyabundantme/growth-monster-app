@@ -78,7 +78,7 @@ export const ManagedCrmSection = () => (
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Book an audit
+                Book a growth audit
                 <ArrowRight className="ml-2 h-4 w-4" />
               </a>
             </Button>

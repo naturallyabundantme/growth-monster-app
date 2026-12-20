@@ -179,7 +179,7 @@ export const SuitabilitySurvey = () => {
             self-serve points across business, location, team, enquiry volume,
             follow-up, challenge, budget and readiness.
             {result.closeCall &&
-              " This one is close — a 15-minute call will settle it faster than another quiz."}
+              " This one is close — a 60-minute growth audit will settle it faster than another quiz."}
           </p>
         </div>
 
@@ -317,7 +317,7 @@ export const SuitabilitySurvey = () => {
             {/* CTA */}
             <div className="rounded-3xl border-2 border-primary/30 bg-gradient-to-br from-primary/5 to-transparent p-7 shadow-lg md:p-9">
               <h2 className="text-xl font-bold text-foreground md:text-2xl">
-                Book a 15-minute walkthrough
+                Book your 60-minute growth audit
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 We will review your funnel, follow-up and numbers, then tell you
@@ -335,7 +335,7 @@ export const SuitabilitySurvey = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    Book a 15-minute walkthrough
+                    Book a 60-minute growth audit
                     <ArrowRight className="ml-2 h-5 w-5" />
                   </a>
                 </Button>
@@ -530,7 +530,7 @@ export const SuitabilitySurvey = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Book a 15-minute walkthrough
+                  Book a 60-minute growth audit
                 </a>
               </Button>
             )}

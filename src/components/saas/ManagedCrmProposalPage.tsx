@@ -58,7 +58,7 @@ export const ManagedCrmProposalPage = () => (
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Book a 15-minute walkthrough
+                  Book a 60-minute growth audit
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </a>
               </Button>
@@ -344,7 +344,7 @@ export const ManagedCrmProposalPage = () => (
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Book a 15-minute walkthrough
+                  Book a 60-minute growth audit
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </a>
               </Button>

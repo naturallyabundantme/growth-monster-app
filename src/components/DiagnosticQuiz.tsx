@@ -342,7 +342,7 @@ const DiagnosticQuiz = () => {
             <p className="mx-auto mt-2 max-w-lg text-sm text-muted-foreground">
               The 90-second check routes you to the managed build we run for
               you, or the four self-serve plans your team runs itself — with the
-              pricing for that path and a 15-minute walkthrough if it makes
+              pricing for that path and a 60-minute growth audit if it makes
               sense.
             </p>
             <Button

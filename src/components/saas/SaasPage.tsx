@@ -40,6 +40,7 @@ import { IndustriesSection } from "./IndustriesSection";
 import { GivingBackSection } from "./GivingBackSection";
 import { ManagedCrmSection } from "./ManagedCrmSection";
 import { PlanComparison } from "./PlanComparison";
+import { GrowthAddonCard } from "./GrowthAddonCard";
 import { SectionLink } from "./SectionLink";
 
 const SectionHeading = ({
@@ -344,6 +345,8 @@ const SaaSPage = () => {
               Cancel anytime.
             </p>
 
+            <GrowthAddonCard className="mx-auto mt-8 max-w-3xl" />
+
             <div className="mx-auto mt-10 flex max-w-3xl flex-col items-center justify-between gap-4 rounded-2xl border border-border/60 bg-muted/50 p-6 sm:flex-row">
               <p className="text-sm leading-relaxed text-muted-foreground">
                 <span className="font-bold text-foreground">Not sure yet?</span>{" "}
@@ -469,6 +472,10 @@ const SaaSPage = () => {
                 >
                   Compare all plans
                 </SectionLink>
+                <p className="mt-3 text-center text-xs leading-relaxed text-secondary-foreground/50">
+                  Optional Growth + Strategy add-on: +$1,000/mo — custom
+                  dashboards &amp; reporting plus pipeline conversion auditing.
+                </p>
               </div>
             </div>
           </div>

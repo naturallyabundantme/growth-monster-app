@@ -22,6 +22,7 @@ import {
 } from "./data";
 import { UsageDialogLink, UsageFeatureButton } from "./UsageDisclosure";
 import { PlanComparison } from "./PlanComparison";
+import { GrowthAddonCard } from "./GrowthAddonCard";
 import { GivingBackSection } from "./GivingBackSection";
 
 const INTRO_PLANS = [
@@ -163,6 +164,8 @@ const IntroPricingPage = () => {
               — email, SMS, AI, phone numbers, calls and premium workflow
               actions.
             </p>
+
+            <GrowthAddonCard className="mx-auto mt-8 max-w-4xl" />
 
             <div className="mx-auto mt-10 flex max-w-4xl flex-col items-center justify-between gap-4 rounded-2xl border border-border/60 bg-muted/50 p-6 sm:flex-row">
               <p className="text-sm leading-relaxed text-muted-foreground">

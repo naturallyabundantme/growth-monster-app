@@ -177,12 +177,20 @@ export const AppFooter = () => (
 
       <div className="mt-12 flex flex-col gap-6 border-t border-secondary-foreground/10 pt-8 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-center gap-4">
-          <img
-            src={PLANET_WILD_LOGO}
-            alt="PlanetWild logo"
-            loading="lazy"
-            className="h-10 w-auto object-contain"
-          />
+          <a
+            href={PLANET_WILD_LINK}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Visit PlanetWild.com"
+            className="shrink-0 transition-opacity hover:opacity-80"
+          >
+            <img
+              src={PLANET_WILD_LOGO}
+              alt="PlanetWild logo"
+              loading="lazy"
+              className="h-10 w-auto object-contain"
+            />
+          </a>
           <p className="text-sm leading-relaxed text-secondary-foreground/70">
             A proud supporter of{" "}
             <a

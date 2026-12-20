@@ -9,7 +9,7 @@ const ManagedCrm = () => (
   <>
     <SEOHead
       title="Managed CRM & Growth Systems — Growth Monster"
-      description="We build, launch and manage your lead-to-booked-job engine: CRM, speed-to-lead SMS, newsletters and database reactivation. From $2,997/mo AUD ex GST, month-to-month for 90 days."
+      description="We build, launch and manage your lead-to-booked-job engine: CRM, speed-to-lead SMS, newsletters and database reactivation. $1,997/mo ongoing AUD ex GST — Phase 1 is $2,997/mo month-to-month for the first 90 days."
       canonical="/managed-crm"
       ogImage={OG_IMAGE}
       schemaJson={[

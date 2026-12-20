@@ -13,6 +13,9 @@ import {
   CHARITY_NOTE,
   CHARITY_POINTS,
   GIVING_BACK_NOTE,
+  MFP_LINK,
+  MFP_LOGO,
+  MFP_NAME,
   PLANET_WILD_CODE,
   PLANET_WILD_LINK,
   PLANET_WILD_LOGO,
@@ -74,12 +77,20 @@ export const GivingBackSection = () => {
               <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-primary text-primary-foreground">
                 <Trees className="h-6 w-6" />
               </div>
-              <img
-                src={PLANET_WILD_LOGO}
-                alt="PlanetWild logo"
-                loading="lazy"
-                className="h-12 w-auto object-contain"
-              />
+              <a
+                href={PLANET_WILD_LINK}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit PlanetWild.com"
+                className="shrink-0 transition-opacity hover:opacity-80"
+              >
+                <img
+                  src={PLANET_WILD_LOGO}
+                  alt="PlanetWild logo"
+                  loading="lazy"
+                  className="h-12 w-auto object-contain"
+                />
+              </a>
             </div>
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-primary">
               Growth beyond business
@@ -149,8 +160,24 @@ export const GivingBackSection = () => {
 
           {/* Charities */}
           <div className="flex flex-col rounded-3xl border border-border/60 bg-card p-7 shadow-sm sm:p-9">
-            <div className="mb-6 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
-              <HeartHandshake className="h-6 w-6" />
+            <div className="mb-6 flex items-start justify-between gap-4">
+              <div className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                <HeartHandshake className="h-6 w-6" />
+              </div>
+              <a
+                href={MFP_LINK}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Visit ${MFP_NAME}`}
+                className="shrink-0 transition-opacity hover:opacity-80"
+              >
+                <img
+                  src={MFP_LOGO}
+                  alt={`${MFP_NAME} logo`}
+                  loading="lazy"
+                  className="h-12 w-auto object-contain"
+                />
+              </a>
             </div>
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-primary">
               Growth for good
@@ -162,6 +189,19 @@ export const GivingBackSection = () => {
               Every registered charity gets our complete CRM and automation
               platform free — including onboarding, training and ongoing
               support.
+            </p>
+            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+              We also back{" "}
+              <a
+                href={MFP_LINK}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-bold text-primary underline decoration-dotted underline-offset-2 hover:decoration-solid"
+              >
+                {MFP_NAME}
+              </a>
+              , the registered charity building farms that grow fresh food for
+              Aussies in need.
             </p>
             <ul className="mt-5 flex-1 space-y-2">
               {CHARITY_POINTS.map((p) => (

@@ -186,7 +186,7 @@ export const QUESTIONS: Question[] = [
       },
       {
         label: "Run it for me — Reduce Marketing Overwhelm",
-        hint: "Managed service, from $2,997/mo (AUD)",
+        hint: "Managed service, $1,997/mo ongoing (AUD)",
         scores: { professional: 2, expert: 1 },
         addOns: { managed: 3 },
         fit: 2,

@@ -7,7 +7,7 @@ const Survey = () => (
   <div className="min-h-screen bg-background text-foreground">
     <SEOHead
       title="Managed vs Self-Serve Check | Growth Monster"
-      description="A 90-second check for Australian service businesses. Eight questions route you to Managed CRM (from $2,997/mo) or the four self-serve plans, with pricing and a 15-minute walkthrough."
+      description="A 90-second check for Australian service businesses. Eight questions route you to Managed CRM (from $1,997/mo ongoing) or the four self-serve plans, with pricing and a 15-minute walkthrough."
       canonical="/survey"
       ogImage="https://vibe.filesafe.space/1797392340012962990/assets/d93a02a8-8d9a-4eaa-b0e7-996f44e95da0.png"
       schemaJson={{

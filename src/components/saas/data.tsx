@@ -77,6 +77,16 @@ export const PLANET_WILD_LINK = buildUtmUrl("https://planetwild.com", {
 });
 export const PLANET_WILD_LOGO =
   "https://vibe.filesafe.space/1778784211345089200/attachments/44edf68a-7f0a-47c3-81d1-476f54485b84.png";
+
+/** The Mini Farm Project — the charity farms our charity programme supports. */
+export const MFP_NAME = "The Mini Farm Project";
+export const MFP_LINK = buildUtmUrl("https://mfp.org.au", {
+  campaign: "mini-farm-project",
+  content: "giving-back",
+  medium: "referral",
+});
+export const MFP_LOGO =
+  "https://vibe.filesafe.space/1797392340012962990/assets/7bad9edc-ed94-42d5-9cb1-141e910987cf.png";
 /** Booking link for charity access applications. */
 export const CHARITY_APPLY_LINK =
   "https://link.growthmonster.app/widget/booking/va3q63hRDonoLgp4AChu";
@@ -135,7 +145,7 @@ export const MANAGED_CRM_OFFERS = [
     id: "managed",
     icon: Briefcase,
     name: "Reduce Marketing Overwhelm",
-    price: "From $2,997/mo",
+    price: "From $1,997/mo",
     tagline: "We build it and run it",
     desc: "Our team builds, launches and manages your complete lead-to-booked-job engine — CRM, speed-to-lead SMS, newsletters and database reactivation — on one invoice with no surprise rebilling.",
     bullets: [

@@ -154,7 +154,7 @@ export const INDUSTRIES: Industry[] = [
       },
       {
         q: "How quickly can I be live?",
-        a: "Most coaches are capturing leads on day one. The Learning Hub gives you the build order, and your free setup session gets your domain, calendar and first automation switched on with you.",
+        a: "Most coaches are capturing leads on day one. The Learning Hub gives you the build order, and Pro and Pro+ include a 1-on-1 onboarding session that gets your domain, calendar and first automation switched on with you.",
       },
     ],
   },
@@ -271,7 +271,7 @@ export const INDUSTRIES: Industry[] = [
       },
       {
         q: "Can we import our existing client list?",
-        a: "Yes — import by CSV, then tag and segment as you go. Your free setup session covers the import with you.",
+        a: "Yes — import by CSV, then tag and segment as you go. Pro and Pro+ include a 1-on-1 onboarding session that covers the import with you.",
       },
       {
         q: "Is there a trial?",
@@ -383,7 +383,7 @@ export const INDUSTRIES: Industry[] = [
       },
       {
         q: "Do I need a new phone number?",
-        a: "You can use your existing number or add a business number in the app. Numbers and SMS are billed per use at published rates, separate from your subscription.",
+        a: "You can use your existing number or add a business number in the app. Numbers and SMS are billed Pay As You Go (PAYG) at published rates, separate from your subscription.",
       },
       {
         q: "Can my office staff use it too?",
@@ -500,7 +500,7 @@ export const INDUSTRIES: Industry[] = [
     faqs: [
       {
         q: "How does it fit with my store?",
-        a: "Product businesses run their store, funnels and follow-up in the app, with forms and checkout links feeding the same contact record. Your free setup session covers the exact wiring for your catalogue.",
+        a: "Product businesses run their store, funnels and follow-up in the app, with forms and checkout links feeding the same contact record. Pro and Pro+ include a 1-on-1 onboarding session that covers the exact wiring for your catalogue.",
       },
       {
         q: "Can I segment by what someone bought?",

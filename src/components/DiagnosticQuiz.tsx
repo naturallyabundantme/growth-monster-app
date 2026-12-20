@@ -237,14 +237,16 @@ const DiagnosticQuiz = () => {
               <li className="flex items-start gap-2 text-sm">
                 <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
                 <span className="text-muted-foreground">
-                  Learning Hub, Resource Library, support portal + free setup
-                  session included
+                  Learning Hub, Resource Library and 24/7 support portal
+                  included
                 </span>
               </li>
               <li className="flex items-start gap-2 text-sm">
                 <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
                 <span className="text-muted-foreground">
-                  Free custom website build — ask on your setup session
+                  {isIntro
+                    ? "Self-paced onboarding guide — step-by-step setup"
+                    : "1-on-1 onboarding session + custom website ($1,994 value)"}
                 </span>
               </li>
             </ul>

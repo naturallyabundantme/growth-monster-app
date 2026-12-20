@@ -361,7 +361,7 @@ export const SuitabilitySurvey = () => {
                 You run the platform, your team runs the pipeline. Four tiers —
                 the difference is onboarding. Starter and Growth are self-paced;
                 Pro and Pro+ include a 1-on-1 onboarding session and a custom
-                website build.
+                website build ($1,994 of value).
               </p>
               <div className="space-y-4">
                 {SELF_SERVE_GROUPS.map((group) => (

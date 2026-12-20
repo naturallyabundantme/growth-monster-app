@@ -58,7 +58,7 @@ const USAGE_NOTES = [
   "Your subscription covers the software. Ad spend and consumables are separate.",
   "Rates are published up front, so you can estimate cost before you send.",
   "Usage is itemised on your monthly invoice — no hidden platform fee.",
-  "Professional gets standard usage rates; Expert unlocks our lowest rates.",
+  "Professional gets standard PAYG rates; Expert unlocks our lowest rates.",
   "You are only billed for what you actually use.",
 ];
 
@@ -106,12 +106,12 @@ const RatesButton = ({ className = "" }: { className?: string }) => (
   >
     <a href={PAY_PER_USE_LINK} target="_blank" rel="noopener noreferrer">
       <Receipt className="mr-2 h-4 w-4" />
-      View current pay-per-use rates
+      View current PAYG rates
     </a>
   </Button>
 );
 
-/** The full pay-per-use disclosure, shown on demand in a dialog. */
+/** The full Pay As You Go (PAYG) disclosure, shown on demand in a dialog. */
 export const UsageDialog = ({
   open,
   onOpenChange,
@@ -127,14 +127,15 @@ export const UsageDialog = ({
             Usage &amp; consumables
           </p>
           <DialogTitle className="text-2xl font-extrabold tracking-tight text-foreground sm:text-3xl">
-            What is <span className="italic text-primary">pay-per-use</span>,
+            What is{" "}
+            <span className="italic text-primary">Pay As You Go (PAYG)</span>,
             exactly
           </DialogTitle>
           <DialogDescription className="mt-2 text-sm leading-relaxed text-muted-foreground">
             Your plan pays for the software. Anything that costs us money to
-            send or run — messages, calls, numbers, AI — is billed per use at
-            published rates. Here is the full list, so there are no surprises on
-            your invoice.
+            send or run — messages, calls, numbers, AI — is billed Pay As You Go
+            at published rates. Here is the full list, so there are no surprises
+            on your invoice.
           </DialogDescription>
         </DialogHeader>
       </div>
@@ -172,21 +173,21 @@ export const UsageNote = ({ className = "" }: { className?: string }) => (
         Plan price covers the software, not usage.
       </span>{" "}
       Email, SMS, AI, phone numbers, calls and premium workflow actions are
-      billed per use at published rates.{" "}
+      billed Pay As You Go (PAYG) at published rates.{" "}
       <a
         href={PAY_PER_USE_LINK}
         target="_blank"
         rel="noopener noreferrer"
         className="inline-flex items-center gap-1 font-semibold text-primary hover:underline"
       >
-        See the pay-per-use rates
+        See the PAYG rates
         <ArrowRight className="h-3.5 w-3.5" />
       </a>
     </p>
   </div>
 );
 
-/** A plan feature line that opens the pay-per-use disclosure. */
+/** A plan feature line that opens the Pay As You Go (PAYG) disclosure. */
 export const UsageFeatureButton = ({
   label,
   className = "",
@@ -214,7 +215,7 @@ export const UsageFeatureButton = ({
   );
 };
 
-/** Inline text link (e.g. footer) that opens the pay-per-use disclosure. */
+/** Inline text link (e.g. footer) that opens the Pay As You Go disclosure. */
 export const UsageDialogLink = ({
   children,
   className = "",

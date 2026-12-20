@@ -357,7 +357,7 @@ export const ROUTE_COPY: Record<
   selfserve: {
     label: "Self-serve — you run it",
     headline: "You want the platform, not a retainer",
-    body: "Your answers point to the self-serve path: you have the people, the budget or the appetite to run the system yourself. Four tiers, all with every CRM feature plus the Learning Hub, the Process Resource Library and the 24/7 support portal — Starter and Growth are self-paced, Pro and Pro+ add a 1-on-1 onboarding session and a custom website build.",
+    body: "Your answers point to the self-serve path: you have the people, the budget or the appetite to run the system yourself. Four tiers, all with every CRM feature plus the Learning Hub, the Process Resource Library and the 24/7 support portal — Starter and Growth are self-paced, Pro and Pro+ add a 1-on-1 onboarding session and a custom website build ($1,994 of value).",
   },
 };
 
@@ -391,8 +391,8 @@ export const SELF_SERVE_GROUPS: {
     id: "pro",
     label: "Pro plans",
     onboarding: "1-on-1 onboarding + custom website",
-    desc: "A 1-on-1 onboarding session with our team, plus a custom website build — both included in the plan price.",
-    value: "$1,500 onboarding + $997 website",
+    desc: "A 1-on-1 onboarding session with our team (value $997), plus a custom website build (value $997) — $1,994 of value included in the plan price.",
+    value: "$1,994 of setup value",
   },
 ];
 
@@ -421,7 +421,7 @@ export const SELF_SERVE_TIERS: SelfServeTier[] = [
     unit: "/mo",
     group: "pro",
     onboarding:
-      "1-on-1 onboarding session (valued at $1,500) + custom website build (valued at $997)",
+      "1-on-1 onboarding session (value $997) + custom website build (value $997)",
     note: "10 users · 10,000 contacts · 30-day free trial",
     intro: false,
   },
@@ -431,7 +431,7 @@ export const SELF_SERVE_TIERS: SelfServeTier[] = [
     unit: "/mo",
     group: "pro",
     onboarding:
-      "1-on-1 onboarding session (valued at $1,500) + custom website build (valued at $997)",
+      "1-on-1 onboarding session (value $997) + custom website build (value $997)",
     note: "Unlimited users & contacts · 1 live growth session a month",
     intro: false,
   },

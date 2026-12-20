@@ -179,12 +179,14 @@ export const GROWTH_AUDIT_NOTE =
 
 /** Included on every plan, Tester included — no upsell, no unlock fee. */
 export const INCLUDED_EVERY_PLAN = [
-  "Free setup session",
-  "Free custom website build",
+  "Learning Hub",
+  "Process Resource Library",
+  "24/7 support portal",
+  "Self-paced onboarding guide",
 ];
 
 export const INCLUDED_EVERY_PLAN_NOTE =
-  "Every plan — Tester included — comes with the Learning Hub, the Process Resource Library, the 24/7 support portal, a free setup session to get you off to a great start, and a free custom website build. Just ask about the website on your free setup session.";
+  "Every plan — Tester included — comes with the Learning Hub, the Process Resource Library, the 24/7 support portal and a self-paced onboarding guide to get you off to a great start. The 1-on-1 onboarding account setup session (value $997) and the custom website build (value $997) — $1,994 of value — come with Professional ($167) and Expert ($197).";
 export const WAVING_MONSTER =
   "https://storage.googleapis.com/msgsndr/uDrkCUWr9CIY1iBpi0Qc/media/32b0721e-91f9-44c2-90ce-c170959627a0.png";
 
@@ -363,30 +365,30 @@ export const NO_BRAINER_HEADLINE = "Three extras no other app bundles in";
 export const NO_BRAINER_SUB =
   "Most software sells you a login and leaves you to figure the rest out. These three come with every plan — Tester included — and they are why ambitious, growth-minded businesses stop comparing and just start.";
 
-/** Also included on every plan, alongside the three extras above. */
+/** Professional & Expert only — $1,994 of done-with-you setup value. */
 export const SETUP_EXTRAS = [
   {
     icon: CalendarClock,
-    name: "Free setup session",
-    tagline: "Off to a great start",
-    value: "Included",
-    desc: "Every plan includes a free setup session with our team to get you off to a great start — we help you connect your domain, import your leads and switch on your first automations, so you are not starting from a blank screen.",
+    name: "1-on-1 onboarding session",
+    tagline: "Professional & Expert only",
+    value: "$997 value",
+    desc: "Professional ($167) and Expert ($197) include a 1-on-1 onboarding account setup session with our team — we connect your domain, import your leads, build your pipeline and switch on your first automations with you, so you are not starting from a blank screen.",
     bullets: [
-      "Included on every plan, Tester included",
-      "Live help getting your account set up",
+      "Included on Professional and Expert",
+      "Live 1-on-1 setup with our team",
       "Your first automations switched on with you",
     ],
   },
   {
     icon: Globe,
     name: "Free custom website build",
-    tagline: "Ask on your setup session",
-    value: "Included",
-    desc: "Every plan comes with a free custom website build. Just ask about it on your free setup session and we will build your site inside the app — branded, mobile-ready and connected to your funnels and forms.",
+    tagline: "Professional & Expert only",
+    value: "$997 value",
+    desc: "Professional and Expert also include a custom website build — branded, mobile-ready and connected to your funnels, forms and booking calendar. With the onboarding session that is $1,994 of value, included in the plan price.",
     bullets: [
-      "Included on every plan, Tester included",
-      "Ask about it on your free setup session",
+      "Included on Professional and Expert",
       "Built in the app, connected to your funnels",
+      "$1,994 of value with the onboarding session",
     ],
   },
 ];
@@ -412,9 +414,8 @@ export const PLANS = [
       "Learning Hub — courses and walkthroughs",
       "Process Resource Library — SOPs and templates",
       "24/7 support portal — ask anything",
-      "Free setup session to get you started",
-      "Free custom website build — ask on your setup session",
-      "Usage billed separately: email, SMS, AI",
+      "Self-paced onboarding guide — step-by-step setup",
+      "Billed Pay As You Go (PAYG): email, SMS, AI",
     ],
   },
   {
@@ -434,9 +435,8 @@ export const PLANS = [
       "Learning Hub — courses and walkthroughs",
       "Process Resource Library — SOPs and templates",
       "24/7 support portal — ask anything",
-      "Free setup session to get you started",
-      "Free custom website build — ask on your setup session",
-      "Usage billed separately: email, SMS, AI",
+      "Self-paced onboarding guide — step-by-step setup",
+      "Billed Pay As You Go (PAYG): email, SMS, AI",
     ],
   },
   {
@@ -454,7 +454,8 @@ export const PLANS = [
       "Everything in Starter",
       "10 users · 10,000 contacts",
       "Unlimited automations",
-      "Standard usage rates (email, SMS, AI)",
+      "1-on-1 onboarding session (value $997) + custom website (value $997)",
+      "Standard PAYG rates (email, SMS, AI)",
     ],
   },
   {
@@ -472,7 +473,7 @@ export const PLANS = [
       "Everything in Professional",
       "Unlimited users & contacts",
       "Priority support",
-      "Lowest usage rates (email, SMS, AI)",
+      "Lowest PAYG rates (email, SMS, AI)",
       "1 live growth session every month",
     ],
   },
@@ -627,9 +628,9 @@ export const FAQS: { q: string; a: string; lockedA?: string }[] = [
   },
   {
     q: "Which plan should I start on?",
-    a: "If you are testing or just starting out, unlock intro pricing and start on Tester or Starter — you still get every CRM feature plus the Learning Hub, Process Resource Library and support portal. Once you have real volume and a team, Professional ($167/mo) removes the limits. If you want live growth sessions while you build, go Expert ($197/mo).",
+    a: "If you are testing or just starting out, unlock intro pricing and start on Tester or Starter — you still get every CRM feature plus the Learning Hub, Process Resource Library, support portal and a self-paced onboarding guide. Once you have real volume and a team, Professional ($167/mo) removes the limits and adds a 1-on-1 onboarding session plus a custom website build ($1,994 of value). If you want live growth sessions while you build, go Expert ($197/mo).",
     lockedA:
-      "Once you have real volume and a team, Professional ($167/mo) removes the limits and includes every CRM feature plus the Learning Hub, Process Resource Library and support portal. If you want live growth sessions while you build, go Expert ($197/mo).",
+      "Once you have real volume and a team, Professional ($167/mo) removes the limits and includes every CRM feature plus the Learning Hub, Process Resource Library, support portal, a 1-on-1 onboarding session and a custom website build ($1,994 of value). If you want live growth sessions while you build, go Expert ($197/mo).",
   },
   {
     q: "Is there a free trial?",
@@ -639,17 +640,17 @@ export const FAQS: { q: string; a: string; lockedA?: string }[] = [
   },
   {
     q: "What is included in every subscription?",
-    a: "Three extras come with every plan — Tester included: the Learning Hub (courses and walkthroughs), the Process Resource Library (SOPs, templates and workflow blueprints) and the 24/7 Support Portal where you can ask your questions any time. On top of those, every plan includes a free setup session to get you off to a great start and a free custom website build — just ask about the website on your setup session.",
+    a: "Three extras come with every plan — Tester included: the Learning Hub (courses and walkthroughs), the Process Resource Library (SOPs, templates and workflow blueprints) and the 24/7 Support Portal where you can ask your questions any time. Every plan also includes a self-paced onboarding guide so you can set up step by step. The 1-on-1 onboarding account setup session (value $997) and the custom website build (value $997) — $1,994 of value — are included on Professional ($167) and Expert ($197).",
     lockedA:
-      "Three extras come with every plan: the Learning Hub (courses and walkthroughs), the Process Resource Library (SOPs, templates and workflow blueprints) and the 24/7 Support Portal where you can ask your questions any time. On top of those, every plan includes a free setup session to get you off to a great start and a free custom website build — just ask about the website on your setup session.",
+      "Three extras come with every plan: the Learning Hub (courses and walkthroughs), the Process Resource Library (SOPs, templates and workflow blueprints) and the 24/7 Support Portal where you can ask your questions any time. Every plan also includes a self-paced onboarding guide. The 1-on-1 onboarding session (value $997) and custom website build (value $997) — $1,994 of value — are included on Professional ($167) and Expert ($197).",
   },
   {
     q: "Do I get a website built for me?",
-    a: "Yes. Every plan includes a free custom website build. Ask about it on your free setup session and we will build your site inside the app — branded, mobile-ready and connected to your funnels, forms and booking calendar. It is included in the plan price, on Tester and Starter too.",
+    a: "Yes, on Professional ($167/mo) and Expert ($197/mo). Both plans include a custom website build (value $997) — branded, mobile-ready and connected to your funnels, forms and booking calendar — plus a 1-on-1 onboarding session (value $997), so $1,994 of setup value is included in the plan price. Tester and Starter come with a self-paced onboarding guide instead.",
   },
   {
-    q: "What is the free setup session?",
-    a: "Every plan includes a free setup session with our team. We help you connect your domain, import your leads, set up your pipeline and switch on your first automations — so you start with a working system instead of a blank account. It is included on every plan, Tester included.",
+    q: "What onboarding do I get?",
+    a: "It depends on the plan. Tester ($7) and Starter ($27) include a self-paced onboarding guide — step-by-step setup instructions plus the full Learning Hub and 24/7 support to get you off to a great start. Professional ($167) and Expert ($197) include a 1-on-1 onboarding account setup session (value $997) where we connect your domain, import your leads, build your pipeline and switch on your first automations with you — plus a custom website build (value $997).",
   },
   {
     q: "What are the live growth sessions?",
@@ -668,12 +669,12 @@ export const FAQS: { q: string; a: string; lockedA?: string }[] = [
     a: "Yes — that is what Ask AI, AI Builder and AI Agents are for. Ask AI: describe the lead magnet, opt-in page, website, funnel or campaign you need and it builds it in chat, and it answers questions about your leads, pipeline and numbers. AI Builder builds automation workflows from a plain-English description. AI Agents follow up, book appointments and keep records updated on their own. Together they let you run your business on the go, by chat, without opening a laptop.",
   },
   {
-    q: "What does 'pay per use' mean?",
-    a: "Your subscription pays for the software. Anything that costs real money to send or run is billed per use at published rates: business phone numbers, SMS and MMS, email sends beyond your allowance, AI usage, call minutes, voicemail and recordings, and premium workflow actions. Professional plans pay standard usage rates; Expert plans unlock our lowest rates. Nothing is bundled into a fake 'unlimited' promise, and you are only billed for what you actually use.",
+    q: "What does 'Pay As You Go (PAYG)' mean?",
+    a: "Your subscription pays for the software. Anything that costs real money to send or run is billed Pay As You Go at published rates: business phone numbers, SMS and MMS, email sends beyond your allowance, AI usage, call minutes, voicemail and recordings, and premium workflow actions. Professional plans pay standard PAYG rates; Expert plans unlock our lowest rates. Nothing is bundled into a fake 'unlimited' promise, and you are only billed for what you actually use.",
   },
   {
     q: "What is not included in my subscription?",
-    a: "Ad spend and consumables. Ad spend goes straight to the ad platforms — we never mark it up. Consumables are the usage-based items above (numbers, SMS, email, AI, calls, premium workflow actions), billed per use and itemised on your monthly invoice. Every plan's software features, Learning Hub, Process Resource Library and support portal are included in the subscription price.",
+    a: "Ad spend and consumables. Ad spend goes straight to the ad platforms — we never mark it up. Consumables are the usage-based items above (numbers, SMS, email, AI, calls, premium workflow actions), billed Pay As You Go and itemised on your monthly invoice. Every plan's software features, Learning Hub, Process Resource Library and support portal are included in the subscription price.",
   },
   {
     q: "Can I change or cancel my plan?",

@@ -329,7 +329,7 @@ const SaaSPage = () => {
           <div className="container mx-auto px-4">
             <SectionHeading
               eyebrow="Pricing"
-              sub="Start where you are. Every tier includes every CRM feature, the three no-brainer extras — Learning Hub, Process Resource Library and 24/7 support portal — plus a free setup session and a free custom website build. Move up when the volume — or the ambition — does."
+              sub="Start where you are. Every tier includes every CRM feature and the three no-brainer extras — Learning Hub, Process Resource Library and 24/7 support portal — plus a self-paced onboarding guide. Professional and Expert add a 1-on-1 onboarding session and a custom website build ($1,994 of value). Move up when the volume — or the ambition — does."
             >
               Simple, transparent{" "}
               <span className="italic text-primary">pricing</span>
@@ -363,7 +363,7 @@ const SaaSPage = () => {
             <p className="mx-auto mt-6 max-w-3xl text-center text-sm leading-relaxed text-muted-foreground">
               Every plan price covers the software only.{" "}
               <UsageDialogLink className="font-bold text-primary underline decoration-dotted underline-offset-2 hover:decoration-solid">
-                See what is billed pay-per-use
+                See what is billed Pay As You Go (PAYG)
               </UsageDialogLink>{" "}
               — email, SMS, AI, phone numbers, calls and premium workflow
               actions.
@@ -411,8 +411,10 @@ const SaaSPage = () => {
                   live growth session every month where we coach you on how to
                   architect and engineer your own self-improving growth system —
                   inside your business, with your numbers. Plus everything every
-                  other plan gets: Learning Hub, Resource Library, support
-                  portal, free setup session and a free custom website build.
+                  other plan gets: Learning Hub, Resource Library and support
+                  portal — and the 1-on-1 onboarding session plus custom website
+                  build ($1,994 of value) that come with Professional and
+                  Expert.
                 </p>
                 <ul className="mt-8 grid gap-3 sm:grid-cols-2">
                   {EXPERT_POINTS.map((point) => (
@@ -443,7 +445,7 @@ const SaaSPage = () => {
                   {[
                     "Everything in Professional",
                     "Unlimited users & contacts",
-                    "Priority support + lowest usage rates",
+                    "Priority support + lowest PAYG rates",
                     "1 live growth session every month",
                   ].map((f) => (
                     <li key={f} className="flex items-start gap-2 text-sm">

@@ -256,9 +256,9 @@ export const IndustryPage = ({ industry }: { industry: Industry }) => {
                   Plus the part most software leaves out:
                 </span>{" "}
                 every plan includes the Learning Hub, the Process Resource
-                Library, the 24/7 support portal, a free setup session and a
-                free custom website build — just ask about the website on your
-                setup session.
+                Library, the 24/7 support portal and a self-paced onboarding
+                guide — and Professional and Expert add a 1-on-1 onboarding
+                session plus a custom website build ($1,994 of value).
               </p>
             </div>
           </div>

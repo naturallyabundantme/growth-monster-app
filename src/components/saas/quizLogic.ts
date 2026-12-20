@@ -233,22 +233,22 @@ export const PLAN_REASONS: Record<PlanId, string[]> = {
   tester: [
     "Cheapest way to test every CRM feature properly",
     "1 user and 1,500 contacts is enough to prove the workflow",
-    "Free setup session + free custom website build included",
+    "Self-paced onboarding guide + full Learning Hub included",
   ],
   starter: [
     "Room for 2 users and 3,000 contacts",
     "Every CRM feature from day one",
-    "Learning Hub, Resource Library, support portal + free setup session",
+    "Learning Hub, Resource Library, support portal + self-paced onboarding",
   ],
   professional: [
     "10 users and 10,000 contacts",
     "Unlimited automations and full reporting",
-    "Free setup session + free custom website build",
+    "1-on-1 onboarding session + custom website ($1,994 value)",
   ],
   expert: [
     "Unlimited users and contacts",
     "1 live growth session every month",
-    "Priority support and lowest usage rates",
+    "Priority support and lowest PAYG rates",
   ],
 };
 

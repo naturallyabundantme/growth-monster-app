@@ -38,9 +38,8 @@ const INTRO_PLANS = [
       "Learning Hub — courses and walkthroughs",
       "Process Resource Library — SOPs and templates",
       "24/7 support portal — ask anything",
-      "Free setup session to get you started",
-      "Free custom website build — ask on your setup session",
-      "*Pay-per-use email, SMS, AI, etc.",
+      "Self-paced onboarding guide — step-by-step setup",
+      "*Billed Pay As You Go (PAYG): email, SMS, AI",
     ],
   },
   {
@@ -56,9 +55,8 @@ const INTRO_PLANS = [
       "Learning Hub — courses and walkthroughs",
       "Process Resource Library — SOPs and templates",
       "24/7 support portal — ask anything",
-      "Free setup session to get you started",
-      "Free custom website build — ask on your setup session",
-      "*Pay-per-use email, SMS, AI, etc.",
+      "Self-paced onboarding guide — step-by-step setup",
+      "*Billed Pay As You Go (PAYG): email, SMS, AI",
     ],
   },
 ];
@@ -84,11 +82,11 @@ const IntroPricingPage = () => {
                 </span>
               </h1>
               <p className="text-lg leading-relaxed text-muted-foreground">
-                Every CRM feature plus the Learning Hub, Resource Library and
-                24/7 support portal, at a price that lets you test the app
-                properly. Every plan also includes a free setup session and a
-                free custom website build — just ask about the website on your
-                setup session. No lock-in, no setup fee.
+                Every CRM feature plus the Learning Hub, Resource Library, 24/7
+                support portal and a self-paced onboarding guide, at a price
+                that lets you test the app properly. The 1-on-1 onboarding
+                session and custom website build ($1,994 of value) come with
+                Professional and Expert. No lock-in, no setup fee.
               </p>
             </div>
 
@@ -126,7 +124,7 @@ const IntroPricingPage = () => {
                   </div>
                   <ul className="flex-1 space-y-3 px-8 py-6">
                     {plan.features.map((f) =>
-                      f.startsWith("*Pay-per-use") ? (
+                      f.startsWith("*Billed Pay As You Go") ? (
                         <li key={f}>
                           <UsageFeatureButton label={f} />
                         </li>
@@ -160,7 +158,7 @@ const IntroPricingPage = () => {
             <p className="mx-auto mt-8 max-w-3xl text-center text-sm leading-relaxed text-muted-foreground">
               Every plan price covers the software only.{" "}
               <UsageDialogLink className="font-bold text-primary underline decoration-dotted underline-offset-2 hover:decoration-solid">
-                See what is billed pay-per-use
+                See what is billed Pay As You Go (PAYG)
               </UsageDialogLink>{" "}
               — email, SMS, AI, phone numbers, calls and premium workflow
               actions.
@@ -238,6 +236,20 @@ const IntroPricingPage = () => {
               </div>
             </div>
 
+            <div className="mt-10">
+              <p className="mb-2 text-xs font-bold uppercase tracking-[0.22em] text-primary">
+                Professional &amp; Expert only
+              </p>
+              <h3 className="text-xl font-extrabold tracking-tight text-foreground">
+                $1,994 of setup value, included in the plan
+              </h3>
+              <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+                The 1-on-1 onboarding session (value $997) and the custom
+                website build (value $997) come with Professional ($167) and
+                Expert ($197). Tester and Starter include a self-paced
+                onboarding guide.
+              </p>
+            </div>
             <div className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2">
               {SETUP_EXTRAS.map((b) => (
                 <div

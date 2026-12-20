@@ -3,7 +3,7 @@ import { CircleCheck, Lock, Sparkles } from "lucide-react";
 import { PLANS, INTRO_OPTIN_LINK } from "./data";
 import { UsageFeatureButton } from "./UsageDisclosure";
 
-const USAGE_PREFIX = "Usage billed separately";
+const USAGE_PREFIX = "Billed Pay As You Go";
 
 type Plan = (typeof PLANS)[number];
 
@@ -80,8 +80,7 @@ const IntroUnlockCard = () => (
           "Learning Hub",
           "Process Resource Library",
           "24/7 support portal — ask anything",
-          "Free setup session",
-          "Free custom website build",
+          "Self-paced onboarding guide",
         ].map((f) => (
           <li key={f} className="flex items-start gap-2 text-sm">
             <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />

@@ -63,8 +63,8 @@ const COLUMNS: Column[] = [
 ];
 
 /* Only what actually differs between plans — every plan already includes all
-   CRM features, the Learning Hub, Resource Library, support portal, setup
-   session and free website build, so those rows are not repeated here. */
+   CRM features, the Learning Hub, Resource Library and support portal, so those
+   rows are not repeated here. */
 const ROWS: { label: string; values: Cell[] }[] = [
   {
     label: "Best for",
@@ -81,8 +81,17 @@ const ROWS: { label: string; values: Cell[] }[] = [
     values: ["24/7 portal", "24/7 portal", "24/7 portal", "Priority"],
   },
   {
-    label: "Usage rates (email, SMS, AI)",
-    values: ["Pay-per-use", "Pay-per-use", "Standard", "Lowest"],
+    label: "Onboarding",
+    values: [
+      "Self-paced guide",
+      "Self-paced guide",
+      "1-on-1 session + website",
+      "1-on-1 session + website",
+    ],
+  },
+  {
+    label: "PAYG rates (email, SMS, AI)",
+    values: ["PAYG", "PAYG", "Standard", "Lowest"],
   },
   {
     label: "Live growth session",
@@ -300,7 +309,8 @@ export const PlanComparison = ({
 
           <p className="mt-4 text-center text-xs leading-relaxed text-muted-foreground">
             Every plan price covers the software only — email, SMS, AI, phone
-            numbers, calls and premium workflow actions are billed per use.
+            numbers, calls and premium workflow actions are billed Pay As You Go
+            (PAYG).
           </p>
 
           <div className="mt-6 flex flex-col items-center justify-between gap-4 rounded-2xl border border-primary/25 bg-primary/5 p-5 sm:flex-row">

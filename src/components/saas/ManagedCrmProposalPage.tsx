@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { AppHeader } from "./AppHeader";
 import { AppFooter } from "./AppFooter";
 import { GROWTH_AUDIT_LINK } from "./data";
+import { ManagedCrmComparison } from "./ManagedCrmComparison";
 import {
   PROPOSAL_ADDONS,
   PROPOSAL_AD_SPEND_NOTE,
@@ -69,6 +70,13 @@ export const ManagedCrmProposalPage = () => (
                 <a href="#roadmap">See the 3-phase roadmap</a>
               </Button>
             </div>
+            <a
+              href="#comparison"
+              className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-primary underline-offset-4 hover:underline"
+            >
+              Compare the three phases side by side
+              <ArrowRight className="h-4 w-4" />
+            </a>
             <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-3">
               {PROPOSAL_GUARANTEE_POINTS.map((point) => (
                 <li
@@ -184,6 +192,9 @@ export const ManagedCrmProposalPage = () => (
           </p>
         </div>
       </section>
+
+      {/* Phase comparison — side by side */}
+      <ManagedCrmComparison />
 
       {/* Core inclusions */}
       <section className="border-b border-border/40 bg-muted/40 py-20 lg:py-28">

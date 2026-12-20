@@ -114,6 +114,117 @@ export const PROPOSAL_PHASES: ProposalPhase[] = [
 export const PROPOSAL_ROADMAP_NOTE =
   "You shouldn't have to sign a 12-month contract on day one before seeing the machine run. Start with a flexible 90-day month-to-month launch, and once you've seen the system booking jobs, lock in a $1,000/month discount for the year ahead.";
 
+/* ------------------------------------------------------------------ *
+ * Phase comparison — the three phases, side by side
+ * ------------------------------------------------------------------ */
+
+export type ComparisonValue = boolean | string;
+
+export type ProposalComparisonColumn = {
+  id: string;
+  phase: string;
+  name: string;
+  term: string;
+  price: string;
+  unit: string;
+  /** Annualised cost at that phase's rate, e.g. "$35,964". */
+  annual: string;
+  /** Yearly saving against the Phase 1 rate, or null when there is none. */
+  savings: string | null;
+  badge?: string;
+  highlight?: boolean;
+  cta: string;
+};
+
+export const PROPOSAL_COMPARISON_COLUMNS: ProposalComparisonColumn[] = [
+  {
+    id: "launch",
+    phase: "Phase 1",
+    name: "Launch & Proof",
+    term: "Months 1–3 · Month-to-month",
+    price: "$2,997",
+    unit: "/mo",
+    annual: "$35,964",
+    savings: null,
+    cta: "Get started",
+  },
+  {
+    id: "lockin",
+    phase: "Phase 2",
+    name: "Lock-In",
+    term: "Months 4–15 · 12-month term",
+    price: "$1,997",
+    unit: "/mo",
+    annual: "$23,964",
+    savings: "$12,000/year",
+    badge: "Best value",
+    highlight: true,
+    cta: "Get started",
+  },
+  {
+    id: "ongoing",
+    phase: "Phase 3",
+    name: "Ongoing",
+    term: "Month 16+ · Month-to-month",
+    price: "$1,997",
+    unit: "/mo",
+    annual: "$23,964",
+    savings: "$12,000/year",
+    cta: "Book a walkthrough",
+  },
+];
+
+/** Rows run in the same order as PROPOSAL_COMPARISON_COLUMNS. */
+export const PROPOSAL_COMPARISON_ROWS: {
+  label: string;
+  values: ComparisonValue[];
+}[] = [
+  {
+    label: "Term",
+    values: ["Months 1–3", "Months 4–15", "Month 16+"],
+  },
+  {
+    label: "Commitment",
+    values: ["Month-to-month", "12-month term", "Month-to-month"],
+  },
+  {
+    label: "Investment",
+    values: ["$2,997/mo", "$1,997/mo", "$1,997/mo"],
+  },
+  {
+    label: "Annual equivalent",
+    values: ["~$35,964", "~$23,964", "~$23,964"],
+  },
+  {
+    label: "Savings vs Phase 1",
+    values: ["—", "$12,000/year", "$12,000/year"],
+  },
+  {
+    label: "CRM build & migration",
+    values: ["Included", "Maintained", "Maintained"],
+  },
+  { label: "AU phone number", values: [true, true, true] },
+  { label: "Speed-to-lead SMS & AI", values: [true, true, true] },
+  { label: "Email newsletters", values: [true, true, true] },
+  { label: "SMS follow-ups & reactivation", values: [true, true, true] },
+  { label: "Up to 1,500 SMS/mo", values: [true, true, true] },
+  {
+    label: "Database reactivation blast",
+    values: ["Included at launch", "On request", "On request"],
+  },
+  {
+    label: "Lock-in required",
+    values: ["No", "12 months", "No"],
+  },
+  {
+    label: "Cancel policy",
+    values: ["End of any month", "End of term", "30 days' notice"],
+  },
+];
+
+export const PROPOSAL_COMPARISON_NOTE =
+  "Same core scope in every phase — nothing is removed to hit the lower rate. Annual equivalents are 12 × the monthly rate, in AUD ex GST.";
+
 export const PROPOSAL_CORE = [
   {
     icon: Users,

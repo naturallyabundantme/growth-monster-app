@@ -504,10 +504,22 @@ export const STEPS: { title: string; body: string; lockedBody?: string }[] = [
   },
 ];
 
-export const CLIENT_LOGOS = [
+export type ClientLogo = {
+  name: string;
+  src: string;
+  /** Force the mark to a solid dark tone (for white-on-transparent logos). */
+  dark?: boolean;
+};
+
+export const CLIENT_LOGOS: ClientLogo[] = [
   {
     name: "First National",
     src: "https://assets.cdn.filesafe.space/uDrkCUWr9CIY1iBpi0Qc/media/69ba0c67dac584656fb41454.png",
+  },
+  {
+    name: "Entice Digital Marketing",
+    src: "https://assets.cdn.filesafe.space/lUf1CSM3REFIgrILaL01/media/674d11ae3956652676c93581.png",
+    dark: true,
   },
   {
     name: "BuyIt4U",

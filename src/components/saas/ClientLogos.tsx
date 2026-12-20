@@ -23,7 +23,9 @@ export const ClientLogos = () => (
                   src={logo.src}
                   alt={logo.name}
                   loading="lazy"
-                  className="h-8 w-auto max-w-[150px] shrink-0 object-contain opacity-60 grayscale transition-all duration-300 hover:opacity-100 hover:grayscale-0 md:h-10"
+                  className={`h-8 w-auto max-w-[150px] shrink-0 object-contain opacity-60 grayscale transition-all duration-300 hover:opacity-100 hover:grayscale-0 md:h-10 ${
+                    logo.dark ? "brightness-0" : ""
+                  }`}
                 />
               ))}
             </div>

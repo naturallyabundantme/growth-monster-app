@@ -34,6 +34,7 @@ import {
 import { WhyUsSection } from "./WhyUsSection";
 import { PlanGrid } from "./PlanCard";
 import { UsageDialogLink } from "./UsageDisclosure";
+import { PaygEstimator } from "./PaygEstimator";
 import { ClientLogos } from "./ClientLogos";
 import { Testimonials } from "./Testimonials";
 import { IndustriesSection } from "./IndustriesSection";
@@ -371,6 +372,8 @@ const SaaSPage = () => {
               — email, SMS, AI, phone numbers, calls and premium workflow
               actions.
             </p>
+
+            <PaygEstimator className="mx-auto mt-8 max-w-3xl" />
 
             <p className="mx-auto mt-4 max-w-3xl text-center text-sm leading-relaxed text-muted-foreground">
               <span className="font-bold text-foreground">

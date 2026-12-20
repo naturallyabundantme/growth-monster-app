@@ -21,6 +21,7 @@ import {
   TESTER_PAYMENT_LINK,
 } from "./data";
 import { UsageDialogLink, UsageFeatureButton } from "./UsageDisclosure";
+import { PaygEstimator } from "./PaygEstimator";
 import { PlanComparison } from "./PlanComparison";
 import { GrowthAddonCard } from "./GrowthAddonCard";
 import { GivingBackSection } from "./GivingBackSection";
@@ -164,6 +165,8 @@ const IntroPricingPage = () => {
               — email, SMS, AI, phone numbers, calls and premium workflow
               actions.
             </p>
+
+            <PaygEstimator className="mx-auto mt-8 max-w-4xl" />
 
             <GrowthAddonCard className="mx-auto mt-8 max-w-4xl" />
 

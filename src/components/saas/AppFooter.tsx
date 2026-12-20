@@ -50,7 +50,7 @@ const INDUSTRY_LINKS = [
 
 const START_LINKS = [
   ["Suitability quiz", DIAGNOSTIC_LINK],
-  ["Suitability survey", SURVEY_LINK],
+  ["Managed CRM fit check", SURVEY_LINK],
   ["Intro pricing", INTRO_OPTIN_LINK],
   ["Start 30 days free (Pro & Expert)", SIGNUP_LINK],
   ["Log in", LOGIN_LINK],

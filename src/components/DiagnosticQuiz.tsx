@@ -335,11 +335,12 @@ const DiagnosticQuiz = () => {
           {/* Deeper survey */}
           <div className="rounded-2xl border border-border/60 bg-card p-6 text-center shadow-sm">
             <h3 className="text-lg font-bold text-foreground">
-              Want a more tailored answer?
+              Want us to run it for you?
             </h3>
             <p className="mx-auto mt-2 max-w-lg text-sm text-muted-foreground">
-              The 2-minute survey looks at your industry, goals and timeline,
-              then sends you a written recommendation.
+              The 90-second fit check scores your business against our managed
+              CRM offer, shows the phase pricing, then books a 15-minute
+              walkthrough if it makes sense.
             </p>
             <Button
               asChild
@@ -348,7 +349,7 @@ const DiagnosticQuiz = () => {
             >
               <a href={SURVEY_LINK}>
                 <ClipboardCheck className="mr-2 h-4 w-4" />
-                Take the suitability survey
+                Check managed CRM fit
               </a>
             </Button>
           </div>

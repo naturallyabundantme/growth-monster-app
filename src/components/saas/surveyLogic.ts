@@ -1,242 +1,339 @@
-export type PlanId = "tester" | "starter" | "professional" | "expert";
-export type PathId = "managed" | "inhouse";
-export type PathRecommendation = PathId | "both" | "none";
+/**
+ * Managed CRM fit check — the self-qualification quiz for the done-for-you
+ * offer (Australian service-based businesses, AUD ex GST).
+ *
+ * Eight questions, three outcomes: Strong fit, Good fit — let's talk, and
+ * Not quite yet. Hard blockers (product business, outside Australia, budget
+ * below the entry point, still researching) always route to "Not quite yet".
+ */
 
-export const PLAN_RANK: PlanId[] = [
-  "expert",
-  "professional",
-  "starter",
-  "tester",
-];
-
-export const PLAN_REASONS: Record<PlanId, string> = {
-  tester:
-    "The cheapest way to test every CRM feature properly. One user, 1,500 contacts, plus a free setup session and a free custom website build.",
-  starter:
-    "Room for two users and 3,000 contacts, with every CRM feature plus the Learning Hub, Resource Library, support portal, free setup session and free custom website build from day one.",
-  professional:
-    "Built for a real team: 10 users, 10,000 contacts, unlimited automations, full reporting, a free setup session and a free custom website build.",
-  expert:
-    "Unlimited users and contacts, priority support, lowest usage rates and one live growth session every month.",
-};
+export type FitTier = "strong" | "good" | "notyet";
+export type AddOnSignal = "strategy" | "meta";
 
 export interface Choice {
   label: string;
-  scores: Partial<Record<PlanId, number>>;
-  fit: number;
+  hint?: string;
+  /** 0–3 fit points. */
+  points: number;
+  /** Short phrase shown back to the visitor when this answer scores 3. */
+  strength?: string;
+  /** A hard disqualifier — any blocker caps the outcome at "not quite yet". */
+  blocker?: string;
+  /** Points at an optional add-on worth quoting on the call. */
+  addOn?: AddOnSignal;
 }
 
 export interface SurveyStep {
   id: string;
   title: string;
   subtitle?: string;
-  kind: "choice" | "text";
-  placeholder?: string;
-  choices?: Choice[];
+  choices: Choice[];
 }
 
 export const STEPS: SurveyStep[] = [
   {
-    id: "role",
-    title: "Which role best describes you?",
-    subtitle: "We tailor the recommendation to how you actually work.",
-    kind: "choice",
+    id: "business",
+    title: "What kind of business do you run?",
+    subtitle:
+      "Managed CRM is built for service businesses that book jobs or appointments.",
     choices: [
       {
-        label: "Entrepreneur / founder",
-        scores: { tester: 2, starter: 2, professional: 1 },
-        fit: 2,
+        label: "Trade or home services",
+        hint: "Plumbing, electrical, landscaping, cleaning, building",
+        points: 3,
+        strength: "Trade and home services — the market this is built for",
       },
       {
-        label: "Business development manager",
-        scores: { professional: 2, expert: 1 },
-        fit: 2,
+        label: "Professional services",
+        hint: "Legal, accounting, consulting, agencies",
+        points: 3,
+        strength: "Professional services — the market this is built for",
       },
       {
-        label: "Marketing manager",
-        scores: { professional: 2, expert: 1 },
-        fit: 2,
+        label: "Health, beauty or wellness",
+        hint: "Clinics, salons, allied health, coaching",
+        points: 3,
+        strength: "Health, beauty and wellness — a booked-appointment business",
       },
       {
-        label: "Operations / team lead",
-        scores: { starter: 1, professional: 2 },
-        fit: 1,
+        label: "Another service business",
+        hint: "Any business that books jobs or appointments",
+        points: 2,
+        strength: "A service business that books jobs",
       },
-      { label: "Other", scores: { starter: 1, professional: 1 }, fit: 1 },
+      {
+        label: "Product-based or e-commerce",
+        hint: "We sell products, not booked jobs",
+        points: 0,
+        blocker:
+          "Managed CRM is built for service businesses that book jobs and appointments — a product catalogue is a different build.",
+      },
+    ],
+  },
+  {
+    id: "location",
+    title: "Where do you operate?",
+    subtitle:
+      "Phase 1 includes a dedicated Australian phone number and AU onboarding.",
+    choices: [
+      {
+        label: "Australia",
+        points: 3,
+        strength:
+          "Australian business — Phase 1 pricing and the AU number apply",
+      },
+      {
+        label: "Australia and New Zealand",
+        points: 2,
+        strength: "Australian and NZ operations",
+      },
+      {
+        label: "Outside Australia",
+        points: 0,
+        blocker:
+          "Phase 1 pricing, the dedicated AU phone number and our onboarding are set up for Australian businesses.",
+      },
     ],
   },
   {
     id: "team",
-    title: "How many people will use the app?",
-    kind: "choice",
+    title: "How big is the team that would use it?",
     choices: [
-      { label: "Just me", scores: { tester: 3, starter: 2 }, fit: 2 },
-      { label: "2-5 people", scores: { starter: 3, professional: 1 }, fit: 2 },
-      { label: "6-20 people", scores: { professional: 3 }, fit: 2 },
-      { label: "More than 20", scores: { expert: 3, professional: 1 }, fit: 2 },
-    ],
-  },
-  {
-    id: "industry",
-    title: "What industry are you in?",
-    subtitle:
-      "Optional, but it helps us point you at the right templates and SOPs.",
-    kind: "text",
-    placeholder: "e.g. professional services, real estate, coaching, trades",
-  },
-  {
-    id: "goal",
-    title: "What is the number one outcome you want?",
-    kind: "choice",
-    choices: [
+      { label: "Just me", points: 1 },
       {
-        label: "More qualified leads",
-        scores: { professional: 2, expert: 1 },
-        fit: 2,
+        label: "2 – 5 people",
+        points: 2,
+        strength: "A small team of 2–5",
       },
       {
-        label: "Better follow-up and conversion",
-        scores: { starter: 2, professional: 2 },
-        fit: 3,
+        label: "6 – 20 people",
+        points: 3,
+        strength: "A team of 6–20 people to run the pipeline",
       },
       {
-        label: "Replace disconnected tools",
-        scores: { professional: 3 },
-        fit: 3,
-      },
-      {
-        label: "Clear reporting and visibility",
-        scores: { professional: 2, expert: 2 },
-        fit: 3,
-      },
-      {
-        label: "Build systems without hiring",
-        scores: { expert: 3 },
-        fit: 2,
+        label: "More than 20",
+        points: 3,
+        strength: "A team of more than 20 to run the pipeline",
       },
     ],
   },
   {
-    id: "timeline",
-    title: "When would you want this running?",
-    kind: "choice",
+    id: "leads",
+    title: "How many new enquiries do you get in a typical month?",
+    subtitle: "Rough numbers are fine — this sets the size of the machine.",
     choices: [
-      { label: "This week", scores: { professional: 1, expert: 2 }, fit: 3 },
-      { label: "This month", scores: { starter: 1, professional: 2 }, fit: 3 },
-      { label: "Next quarter", scores: { starter: 2, tester: 1 }, fit: 2 },
-      { label: "Just researching", scores: { tester: 3 }, fit: 1 },
+      { label: "Under 20", points: 1 },
+      {
+        label: "20 – 50",
+        points: 2,
+        strength: "20–50 new enquiries a month",
+      },
+      {
+        label: "50 – 150",
+        points: 3,
+        strength: "50–150 new enquiries a month",
+      },
+      {
+        label: "More than 150",
+        points: 3,
+        strength: "More than 150 new enquiries a month",
+      },
+      { label: "We do not track it", points: 0 },
+    ],
+  },
+  {
+    id: "followup",
+    title: "How do you handle follow-up today?",
+    choices: [
+      {
+        label: "Spreadsheets, inbox and memory",
+        hint: "Nothing is really connected",
+        points: 3,
+        strength: "Follow-up is still manual — the biggest gap we close",
+      },
+      {
+        label: "One CRM, but it is all manual",
+        hint: "Someone has to remember to follow up",
+        points: 2,
+        strength: "A CRM that is still manual",
+      },
+      {
+        label: "A patchwork of tools that do not talk",
+        points: 3,
+        strength: "Tools that do not talk to each other",
+      },
+      {
+        label: "Mostly automated already",
+        points: 1,
+      },
+    ],
+  },
+  {
+    id: "challenge",
+    title: "What is costing you the most right now?",
+    choices: [
+      {
+        label: "Slow follow-up on new enquiries",
+        hint: "Leads go cold before anyone calls",
+        points: 3,
+        strength: "Slow follow-up is costing you jobs",
+      },
+      {
+        label: "Quiet months and no repeat work",
+        hint: "The database goes unused",
+        points: 3,
+        strength: "A database waiting to be reactivated",
+      },
+      {
+        label: "Quotes and leads slipping through",
+        points: 3,
+        strength: "Quotes and leads slipping through the pipeline",
+      },
+      {
+        label: "No visibility into what is working",
+        points: 2,
+        strength: "No visibility into what is working",
+        addOn: "strategy",
+      },
+      {
+        label: "Not enough leads at the top",
+        hint: "We need more conversations to start",
+        points: 1,
+        addOn: "meta",
+      },
     ],
   },
   {
     id: "budget",
-    title: "What monthly software spend feels right?",
-    subtitle: "A plan you resent is a plan you cancel — be honest.",
-    kind: "choice",
+    title: "What monthly investment feels right for a managed service?",
+    subtitle:
+      "Phase 1 is $2,997/mo for the first 90 days, then $1,997/mo. All pricing in AUD, ex GST.",
     choices: [
-      { label: "Under $30", scores: { tester: 3, starter: 1 }, fit: 2 },
-      { label: "$30-$100", scores: { starter: 3 }, fit: 2 },
-      { label: "$100-$200", scores: { professional: 2, expert: 2 }, fit: 2 },
-      { label: "$200+", scores: { expert: 3 }, fit: 1 },
+      {
+        label: "Under $500",
+        points: 0,
+        blocker:
+          "Managed CRM starts at $2,997/mo. Below that, the Growth Monster App on its own is the better spend.",
+      },
+      { label: "$500 – $1,500", points: 1 },
+      {
+        label: "$1,500 – $2,000",
+        points: 2,
+        strength: "Budget close to the Phase 1 rate",
+      },
+      {
+        label: "$2,000 – $3,000",
+        points: 3,
+        strength: "Budget fits Phase 1 without stretching",
+      },
+      {
+        label: "$3,000+",
+        points: 3,
+        strength: "Budget fits Phase 1 with room for add-ons",
+      },
+      { label: "Not sure yet", points: 1 },
+    ],
+  },
+  {
+    id: "readiness",
+    title: "When would you want the system live?",
+    choices: [
+      {
+        label: "This month",
+        points: 3,
+        strength: "Ready to start this month",
+      },
+      {
+        label: "Next 30 – 60 days",
+        points: 3,
+        strength: "Ready to start in the next 30–60 days",
+      },
+      {
+        label: "Next quarter",
+        points: 2,
+        strength: "Ready to start next quarter",
+      },
+      {
+        label: "Just researching for now",
+        points: 0,
+        blocker:
+          "You are still researching — come back when you have a start date in mind and we will build it then.",
+      },
     ],
   },
 ];
 
-export const MAX_FIT = STEPS.filter((s) => s.kind === "choice").length * 3;
+export const MAX_POINTS = STEPS.length * 3;
+export const STRONG_THRESHOLD = 20;
+export const GOOD_THRESHOLD = 13;
 
-export const PATH_REASONS: Record<PathId, string> = {
-  managed:
-    "Your answers point to a managed stack — you want the growth system running without building it yourself.",
-  inhouse:
-    "Your answers point to an in-house build — you have a team and want to own the system, with our team architecting it alongside you.",
+export const TIER_COPY: Record<
+  FitTier,
+  { label: string; headline: string; body: string }
+> = {
+  strong: {
+    label: "Strong fit",
+    headline: "Managed CRM is built for a business like yours",
+    body: "You are an Australian service business with real enquiry volume and follow-up that still depends on someone remembering. That is exactly the gap the managed core closes — and the reactivation campaign gives you revenue back inside the first 30 days.",
+  },
+  good: {
+    label: "Good fit — let's talk",
+    headline: "Most of the pieces are already in place",
+    body: "There is a real gap we can close, but one or two answers need a conversation before we quote. A 15-minute walkthrough is enough to tell you honestly whether Phase 1 makes sense for your business.",
+  },
+  notyet: {
+    label: "Not quite yet",
+    headline: "This is not the right spend for you today",
+    body: "We would rather tell you now than sell you a retainer you resent. Fix what is missing below and come back — Phase 1 will make a lot more sense then.",
+  },
 };
 
-/**
- * Done-for-you (managed CRM) vs done-with-you (built inside your business).
- * Index-aligned with the choices in STEPS above.
- */
-const PATH_SIGNALS: Record<string, Partial<Record<PathId, number>>[]> = {
-  role: [{ inhouse: 1 }, { managed: 1 }, { inhouse: 1 }, { inhouse: 1 }, {}],
-  team: [{ managed: 2 }, { inhouse: 1 }, { inhouse: 2 }, { inhouse: 3 }],
-  goal: [{ managed: 1 }, {}, { managed: 1 }, {}, { managed: 3 }],
-  timeline: [{ managed: 2 }, { inhouse: 1 }, { inhouse: 1 }, {}],
-  budget: [{}, {}, { inhouse: 1 }, { inhouse: 2, managed: 1 }],
+export type QuizResult = {
+  tier: FitTier;
+  points: number;
+  maxPoints: number;
+  scorePct: number;
+  blockers: string[];
+  strengths: string[];
+  addOns: AddOnSignal[];
 };
 
-export const CUSTOM_FIELD_IDS = {
-  role: "FFOouDSz81yq8jm7TS1y",
-  team: "3AZRt29s2tCoJHm7LZgA",
-  industry: "nExVzQDVmIH31DdNp7Wv",
-  goal: "t2NDWEGt1Lb39BkzClE1",
-  timeline: "jPb5L9KsuE7MM4VMPU5Y",
-  budget: "bbnYhtnk03MIAK48GQzr",
-  plan: "7drrP1omLf3LLO4oQqzd",
-  fitScore: "FqBNRgX5zgoPsnC0TUUD",
-};
+/** Scores the fit check and returns the outcome tier plus the reasons why. */
+export const scoreQuiz = (answers: Record<string, number>): QuizResult => {
+  let points = 0;
+  const blockers: string[] = [];
+  const strengths: string[] = [];
+  const addOns: AddOnSignal[] = [];
 
-export const CUSTOM_FIELD_LABELS = {
-  role: "Role",
-  team: "Team Size",
-  industry: "Industry",
-  goal: "Primary Goal",
-  timeline: "Implementation Timeline",
-  budget: "Monthly Budget",
-  plan: "Recommended Plan",
-  fitScore: "Suitability Score",
-};
-
-export const scoreAnswers = (answers: Record<string, number>) => {
-  const planScores: Record<PlanId, number> = {
-    tester: 0,
-    starter: 0,
-    professional: 0,
-    expert: 0,
-  };
-  let fitPoints = 0;
-
-  for (const [stepId, choiceIdx] of Object.entries(answers)) {
-    const surveyStep = STEPS.find((s) => s.id === stepId);
-    const choice = surveyStep?.choices?.[choiceIdx];
+  for (const step of STEPS) {
+    const choice = step.choices[answers[step.id]];
     if (!choice) continue;
-    fitPoints += choice.fit;
-    for (const [planId, pts] of Object.entries(choice.scores)) {
-      planScores[planId as PlanId] += pts ?? 0;
+    points += choice.points;
+    if (choice.blocker) blockers.push(choice.blocker);
+    if (choice.points >= 2) strengths.push(choice.strength ?? choice.label);
+    if (choice.addOn && !addOns.includes(choice.addOn)) {
+      addOns.push(choice.addOn);
     }
   }
 
-  const ranked = (Object.keys(planScores) as PlanId[]).sort((a, b) => {
-    if (planScores[b] !== planScores[a]) return planScores[b] - planScores[a];
-    return PLAN_RANK.indexOf(a) - PLAN_RANK.indexOf(b);
-  });
+  const scorePct = Math.round((points / MAX_POINTS) * 100);
+
+  const tier: FitTier =
+    blockers.length > 0
+      ? "notyet"
+      : points >= STRONG_THRESHOLD
+        ? "strong"
+        : points >= GOOD_THRESHOLD
+          ? "good"
+          : "notyet";
 
   return {
-    ranked,
-    fitPct: Math.round((fitPoints / MAX_FIT) * 100),
+    tier,
+    points,
+    maxPoints: MAX_POINTS,
+    scorePct,
+    blockers,
+    strengths: strengths.slice(0, 5),
+    addOns,
   };
-};
-
-/**
- * Only recommend a done-for-you or done-with-you engagement when the answers
- * actually point that way — otherwise people are told to run it themselves.
- */
-export const recommendPath = (
-  answers: Record<string, number>,
-): { path: PathRecommendation; reason?: string } => {
-  const signals: Record<PathId, number> = { managed: 0, inhouse: 0 };
-
-  for (const [stepId, choiceIdx] of Object.entries(answers)) {
-    const stepSignals = PATH_SIGNALS[stepId]?.[choiceIdx];
-    if (!stepSignals) continue;
-    for (const [id, pts] of Object.entries(stepSignals)) {
-      signals[id as PathId] += pts ?? 0;
-    }
-  }
-
-  if (Math.max(signals.managed, signals.inhouse) < 2) {
-    return { path: "none" };
-  }
-
-  const gap = signals.managed - signals.inhouse;
-  if (gap >= 2) return { path: "managed", reason: PATH_REASONS.managed };
-  if (gap <= -2) return { path: "inhouse", reason: PATH_REASONS.inhouse };
-  return { path: "both" };
 };

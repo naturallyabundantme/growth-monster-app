@@ -520,7 +520,7 @@ const SaaSPage = () => {
               >
                 <a href={SURVEY_LINK}>
                   <ClipboardCheck className="mr-2 h-4 w-4" />
-                  Take the deeper survey
+                  Check managed CRM fit
                 </a>
               </Button>
             </div>
@@ -600,7 +600,7 @@ const SaaSPage = () => {
                 href={SURVEY_LINK}
                 className="relative mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-primary-foreground/80 underline-offset-4 hover:text-primary-foreground hover:underline"
               >
-                Prefer a deeper look? Take the 2-minute suitability survey
+                Not sure if managed CRM fits? Take the 90-second fit check
                 <ArrowRight className="h-4 w-4" />
               </a>
             </div>

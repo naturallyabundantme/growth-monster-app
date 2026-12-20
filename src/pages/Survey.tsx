@@ -6,31 +6,31 @@ import { SectionLink } from "@/components/saas/SectionLink";
 const Survey = () => (
   <div className="min-h-screen bg-background text-foreground">
     <SEOHead
-      title="Growth Monster App Suitability Survey | Plan Recommendation"
-      description="A 2-minute suitability survey on your role, team, industry, goals and timeline. Get a written plan recommendation and an honest suitability score."
+      title="Managed CRM Fit Check | Growth Monster"
+      description="A 90-second fit check for Australian service businesses. Score your business against the Managed CRM offer, see the phase pricing, and book a 15-minute walkthrough."
       canonical="/survey"
       ogImage="https://vibe.filesafe.space/1797392340012962990/assets/d93a02a8-8d9a-4eaa-b0e7-996f44e95da0.png"
       schemaJson={{
         "@context": "https://schema.org",
         "@type": "WebApplication",
-        name: "Growth Monster App Suitability Survey",
+        name: "Growth Monster Managed CRM Fit Check",
         description:
-          "Two-minute suitability survey that recommends a Growth Monster App plan based on role, team size, industry, goals and timeline.",
+          "Self-qualification quiz that scores an Australian service business against the Managed CRM offer — business type, enquiry volume, follow-up, budget and readiness — and returns a strong fit, good fit or not quite yet outcome.",
         url: "https://growthmonster.org/survey",
         applicationCategory: "BusinessApplication",
-        offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+        offers: { "@type": "Offer", price: "0", priceCurrency: "AUD" },
       }}
     />
     <FlowHeader backLabel="Back to the app" />
     <SuitabilitySurvey />
     <div className="border-t border-border/40 py-8 text-center text-xs text-muted-foreground">
       <p>
-        Growth Monster App · Intro pricing available ·{" "}
+        Managed CRM &amp; growth systems · All pricing in AUD, ex GST ·{" "}
         <SectionLink
           href="/#pricing"
           className="font-semibold text-primary hover:underline"
         >
-          See all plans
+          See the app plans
         </SectionLink>
       </p>
     </div>

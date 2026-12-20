@@ -131,7 +131,7 @@ export const AppHeader = () => (
                   href={SURVEY_LINK}
                   className="rounded-lg px-3 py-3 text-lg font-semibold text-foreground transition-colors hover:bg-accent/60 hover:text-primary"
                 >
-                  Suitability survey
+                  Managed CRM fit check
                 </a>
               </SheetClose>
               <SheetClose asChild>

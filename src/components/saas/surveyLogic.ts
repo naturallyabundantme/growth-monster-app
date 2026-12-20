@@ -1,25 +1,30 @@
 /**
- * Managed CRM fit check — the self-qualification quiz for the done-for-you
- * offer (Australian service-based businesses, AUD ex GST).
+ * Managed vs self-serve fit check — the self-qualification quiz for the two
+ * ways to buy Growth Monster.
  *
- * Eight questions, three outcomes: Strong fit, Good fit — let's talk, and
- * Not quite yet. Hard blockers (product business, outside Australia, budget
- * below the entry point, still researching) always route to "Not quite yet".
+ * Route 1 — Managed (done for you): we build and run the CRM, speed-to-lead
+ * SMS, newsletters and reactivation. Australian service businesses only.
+ * Route 2 — Self-serve: the app platform, run by your own team or VA.
+ *
+ * Eight questions, two outcomes. Every answer carries a weight toward each
+ * route, so the result is a genuine split rather than a pass/fail score.
  */
 
-export type FitTier = "strong" | "good" | "notyet";
+export type RouteId = "managed" | "selfserve";
 export type AddOnSignal = "strategy" | "meta";
 
 export interface Choice {
   label: string;
   hint?: string;
-  /** 0–3 fit points. */
-  points: number;
-  /** Short phrase shown back to the visitor when this answer scores 3. */
-  strength?: string;
-  /** A hard disqualifier — any blocker caps the outcome at "not quite yet". */
-  blocker?: string;
-  /** Points at an optional add-on worth quoting on the call. */
+  /** 0–3 weight toward the managed (done-for-you) route. */
+  managed: number;
+  /** 0–3 weight toward the self-serve route. */
+  selfserve: number;
+  /** Shown back to the visitor when this answer supports the winning route. */
+  reason?: string;
+  /** A hard constraint that rules the managed route out entirely. */
+  managedBlocker?: string;
+  /** Points at an optional managed add-on worth quoting on the call. */
   addOn?: AddOnSignal;
 }
 
@@ -35,38 +40,42 @@ export const STEPS: SurveyStep[] = [
     id: "business",
     title: "What kind of business do you run?",
     subtitle:
-      "Managed CRM is built for service businesses that book jobs or appointments.",
+      "Managed is built for service businesses that book jobs or appointments.",
     choices: [
       {
         label: "Trade or home services",
         hint: "Plumbing, electrical, landscaping, cleaning, building",
-        points: 3,
-        strength: "Trade and home services — the market this is built for",
+        managed: 3,
+        selfserve: 1,
+        reason: "Trade and home services — booked jobs and high enquiry volume",
       },
       {
         label: "Professional services",
         hint: "Legal, accounting, consulting, agencies",
-        points: 3,
-        strength: "Professional services — the market this is built for",
+        managed: 3,
+        selfserve: 2,
+        reason: "Professional services — a booked-appointment business",
       },
       {
         label: "Health, beauty or wellness",
         hint: "Clinics, salons, allied health, coaching",
-        points: 3,
-        strength: "Health, beauty and wellness — a booked-appointment business",
+        managed: 3,
+        selfserve: 2,
+        reason: "Health, beauty and wellness — a booked-appointment business",
       },
       {
         label: "Another service business",
         hint: "Any business that books jobs or appointments",
-        points: 2,
-        strength: "A service business that books jobs",
+        managed: 2,
+        selfserve: 2,
       },
       {
         label: "Product-based or e-commerce",
         hint: "We sell products, not booked jobs",
-        points: 0,
-        blocker:
-          "Managed CRM is built for service businesses that book jobs and appointments — a product catalogue is a different build.",
+        managed: 0,
+        selfserve: 3,
+        reason:
+          "Product businesses are better served self-serve — the managed build is for booked jobs",
       },
     ],
   },
@@ -74,46 +83,60 @@ export const STEPS: SurveyStep[] = [
     id: "location",
     title: "Where do you operate?",
     subtitle:
-      "Phase 1 includes a dedicated Australian phone number and AU onboarding.",
+      "Managed includes a dedicated Australian phone number and AU onboarding.",
     choices: [
       {
         label: "Australia",
-        points: 3,
-        strength:
-          "Australian business — Phase 1 pricing and the AU number apply",
+        managed: 3,
+        selfserve: 1,
+        reason: "Australian business — managed pricing and the AU number apply",
       },
       {
         label: "Australia and New Zealand",
-        points: 2,
-        strength: "Australian and NZ operations",
+        managed: 2,
+        selfserve: 2,
+        reason: "Australian and NZ operations",
       },
       {
         label: "Outside Australia",
-        points: 0,
-        blocker:
-          "Phase 1 pricing, the dedicated AU phone number and our onboarding are set up for Australian businesses.",
+        managed: 0,
+        selfserve: 3,
+        managedBlocker:
+          "Managed includes a dedicated Australian phone number and AU onboarding, so it is only available to Australian businesses. The app itself works anywhere.",
       },
     ],
   },
   {
     id: "team",
-    title: "How big is the team that would use it?",
+    title: "How many people would use the system?",
+    subtitle: "This tells us whether you have people to run it day to day.",
     choices: [
-      { label: "Just me", points: 1 },
+      {
+        label: "Just me",
+        hint: "No team behind me",
+        managed: 2,
+        selfserve: 2,
+      },
       {
         label: "2 – 5 people",
-        points: 2,
-        strength: "A small team of 2–5",
+        hint: "Small team, no dedicated marketer",
+        managed: 3,
+        selfserve: 1,
+        reason: "A small team with nobody dedicated to running the pipeline",
       },
       {
         label: "6 – 20 people",
-        points: 3,
-        strength: "A team of 6–20 people to run the pipeline",
+        hint: "There is someone who could own it",
+        managed: 1,
+        selfserve: 3,
+        reason: "A team of 6–20 with people who can run the pipeline",
       },
       {
         label: "More than 20",
-        points: 3,
-        strength: "A team of more than 20 to run the pipeline",
+        hint: "We have internal marketing or ops capacity",
+        managed: 0,
+        selfserve: 3,
+        reason: "More than 20 people — internal capacity to run it yourselves",
       },
     ],
   },
@@ -122,49 +145,70 @@ export const STEPS: SurveyStep[] = [
     title: "How many new enquiries do you get in a typical month?",
     subtitle: "Rough numbers are fine — this sets the size of the machine.",
     choices: [
-      { label: "Under 20", points: 1 },
+      {
+        label: "Under 20",
+        managed: 1,
+        selfserve: 3,
+        reason: "Low enquiry volume — self-serve is enough at this size",
+      },
       {
         label: "20 – 50",
-        points: 2,
-        strength: "20–50 new enquiries a month",
+        managed: 2,
+        selfserve: 2,
+        reason: "20–50 new enquiries a month",
       },
       {
         label: "50 – 150",
-        points: 3,
-        strength: "50–150 new enquiries a month",
+        managed: 3,
+        selfserve: 1,
+        reason: "50–150 new enquiries a month — enough to justify management",
       },
       {
         label: "More than 150",
-        points: 3,
-        strength: "More than 150 new enquiries a month",
+        managed: 3,
+        selfserve: 0,
+        reason: "More than 150 enquiries a month — too much to handle manually",
       },
-      { label: "We do not track it", points: 0 },
+      {
+        label: "We do not track it",
+        managed: 1,
+        selfserve: 3,
+        reason:
+          "No enquiry tracking yet — start on the app and measure before paying for management",
+      },
     ],
   },
   {
     id: "followup",
-    title: "How do you handle follow-up today?",
+    title: "How is follow-up handled today?",
+    subtitle: "Be honest — this is usually where the money leaks.",
     choices: [
       {
         label: "Spreadsheets, inbox and memory",
         hint: "Nothing is really connected",
-        points: 3,
-        strength: "Follow-up is still manual — the biggest gap we close",
+        managed: 3,
+        selfserve: 1,
+        reason: "Follow-up still depends on someone remembering",
       },
       {
         label: "One CRM, but it is all manual",
         hint: "Someone has to remember to follow up",
-        points: 2,
-        strength: "A CRM that is still manual",
+        managed: 2,
+        selfserve: 2,
+        reason: "A CRM that is still manual",
       },
       {
         label: "A patchwork of tools that do not talk",
-        points: 3,
-        strength: "Tools that do not talk to each other",
+        managed: 3,
+        selfserve: 2,
+        reason: "Tools that do not talk to each other",
       },
       {
         label: "Mostly automated already",
-        points: 1,
+        hint: "We manage it ourselves",
+        managed: 0,
+        selfserve: 3,
+        reason: "Follow-up is already automated — you can run the platform",
       },
     ],
   },
@@ -175,63 +219,95 @@ export const STEPS: SurveyStep[] = [
       {
         label: "Slow follow-up on new enquiries",
         hint: "Leads go cold before anyone calls",
-        points: 3,
-        strength: "Slow follow-up is costing you jobs",
+        managed: 3,
+        selfserve: 1,
+        reason: "Slow follow-up is costing you jobs",
       },
       {
         label: "Quiet months and no repeat work",
         hint: "The database goes unused",
-        points: 3,
-        strength: "A database waiting to be reactivated",
+        managed: 3,
+        selfserve: 1,
+        reason: "A database waiting to be reactivated",
       },
       {
         label: "Quotes and leads slipping through",
-        points: 3,
-        strength: "Quotes and leads slipping through the pipeline",
+        managed: 2,
+        selfserve: 2,
+        reason: "Quotes and leads slipping through the pipeline",
       },
       {
         label: "No visibility into what is working",
-        points: 2,
-        strength: "No visibility into what is working",
+        managed: 1,
+        selfserve: 3,
+        reason: "No visibility into what is working",
         addOn: "strategy",
+      },
+      {
+        label: "No time or team to build and run it",
+        hint: "We need it handled for us",
+        managed: 3,
+        selfserve: 0,
+        reason: "No time or team to build and run the systems",
       },
       {
         label: "Not enough leads at the top",
         hint: "We need more conversations to start",
-        points: 1,
+        managed: 2,
+        selfserve: 2,
         addOn: "meta",
       },
     ],
   },
   {
     id: "budget",
-    title: "What monthly investment feels right for a managed service?",
+    title: "What monthly investment feels right?",
     subtitle:
-      "Phase 1 is $2,997/mo for the first 90 days, then $1,997/mo. All pricing in AUD, ex GST.",
+      "Managed starts at $2,997/mo for the first 90 days, then $1,997/mo. Self-serve starts at $7/mo. All pricing in AUD, ex GST.",
     choices: [
       {
         label: "Under $500",
-        points: 0,
-        blocker:
-          "Managed CRM starts at $2,997/mo. Below that, the Growth Monster App on its own is the better spend.",
+        managed: 0,
+        selfserve: 3,
+        managedBlocker:
+          "Managed starts at $2,997/mo for the first 90 days. Under $2,000/mo the self-serve app is the honest answer — you can upgrade to managed once the budget is there.",
+        reason:
+          "Budget below the managed entry point — self-serve is the right spend",
       },
-      { label: "$500 – $1,500", points: 1 },
+      {
+        label: "$500 – $1,500",
+        managed: 0,
+        selfserve: 3,
+        managedBlocker:
+          "Managed starts at $2,997/mo for the first 90 days. Under $2,000/mo the self-serve app is the honest answer — you can upgrade to managed once the budget is there.",
+        reason:
+          "Budget below the managed entry point — self-serve is the right spend",
+      },
       {
         label: "$1,500 – $2,000",
-        points: 2,
-        strength: "Budget close to the Phase 1 rate",
+        managed: 1,
+        selfserve: 3,
+        managedBlocker:
+          "Managed starts at $2,997/mo for the first 90 days. Under $2,000/mo the self-serve app is the honest answer — you can upgrade to managed once the budget is there.",
+        reason: "Budget just under the managed entry point",
       },
       {
         label: "$2,000 – $3,000",
-        points: 3,
-        strength: "Budget fits Phase 1 without stretching",
+        managed: 3,
+        selfserve: 1,
+        reason: "Budget fits Phase 1 without stretching",
       },
       {
         label: "$3,000+",
-        points: 3,
-        strength: "Budget fits Phase 1 with room for add-ons",
+        managed: 3,
+        selfserve: 0,
+        reason: "Budget fits Phase 1 with room for add-ons",
       },
-      { label: "Not sure yet", points: 1 },
+      {
+        label: "Not sure yet",
+        managed: 1,
+        selfserve: 2,
+      },
     ],
   },
   {
@@ -240,100 +316,197 @@ export const STEPS: SurveyStep[] = [
     choices: [
       {
         label: "This month",
-        points: 3,
-        strength: "Ready to start this month",
+        managed: 3,
+        selfserve: 1,
+        reason: "Ready to start this month",
       },
       {
         label: "Next 30 – 60 days",
-        points: 3,
-        strength: "Ready to start in the next 30–60 days",
+        managed: 3,
+        selfserve: 1,
+        reason: "Ready to start in the next 30–60 days",
       },
       {
         label: "Next quarter",
-        points: 2,
-        strength: "Ready to start next quarter",
+        managed: 2,
+        selfserve: 2,
+        reason: "Ready to start next quarter",
       },
       {
         label: "Just researching for now",
-        points: 0,
-        blocker:
-          "You are still researching — come back when you have a start date in mind and we will build it then.",
+        managed: 0,
+        selfserve: 3,
+        reason:
+          "Still researching — start self-serve now and upgrade to managed when you have a start date",
       },
     ],
   },
 ];
 
-export const MAX_POINTS = STEPS.length * 3;
-export const STRONG_THRESHOLD = 20;
-export const GOOD_THRESHOLD = 13;
+export const MAX_ROUTE_POINTS = STEPS.length * 3;
 
-export const TIER_COPY: Record<
-  FitTier,
+export const ROUTE_COPY: Record<
+  RouteId,
   { label: string; headline: string; body: string }
 > = {
-  strong: {
-    label: "Strong fit",
-    headline: "Managed CRM is built for a business like yours",
-    body: "You are an Australian service business with real enquiry volume and follow-up that still depends on someone remembering. That is exactly the gap the managed core closes — and the reactivation campaign gives you revenue back inside the first 30 days.",
+  managed: {
+    label: "Managed — done for you",
+    headline: "You want it built and run for you",
+    body: "Your answers point to the managed path: real enquiry volume, follow-up that still depends on someone remembering, and a budget that covers a team doing the work. We build the machine, run it, and report on it — one invoice, no surprise rebilling.",
   },
-  good: {
-    label: "Good fit — let's talk",
-    headline: "Most of the pieces are already in place",
-    body: "There is a real gap we can close, but one or two answers need a conversation before we quote. A 15-minute walkthrough is enough to tell you honestly whether Phase 1 makes sense for your business.",
-  },
-  notyet: {
-    label: "Not quite yet",
-    headline: "This is not the right spend for you today",
-    body: "We would rather tell you now than sell you a retainer you resent. Fix what is missing below and come back — Phase 1 will make a lot more sense then.",
+  selfserve: {
+    label: "Self-serve — you run it",
+    headline: "You want the platform, not a retainer",
+    body: "Your answers point to the self-serve path: you have the people, the budget or the appetite to run the system yourself. Four tiers, all with every CRM feature plus the Learning Hub, the Process Resource Library and the 24/7 support portal — Starter and Growth are self-paced, Pro and Pro+ add a 1-on-1 onboarding session and a custom website build.",
   },
 };
 
+/** Self-serve tiers, grouped by how much onboarding is included. */
+export type SelfServeGroupId = "starter" | "pro";
+
+export type SelfServeTier = {
+  name: string;
+  price: string;
+  unit: string;
+  group: SelfServeGroupId;
+  note: string;
+  onboarding: string;
+  intro: boolean;
+};
+
+export const SELF_SERVE_GROUPS: {
+  id: SelfServeGroupId;
+  label: string;
+  onboarding: string;
+  desc: string;
+  value?: string;
+}[] = [
+  {
+    id: "starter",
+    label: "Starter plans",
+    onboarding: "Self-paced onboarding",
+    desc: "Step-by-step setup instructions and the Learning Hub — you build it at your own pace, with no 1-on-1 sessions.",
+  },
+  {
+    id: "pro",
+    label: "Pro plans",
+    onboarding: "1-on-1 onboarding + custom website",
+    desc: "A 1-on-1 onboarding session with our team, plus a custom website build — both included in the plan price.",
+    value: "$1,500 onboarding + $997 website",
+  },
+];
+
+export const SELF_SERVE_TIERS: SelfServeTier[] = [
+  {
+    name: "Starter",
+    price: "$7",
+    unit: "/mo",
+    group: "starter",
+    onboarding: "Self-paced onboarding — step-by-step setup instructions",
+    note: "1 user · 1,500 contacts · all CRM features",
+    intro: true,
+  },
+  {
+    name: "Growth",
+    price: "$27",
+    unit: "/mo",
+    group: "starter",
+    onboarding: "Self-paced onboarding — step-by-step setup instructions",
+    note: "2 users · 3,000 contacts · all CRM features",
+    intro: true,
+  },
+  {
+    name: "Pro",
+    price: "$167",
+    unit: "/mo",
+    group: "pro",
+    onboarding:
+      "1-on-1 onboarding session (valued at $1,500) + custom website build (valued at $997)",
+    note: "10 users · 10,000 contacts · 30-day free trial",
+    intro: false,
+  },
+  {
+    name: "Pro+",
+    price: "$197",
+    unit: "/mo",
+    group: "pro",
+    onboarding:
+      "1-on-1 onboarding session (valued at $1,500) + custom website build (valued at $997)",
+    note: "Unlimited users & contacts · 1 live growth session a month",
+    intro: false,
+  },
+];
+
 export type QuizResult = {
-  tier: FitTier;
-  points: number;
-  maxPoints: number;
-  scorePct: number;
+  route: RouteId;
+  managedPoints: number;
+  selfservePoints: number;
+  /** Share of all route points that leaned managed, 0–100. */
+  managedPct: number;
+  selfservePct: number;
+  /** How decisive the split was, 50–100. */
+  confidencePct: number;
+  closeCall: boolean;
+  reasons: string[];
   blockers: string[];
-  strengths: string[];
   addOns: AddOnSignal[];
 };
 
-/** Scores the fit check and returns the outcome tier plus the reasons why. */
+/** Scores the answers and routes the visitor to managed or self-serve. */
 export const scoreQuiz = (answers: Record<string, number>): QuizResult => {
-  let points = 0;
+  let managedPoints = 0;
+  let selfservePoints = 0;
+  const reasons: string[] = [];
   const blockers: string[] = [];
-  const strengths: string[] = [];
   const addOns: AddOnSignal[] = [];
 
   for (const step of STEPS) {
     const choice = step.choices[answers[step.id]];
     if (!choice) continue;
-    points += choice.points;
-    if (choice.blocker) blockers.push(choice.blocker);
-    if (choice.points >= 2) strengths.push(choice.strength ?? choice.label);
+    managedPoints += choice.managed;
+    selfservePoints += choice.selfserve;
+    if (choice.managedBlocker) blockers.push(choice.managedBlocker);
     if (choice.addOn && !addOns.includes(choice.addOn)) {
       addOns.push(choice.addOn);
     }
   }
 
-  const scorePct = Math.round((points / MAX_POINTS) * 100);
+  const total = managedPoints + selfservePoints || 1;
+  const managedPct = Math.round((managedPoints / total) * 100);
+  const selfservePct = 100 - managedPct;
 
-  const tier: FitTier =
+  /* A hard constraint always wins over the point split. */
+  const route: RouteId =
     blockers.length > 0
-      ? "notyet"
-      : points >= STRONG_THRESHOLD
-        ? "strong"
-        : points >= GOOD_THRESHOLD
-          ? "good"
-          : "notyet";
+      ? "selfserve"
+      : managedPoints > selfservePoints
+        ? "managed"
+        : "selfserve";
+
+  const winning = route === "managed" ? managedPoints : selfservePoints;
+  const confidencePct = Math.round((winning / total) * 100);
+
+  /* Reasons only make sense for the route that won. */
+  for (const step of STEPS) {
+    const choice = step.choices[answers[step.id]];
+    if (!choice?.reason) continue;
+    const supports =
+      route === "managed"
+        ? choice.managed > choice.selfserve
+        : choice.selfserve >= choice.managed;
+    if (supports) reasons.push(choice.reason);
+  }
 
   return {
-    tier,
-    points,
-    maxPoints: MAX_POINTS,
-    scorePct,
+    route,
+    managedPoints,
+    selfservePoints,
+    managedPct,
+    selfservePct,
+    confidencePct,
+    closeCall: Math.abs(managedPoints - selfservePoints) <= 2,
+    reasons: reasons.slice(0, 5),
     blockers,
-    strengths: strengths.slice(0, 5),
     addOns,
   };
 };

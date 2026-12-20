@@ -1,20 +1,26 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
+import { hasIntroAccess } from "@/lib/introAccess";
 import {
   AlertCircle,
   ArrowLeft,
   ArrowRight,
+  Briefcase,
   CalendarCheck,
   CircleCheck,
   ClipboardCheck,
+  Lock,
   RotateCcw,
   Sparkles,
   Target,
+  Users,
 } from "lucide-react";
 import {
   DIAGNOSTIC_LINK,
   GROWTH_AUDIT_LINK,
+  INTRO_OPTIN_LINK,
+  INTRO_PLANS_LINK,
   MANAGED_CRM_PROPOSAL_LINK,
 } from "./data";
 import {
@@ -24,22 +30,23 @@ import {
 } from "./managedCrmProposal";
 import { SectionLink } from "./SectionLink";
 import {
+  ROUTE_COPY,
+  SELF_SERVE_GROUPS,
+  SELF_SERVE_TIERS,
   STEPS,
-  TIER_COPY,
   scoreQuiz,
   type AddOnSignal,
-  type FitTier,
+  type RouteId,
 } from "./surveyLogic";
 
-const TIER_ICON: Record<FitTier, typeof Target> = {
-  strong: Sparkles,
-  good: CalendarCheck,
-  notyet: AlertCircle,
+const ROUTE_ICON: Record<RouteId, typeof Target> = {
+  managed: Briefcase,
+  selfserve: Users,
 };
 
 /**
- * Managed CRM fit check — eight questions that qualify an Australian service
- * business for the done-for-you offer before anyone gets on a call.
+ * Managed vs self-serve fit check — eight questions that route an Australian
+ * service business to the done-for-you managed build or the self-serve app.
  */
 export const SuitabilitySurvey = () => {
   const [step, setStep] = useState(0);
@@ -69,26 +76,27 @@ export const SuitabilitySurvey = () => {
         <div className="text-center">
           <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/10 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.18em] text-primary">
             <Target className="h-3.5 w-3.5" />
-            Managed CRM fit check
+            Managed vs self-serve
           </div>
           <h1 className="mb-5 text-3xl font-extrabold tracking-tight text-foreground md:text-5xl">
-            Is Managed CRM{" "}
+            Managed or self-serve —{" "}
             <span className="bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent">
-              right for your business
+              which fits your business
             </span>
             ?
           </h1>
           <p className="mx-auto mb-8 max-w-xl text-lg leading-relaxed text-muted-foreground">
-            Eight questions on your business, enquiry volume, follow-up and
-            budget. You get a straight fit score, the phase pricing, and an
-            honest answer — including when this is not the right spend for you.
+            Eight questions on your business, team, enquiry volume, follow-up
+            and budget. You get routed to one of two paths — a managed build we
+            run for you, or the self-serve app your team runs itself — with the
+            pricing for that path.
           </p>
           <Button
             size="lg"
             onClick={() => setStep(1)}
             className="rounded-full px-8 py-6 text-base font-bold shadow-[0_0_30px_-5px_hsl(var(--primary))]"
           >
-            Start the fit check
+            Start the check
             <ArrowRight className="ml-2 h-5 w-5" />
           </Button>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4 text-sm text-muted-foreground">
@@ -106,10 +114,9 @@ export const SuitabilitySurvey = () => {
             </span>
           </div>
           <p className="mx-auto mt-8 max-w-lg text-xs leading-relaxed text-muted-foreground">
-            Built for Australian service-based businesses — trades, home
-            services, professional services, health and wellness. Managed CRM is
-            a service priced separately from your Growth Monster App
-            subscription.
+            Managed is built for Australian service-based businesses — trades,
+            home services, professional services, health and wellness. It is a
+            service priced separately from your Growth Monster App subscription.
           </p>
         </div>
       </div>
@@ -119,12 +126,10 @@ export const SuitabilitySurvey = () => {
   /* Results */
   if (isResults) {
     const result = scoreQuiz(answers);
-    const copy = TIER_COPY[result.tier];
-    const Icon = TIER_ICON[result.tier];
-    const showPricing = result.tier !== "notyet";
-    const addOnCards = PROPOSAL_ADDONS.filter((_, i) =>
-      result.addOns.includes((i === 0 ? "strategy" : "meta") as AddOnSignal),
-    );
+    const copy = ROUTE_COPY[result.route];
+    const Icon = ROUTE_ICON[result.route];
+    const isManaged = result.route === "managed";
+    const introAccess = hasIntroAccess();
 
     return (
       <div className="mx-auto w-full max-w-3xl px-4 py-16">
@@ -145,29 +150,61 @@ export const SuitabilitySurvey = () => {
           </p>
         </div>
 
-        {/* Fit score */}
+        {/* Route split */}
         <div className="mb-6 rounded-2xl border border-border/60 bg-card p-6 shadow-sm">
-          <div className="mb-2 flex items-center justify-between">
+          <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
             <span className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
-              Fit score
+              Your route
             </span>
             <span className="text-sm font-bold text-primary">
-              {result.scorePct}% · {copy.label}
+              {result.managedPct}% managed · {result.selfservePct}% self-serve
             </span>
           </div>
-          <Progress value={result.scorePct} className="h-2" />
+          <div className="flex h-2 overflow-hidden rounded-full bg-muted">
+            <div
+              className="h-full bg-primary"
+              style={{ width: `${result.managedPct}%` }}
+            />
+            <div
+              className="h-full bg-foreground/25"
+              style={{ width: `${result.selfservePct}%` }}
+            />
+          </div>
+          <div className="mt-3 flex items-center justify-between text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
+            <span>Managed · done for you</span>
+            <span>Self-serve · you run it</span>
+          </div>
           <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
-            {result.points} of {result.maxPoints} fit points across business
-            type, location, team, enquiry volume, follow-up, challenge, budget
-            and readiness.
+            {result.managedPoints} managed points vs {result.selfservePoints}{" "}
+            self-serve points across business, location, team, enquiry volume,
+            follow-up, challenge, budget and readiness.
+            {result.closeCall &&
+              " This one is close — a 15-minute call will settle it faster than another quiz."}
           </p>
         </div>
 
         {/* Why */}
-        {result.blockers.length > 0 ? (
+        {result.reasons.length > 0 && (
           <div className="mb-6 rounded-2xl border border-border/60 bg-muted/40 p-6">
             <h2 className="mb-3 text-sm font-bold uppercase tracking-wider text-muted-foreground">
-              What is missing
+              Why this route
+            </h2>
+            <ul className="space-y-2.5">
+              {result.reasons.map((reason) => (
+                <li key={reason} className="flex items-start gap-2 text-sm">
+                  <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                  <span className="text-muted-foreground">{reason}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        {/* Blockers */}
+        {result.blockers.length > 0 && (
+          <div className="mb-6 rounded-2xl border border-border/60 bg-muted/40 p-6">
+            <h2 className="mb-3 text-sm font-bold uppercase tracking-wider text-muted-foreground">
+              Why self-serve fits better
             </h2>
             <ul className="space-y-2.5">
               {result.blockers.map((blocker) => (
@@ -178,28 +215,14 @@ export const SuitabilitySurvey = () => {
               ))}
             </ul>
           </div>
-        ) : (
-          <div className="mb-6 rounded-2xl border border-border/60 bg-muted/40 p-6">
-            <h2 className="mb-3 text-sm font-bold uppercase tracking-wider text-muted-foreground">
-              What already lines up
-            </h2>
-            <ul className="space-y-2.5">
-              {result.strengths.map((strength) => (
-                <li key={strength} className="flex items-start gap-2 text-sm">
-                  <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                  <span className="text-muted-foreground">{strength}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
         )}
 
-        {showPricing ? (
+        {isManaged ? (
           <>
             {/* Phase pricing */}
             <div className="mb-6">
               <h2 className="mb-2 text-center text-sm font-bold uppercase tracking-wider text-muted-foreground">
-                What it costs
+                Managed pricing
               </h2>
               <p className="mx-auto mb-5 max-w-lg text-center text-sm text-muted-foreground">
                 Start month-to-month for 90 days. Once the system is booking
@@ -246,7 +269,7 @@ export const SuitabilitySurvey = () => {
             {/* Add-ons */}
             <div className="mb-6 rounded-2xl border border-border/60 bg-card p-6 shadow-sm">
               <h2 className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
-                {addOnCards.length > 0
+                {result.addOns.length > 0
                   ? "Add-ons worth quoting on your call"
                   : "Optional add-ons"}
               </h2>
@@ -286,8 +309,8 @@ export const SuitabilitySurvey = () => {
               </div>
               <p className="mt-4 text-xs leading-relaxed text-muted-foreground">
                 {PROPOSAL_AUD_NOTE}. Ad spend is paid directly to Meta — we
-                never mark it up. Managed CRM is a service priced separately
-                from your app subscription.
+                never mark it up. Managed is a service priced separately from
+                your app subscription.
               </p>
             </div>
 
@@ -328,41 +351,197 @@ export const SuitabilitySurvey = () => {
             </div>
           </>
         ) : (
-          /* Not quite yet */
-          <div className="rounded-3xl border border-border/60 bg-card p-7 shadow-sm md:p-9">
-            <h2 className="text-xl font-bold text-foreground md:text-2xl">
-              What to do instead
-            </h2>
-            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-              Start on the app and build the system yourself with the Learning
-              Hub, the Process Resource Library and the 24/7 support portal — or
-              come back for a walkthrough when your enquiry volume, database or
-              budget has moved. We will still be here.
-            </p>
-            <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+          <>
+            {/* Self-serve tiers, grouped by onboarding */}
+            <div className="mb-6">
+              <h2 className="mb-2 text-center text-sm font-bold uppercase tracking-wider text-muted-foreground">
+                Self-serve pricing
+              </h2>
+              <p className="mx-auto mb-5 max-w-lg text-center text-sm text-muted-foreground">
+                You run the platform, your team runs the pipeline. Four tiers —
+                the difference is onboarding. Starter and Growth are self-paced;
+                Pro and Pro+ include a 1-on-1 onboarding session and a custom
+                website build.
+              </p>
+              <div className="space-y-4">
+                {SELF_SERVE_GROUPS.map((group) => (
+                  <div
+                    key={group.id}
+                    className={`rounded-2xl border bg-card p-5 shadow-sm ${
+                      group.id === "pro"
+                        ? "border-primary/40 ring-1 ring-primary/20"
+                        : "border-border/60"
+                    }`}
+                  >
+                    <div className="flex flex-wrap items-baseline justify-between gap-2">
+                      <div className="flex items-center gap-2">
+                        {group.id === "pro" ? (
+                          <Sparkles className="h-4 w-4 text-primary" />
+                        ) : (
+                          <CalendarCheck className="h-4 w-4 text-primary" />
+                        )}
+                        <h3 className="text-sm font-bold uppercase tracking-wider text-foreground">
+                          {group.label}
+                        </h3>
+                      </div>
+                      {group.value && (
+                        <span className="text-[11px] font-bold text-primary">
+                          {group.value}
+                        </span>
+                      )}
+                    </div>
+                    <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
+                      {group.desc}
+                    </p>
+                    <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
+                      {SELF_SERVE_TIERS.filter(
+                        (tier) => tier.group === group.id,
+                      ).map((tier) => {
+                        const locked = tier.intro && !introAccess;
+                        return (
+                          <div
+                            key={tier.name}
+                            className="rounded-xl border border-border/60 bg-background p-4"
+                          >
+                            <div className="flex items-baseline justify-between gap-2">
+                              <h4 className="text-base font-bold text-foreground">
+                                {tier.name}
+                              </h4>
+                              {tier.intro && (
+                                <span className="rounded-full border border-border/70 px-2 py-0.5 text-[9px] font-bold uppercase tracking-[0.14em] text-muted-foreground">
+                                  Intro
+                                </span>
+                              )}
+                            </div>
+                            <div className="mt-2 flex items-baseline gap-1">
+                              {locked ? (
+                                <span className="inline-flex items-center gap-1.5 text-sm font-bold text-muted-foreground">
+                                  <Lock className="h-3.5 w-3.5" />
+                                  Unlock to see intro pricing
+                                </span>
+                              ) : (
+                                <>
+                                  <span className="text-2xl font-black text-foreground">
+                                    {tier.price}
+                                  </span>
+                                  <span className="text-xs font-bold text-muted-foreground">
+                                    {tier.unit}
+                                  </span>
+                                </>
+                              )}
+                            </div>
+                            <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
+                              {tier.note}
+                            </p>
+                            <p className="mt-2 flex items-start gap-1.5 text-[11px] leading-relaxed text-muted-foreground">
+                              <CircleCheck className="mt-0.5 h-3 w-3 shrink-0 text-primary" />
+                              {tier.onboarding}
+                            </p>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  </div>
+                ))}
+              </div>
+              <p className="mt-4 text-center text-xs leading-relaxed text-muted-foreground">
+                {introAccess ? (
+                  "All pricing in AUD, ex GST."
+                ) : (
+                  <>
+                    Starter and Growth are intro plans —{" "}
+                    <a
+                      href={INTRO_OPTIN_LINK}
+                      className="font-semibold text-primary hover:underline"
+                    >
+                      unlock intro pricing
+                    </a>{" "}
+                    to see them. All pricing in AUD, ex GST.
+                  </>
+                )}
+              </p>
+            </div>
+
+            {/* CTA */}
+            <div className="rounded-3xl border-2 border-primary/30 bg-gradient-to-br from-primary/5 to-transparent p-7 shadow-lg md:p-9">
+              <h2 className="text-xl font-bold text-foreground md:text-2xl">
+                View the self-serve plans
+              </h2>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                Pick the plan that matches your team size and contact volume,
+                and start building the system yourself with the Learning Hub and
+                the Process Resource Library behind you.
+              </p>
+              <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+                <Button
+                  asChild
+                  size="lg"
+                  className="rounded-full px-8 py-6 text-base font-bold shadow-[0_0_30px_-5px_hsl(var(--primary))]"
+                >
+                  <a href={INTRO_PLANS_LINK}>
+                    View self-serve plans
+                    <ArrowRight className="ml-2 h-5 w-5" />
+                  </a>
+                </Button>
+                <Button
+                  asChild
+                  size="lg"
+                  variant="outline"
+                  className="rounded-full border-primary/25 px-8 py-6 text-base font-bold hover:bg-primary/10 hover:text-primary"
+                >
+                  <SectionLink href="/#pricing">
+                    See plans on the homepage
+                  </SectionLink>
+                </Button>
+              </div>
+            </div>
+          </>
+        )}
+
+        {/* The other path */}
+        <div className="mt-6 rounded-2xl border border-border/60 bg-card p-6 text-center shadow-sm">
+          <h2 className="text-sm font-bold uppercase tracking-wider text-muted-foreground">
+            {isManaged
+              ? "Prefer to run it yourself?"
+              : "Rather have it handled?"}
+          </h2>
+          <p className="mx-auto mt-2 max-w-lg text-sm leading-relaxed text-muted-foreground">
+            {isManaged
+              ? "The self-serve app gives you every CRM feature, plus the Learning Hub and SOP library to build it yourself — Starter and Growth are intro plans that unlock after a quick opt-in."
+              : "Managed starts at $2,997/mo for the first 90 days, then $1,997/mo — we build it, run it and report on it for you."}
+          </p>
+          <div className="mt-4 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            {isManaged ? (
               <Button
                 asChild
-                size="lg"
-                className="rounded-full px-8 py-6 text-base font-bold shadow-[0_0_30px_-5px_hsl(var(--primary))]"
-              >
-                <SectionLink href="/#pricing">
-                  See the app plans
-                  <ArrowRight className="ml-2 h-5 w-5" />
-                </SectionLink>
-              </Button>
-              <Button
-                asChild
-                size="lg"
                 variant="outline"
-                className="rounded-full border-primary/25 px-8 py-6 text-base font-bold hover:bg-primary/10 hover:text-primary"
+                className="rounded-full border-primary/25 font-bold hover:bg-primary/10 hover:text-primary"
               >
-                <a href={MANAGED_CRM_PROPOSAL_LINK}>
-                  Read what Managed CRM includes
+                <a href={INTRO_PLANS_LINK}>See self-serve plans</a>
+              </Button>
+            ) : (
+              <Button
+                asChild
+                variant="outline"
+                className="rounded-full border-primary/25 font-bold hover:bg-primary/10 hover:text-primary"
+              >
+                <a
+                  href={GROWTH_AUDIT_LINK}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Book a 15-minute walkthrough
                 </a>
               </Button>
-            </div>
+            )}
+            <a
+              href={MANAGED_CRM_PROPOSAL_LINK}
+              className="text-sm font-semibold text-primary hover:underline"
+            >
+              Read what managed includes
+            </a>
           </div>
-        )}
+        </div>
 
         <div className="mt-8 flex flex-col items-center justify-center gap-4 text-center sm:flex-row">
           <Button
@@ -371,7 +550,7 @@ export const SuitabilitySurvey = () => {
             className="text-muted-foreground hover:text-foreground"
           >
             <RotateCcw className="mr-2 h-4 w-4" />
-            Retake the fit check
+            Retake the check
           </Button>
           <a
             href={DIAGNOSTIC_LINK}

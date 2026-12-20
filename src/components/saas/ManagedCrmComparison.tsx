@@ -16,10 +16,7 @@ export const COMPARISON_ID = "comparison";
 const renderValue = (value: ComparisonValue) => {
   if (value === true) {
     return (
-      <Check
-        className="mx-auto h-4 w-4 text-primary"
-        aria-label="Included"
-      />
+      <Check className="mx-auto h-4 w-4 text-primary" aria-label="Included" />
     );
   }
   if (value === false) {
@@ -218,9 +215,8 @@ export const ManagedCrmComparison = () => (
             <PhaseHeader column={column} compact />
             <ul className="mt-5 flex-1 space-y-2 border-t border-border/60 pt-5">
               {PROPOSAL_COMPARISON_ROWS.map((row) => {
-                const value = row.values[
-                  PROPOSAL_COMPARISON_COLUMNS.indexOf(column)
-                ];
+                const value =
+                  row.values[PROPOSAL_COMPARISON_COLUMNS.indexOf(column)];
                 return (
                   <li
                     key={row.label}

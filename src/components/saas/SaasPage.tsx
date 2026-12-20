@@ -600,7 +600,7 @@ const SaaSPage = () => {
                 href={SURVEY_LINK}
                 className="relative mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-primary-foreground/80 underline-offset-4 hover:text-primary-foreground hover:underline"
               >
-                Not sure if managed CRM fits? Take the 90-second fit check
+                Managed or self-serve? Take the 90-second check
                 <ArrowRight className="h-4 w-4" />
               </a>
             </div>

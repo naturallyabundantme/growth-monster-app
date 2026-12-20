@@ -6,16 +6,16 @@ import { SectionLink } from "@/components/saas/SectionLink";
 const Survey = () => (
   <div className="min-h-screen bg-background text-foreground">
     <SEOHead
-      title="Managed CRM Fit Check | Growth Monster"
-      description="A 90-second fit check for Australian service businesses. Score your business against the Managed CRM offer, see the phase pricing, and book a 15-minute walkthrough."
+      title="Managed vs Self-Serve Check | Growth Monster"
+      description="A 90-second check for Australian service businesses. Eight questions route you to Managed CRM (from $2,997/mo) or the four self-serve plans, with pricing and a 15-minute walkthrough."
       canonical="/survey"
       ogImage="https://vibe.filesafe.space/1797392340012962990/assets/d93a02a8-8d9a-4eaa-b0e7-996f44e95da0.png"
       schemaJson={{
         "@context": "https://schema.org",
         "@type": "WebApplication",
-        name: "Growth Monster Managed CRM Fit Check",
+        name: "Growth Monster Managed vs Self-Serve Check",
         description:
-          "Self-qualification quiz that scores an Australian service business against the Managed CRM offer — business type, enquiry volume, follow-up, budget and readiness — and returns a strong fit, good fit or not quite yet outcome.",
+          "Self-qualification quiz that routes an Australian service business to the done-for-you Managed CRM phases or the four self-serve plans, based on team, enquiry volume, follow-up, budget and readiness.",
         url: "https://growthmonster.org/survey",
         applicationCategory: "BusinessApplication",
         offers: { "@type": "Offer", price: "0", priceCurrency: "AUD" },

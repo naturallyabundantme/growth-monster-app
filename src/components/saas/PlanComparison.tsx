@@ -327,7 +327,7 @@ export const PlanComparison = ({
                 variant="outline"
                 className="rounded-full border-primary/30 font-semibold hover:bg-primary/10 hover:text-primary"
               >
-                <a href={SURVEY_LINK}>Managed CRM fit check</a>
+                <a href={SURVEY_LINK}>Managed vs self-serve check</a>
               </Button>
             </div>
           </div>

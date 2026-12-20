@@ -186,7 +186,7 @@ export const QUESTIONS: Question[] = [
       },
       {
         label: "Run it for me — Reduce Marketing Overwhelm",
-        hint: "Managed service, from $1,997/mo",
+        hint: "Managed service, from $2,997/mo (AUD)",
         scores: { professional: 2, expert: 1 },
         addOns: { managed: 3 },
         fit: 2,
@@ -207,7 +207,7 @@ export const QUESTIONS: Question[] = [
       },
       {
         label: "Yes — we need more qualified leads",
-        hint: "Consistent Lead Flow, from $1,997/mo",
+        hint: "Meta ads add-on, +$2,000/mo + ad spend",
         scores: { professional: 1, expert: 1 },
         addOns: { leadgen: 3 },
         fit: 2,

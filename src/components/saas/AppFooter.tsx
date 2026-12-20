@@ -34,6 +34,7 @@ const PRODUCT_LINKS = [
   ["Who it's for", "/#who"],
   ["Pricing", "/#pricing"],
   ["Reduce Marketing Overwhelm", "/#managed-crm"],
+  ["Managed CRM proposal", "/managed-crm"],
   ["Why us", "/#why-us"],
   ["Giving back", "/#giving-back"],
   ["FAQ", "/#faq"],

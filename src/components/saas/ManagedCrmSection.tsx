@@ -5,7 +5,9 @@ import {
   GROWTH_AUDIT_NOTE,
   MANAGED_CRM_NOTE,
   MANAGED_CRM_OFFERS,
+  MANAGED_CRM_PROPOSAL_LINK,
 } from "./data";
+import { PROPOSAL_PHASES } from "./managedCrmProposal";
 
 /**
  * The done-for-you side of the business: managed CRM and the lead generation
@@ -28,8 +30,8 @@ export const ManagedCrmSection = () => (
         </h2>
         <p className="mx-auto max-w-3xl text-lg leading-relaxed text-muted-foreground">
           If you would rather not build and run the system yourself, we do it
-          for you — and add Consistent Lead Flow on top when the pipeline needs
-          more at the top.
+          for you — and add Consistent Lead Flow when the pipeline needs more
+          leads coming in.
         </p>
       </div>
 
@@ -87,6 +89,56 @@ export const ManagedCrmSection = () => (
       <p className="mx-auto mt-6 max-w-3xl text-center text-xs leading-relaxed text-muted-foreground">
         {MANAGED_CRM_NOTE}
       </p>
+
+      {/* 3-phase roadmap summary — full detail lives on /managed-crm */}
+      <div className="mt-10 rounded-3xl border border-border/60 bg-card p-7 shadow-sm sm:p-9">
+        <div className="mb-6 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-primary">
+              How it works
+            </p>
+            <h3 className="mt-2 text-2xl font-extrabold tracking-tight text-foreground">
+              A 3-phase roadmap, not a 12-month lock-in
+            </h3>
+          </div>
+          <a
+            href={MANAGED_CRM_PROPOSAL_LINK}
+            className="inline-flex shrink-0 items-center gap-1.5 text-sm font-bold text-primary hover:underline"
+          >
+            See the full proposal
+            <ArrowRight className="h-4 w-4" />
+          </a>
+        </div>
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+          {PROPOSAL_PHASES.map((phase) => (
+            <div
+              key={phase.id}
+              className="rounded-2xl border border-border/60 bg-muted/40 p-5"
+            >
+              <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-primary">
+                {phase.phase}
+              </p>
+              <p className="mt-1 text-sm font-bold text-foreground">
+                {phase.name}
+              </p>
+              <p className="mt-1 text-[11px] font-semibold uppercase tracking-[0.1em] text-muted-foreground">
+                {phase.term}
+              </p>
+              <p className="mt-3 text-2xl font-black tracking-tight text-foreground">
+                {phase.price}
+                <span className="text-xs font-bold text-muted-foreground">
+                  {phase.unit}
+                </span>
+              </p>
+            </div>
+          ))}
+        </div>
+        <p className="mt-5 text-xs leading-relaxed text-muted-foreground">
+          Start month-to-month for 90 days. Once the system is booking jobs,
+          lock in a $1,000/month discount for the year ahead — a $12,000 annual
+          saving. All pricing in AUD, ex GST.
+        </p>
+      </div>
 
       <div className="mt-10 rounded-3xl border-2 border-primary/25 bg-primary/5 p-7 sm:p-9">
         <div className="grid gap-6 lg:grid-cols-[1fr_auto] lg:items-center">

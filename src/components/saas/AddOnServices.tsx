@@ -29,7 +29,7 @@ const AddOnServices = ({ recommended = [], className }: AddOnServicesProps) => {
       </h3>
       <p className="mx-auto mb-5 max-w-lg text-center text-sm text-muted-foreground">
         {anyRecommended
-          ? "Your answers point to help beyond the app. Both are priced separately from your plan — from $1,997/mo each — and only quoted after a growth audit."
+          ? "Your answers point to help beyond the app. Both are priced separately from your plan — from $2,997/mo for the managed core, plus optional add-ons — and only quoted after a growth audit."
           : "Optional extras, priced separately from your plan. Your answers say the app on its own is enough for now — you can add these whenever you want."}
       </p>
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">

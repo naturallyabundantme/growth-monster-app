@@ -127,39 +127,42 @@ export const GIVING_BACK_CARDS = [
 export const GROWTH_AUDIT_LINK =
   "https://link.growthmonster.app/widget/booking/va3q63hRDonoLgp4AChu";
 
+/** The full managed CRM proposal page. */
+export const MANAGED_CRM_PROPOSAL_LINK = "/managed-crm";
+
 export const MANAGED_CRM_OFFERS = [
   {
     id: "managed",
     icon: Briefcase,
     name: "Reduce Marketing Overwhelm",
-    price: "From $1,997/mo",
+    price: "From $2,997/mo",
     tagline: "We build it and run it",
-    desc: "Our team runs the Growth Monster App as your growth department — pipelines, automations, campaigns and reporting, all inside your own account.",
+    desc: "Our team builds, launches and manages your complete lead-to-booked-job engine — CRM, speed-to-lead SMS, newsletters and database reactivation — on one invoice with no surprise rebilling.",
     bullets: [
-      "Pipelines, automations and campaigns built and maintained for you",
-      "A named growth operator working inside your account",
-      "Weekly reporting on leads, pipeline and revenue",
-      "You own the account, the data and everything we build",
+      "Full CRM management, pipelines and workflow maintenance",
+      "Speed-to-lead SMS and email the moment an enquiry lands",
+      "Newsletters plus monthly SMS reactivation broadcasts",
+      "AU phone number, call minutes, AI usage and 1,500 SMS segments included",
     ],
   },
   {
     id: "leadgen",
     icon: Megaphone,
     name: "Consistent Lead Flow",
-    price: "From $1,997/mo",
+    price: "+$2,000/mo + ad spend",
     tagline: "More of the right conversations",
-    desc: "An add-on to Reduce Marketing Overwhelm: we build the offers, landing pages and outbound sequences that fill the pipeline, then qualify every lead with AI agents before it reaches you.",
+    desc: "An optional add-on to Reduce Marketing Overwhelm: full Meta lead-generation and retargeting campaigns, wired straight into your CRM so every lead lands in the pipeline.",
     bullets: [
-      "Offer, landing page and funnel built for you",
-      "Paid and outbound sequences managed end to end",
-      "AI agents qualify and book leads into your calendar",
-      "Reported against booked appointments, not clicks",
+      "Facebook and Instagram campaigns built and managed",
+      "Ad copy, static graphics and light video editing",
+      "Direct CRM integration — leads land in the pipeline",
+      "Recommended ad spend $100/day, paid directly to Meta",
     ],
   },
 ];
 
 export const MANAGED_CRM_NOTE =
-  "Reduce Marketing Overwhelm and Consistent Lead Flow are services priced separately from your app subscription — from $1,997/mo each. Nothing is added to your plan without a signed scope.";
+  "Reduce Marketing Overwhelm and Consistent Lead Flow are services priced separately from your app subscription, in AUD ex GST. Phase 1 is $2,997/mo month-to-month for 90 days; from month 4 it drops to $1,997/mo on a 12-month term. Nothing is added to your plan without a signed scope.";
 
 export const GROWTH_AUDIT_NOTE =
   "Reduce Marketing Overwhelm is not right for every business, so we never quote it cold. Book a growth audit and we will review your funnel, follow-up and numbers, then tell you honestly whether Reduce Marketing Overwhelm — and Consistent Lead Flow — genuinely makes sense for you, or whether the app on its own is the better answer.";

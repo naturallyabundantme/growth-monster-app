@@ -110,7 +110,7 @@ export const WhyUsSection = () => (
       </div>
 
       <p className="mt-10 text-center text-sm font-semibold text-muted-foreground">
-        Learning Hub, Resource Library and support portal on every plan — Tester
+        Learning Hub, Resource Library and Support Portal on every plan — Tester
         included. 1-on-1 onboarding + custom website ($1,994 value) on
         Professional and Expert.
       </p>

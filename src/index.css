@@ -109,21 +109,72 @@ All colors MUST be HSL.
 /* ------------------------------------------------------------------ *
  * Brand green as TEXT
  *
- * --primary is a bright surface colour (buttons, icons, tints). Used as
- * text on white or on a pale green tint it is close to unreadable, so
- * every green text utility resolves to the darker --primary-ink instead.
- * Sections that sit on the dark secondary surface keep the bright green.
+ * --primary is the bright brand green and is used for text exactly as
+ * it always was. The single exception is green text sitting ON a green
+ * surface (a tinted chip, badge or card) — there it resolves to the
+ * darker --primary-ink so it stays readable. Dark sections keep the
+ * bright green, tinted chips included.
  * ------------------------------------------------------------------ */
 .text-primary {
-  color: hsl(var(--primary-ink));
+  color: hsl(var(--primary));
 }
 
 .hover\:text-primary:hover {
+  color: hsl(var(--primary));
+}
+
+/* Green text on a green surface → readable dark green.
+   Only exact tint tokens count, so "hover:bg-primary/10" on a white
+   button does not darken its label before the hover happens. */
+:is(
+  [class~="bg-primary/5"],
+  [class~="bg-primary/10"],
+  [class~="bg-primary/15"],
+  [class~="bg-primary/20"],
+  [class~="bg-primary/25"],
+  [class~="bg-primary/30"],
+  [class~="bg-primary/40"],
+  [class~="bg-primary/50"]
+).text-primary,
+:is(
+    [class~="bg-primary/5"],
+    [class~="bg-primary/10"],
+    [class~="bg-primary/15"],
+    [class~="bg-primary/20"],
+    [class~="bg-primary/25"],
+    [class~="bg-primary/30"],
+    [class~="bg-primary/40"],
+    [class~="bg-primary/50"]
+  )
+  .text-primary {
   color: hsl(var(--primary-ink));
 }
 
+/* Dark sections keep the bright brand green, tinted chips included */
 .bg-secondary .text-primary,
-.bg-secondary .hover\:text-primary:hover {
+.bg-secondary
+  :is(
+    [class~="bg-primary/5"],
+    [class~="bg-primary/10"],
+    [class~="bg-primary/15"],
+    [class~="bg-primary/20"],
+    [class~="bg-primary/25"],
+    [class~="bg-primary/30"],
+    [class~="bg-primary/40"],
+    [class~="bg-primary/50"]
+  ).text-primary,
+.bg-secondary
+  :is(
+    [class~="bg-primary/5"],
+    [class~="bg-primary/10"],
+    [class~="bg-primary/15"],
+    [class~="bg-primary/20"],
+    [class~="bg-primary/25"],
+    [class~="bg-primary/30"],
+    [class~="bg-primary/40"],
+    [class~="bg-primary/50"]
+  )
+  .text-primary {
   color: hsl(var(--primary));
 }
 
@@ -137,13 +188,12 @@ All colors MUST be HSL.
   color: hsl(var(--primary));
 }
 
-/* Readable replacement for the old "from-primary to-primary/60" clipped
-   gradient used on accent words in headings. */
+/* Accent words in headings — the original bright brand gradient. */
 .text-gradient-brand {
   background-image: linear-gradient(
     90deg,
-    hsl(var(--primary-ink)),
-    hsl(var(--primary))
+    hsl(var(--primary)),
+    hsl(var(--primary) / 0.6)
   );
   -webkit-background-clip: text;
   background-clip: text;

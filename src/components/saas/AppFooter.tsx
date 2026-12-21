@@ -3,6 +3,7 @@ import { Facebook, Instagram, Linkedin } from "lucide-react";
 import { buildUtmUrl } from "@/lib/utm";
 import { UsageDialogLink } from "./UsageDisclosure";
 import { SectionLink } from "./SectionLink";
+import { CRM_COMPETITORS } from "./crmComparisons";
 import {
   WAVING_MONSTER,
   SIGNUP_LINK,
@@ -35,13 +36,27 @@ const PRODUCT_LINKS = [
   ["Pricing", "/#pricing"],
   ["Reduce Marketing Overwhelm", "/#managed-crm"],
   ["Compare all four options", "/compare"],
-  ["Compare CRMs (vs HubSpot & more)", "/compare-crm"],
   ["Managed CRM proposal", "/managed-crm"],
   ["Build it in-house", "/build-in-house"],
   ["Why us", "/#why-us"],
   ["Giving back", "/#giving-back"],
   ["FAQ", "/#faq"],
   ["Brand kit", "/brand-kit"],
+];
+
+/**
+ * One link per competitor, each jumping to that comparison on /compare-crm,
+ * plus the grouped comparison against a stack of single-purpose tools.
+ */
+const COMPARISON_LINKS: [string, string][] = [
+  ...CRM_COMPETITORS.map(
+    (competitor) =>
+      [
+        `Growth Monster App vs ${competitor.name}`,
+        `/compare-crm#${competitor.id}`,
+      ] as [string, string],
+  ),
+  ["Growth Monster App vs a stack of small tools", "/compare-crm#stack"],
 ];
 
 const INDUSTRY_LINKS = [
@@ -179,7 +194,25 @@ export const AppFooter = () => (
         </div>
       </div>
 
-      <div className="mt-12 flex flex-col gap-6 border-t border-secondary-foreground/10 pt-8 sm:flex-row sm:items-center sm:justify-between">
+      <div className="mt-12 border-t border-secondary-foreground/10 pt-8">
+        <h3 className="mb-4 text-sm font-bold uppercase tracking-[0.18em] text-secondary-foreground">
+          Comparisons
+        </h3>
+        <ul className="grid grid-cols-1 gap-x-8 gap-y-2.5 text-sm text-secondary-foreground/70 sm:grid-cols-2 lg:grid-cols-3">
+          {COMPARISON_LINKS.map(([label, href]) => (
+            <li key={label}>
+              <SectionLink
+                href={href}
+                className="transition-colors hover:text-primary"
+              >
+                {label}
+              </SectionLink>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div className="mt-10 flex flex-col gap-6 border-t border-secondary-foreground/10 pt-8 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-center gap-4">
           <a
             href={PLANET_WILD_LINK}

@@ -357,7 +357,7 @@ export const ROUTE_COPY: Record<
   selfserve: {
     label: "Self-serve — you run it",
     headline: "You want the platform, not a retainer",
-    body: "Your answers point to the self-serve path: you have the people, the budget or the appetite to run the system yourself. Four tiers, all with every CRM feature plus the Learning Hub, the Process Resource Library and the 24/7 support portal — Starter and Growth are self-paced, Pro and Pro+ add a 1-on-1 onboarding session and a custom website build ($1,994 of value).",
+    body: "Your answers point to the self-serve path: you have the people, the budget or the appetite to run the system yourself. Four tiers, all with every CRM feature plus the Learning Hub, the Process Resource Library and the 24/7 support portal — Tester and Starter are self-paced, Expert and Professional add a 1-on-1 onboarding session and a custom website build ($1,994 of value).",
   },
 };
 
@@ -398,7 +398,7 @@ export const SELF_SERVE_GROUPS: {
 
 export const SELF_SERVE_TIERS: SelfServeTier[] = [
   {
-    name: "Starter",
+    name: "Tester",
     price: "$7",
     unit: "/mo",
     group: "starter",
@@ -407,7 +407,7 @@ export const SELF_SERVE_TIERS: SelfServeTier[] = [
     intro: true,
   },
   {
-    name: "Growth",
+    name: "Starter",
     price: "$27",
     unit: "/mo",
     group: "starter",
@@ -416,7 +416,7 @@ export const SELF_SERVE_TIERS: SelfServeTier[] = [
     intro: true,
   },
   {
-    name: "Pro",
+    name: "Expert",
     price: "$167",
     unit: "/mo",
     group: "pro",
@@ -426,7 +426,7 @@ export const SELF_SERVE_TIERS: SelfServeTier[] = [
     intro: false,
   },
   {
-    name: "Pro+",
+    name: "Professional",
     price: "$197",
     unit: "/mo",
     group: "pro",

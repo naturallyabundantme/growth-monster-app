@@ -359,9 +359,9 @@ export const SuitabilitySurvey = () => {
               </h2>
               <p className="mx-auto mb-5 max-w-lg text-center text-sm text-muted-foreground">
                 You run the platform, your team runs the pipeline. Four tiers —
-                the difference is onboarding. Starter and Growth are self-paced;
-                Pro and Pro+ include a 1-on-1 onboarding session and a custom
-                website build ($1,994 of value).
+                the difference is onboarding. Tester and Starter are self-paced;
+                Expert and Professional include a 1-on-1 onboarding session and
+                a custom website build ($1,994 of value).
               </p>
               <div className="space-y-4">
                 {SELF_SERVE_GROUPS.map((group) => (
@@ -441,25 +441,27 @@ export const SuitabilitySurvey = () => {
                         );
                       })}
                     </div>
+                    {group.id === "starter" && (
+                      <p className="mt-4 border-t border-border/60 pt-3 text-xs leading-relaxed text-muted-foreground">
+                        {introAccess ? (
+                          "All pricing in AUD, ex GST."
+                        ) : (
+                          <>
+                            Tester and Starter are intro plans —{" "}
+                            <a
+                              href={INTRO_OPTIN_LINK}
+                              className="font-semibold text-primary hover:underline"
+                            >
+                              unlock intro pricing
+                            </a>{" "}
+                            to see them. All pricing in AUD, ex GST.
+                          </>
+                        )}
+                      </p>
+                    )}
                   </div>
                 ))}
               </div>
-              <p className="mt-4 text-center text-xs leading-relaxed text-muted-foreground">
-                {introAccess ? (
-                  "All pricing in AUD, ex GST."
-                ) : (
-                  <>
-                    Starter and Growth are intro plans —{" "}
-                    <a
-                      href={INTRO_OPTIN_LINK}
-                      className="font-semibold text-primary hover:underline"
-                    >
-                      unlock intro pricing
-                    </a>{" "}
-                    to see them. All pricing in AUD, ex GST.
-                  </>
-                )}
-              </p>
             </div>
 
             {/* CTA */}
@@ -507,7 +509,7 @@ export const SuitabilitySurvey = () => {
           </h2>
           <p className="mx-auto mt-2 max-w-lg text-sm leading-relaxed text-muted-foreground">
             {isManaged
-              ? "The self-serve app gives you every CRM feature, plus the Learning Hub and SOP library to build it yourself — Starter and Growth are intro plans that unlock after a quick opt-in."
+              ? "The self-serve app gives you every CRM feature, plus the Learning Hub and SOP library to build it yourself — Tester and Starter are intro plans that unlock after a quick opt-in."
               : "Managed starts at $2,997/mo for the first 90 days, then $1,997/mo — we build it, run it and report on it for you."}
           </p>
           <div className="mt-4 flex flex-col items-center justify-center gap-3 sm:flex-row">

@@ -12,6 +12,7 @@ import {
   RefreshCw,
   Rocket,
   ShieldCheck,
+  Star,
   TrendingUp,
   Users,
   Zap,
@@ -245,6 +246,11 @@ export const PROPOSAL_CORE = [
     icon: MessageSquare,
     title: "SMS Follow-Ups & Reactivation",
     body: "Targeted SMS follow-up sequences plus a monthly broadcast to re-engage past customers and unclosed quotes.",
+  },
+  {
+    icon: Star,
+    title: "Reviews & Social Proof",
+    body: "Automated review requests after every completed job, review widgets on your site and social proof flowing into your follow-ups — so your best work keeps selling for you.",
   },
   {
     icon: Phone,

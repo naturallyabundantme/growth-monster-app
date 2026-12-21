@@ -10,6 +10,7 @@ import Diagnostic from "./pages/Diagnostic";
 import Survey from "./pages/Survey";
 import Industry from "./pages/Industry";
 import ManagedCrm from "./pages/ManagedCrm";
+import InHouseBuild from "./pages/InHouseBuild";
 import NotFound from "./pages/NotFound";
 import { CookieConsent } from "./components/saas/CookieConsent";
 import { ScrollToHash } from "./components/saas/SectionLink";
@@ -31,6 +32,7 @@ const App = () => (
           <Route path="/survey" element={<Survey />} />
           <Route path="/industries/:slug" element={<Industry />} />
           <Route path="/managed-crm" element={<ManagedCrm />} />
+          <Route path="/build-in-house" element={<InHouseBuild />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

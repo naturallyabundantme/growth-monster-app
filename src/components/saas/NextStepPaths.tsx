@@ -1,5 +1,5 @@
 import { ArrowRight, Bot, Hammer, Sparkles } from "lucide-react";
-import { MANAGED_CRM_LINK, DONE_FOR_YOU_LINK } from "./data";
+import { MANAGED_CRM_LINK, IN_HOUSE_LINK } from "./data";
 
 export type PathId = "managed" | "inhouse";
 export type PathRecommendation = PathId | "both" | "none";
@@ -15,6 +15,7 @@ type Path = {
   domain: string;
 };
 
+/* Both paths are pages on this site — no external domains. */
 const PATHS: Path[] = [
   {
     id: "managed",
@@ -24,7 +25,7 @@ const PATHS: Path[] = [
     body: "Hand the whole stack to a team that runs it for you — campaigns, follow-up, pipelines and reporting, managed end to end.",
     cta: "See managed CRM options",
     href: MANAGED_CRM_LINK,
-    domain: "aigrowthagents.com",
+    domain: "growthmonster.app/managed-crm",
   },
   {
     id: "inhouse",
@@ -33,8 +34,8 @@ const PATHS: Path[] = [
     title: "You want it built in-house",
     body: "We architect and engineer the self-improving growth machine inside your business, with your team trained to run and improve it.",
     cta: "Build it in your business",
-    href: DONE_FOR_YOU_LINK,
-    domain: "mygrowthmonster.com",
+    href: IN_HOUSE_LINK,
+    domain: "growthmonster.app/build-in-house",
   },
 ];
 
@@ -44,8 +45,6 @@ const PathCard = ({ path, featured }: { path: Path; featured?: boolean }) => {
   return (
     <a
       href={href}
-      target="_blank"
-      rel="noopener noreferrer"
       className={`group flex flex-col rounded-2xl border p-6 transition-all hover:-translate-y-0.5 hover:shadow-lg ${
         featured
           ? "border-primary/40 bg-primary/5 hover:border-primary/60"
@@ -140,8 +139,6 @@ const NextStepPaths = ({
       <PathCard path={primary} featured />
       <a
         href={secondary.href}
-        target="_blank"
-        rel="noopener noreferrer"
         className="group mt-3 flex items-center justify-between gap-3 rounded-2xl border border-border/60 bg-card px-5 py-4 transition-all hover:border-primary/40 hover:shadow-md"
       >
         <span className="text-sm leading-relaxed text-muted-foreground">

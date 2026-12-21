@@ -59,8 +59,9 @@ export const INTRO_PLANS_LINK = "/intro-pricing";
 export const INTRO_OPTIN_LINK = "/intro-pricing-optin";
 export const DIAGNOSTIC_LINK = "/diagnostic";
 export const SURVEY_LINK = "/survey";
-export const MANAGED_CRM_LINK = "https://aigrowthagents.com";
-export const DONE_FOR_YOU_LINK = "https://mygrowthmonster.com";
+/** Both paths live on this site: the managed CRM, and the in-house build. */
+export const MANAGED_CRM_LINK = "/managed-crm";
+export const IN_HOUSE_LINK = "/build-in-house";
 export const PAY_PER_USE_LINK = "https://go.mygrowth.monster/payperuse";
 /** The 30-day free trial is only available on the two standard plans. */
 export const TRIAL_NOTE =

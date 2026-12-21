@@ -19,6 +19,7 @@ import {
 import {
   DIAGNOSTIC_LINK,
   GROWTH_AUDIT_LINK,
+  IN_HOUSE_LINK,
   INTRO_OPTIN_LINK,
   INTRO_PLANS_LINK,
   MANAGED_CRM_PROPOSAL_LINK,
@@ -491,6 +492,12 @@ export const SuitabilitySurvey = () => {
               className="text-sm font-semibold text-primary hover:underline"
             >
               Read what managed includes
+            </a>
+            <a
+              href={IN_HOUSE_LINK}
+              className="text-sm font-semibold text-primary hover:underline"
+            >
+              Or build it in-house
             </a>
           </div>
         </div>

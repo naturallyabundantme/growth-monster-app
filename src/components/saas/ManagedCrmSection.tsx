@@ -3,6 +3,7 @@ import { ArrowRight, CircleCheck, Compass } from "lucide-react";
 import {
   GROWTH_AUDIT_LINK,
   GROWTH_AUDIT_NOTE,
+  IN_HOUSE_LINK,
   MANAGED_CRM_NOTE,
   MANAGED_CRM_OFFERS,
   MANAGED_CRM_PROPOSAL_LINK,
@@ -153,6 +154,13 @@ export const ManagedCrmSection = () => (
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
               {GROWTH_AUDIT_NOTE}
             </p>
+            <a
+              href={IN_HOUSE_LINK}
+              className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:underline"
+            >
+              Prefer to own it? Build it in-house
+              <ArrowRight className="h-4 w-4" />
+            </a>
           </div>
           <Button
             asChild

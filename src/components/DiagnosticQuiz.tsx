@@ -18,6 +18,7 @@ import {
   planCheckoutLink,
 } from "@/components/saas/data";
 import { NextStepPaths } from "@/components/saas/NextStepPaths";
+import { GrowthPortalPaths } from "@/components/saas/GrowthPortalPaths";
 import { AddOnServices } from "@/components/saas/AddOnServices";
 import { UsageNote } from "@/components/saas/UsageDisclosure";
 import { SectionLink } from "@/components/saas/SectionLink";
@@ -270,6 +271,9 @@ const DiagnosticQuiz = () => {
 
           {/* Managed vs in-house paths */}
           <NextStepPaths />
+
+          {/* Free DIY path: the Growth Portal, templates and SOPs */}
+          <GrowthPortalPaths className="mb-6" />
 
           {/* Paid add-ons: Reduce Marketing Overwhelm and Consistent Lead Flow */}
           <AddOnServices recommended={addOns} className="mb-6" />

@@ -29,6 +29,7 @@ import {
   PROPOSAL_PHASES,
 } from "./managedCrmProposal";
 import { SectionLink } from "./SectionLink";
+import { GrowthPortalPaths } from "./GrowthPortalPaths";
 import {
   ROUTE_COPY,
   SELF_SERVE_GROUPS,
@@ -445,6 +446,9 @@ export const SuitabilitySurvey = () => {
             </div>
           </>
         )}
+
+        {/* Free DIY path: the Growth Portal, templates and SOPs */}
+        <GrowthPortalPaths className="mt-6" />
 
         {/* The other path */}
         <div className="mt-6 rounded-2xl border border-border/60 bg-card p-6 text-center shadow-sm">

@@ -121,6 +121,11 @@ export const COMPARE_TIERS: CompareTier[] = [
   },
 ];
 
+/** Options 1–3, shown side by side. */
+export const COMPARE_PAID_TIERS = COMPARE_TIERS.slice(0, 3);
+/** Option 4 — the free Growth Portal, shown underneath the paid options. */
+export const COMPARE_FREE_TIER = COMPARE_TIERS[3];
+
 export type CompareValue = string | boolean;
 
 export type CompareRow = {

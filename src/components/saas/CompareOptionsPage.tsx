@@ -5,8 +5,10 @@ import { AppFooter } from "./AppFooter";
 import {
   COMPARE_CLOSING,
   COMPARE_DECISION,
+  COMPARE_FREE_TIER,
   COMPARE_INTRO,
   COMPARE_NOTE,
+  COMPARE_PAID_TIERS,
   COMPARE_ROWS,
   COMPARE_TIERS,
   type CompareTier,
@@ -101,6 +103,34 @@ const TierCta = ({
   </Button>
 );
 
+/** Option 4 — the free Growth Portal, laid out full width under the paid options. */
+const FreePortalCard = ({ tier }: { tier: CompareTier }) => (
+  <div className="mt-5 rounded-3xl border border-primary/25 bg-card p-6 shadow-sm lg:p-8">
+    <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.5fr)_auto] lg:items-center">
+      <TierHeader tier={tier} compact />
+      <div>
+        <p className="text-sm font-bold text-foreground">{tier.tagline}</p>
+        <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
+          Best for: {tier.bestFor}
+        </p>
+        <ul className="mt-4 grid grid-cols-1 gap-2 border-t border-border/60 pt-4 sm:grid-cols-2">
+          {tier.bullets.map((bullet) => (
+            <li key={bullet} className="flex items-start gap-2 text-xs">
+              <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-primary" />
+              <span className="leading-relaxed text-muted-foreground">
+                {bullet}
+              </span>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <div className="lg:w-56">
+        <TierCta tier={tier} />
+      </div>
+    </div>
+  </div>
+);
+
 /**
  * Four ways to work with Growth Monster, compared side by side: self-serve app
  * plans, managed CRM, the in-house build, and the free Growth Portal.
@@ -154,8 +184,8 @@ export const CompareOptionsPage = () => (
       {/* Tier cards */}
       <section className="border-b border-border/40 bg-muted/40 py-16 lg:py-20">
         <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 gap-5 md:grid-cols-2 xl:grid-cols-4">
-            {COMPARE_TIERS.map((tier) => (
+          <div className="grid grid-cols-1 gap-5 md:grid-cols-3">
+            {COMPARE_PAID_TIERS.map((tier) => (
               <div
                 key={tier.id}
                 className={`flex flex-col rounded-3xl border bg-card p-6 shadow-sm ${
@@ -185,6 +215,7 @@ export const CompareOptionsPage = () => (
               </div>
             ))}
           </div>
+          <FreePortalCard tier={COMPARE_FREE_TIER} />
         </div>
       </section>
 

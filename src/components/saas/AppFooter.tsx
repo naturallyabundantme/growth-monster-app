@@ -38,10 +38,10 @@ const PRODUCT_LINKS = [
   ["Compare all four options", "/compare"],
   ["Managed CRM proposal", "/managed-crm"],
   ["Build it in-house", "/build-in-house"],
-  ["Why us", "/#why-us"],
   ["Giving back", "/#giving-back"],
-  ["FAQ", "/#faq"],
   ["Brand kit", "/brand-kit"],
+  ["Why us", "/#why-us"],
+  ["FAQ", "/#faq"],
 ];
 
 /**

@@ -145,10 +145,7 @@ const IntroPricingOptin = () => {
               Intro plans
             </div>
             <h1 className="text-4xl font-extrabold leading-tight tracking-tight text-foreground md:text-5xl">
-              Unlock{" "}
-              <span className="bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent">
-                intro pricing
-              </span>
+              Unlock <span className="text-gradient-brand">intro pricing</span>
             </h1>
             <p className="text-lg text-muted-foreground">
               Your name and email unlocks the Tester and Starter intro plans,

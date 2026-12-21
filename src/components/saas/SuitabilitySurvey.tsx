@@ -80,7 +80,7 @@ export const SuitabilitySurvey = () => {
           </div>
           <h1 className="mb-5 text-3xl font-extrabold tracking-tight text-foreground md:text-5xl">
             Managed or self-serve —{" "}
-            <span className="bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent">
+            <span className="text-gradient-brand">
               which fits your business
             </span>
             ?

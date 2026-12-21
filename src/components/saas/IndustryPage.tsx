@@ -89,7 +89,7 @@ export const IndustryPage = ({ industry }: { industry: Industry }) => {
                 </div>
                 <h1 className="mb-6 text-4xl font-extrabold leading-[1.05] tracking-tight text-foreground sm:text-5xl lg:text-6xl">
                   {industry.headlineLead}{" "}
-                  <span className="bg-gradient-to-r from-primary to-primary/60 bg-clip-text italic text-transparent">
+                  <span className="text-gradient-brand italic">
                     {industry.headlineAccent}
                   </span>{" "}
                   {industry.headlineTail}
@@ -434,7 +434,7 @@ export const IndustryPage = ({ industry }: { industry: Industry }) => {
               <div className="relative flex flex-col items-center justify-center gap-3 sm:flex-row">
                 <Button
                   asChild
-                  className="h-14 rounded-full bg-primary-foreground px-8 text-base font-bold text-primary hover:bg-primary-foreground/90"
+                  className="h-14 rounded-full bg-primary-foreground px-8 text-base font-bold text-primary-bright hover:bg-primary-foreground/90"
                 >
                   <a href={DIAGNOSTIC_LINK}>
                     Take the suitability quiz
@@ -444,7 +444,7 @@ export const IndustryPage = ({ industry }: { industry: Industry }) => {
                 <Button
                   asChild
                   variant="outline"
-                  className="h-14 rounded-full border-2 border-primary-foreground/40 bg-transparent px-8 text-base font-bold text-primary-foreground hover:bg-primary-foreground hover:text-primary"
+                  className="h-14 rounded-full border-2 border-primary-foreground/40 bg-transparent px-8 text-base font-bold text-primary-foreground hover:bg-primary-foreground hover:text-primary-bright"
                 >
                   <a href={SIGNUP_LINK}>Start 30 days free</a>
                 </Button>

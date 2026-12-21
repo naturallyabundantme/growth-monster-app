@@ -61,10 +61,7 @@ const NotFound = () => {
       </div>
 
       <h1 className="relative z-10 mb-4 text-4xl font-bold tracking-tight text-foreground md:text-5xl">
-        Oops! This page got{" "}
-        <span className="bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent">
-          eaten
-        </span>
+        Oops! This page got <span className="text-gradient-brand">eaten</span>
       </h1>
 
       <p className="relative z-10 mb-2 max-w-md text-lg text-muted-foreground">

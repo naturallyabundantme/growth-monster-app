@@ -19,6 +19,9 @@ All colors MUST be HSL.
 
     --primary: 105 85% 48%;
     --primary-foreground: 215 24% 15%;
+    /* Text-safe brand green: same hue, dark enough to read on white and on
+       pale green tints. --primary stays the surface/icon colour. */
+    --primary-ink: 105 70% 24%;
 
     --secondary: 215 24% 24%;
     --secondary-foreground: 0 0% 100%;
@@ -51,6 +54,7 @@ All colors MUST be HSL.
 
     --primary: 105 85% 48%;
     --primary-foreground: 215 24% 15%;
+    --primary-ink: 105 75% 62%;
 
     --secondary: 215 24% 24%;
     --secondary-foreground: 210 40% 98%;
@@ -100,4 +104,48 @@ All colors MUST be HSL.
     -apple-system,
     BlinkMacSystemFont,
     sans-serif;
+}
+
+/* ------------------------------------------------------------------ *
+ * Brand green as TEXT
+ *
+ * --primary is a bright surface colour (buttons, icons, tints). Used as
+ * text on white or on a pale green tint it is close to unreadable, so
+ * every green text utility resolves to the darker --primary-ink instead.
+ * Sections that sit on the dark secondary surface keep the bright green.
+ * ------------------------------------------------------------------ */
+.text-primary {
+  color: hsl(var(--primary-ink));
+}
+
+.hover\:text-primary:hover {
+  color: hsl(var(--primary-ink));
+}
+
+.bg-secondary .text-primary,
+.bg-secondary .hover\:text-primary:hover {
+  color: hsl(var(--primary));
+}
+
+/* Escape hatch: bright brand green for text that sits on a dark surface
+   outside the secondary sections (e.g. a dark button on a green card). */
+.text-primary-bright {
+  color: hsl(var(--primary));
+}
+
+.hover\:text-primary-bright:hover {
+  color: hsl(var(--primary));
+}
+
+/* Readable replacement for the old "from-primary to-primary/60" clipped
+   gradient used on accent words in headings. */
+.text-gradient-brand {
+  background-image: linear-gradient(
+    90deg,
+    hsl(var(--primary-ink)),
+    hsl(var(--primary))
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }

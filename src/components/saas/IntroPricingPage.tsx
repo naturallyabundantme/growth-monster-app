@@ -79,9 +79,7 @@ const IntroPricingPage = () => {
               </div>
               <h1 className="mb-4 text-4xl font-extrabold tracking-tight sm:text-5xl">
                 Start from{" "}
-                <span className="bg-gradient-to-r from-primary to-primary/60 bg-clip-text italic text-transparent">
-                  $7/month
-                </span>
+                <span className="text-gradient-brand italic">$7/month</span>
               </h1>
               <p className="text-lg leading-relaxed text-muted-foreground">
                 Every CRM feature plus the Learning Hub, Resource Library, 24/7

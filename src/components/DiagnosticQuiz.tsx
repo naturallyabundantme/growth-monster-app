@@ -86,10 +86,7 @@ const DiagnosticQuiz = () => {
           </div>
           <h1 className="mb-6 text-4xl font-extrabold tracking-tight text-foreground md:text-6xl">
             Is the app{" "}
-            <span className="bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent">
-              right for you
-            </span>
-            ?
+            <span className="text-gradient-brand">right for you</span>?
           </h1>
           <p className="mx-auto mb-10 max-w-xl text-lg leading-relaxed text-muted-foreground md:text-xl">
             Seven questions about your role, team, bottleneck and how much help
@@ -174,10 +171,7 @@ const DiagnosticQuiz = () => {
               <Sparkles className="h-8 w-8 text-primary" />
             </div>
             <h1 className="mb-3 text-3xl font-extrabold tracking-tight text-foreground md:text-5xl">
-              Your recommended{" "}
-              <span className="bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent">
-                plan
-              </span>
+              Your recommended <span className="text-gradient-brand">plan</span>
             </h1>
             <p className="mx-auto max-w-xl text-lg text-muted-foreground">
               Based on your role, team size, bottleneck, budget and how much

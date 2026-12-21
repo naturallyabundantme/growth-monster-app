@@ -50,12 +50,12 @@ const COLUMNS: Column[] = [
     intro: true,
   },
   {
-    name: "Professional",
+    name: "Expert",
     price: "$167",
     bestFor: "Established teams with real volume",
   },
   {
-    name: "Expert",
+    name: "Professional",
     price: "$197",
     bestFor: "Scale + live growth sessions",
     highlight: true,

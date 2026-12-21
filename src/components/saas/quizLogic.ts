@@ -27,25 +27,25 @@ export const QUESTIONS: Question[] = [
       {
         label: "Entrepreneur or founder",
         hint: "You are the whole growth team",
-        scores: { tester: 2, starter: 2, professional: 1 },
+        scores: { tester: 2, starter: 2, expert: 1 },
         fit: 2,
       },
       {
         label: "Business development manager",
         hint: "You are measured on pipeline",
-        scores: { professional: 2, expert: 1 },
+        scores: { expert: 2, professional: 1 },
         fit: 2,
       },
       {
         label: "Marketing manager",
         hint: "You need to prove campaign return",
-        scores: { professional: 2, expert: 1 },
+        scores: { expert: 2, professional: 1 },
         fit: 2,
       },
       {
         label: "Operations or team lead",
         hint: "You keep the systems running",
-        scores: { starter: 1, professional: 2 },
+        scores: { starter: 1, expert: 2 },
         fit: 1,
       },
     ],
@@ -61,17 +61,17 @@ export const QUESTIONS: Question[] = [
       },
       {
         label: "2 – 5 people",
-        scores: { starter: 3, professional: 1 },
+        scores: { starter: 3, expert: 1 },
         fit: 2,
       },
       {
         label: "6 – 20 people",
-        scores: { professional: 3 },
+        scores: { expert: 3 },
         fit: 2,
       },
       {
         label: "More than 20",
-        scores: { expert: 3, professional: 1 },
+        scores: { professional: 3, expert: 1 },
         fit: 2,
       },
     ],
@@ -89,17 +89,17 @@ export const QUESTIONS: Question[] = [
       {
         label: "A patchwork of 5+ tools",
         hint: "They do not talk to each other",
-        scores: { professional: 3 },
+        scores: { expert: 3 },
         fit: 3,
       },
       {
         label: "One CRM, but it is not automated",
-        scores: { professional: 2, expert: 1 },
+        scores: { expert: 2, professional: 1 },
         fit: 2,
       },
       {
         label: "Mostly automated already",
-        scores: { expert: 3 },
+        scores: { professional: 3 },
         fit: 1,
       },
     ],
@@ -110,28 +110,28 @@ export const QUESTIONS: Question[] = [
     options: [
       {
         label: "Not enough leads",
-        scores: { professional: 2, expert: 1 },
+        scores: { expert: 2, professional: 1 },
         addOns: { leadgen: 2 },
         fit: 2,
       },
       {
         label: "Leads slip through follow-up",
-        scores: { starter: 2, professional: 2 },
+        scores: { starter: 2, expert: 2 },
         fit: 3,
       },
       {
         label: "Too many disconnected tools",
-        scores: { professional: 3 },
+        scores: { expert: 3 },
         fit: 3,
       },
       {
         label: "No visibility into what is working",
-        scores: { professional: 2, expert: 2 },
+        scores: { expert: 2, professional: 2 },
         fit: 3,
       },
       {
         label: "No time to build the systems",
-        scores: { expert: 3 },
+        scores: { professional: 3 },
         addOns: { managed: 2 },
         fit: 2,
       },
@@ -154,12 +154,12 @@ export const QUESTIONS: Question[] = [
       },
       {
         label: "$100 – $200",
-        scores: { professional: 2, expert: 2 },
+        scores: { expert: 2, professional: 2 },
         fit: 2,
       },
       {
         label: "$200+",
-        scores: { expert: 3 },
+        scores: { professional: 3 },
         fit: 1,
       },
     ],
@@ -175,19 +175,19 @@ export const QUESTIONS: Question[] = [
       },
       {
         label: "Give me templates and SOPs",
-        scores: { starter: 2, professional: 2 },
+        scores: { starter: 2, expert: 2 },
         fit: 2,
       },
       {
         label: "I want live growth sessions",
-        hint: "Expert plan, $197/mo",
-        scores: { expert: 3 },
+        hint: "Professional plan, $197/mo",
+        scores: { professional: 3 },
         fit: 2,
       },
       {
         label: "Run it for me — Reduce Marketing Overwhelm",
         hint: "Managed service, $1,997/mo ongoing (AUD)",
-        scores: { professional: 2, expert: 1 },
+        scores: { expert: 2, professional: 1 },
         addOns: { managed: 3 },
         fit: 2,
       },
@@ -208,7 +208,7 @@ export const QUESTIONS: Question[] = [
       {
         label: "Yes — we need more qualified leads",
         hint: "Meta ads add-on, +$2,000/mo + ad spend",
-        scores: { professional: 1, expert: 1 },
+        scores: { expert: 1, professional: 1 },
         addOns: { leadgen: 3 },
         fit: 2,
       },
@@ -223,8 +223,8 @@ export const QUESTIONS: Question[] = [
 ];
 
 export const PLAN_RANK: PlanId[] = [
-  "expert",
   "professional",
+  "expert",
   "starter",
   "tester",
 ];
@@ -240,12 +240,12 @@ export const PLAN_REASONS: Record<PlanId, string[]> = {
     "Every CRM feature from day one",
     "Learning Hub, Resource Library, support portal + self-paced onboarding",
   ],
-  professional: [
+  expert: [
     "10 users and 10,000 contacts",
     "Unlimited automations and full reporting",
     "1-on-1 onboarding session + custom website ($1,994 value)",
   ],
-  expert: [
+  professional: [
     "Unlimited users and contacts",
     "1 live growth session every month",
     "Priority support and lowest PAYG rates",

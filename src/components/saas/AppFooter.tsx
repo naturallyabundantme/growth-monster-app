@@ -52,7 +52,7 @@ const START_LINKS = [
   ["Suitability quiz", DIAGNOSTIC_LINK],
   ["Managed vs self-serve check", SURVEY_LINK],
   ["Intro pricing", INTRO_OPTIN_LINK],
-  ["Start 30 days free (Pro & Expert)", SIGNUP_LINK],
+  ["Start 30 days free (Expert & Professional)", SIGNUP_LINK],
   ["Log in", LOGIN_LINK],
 ];
 

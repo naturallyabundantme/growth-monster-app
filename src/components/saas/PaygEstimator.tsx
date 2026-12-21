@@ -126,7 +126,7 @@ export const PaygEstimator = ({ className = "" }: { className?: string }) => {
           {(
             [
               { id: "standard", label: "Standard" },
-              { id: "lowest", label: "Expert lowest" },
+              { id: "lowest", label: "Professional lowest" },
             ] as { id: Tier; label: string }[]
           ).map((option) => (
             <button
@@ -228,7 +228,7 @@ export const PaygEstimator = ({ className = "" }: { className?: string }) => {
         <span>
           Indicative estimate only — phone numbers, call minutes, voicemail and
           premium workflow actions are billed separately at published rates.
-          Professional plans pay standard rates; Expert unlocks the lowest
+          Expert plans pay standard rates; Professional unlocks the lowest
           rates.
         </span>
       </p>

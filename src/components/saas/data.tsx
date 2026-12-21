@@ -25,18 +25,20 @@ import {
 } from "lucide-react";
 import { buildUtmUrl } from "@/lib/utm";
 
-/* Every plan CTA collects payment on that plan's own payment page. */
+/* Every plan CTA collects payment on that plan's own payment page. The two
+   standard links are named by price, not tier name: Expert is $167 and
+   Professional is $197. */
 export const TESTER_PAYMENT_LINK =
   "https://link.growthmonster.app/payment-link/6a03ea238c3f15f97515adc4";
 export const STARTER_PAYMENT_LINK =
   "https://link.growthmonster.app/payment-link/6a46d564d6425bc946847ad4";
-export const PROFESSIONAL_PAYMENT_LINK =
+export const PLAN_167_PAYMENT_LINK =
   "https://link.growthmonster.app/payment-link/6a026303c58f48c13d666a40";
-export const EXPERT_PAYMENT_LINK =
+export const PLAN_197_PAYMENT_LINK =
   "https://link.growthmonster.app/payment-link/684a5a324ad9c93891a6a89d";
 
-/** Default "start trial" CTA — the Professional payment page. */
-export const SIGNUP_LINK = PROFESSIONAL_PAYMENT_LINK;
+/** Default "start trial" CTA — the $167 Expert payment page. */
+export const SIGNUP_LINK = PLAN_167_PAYMENT_LINK;
 export const LOGIN_LINK = "https://my.growthmonster.app";
 export const PRICING_LINK = SIGNUP_LINK;
 
@@ -47,10 +49,10 @@ export const planCheckoutLink = (id: string) => {
       return TESTER_PAYMENT_LINK;
     case "starter":
       return STARTER_PAYMENT_LINK;
-    case "expert":
-      return EXPERT_PAYMENT_LINK;
+    case "professional":
+      return PLAN_197_PAYMENT_LINK;
     default:
-      return PROFESSIONAL_PAYMENT_LINK;
+      return PLAN_167_PAYMENT_LINK;
   }
 };
 export const INTRO_PLANS_LINK = "/intro-pricing";
@@ -62,7 +64,7 @@ export const DONE_FOR_YOU_LINK = "https://mygrowthmonster.com";
 export const PAY_PER_USE_LINK = "https://go.mygrowth.monster/payperuse";
 /** The 30-day free trial is only available on the two standard plans. */
 export const TRIAL_NOTE =
-  "30-day free trial on Professional ($167) and Expert ($197) only — Tester and Starter are paid from day one.";
+  "30-day free trial on Expert ($167) and Professional ($197) only — Tester and Starter are paid from day one.";
 
 /* ------------------------------------------------------------------ *
  * Giving back: registered charities + PlanetWild rewilding partner
@@ -186,7 +188,7 @@ export const INCLUDED_EVERY_PLAN = [
 ];
 
 export const INCLUDED_EVERY_PLAN_NOTE =
-  "Every plan — Tester included — comes with the Learning Hub, the Process Resource Library, the 24/7 support portal and a self-paced onboarding guide to get you off to a great start. The 1-on-1 onboarding account setup session (value $997) and the custom website build (value $997) — $1,994 of value — come with Professional ($167) and Expert ($197).";
+  "Every plan — Tester included — comes with the Learning Hub, the Process Resource Library, the 24/7 support portal and a self-paced onboarding guide to get you off to a great start. The 1-on-1 onboarding account setup session (value $997) and the custom website build (value $997) — $1,994 of value — come with Expert ($167) and Professional ($197).";
 export const WAVING_MONSTER =
   "https://storage.googleapis.com/msgsndr/uDrkCUWr9CIY1iBpi0Qc/media/32b0721e-91f9-44c2-90ce-c170959627a0.png";
 
@@ -365,16 +367,16 @@ export const NO_BRAINER_HEADLINE = "Three extras no other app bundles in";
 export const NO_BRAINER_SUB =
   "Most software sells you a login and leaves you to figure the rest out. These three come with every plan — Tester included — and they are why ambitious, growth-minded businesses stop comparing and just start.";
 
-/** Professional & Expert only — $1,994 of done-with-you setup value. */
+/** Expert & Professional only — $1,994 of done-with-you setup value. */
 export const SETUP_EXTRAS = [
   {
     icon: CalendarClock,
     name: "1-on-1 onboarding session",
-    tagline: "Professional & Expert only",
+    tagline: "Expert & Professional only",
     value: "$997 value",
-    desc: "Professional ($167) and Expert ($197) include a 1-on-1 onboarding account setup session with our team — we connect your domain, import your leads, build your pipeline and switch on your first automations with you, so you are not starting from a blank screen.",
+    desc: "Expert ($167) and Professional ($197) include a 1-on-1 onboarding account setup session with our team — we connect your domain, import your leads, build your pipeline and switch on your first automations with you, so you are not starting from a blank screen.",
     bullets: [
-      "Included on Professional and Expert",
+      "Included on Expert and Professional",
       "Live 1-on-1 setup with our team",
       "Your first automations switched on with you",
     ],
@@ -382,11 +384,11 @@ export const SETUP_EXTRAS = [
   {
     icon: Globe,
     name: "Free custom website build",
-    tagline: "Professional & Expert only",
+    tagline: "Expert & Professional only",
     value: "$997 value",
-    desc: "Professional and Expert also include a custom website build — branded, mobile-ready and connected to your funnels, forms and booking calendar. With the onboarding session that is $1,994 of value, included in the plan price.",
+    desc: "Expert and Professional also include a custom website build — branded, mobile-ready and connected to your funnels, forms and booking calendar. With the onboarding session that is $1,994 of value, included in the plan price.",
     bullets: [
-      "Included on Professional and Expert",
+      "Included on Expert and Professional",
       "Built in the app, connected to your funnels",
       "$1,994 of value with the onboarding session",
     ],
@@ -440,8 +442,8 @@ export const PLANS = [
     ],
   },
   {
-    id: "professional",
-    name: "Professional",
+    id: "expert",
+    name: "Expert",
     price: "$167",
     yearly: "$1,670/year",
     bestFor: "Established teams with real volume",
@@ -449,7 +451,7 @@ export const PLANS = [
     highlight: false,
     locked: false,
     cta: "Start 30-day trial",
-    href: PROFESSIONAL_PAYMENT_LINK,
+    href: PLAN_167_PAYMENT_LINK,
     features: [
       "Everything in Starter",
       "10 users · 10,000 contacts",
@@ -459,8 +461,8 @@ export const PLANS = [
     ],
   },
   {
-    id: "expert",
-    name: "Expert",
+    id: "professional",
+    name: "Professional",
     price: "$197",
     yearly: "$1,970/year",
     bestFor: "Scale + live growth sessions",
@@ -468,9 +470,9 @@ export const PLANS = [
     highlight: true,
     locked: false,
     cta: "Start 30-day trial",
-    href: EXPERT_PAYMENT_LINK,
+    href: PLAN_197_PAYMENT_LINK,
     features: [
-      "Everything in Professional",
+      "Everything in Expert",
       "Unlimited users & contacts",
       "Priority support",
       "Lowest PAYG rates (email, SMS, AI)",
@@ -628,33 +630,33 @@ export const FAQS: { q: string; a: string; lockedA?: string }[] = [
   },
   {
     q: "Which plan should I start on?",
-    a: "If you are testing or just starting out, unlock intro pricing and start on Tester or Starter — you still get every CRM feature plus the Learning Hub, Process Resource Library, support portal and a self-paced onboarding guide. Once you have real volume and a team, Professional ($167/mo) removes the limits and adds a 1-on-1 onboarding session plus a custom website build ($1,994 of value). If you want live growth sessions while you build, go Expert ($197/mo).",
+    a: "If you are testing or just starting out, unlock intro pricing and start on Tester or Starter — you still get every CRM feature plus the Learning Hub, Process Resource Library, support portal and a self-paced onboarding guide. Once you have real volume and a team, Expert ($167/mo) removes the limits and adds a 1-on-1 onboarding session plus a custom website build ($1,994 of value). If you want live growth sessions while you build, go Professional ($197/mo).",
     lockedA:
-      "Once you have real volume and a team, Professional ($167/mo) removes the limits and includes every CRM feature plus the Learning Hub, Process Resource Library, support portal, a 1-on-1 onboarding session and a custom website build ($1,994 of value). If you want live growth sessions while you build, go Expert ($197/mo).",
+      "Once you have real volume and a team, Expert ($167/mo) removes the limits and includes every CRM feature plus the Learning Hub, Process Resource Library, support portal, a 1-on-1 onboarding session and a custom website build ($1,994 of value). If you want live growth sessions while you build, go Professional ($197/mo).",
   },
   {
     q: "Is there a free trial?",
-    a: "Yes — the 30-day free trial applies to the Professional ($167/mo) and Expert ($197/mo) plans. The Tester and Starter intro plans are already priced as intro plans, so they are paid from day one and do not include a trial — their pricing unlocks after a quick opt-in. You can cancel any plan at any time.",
+    a: "Yes — the 30-day free trial applies to the Expert ($167/mo) and Professional ($197/mo) plans. The Tester and Starter intro plans are already priced as intro plans, so they are paid from day one and do not include a trial — their pricing unlocks after a quick opt-in. You can cancel any plan at any time.",
     lockedA:
-      "Yes — the 30-day free trial applies to the Professional ($167/mo) and Expert ($197/mo) plans. You can cancel any plan at any time.",
+      "Yes — the 30-day free trial applies to the Expert ($167/mo) and Professional ($197/mo) plans. You can cancel any plan at any time.",
   },
   {
     q: "What is included in every subscription?",
-    a: "Three extras come with every plan — Tester included: the Learning Hub (courses and walkthroughs), the Process Resource Library (SOPs, templates and workflow blueprints) and the 24/7 Support Portal where you can ask your questions any time. Every plan also includes a self-paced onboarding guide so you can set up step by step. The 1-on-1 onboarding account setup session (value $997) and the custom website build (value $997) — $1,994 of value — are included on Professional ($167) and Expert ($197).",
+    a: "Three extras come with every plan — Tester included: the Learning Hub (courses and walkthroughs), the Process Resource Library (SOPs, templates and workflow blueprints) and the 24/7 Support Portal where you can ask your questions any time. Every plan also includes a self-paced onboarding guide so you can set up step by step. The 1-on-1 onboarding account setup session (value $997) and the custom website build (value $997) — $1,994 of value — are included on Expert ($167) and Professional ($197).",
     lockedA:
-      "Three extras come with every plan: the Learning Hub (courses and walkthroughs), the Process Resource Library (SOPs, templates and workflow blueprints) and the 24/7 Support Portal where you can ask your questions any time. Every plan also includes a self-paced onboarding guide. The 1-on-1 onboarding session (value $997) and custom website build (value $997) — $1,994 of value — are included on Professional ($167) and Expert ($197).",
+      "Three extras come with every plan: the Learning Hub (courses and walkthroughs), the Process Resource Library (SOPs, templates and workflow blueprints) and the 24/7 Support Portal where you can ask your questions any time. Every plan also includes a self-paced onboarding guide. The 1-on-1 onboarding session (value $997) and custom website build (value $997) — $1,994 of value — are included on Expert ($167) and Professional ($197).",
   },
   {
     q: "Do I get a website built for me?",
-    a: "Yes, on Professional ($167/mo) and Expert ($197/mo). Both plans include a custom website build (value $997) — branded, mobile-ready and connected to your funnels, forms and booking calendar — plus a 1-on-1 onboarding session (value $997), so $1,994 of setup value is included in the plan price. Tester and Starter come with a self-paced onboarding guide instead.",
+    a: "Yes, on Expert ($167/mo) and Professional ($197/mo). Both plans include a custom website build (value $997) — branded, mobile-ready and connected to your funnels, forms and booking calendar — plus a 1-on-1 onboarding session (value $997), so $1,994 of setup value is included in the plan price. Tester and Starter come with a self-paced onboarding guide instead.",
   },
   {
     q: "What onboarding do I get?",
-    a: "It depends on the plan. Tester ($7) and Starter ($27) include a self-paced onboarding guide — step-by-step setup instructions plus the full Learning Hub and 24/7 support to get you off to a great start. Professional ($167) and Expert ($197) include a 1-on-1 onboarding account setup session (value $997) where we connect your domain, import your leads, build your pipeline and switch on your first automations with you — plus a custom website build (value $997).",
+    a: "It depends on the plan. Tester ($7) and Starter ($27) include a self-paced onboarding guide — step-by-step setup instructions plus the full Learning Hub and 24/7 support to get you off to a great start. Expert ($167) and Professional ($197) include a 1-on-1 onboarding account setup session (value $997) where we connect your domain, import your leads, build your pipeline and switch on your first automations with you — plus a custom website build (value $997).",
   },
   {
     q: "What are the live growth sessions?",
-    a: "The Expert plan ($197/mo) includes one live growth session every month, where we coach you on how to architect and engineer your own self-improving growth system inside your business — using your real pipelines, funnels, automations and numbers, not generic theory.",
+    a: "The Professional plan ($197/mo) includes one live growth session every month, where we coach you on how to architect and engineer your own self-improving growth system inside your business — using your real pipelines, funnels, automations and numbers, not generic theory.",
   },
   {
     q: "How do I know if the app is suitable for my business?",

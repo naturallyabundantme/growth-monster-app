@@ -10,12 +10,12 @@ import { AppHeader } from "./AppHeader";
 import { AppFooter } from "./AppFooter";
 import {
   DIAGNOSTIC_LINK,
-  EXPERT_PAYMENT_LINK,
   FAQS,
   NO_BRAINER_EXTRAS,
   NO_BRAINER_HEADLINE,
   NO_BRAINER_SUB,
-  PROFESSIONAL_PAYMENT_LINK,
+  PLAN_167_PAYMENT_LINK,
+  PLAN_197_PAYMENT_LINK,
   SETUP_EXTRAS,
   STARTER_PAYMENT_LINK,
   TESTER_PAYMENT_LINK,
@@ -88,7 +88,7 @@ const IntroPricingPage = () => {
                 support portal and a self-paced onboarding guide, at a price
                 that lets you test the app properly. The 1-on-1 onboarding
                 session and custom website build ($1,994 of value) come with
-                Professional and Expert. No lock-in, no setup fee.
+                Expert and Professional. No lock-in, no setup fee.
               </p>
             </div>
 
@@ -244,15 +244,15 @@ const IntroPricingPage = () => {
 
             <div className="mt-10">
               <p className="mb-2 text-xs font-bold uppercase tracking-[0.22em] text-primary">
-                Professional &amp; Expert only
+                Expert &amp; Professional only
               </p>
               <h3 className="text-xl font-extrabold tracking-tight text-foreground">
                 $1,994 of setup value, included in the plan
               </h3>
               <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">
                 The 1-on-1 onboarding session (value $997) and the custom
-                website build (value $997) come with Professional ($167) and
-                Expert ($197). Tester and Starter include a self-paced
+                website build (value $997) come with Expert ($167) and
+                Professional ($197). Tester and Starter include a self-paced
                 onboarding guide.
               </p>
             </div>
@@ -300,8 +300,8 @@ const IntroPricingPage = () => {
               </p>
               <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
                 <Button asChild className="rounded-full px-7 py-5 font-bold">
-                  <a href={PROFESSIONAL_PAYMENT_LINK}>
-                    Start Professional — 30 days free
+                  <a href={PLAN_167_PAYMENT_LINK}>
+                    Start Expert — 30 days free
                   </a>
                 </Button>
                 <Button
@@ -309,7 +309,9 @@ const IntroPricingPage = () => {
                   variant="outline"
                   className="rounded-full border-primary/30 px-7 py-5 font-bold hover:bg-primary/10 hover:text-primary"
                 >
-                  <a href={EXPERT_PAYMENT_LINK}>Start Expert — 30 days free</a>
+                  <a href={PLAN_197_PAYMENT_LINK}>
+                    Start Professional — 30 days free
+                  </a>
                 </Button>
               </div>
             </div>

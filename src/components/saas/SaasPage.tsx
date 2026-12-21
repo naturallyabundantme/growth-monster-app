@@ -19,7 +19,8 @@ import { AppHeader } from "./AppHeader";
 import { AppFooter } from "./AppFooter";
 import {
   SIGNUP_LINK,
-  EXPERT_PAYMENT_LINK,
+  PLAN_167_PAYMENT_LINK,
+  PLAN_197_PAYMENT_LINK,
   DIAGNOSTIC_LINK,
   SURVEY_LINK,
   WAVING_MONSTER,
@@ -123,7 +124,7 @@ const SaaSPage = () => {
                 </div>
                 <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3">
                   {[
-                    "30-day free trial on Professional & Expert",
+                    "30-day free trial on Expert & Professional",
                     "Cancel anytime",
                   ].map((t) => (
                     <div
@@ -331,7 +332,7 @@ const SaaSPage = () => {
           <div className="container mx-auto px-4">
             <SectionHeading
               eyebrow="Pricing"
-              sub="Start where you are. Every tier includes every CRM feature and the three no-brainer extras — Learning Hub, Process Resource Library and 24/7 support portal — plus a self-paced onboarding guide. Professional and Expert add a 1-on-1 onboarding session and a custom website build ($1,994 of value). Move up when the volume — or the ambition — does."
+              sub="Start where you are. Every tier includes every CRM feature and the three no-brainer extras — Learning Hub, Process Resource Library and 24/7 support portal — plus a self-paced onboarding guide. Expert and Professional add a 1-on-1 onboarding session and a custom website build ($1,994 of value). Move up when the volume — or the ambition — does."
             >
               Simple, transparent{" "}
               <span className="italic text-primary">pricing</span>
@@ -341,7 +342,7 @@ const SaaSPage = () => {
 
             <p className="mx-auto mt-6 max-w-3xl text-center text-sm leading-relaxed text-muted-foreground">
               <span className="font-bold text-foreground">
-                30-day free trial on Professional &amp; Expert only.
+                30-day free trial on Expert &amp; Professional only.
               </span>{" "}
               Cancel anytime.
             </p>
@@ -398,7 +399,7 @@ const SaaSPage = () => {
           </div>
         </section>
 
-        {/* Expert spotlight */}
+        {/* Professional spotlight — the $197 plan with live growth sessions */}
         <section className="relative overflow-hidden bg-secondary py-20 text-secondary-foreground lg:py-28">
           <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_60%_at_85%_0%,hsl(var(--primary)/0.28),transparent)]" />
           <div className="container relative z-10 mx-auto px-4">
@@ -406,21 +407,21 @@ const SaaSPage = () => {
               <div>
                 <div className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.18em] text-primary">
                   <Video className="h-3.5 w-3.5" />
-                  Expert · $197/mo
+                  Professional · $197/mo
                 </div>
                 <h2 className="mt-6 text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl lg:text-5xl">
                   One live growth session,{" "}
                   <span className="text-primary">every month</span>.
                 </h2>
                 <p className="mt-5 max-w-xl text-lg leading-relaxed text-secondary-foreground/75">
-                  The Expert subscription is not just software. It includes one
-                  live growth session every month where we coach you on how to
-                  architect and engineer your own self-improving growth system —
-                  inside your business, with your numbers. Plus everything every
-                  other plan gets: Learning Hub, Resource Library and support
-                  portal — and the 1-on-1 onboarding session plus custom website
-                  build ($1,994 of value) that come with Professional and
-                  Expert.
+                  The Professional subscription is not just software. It
+                  includes one live growth session every month where we coach
+                  you on how to architect and engineer your own self-improving
+                  growth system — inside your business, with your numbers. Plus
+                  everything every other plan gets: Learning Hub, Resource
+                  Library and support portal — and the 1-on-1 onboarding session
+                  plus custom website build ($1,994 of value) that come with
+                  Expert and Professional.
                 </p>
                 <ul className="mt-8 grid gap-3 sm:grid-cols-2">
                   {EXPERT_POINTS.map((point) => (
@@ -436,7 +437,7 @@ const SaaSPage = () => {
 
               <div className="rounded-3xl border border-secondary-foreground/15 bg-background/5 p-7 backdrop-blur">
                 <p className="text-xs font-bold uppercase tracking-[0.2em] text-primary">
-                  Expert plan
+                  Professional plan
                 </p>
                 <div className="mt-3 flex items-baseline gap-2">
                   <span className="text-5xl font-black text-secondary-foreground">
@@ -449,7 +450,7 @@ const SaaSPage = () => {
                 </p>
                 <ul className="mt-6 space-y-3">
                   {[
-                    "Everything in Professional",
+                    "Everything in Expert",
                     "Unlimited users & contacts",
                     "Priority support + lowest PAYG rates",
                     "1 live growth session every month",
@@ -464,8 +465,8 @@ const SaaSPage = () => {
                   asChild
                   className="mt-7 w-full rounded-full py-6 text-base font-bold shadow-xl shadow-primary/25"
                 >
-                  <a href={EXPERT_PAYMENT_LINK}>
-                    Start Expert — 30 days free
+                  <a href={PLAN_197_PAYMENT_LINK}>
+                    Start Professional — 30 days free
                     <ArrowRight className="ml-2 h-5 w-5" />
                   </a>
                 </Button>
@@ -606,7 +607,7 @@ const SaaSPage = () => {
                 </Button>
               </div>
               <p className="relative mt-4 text-xs font-semibold text-primary-foreground/70">
-                Trial applies to Professional ($167) and Expert ($197).
+                Trial applies to Expert ($167) and Professional ($197).
               </p>
               <a
                 href={SURVEY_LINK}

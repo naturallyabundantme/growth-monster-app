@@ -119,7 +119,7 @@ export const IndustryPage = ({ industry }: { industry: Industry }) => {
                   </Button>
                 </div>
                 <p className="mt-6 text-xs font-semibold text-muted-foreground">
-                  Trial applies to Professional ($167) and Expert ($197). Cancel
+                  Trial applies to Expert ($167) and Professional ($197). Cancel
                   anytime.
                 </p>
               </div>

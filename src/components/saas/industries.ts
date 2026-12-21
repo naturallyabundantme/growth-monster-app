@@ -126,7 +126,7 @@ export const INDUSTRIES: Industry[] = [
     ],
     planId: "starter",
     planReason:
-      "Most coaches start on Starter — two users, 3,000 contacts and every CRM feature, including bookings and automations. Move to Professional when you add a VA or a second offer, or go Expert if you want a live session every month to architect the system with you.",
+      "Most coaches start on Starter — two users, 3,000 contacts and every CRM feature, including bookings and automations. Move to Expert when you add a VA or a second offer, or go Professional if you want a live session every month to architect the system with you.",
     first30Days: [
       "Every enquiry answered in minutes, not days",
       "Reminders switched on for every booked call",
@@ -247,7 +247,7 @@ export const INDUSTRIES: Industry[] = [
     ],
     planId: "professional",
     planReason:
-      "Firms usually need more than one seat, so Professional is the natural fit: 10 users, 10,000 contacts, unlimited automations and standard usage rates. Expert adds unlimited users, priority support and a live growth session every month.",
+      "Firms usually need more than one seat, so Expert is the natural fit: 10 users, 10,000 contacts, unlimited automations and standard usage rates. Professional adds unlimited users, priority support and a live growth session every month.",
     first30Days: [
       "One pipeline for every enquiry and proposal",
       "Follow-up running on every proposal sent",
@@ -275,7 +275,7 @@ export const INDUSTRIES: Industry[] = [
       },
       {
         q: "Is there a trial?",
-        a: "Professional and Expert both start with a 30-day free trial. The intro plans are paid from day one.",
+        a: "Expert and Professional both start with a 30-day free trial. The intro plans are paid from day one.",
       },
     ],
   },
@@ -369,7 +369,7 @@ export const INDUSTRIES: Industry[] = [
     ],
     planId: "starter",
     planReason:
-      "Trades usually start on Starter — two users, 3,000 contacts and every CRM feature, including missed-call text-back and review requests. Move to Professional when you add office staff or run multiple crews.",
+      "Trades usually start on Starter — two users, 3,000 contacts and every CRM feature, including missed-call text-back and review requests. Move to Expert when you add office staff or run multiple crews.",
     first30Days: [
       "Missed calls texting back automatically",
       "Every quote followed up three times",
@@ -387,7 +387,7 @@ export const INDUSTRIES: Industry[] = [
       },
       {
         q: "Can my office staff use it too?",
-        a: "Yes. Starter includes two users; Professional covers ten, with pipelines and assignment per crew.",
+        a: "Yes. Starter includes two users; Expert covers ten, with pipelines and assignment per crew.",
       },
       {
         q: "Does it work on my phone?",
@@ -484,7 +484,7 @@ export const INDUSTRIES: Industry[] = [
     ],
     planId: "professional",
     planReason:
-      "Product businesses carry bigger lists and need unlimited automations, so Professional fits: 10 users, 10,000 contacts and standard usage rates. Expert unlocks unlimited contacts and our lowest usage rates if you are sending at volume.",
+      "Product businesses carry bigger lists and need unlimited automations, so Expert fits: 10 users, 10,000 contacts and standard usage rates. Professional unlocks unlimited contacts and our lowest usage rates if you are sending at volume.",
     first30Days: [
       "Abandoned checkout recovery switched on",
       "A post-purchase flow for every product",
@@ -512,7 +512,7 @@ export const INDUSTRIES: Industry[] = [
       },
       {
         q: "Is there a trial?",
-        a: "Professional and Expert both start with a 30-day free trial. The intro plans are paid from day one.",
+        a: "Expert and Professional both start with a 30-day free trial. The intro plans are paid from day one.",
       },
     ],
   },
@@ -606,7 +606,7 @@ export const INDUSTRIES: Industry[] = [
     ],
     planId: "starter",
     planReason:
-      "Most single-location service businesses start on Starter: two users, 3,000 contacts and every CRM feature. Multi-site or multi-team operations move to Professional for 10 users and 10,000 contacts.",
+      "Most single-location service businesses start on Starter: two users, 3,000 contacts and every CRM feature. Multi-site or multi-team operations move to Expert for 10 users and 10,000 contacts.",
     first30Days: [
       "Online booking live with SMS reminders",
       "Rebooking prompts at every checkout",
@@ -628,7 +628,7 @@ export const INDUSTRIES: Industry[] = [
       },
       {
         q: "Do we need multiple locations?",
-        a: "Starter suits a single location. Professional covers ten users and 10,000 contacts, which is where most multi-site operators land.",
+        a: "Starter suits a single location. Expert covers ten users and 10,000 contacts, which is where most multi-site operators land.",
       },
     ],
   },

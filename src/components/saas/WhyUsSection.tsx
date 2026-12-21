@@ -27,8 +27,8 @@ export const WhyUsSection = () => (
         </h2>
         <p className="mx-auto max-w-3xl text-lg leading-relaxed text-muted-foreground">
           Software alone does not grow a business — the playbook does. Every
-          plan, Tester included, ships with the three extras below, and
-          Professional and Expert add $1,994 of done-with-you setup.
+          plan, Tester included, ships with the three extras below, and Expert
+          and Professional add $1,994 of done-with-you setup.
         </p>
       </div>
 
@@ -81,7 +81,7 @@ export const WhyUsSection = () => (
         </div>
       </div>
 
-      {/* Professional & Expert only — $1,994 of setup value */}
+      {/* Expert & Professional only — $1,994 of setup value */}
       <div className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2">
         {SETUP_EXTRAS.map((b) => (
           <div
@@ -111,8 +111,8 @@ export const WhyUsSection = () => (
 
       <p className="mt-10 text-center text-sm font-semibold text-muted-foreground">
         Learning Hub, Resource Library and Support Portal on every plan — Tester
-        included. 1-on-1 onboarding + custom website ($1,994 value) on
-        Professional and Expert.
+        included. 1-on-1 onboarding + custom website ($1,994 value) on Expert
+        and Professional.
       </p>
 
       <p className="mx-auto mt-4 max-w-3xl text-center text-sm leading-relaxed text-muted-foreground">

@@ -58,7 +58,7 @@ const USAGE_NOTES = [
   "Your subscription covers the software. Ad spend and consumables are separate.",
   "Rates are published up front, so you can estimate cost before you send.",
   "Usage is itemised on your monthly invoice — no hidden platform fee.",
-  "Professional gets standard PAYG rates; Expert unlocks our lowest rates.",
+  "Expert gets standard PAYG rates; Professional unlocks our lowest rates.",
   "You are only billed for what you actually use.",
 ];
 

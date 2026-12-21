@@ -25,14 +25,14 @@ const Index = () => (
           offers: [
             {
               "@type": "Offer",
-              name: "Professional",
+              name: "Expert",
               price: "167",
               priceCurrency: "USD",
               availability: "https://schema.org/InStock",
             },
             {
               "@type": "Offer",
-              name: "Expert",
+              name: "Professional",
               price: "197",
               priceCurrency: "USD",
               availability: "https://schema.org/InStock",

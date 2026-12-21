@@ -12,6 +12,7 @@ import Industry from "./pages/Industry";
 import ManagedCrm from "./pages/ManagedCrm";
 import InHouseBuild from "./pages/InHouseBuild";
 import Compare from "./pages/Compare";
+import CompareCrm from "./pages/CompareCrm";
 import BrandKit from "./pages/BrandKit";
 import NotFound from "./pages/NotFound";
 import { CookieConsent } from "./components/saas/CookieConsent";
@@ -36,6 +37,7 @@ const App = () => (
           <Route path="/managed-crm" element={<ManagedCrm />} />
           <Route path="/build-in-house" element={<InHouseBuild />} />
           <Route path="/compare" element={<Compare />} />
+          <Route path="/compare-crm" element={<CompareCrm />} />
           <Route path="/brand-kit" element={<BrandKit />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />

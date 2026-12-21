@@ -364,6 +364,16 @@ export const CompareOptionsPage = () => (
           <p className="mx-auto mt-6 max-w-3xl text-center text-xs leading-relaxed text-muted-foreground">
             {COMPARE_NOTE}
           </p>
+          <p className="mt-4 text-center">
+            <a
+              href="/compare-crm"
+              className="inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:underline"
+            >
+              Comparing us with HubSpot, Pipedrive or Zoho? See the CRM-by-CRM
+              comparison
+              <ArrowRight className="h-4 w-4" />
+            </a>
+          </p>
         </div>
       </section>
 

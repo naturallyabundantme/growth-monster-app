@@ -154,6 +154,14 @@ export const AppHeader = () => (
               </SheetClose>
               <SheetClose asChild>
                 <a
+                  href="/compare-crm"
+                  className="rounded-lg px-3 py-3 text-lg font-semibold text-foreground transition-colors hover:bg-accent/60 hover:text-primary"
+                >
+                  Compare CRMs
+                </a>
+              </SheetClose>
+              <SheetClose asChild>
+                <a
                   href={LOGIN_LINK}
                   className="rounded-lg px-3 py-3 text-lg font-semibold text-foreground transition-colors hover:bg-accent/60 hover:text-primary"
                 >

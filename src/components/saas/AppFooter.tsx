@@ -35,6 +35,7 @@ const PRODUCT_LINKS = [
   ["Pricing", "/#pricing"],
   ["Reduce Marketing Overwhelm", "/#managed-crm"],
   ["Compare all four options", "/compare"],
+  ["Compare CRMs (vs HubSpot & more)", "/compare-crm"],
   ["Managed CRM proposal", "/managed-crm"],
   ["Build it in-house", "/build-in-house"],
   ["Why us", "/#why-us"],

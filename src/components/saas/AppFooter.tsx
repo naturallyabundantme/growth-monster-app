@@ -40,6 +40,7 @@ const PRODUCT_LINKS = [
   ["Why us", "/#why-us"],
   ["Giving back", "/#giving-back"],
   ["FAQ", "/#faq"],
+  ["Brand kit", "/brand-kit"],
 ];
 
 const INDUSTRY_LINKS = [

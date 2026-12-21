@@ -62,6 +62,8 @@ export const SURVEY_LINK = "/survey";
 /** Both paths live on this site: the managed CRM, and the in-house build. */
 export const MANAGED_CRM_LINK = "/managed-crm";
 export const IN_HOUSE_LINK = "/build-in-house";
+/** Four-way comparison: unmanaged, managed, built for you, free portal. */
+export const COMPARE_LINK = "/compare";
 export const PAY_PER_USE_LINK = "https://go.mygrowth.monster/payperuse";
 /** The 30-day free trial is only available on the two standard plans. */
 export const TRIAL_NOTE =

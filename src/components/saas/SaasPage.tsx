@@ -23,6 +23,7 @@ import {
   PLAN_197_PAYMENT_LINK,
   DIAGNOSTIC_LINK,
   SURVEY_LINK,
+  COMPARE_LINK,
   WAVING_MONSTER,
   FEATURES,
   MOBILE_FEATURE,
@@ -343,6 +344,18 @@ const SaaSPage = () => {
                 30-day free trial on Expert &amp; Professional only.
               </span>{" "}
               Cancel anytime.
+            </p>
+
+            <p className="mx-auto mt-3 max-w-3xl text-center text-sm leading-relaxed text-muted-foreground">
+              Wondering how a self-serve plan compares with Managed CRM, a build
+              inside your business, or the free Growth Portal?{" "}
+              <a
+                href={COMPARE_LINK}
+                className="font-bold text-primary underline decoration-dotted underline-offset-2 hover:decoration-solid"
+              >
+                Compare all four options
+              </a>
+              .
             </p>
 
             <GrowthAddonCard className="mx-auto mt-8 max-w-3xl" />

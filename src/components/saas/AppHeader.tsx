@@ -13,6 +13,7 @@ import {
   DIAGNOSTIC_LINK,
   SURVEY_LINK,
   IN_HOUSE_LINK,
+  COMPARE_LINK,
 } from "./data";
 import { SectionLink } from "./SectionLink";
 import { INDUSTRIES } from "./industries";
@@ -141,6 +142,14 @@ export const AppHeader = () => (
                   className="rounded-lg px-3 py-3 text-lg font-semibold text-foreground transition-colors hover:bg-accent/60 hover:text-primary"
                 >
                   Build it in-house
+                </a>
+              </SheetClose>
+              <SheetClose asChild>
+                <a
+                  href={COMPARE_LINK}
+                  className="rounded-lg px-3 py-3 text-lg font-semibold text-foreground transition-colors hover:bg-accent/60 hover:text-primary"
+                >
+                  Compare all four options
                 </a>
               </SheetClose>
               <SheetClose asChild>

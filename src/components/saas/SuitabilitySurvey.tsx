@@ -49,13 +49,13 @@ const ROUTE_ICON: Record<RouteId, typeof Target> = {
  * service business to the done-for-you managed build or the self-serve app.
  */
 export const SuitabilitySurvey = () => {
-  const [step, setStep] = useState(0);
+  // Opens straight on question 1 — no welcome screen to click through.
+  const [step, setStep] = useState(1);
   const [answers, setAnswers] = useState<Record<string, number>>({});
 
   const totalSteps = STEPS.length;
-  const isWelcome = step === 0;
   const isResults = step > totalSteps;
-  const current = !isWelcome && !isResults ? STEPS[step - 1] : null;
+  const current = !isResults ? STEPS[step - 1] : null;
   const progress = Math.min(100, Math.round((step / totalSteps) * 100));
 
   const pickChoice = (index: number) => {
@@ -65,63 +65,9 @@ export const SuitabilitySurvey = () => {
   };
 
   const reset = () => {
-    setStep(0);
+    setStep(1);
     setAnswers({});
   };
-
-  /* Welcome */
-  if (isWelcome) {
-    return (
-      <div className="mx-auto w-full max-w-2xl px-4 py-16">
-        <div className="text-center">
-          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/10 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.18em] text-primary">
-            <Target className="h-3.5 w-3.5" />
-            Managed vs self-serve
-          </div>
-          <h1 className="mb-5 text-3xl font-extrabold tracking-tight text-foreground md:text-5xl">
-            Managed or self-serve —{" "}
-            <span className="text-gradient-brand">
-              which fits your business
-            </span>
-            ?
-          </h1>
-          <p className="mx-auto mb-8 max-w-xl text-lg leading-relaxed text-muted-foreground">
-            Eight questions on your business, team, enquiry volume, follow-up
-            and budget. You get routed to one of two paths — a managed build we
-            run for you, or the self-serve app your team runs itself — with the
-            pricing for that path.
-          </p>
-          <Button
-            size="lg"
-            onClick={() => setStep(1)}
-            className="rounded-full px-8 py-6 text-base font-bold shadow-[0_0_30px_-5px_hsl(var(--primary))]"
-          >
-            Start the check
-            <ArrowRight className="ml-2 h-5 w-5" />
-          </Button>
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-4 text-sm text-muted-foreground">
-            <span className="flex items-center gap-1.5">
-              <CircleCheck className="h-4 w-4 text-primary" /> 8 questions
-            </span>
-            <span className="h-1.5 w-1.5 rounded-full bg-primary/50" />
-            <span className="flex items-center gap-1.5">
-              <CircleCheck className="h-4 w-4 text-primary" /> 90 seconds
-            </span>
-            <span className="h-1.5 w-1.5 rounded-full bg-primary/50" />
-            <span className="flex items-center gap-1.5">
-              <CircleCheck className="h-4 w-4 text-primary" />{" "}
-              {PROPOSAL_AUD_NOTE}
-            </span>
-          </div>
-          <p className="mx-auto mt-8 max-w-lg text-xs leading-relaxed text-muted-foreground">
-            Managed is built for Australian service-based businesses — trades,
-            home services, professional services, health and wellness. It is a
-            service priced separately from your Growth Monster App subscription.
-          </p>
-        </div>
-      </div>
-    );
-  }
 
   /* Results */
   if (isResults) {
@@ -620,16 +566,18 @@ export const SuitabilitySurvey = () => {
         </div>
       )}
 
-      <div className="mt-10 text-center">
-        <Button
-          variant="ghost"
-          onClick={() => setStep((s) => Math.max(0, s - 1))}
-          className="text-muted-foreground hover:text-foreground"
-        >
-          <ArrowLeft className="mr-2 h-4 w-4" />
-          Back
-        </Button>
-      </div>
+      {step > 1 && (
+        <div className="mt-10 text-center">
+          <Button
+            variant="ghost"
+            onClick={() => setStep((s) => Math.max(1, s - 1))}
+            className="text-muted-foreground hover:text-foreground"
+          >
+            <ArrowLeft className="mr-2 h-4 w-4" />
+            Back
+          </Button>
+        </div>
+      )}
 
       <p className="mt-8 flex items-center justify-center gap-2 text-center text-xs text-muted-foreground">
         <ClipboardCheck className="h-4 w-4 text-primary" />

@@ -5,8 +5,6 @@ import {
   ArrowRight,
   RotateCcw,
   Sparkles,
-  Compass,
-  CheckCircle2,
   CircleCheck,
   AlertCircle,
   ClipboardCheck,
@@ -30,14 +28,14 @@ import {
 } from "@/components/saas/quizLogic";
 
 const DiagnosticQuiz = () => {
-  const [step, setStep] = useState(0);
+  // Opens straight on question 1 — no welcome screen to click through.
+  const [step, setStep] = useState(1);
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [selected, setSelected] = useState<number | null>(null);
 
   const totalSteps = QUESTIONS.length;
-  const isWelcome = step === 0;
   const isResults = step > totalSteps;
-  const currentQuestion = !isWelcome && !isResults ? QUESTIONS[step - 1] : null;
+  const currentQuestion = !isResults ? QUESTIONS[step - 1] : null;
   const progress = Math.min(100, Math.round((step / totalSteps) * 100));
 
   const handleAnswer = (optionIndex: number) => {
@@ -52,11 +50,7 @@ const DiagnosticQuiz = () => {
 
   const goBack = () => {
     const prevStep = step - 1;
-    if (prevStep <= 0) {
-      setStep(0);
-      setSelected(null);
-      return;
-    }
+    if (prevStep < 1) return;
     setStep(prevStep);
     const prevQuestion = QUESTIONS[prevStep - 1];
     setSelected(
@@ -67,60 +61,12 @@ const DiagnosticQuiz = () => {
   };
 
   const reset = () => {
-    setStep(0);
+    setStep(1);
     setAnswers({});
     setSelected(null);
   };
 
   const scoreAnswers = () => scoreQuiz(answers);
-
-  /* Welcome */
-  if (isWelcome) {
-    return (
-      <div className="relative flex min-h-[80vh] items-center justify-center overflow-hidden px-4 py-16">
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_80%_80%_at_50%_0%,hsl(var(--primary)/0.14),transparent)]" />
-        <div className="relative z-10 max-w-2xl text-center">
-          <div className="mb-8 inline-flex items-center justify-center rounded-full border border-primary/25 bg-primary/10 px-4 py-1.5 text-sm font-semibold text-primary">
-            <Compass className="mr-2 h-4 w-4" />
-            Growth Monster App suitability quiz
-          </div>
-          <h1 className="mb-6 text-4xl font-extrabold tracking-tight text-foreground md:text-6xl">
-            Is the app{" "}
-            <span className="text-gradient-brand">right for you</span>?
-          </h1>
-          <p className="mx-auto mb-10 max-w-xl text-lg leading-relaxed text-muted-foreground md:text-xl">
-            Seven questions about your role, team, bottleneck and how much help
-            you want. You get a plan recommendation, the add-on services that
-            fit, and an honest suitability score — including when the app is not
-            the answer.
-          </p>
-          <Button
-            size="lg"
-            onClick={() => setStep(1)}
-            className="rounded-full px-8 py-6 text-base font-bold shadow-[0_0_30px_-5px_hsl(var(--primary))] transition-all hover:shadow-[0_0_40px_-5px_hsl(var(--primary))]"
-          >
-            Start the quiz
-            <ArrowRight className="ml-2 h-5 w-5" />
-          </Button>
-          <div className="mt-10 flex flex-wrap items-center justify-center gap-4 text-sm text-muted-foreground">
-            <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="h-4 w-4 text-primary" /> 60 seconds
-            </span>
-            <span className="h-1.5 w-1.5 rounded-full bg-primary/50" />
-            <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="h-4 w-4 text-primary" /> No email
-              required
-            </span>
-            <span className="h-1.5 w-1.5 rounded-full bg-primary/50" />
-            <span className="flex items-center gap-1.5">
-              <CheckCircle2 className="h-4 w-4 text-primary" /> Honest
-              recommendation
-            </span>
-          </div>
-        </div>
-      </div>
-    );
-  }
 
   /* Results */
   if (isResults) {
@@ -386,9 +332,9 @@ const DiagnosticQuiz = () => {
             key={step}
             className="animate-in fade-in slide-in-from-bottom-4 duration-300"
           >
-            <h2 className="mb-3 text-2xl font-bold tracking-tight text-foreground md:text-4xl">
+            <h1 className="mb-3 text-2xl font-bold tracking-tight text-foreground md:text-4xl">
               {currentQuestion.title}
-            </h2>
+            </h1>
             {currentQuestion.subtitle && (
               <p className="mb-8 text-base text-muted-foreground">
                 {currentQuestion.subtitle}
@@ -431,15 +377,17 @@ const DiagnosticQuiz = () => {
           </div>
         )}
 
-        <div className="mt-10 text-center">
-          <Button
-            variant="ghost"
-            onClick={goBack}
-            className="text-muted-foreground hover:text-foreground"
-          >
-            ← Back
-          </Button>
-        </div>
+        {step > 1 && (
+          <div className="mt-10 text-center">
+            <Button
+              variant="ghost"
+              onClick={goBack}
+              className="text-muted-foreground hover:text-foreground"
+            >
+              ← Back
+            </Button>
+          </div>
+        )}
       </div>
     </div>
   );

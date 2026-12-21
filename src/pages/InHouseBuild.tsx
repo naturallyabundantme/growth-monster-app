@@ -1,17 +1,23 @@
 import { SEOHead } from "@/components/SEOHead";
 import InHouseBuildPage from "@/components/saas/InHouseBuildPage";
 import { WAVING_MONSTER } from "@/components/saas/data";
+import { DEFAULT_OG_IMAGE, webPageSchema } from "@/lib/seo";
 
-const OG_IMAGE =
-  "https://vibe.filesafe.space/1797392340012962990/assets/d93a02a8-8d9a-4eaa-b0e7-996f44e95da0.png";
+const TITLE = "Build It In-House — Growth Systems Build | Growth Monster";
+const DESCRIPTION =
+  "We architect and engineer the self-improving growth machine inside your business — CRM, automations, funnels and SOPs, built in your account.";
 
 const InHouseBuild = () => (
   <>
     <SEOHead
-      title="Build It In-House — Growth Systems Build | Growth Monster"
-      description="We architect and engineer the self-improving growth machine inside your business — CRM, automations, funnels and SOPs built in your account, your team trained, then coached monthly."
+      title={TITLE}
+      description={DESCRIPTION}
       canonical="/build-in-house"
-      ogImage={OG_IMAGE}
+      ogImage={DEFAULT_OG_IMAGE}
+      breadcrumbs={[
+        { name: "Home", path: "/" },
+        { name: "Build it in-house", path: "/build-in-house" },
+      ]}
       schemaJson={[
         {
           "@context": "https://schema.org",
@@ -21,13 +27,18 @@ const InHouseBuild = () => (
           provider: {
             "@type": "Organization",
             name: "Growth Monster",
-            url: "https://growthmonster.app",
+            url: "https://growthmonster.org",
             logo: WAVING_MONSTER,
           },
           areaServed: "AU",
           description:
             "A four-stage build: audit and blueprint, build and wire, train and document, then monthly live growth sessions. The system is built inside the client's own account and run by their team.",
         },
+        webPageSchema({
+          name: TITLE,
+          description: DESCRIPTION,
+          path: "/build-in-house",
+        }),
         {
           "@context": "https://schema.org",
           "@type": "FAQPage",

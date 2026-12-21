@@ -1,17 +1,25 @@
 import { SEOHead } from "@/components/SEOHead";
 import CrmComparisonPage from "@/components/saas/CrmComparisonPage";
 import { WAVING_MONSTER } from "@/components/saas/data";
+import { CRM_COMPETITORS } from "@/components/saas/crmComparisons";
+import { DEFAULT_OG_IMAGE, absoluteUrl, webPageSchema } from "@/lib/seo";
 
-const OG_IMAGE =
-  "https://vibe.filesafe.space/1797392340012962990/assets/d93a02a8-8d9a-4eaa-b0e7-996f44e95da0.png";
+const TITLE = "Growth Monster vs HubSpot, Pipedrive & More — CRM Comparison";
+const DESCRIPTION =
+  "Growth Monster compared one by one with HubSpot, Salesforce, Zoho, Pipedrive, monday CRM, Attio, Close, ActiveCampaign and Creatio.";
 
 const CompareCrm = () => (
   <>
     <SEOHead
-      title="Growth Monster vs HubSpot, Pipedrive & More — CRM Comparison"
-      description="Growth Monster compared one by one with HubSpot, Salesforce, Zoho, Pipedrive, monday CRM, Attio, Close, ActiveCampaign and Creatio — plus a stack of small tools."
+      title={TITLE}
+      description={DESCRIPTION}
       canonical="/compare-crm"
-      ogImage={OG_IMAGE}
+      ogImage={DEFAULT_OG_IMAGE}
+      ogType="article"
+      breadcrumbs={[
+        { name: "Home", path: "/" },
+        { name: "CRM comparisons", path: "/compare-crm" },
+      ]}
       schemaJson={[
         {
           "@context": "https://schema.org",
@@ -20,17 +28,44 @@ const CompareCrm = () => (
             "Growth Monster compared with HubSpot, Salesforce, Zoho, Pipedrive and more",
           description:
             "A one-by-one comparison of Growth Monster against nine popular CRMs, plus what a stack of single-purpose tools costs and where it breaks.",
+          datePublished: "2026-01-01",
+          dateModified: "2026-12-21",
+          inLanguage: "en-AU",
           author: {
             "@type": "Organization",
             name: "Growth Monster",
-            url: "https://growthmonster.app",
+            url: "https://growthmonster.org",
           },
           publisher: {
             "@type": "Organization",
             name: "Growth Monster",
             logo: { "@type": "ImageObject", url: WAVING_MONSTER },
           },
-          mainEntityOfPage: "https://growthmonster.app/compare-crm",
+          mainEntityOfPage: "https://growthmonster.org/compare-crm",
+        },
+        webPageSchema({
+          name: TITLE,
+          description: DESCRIPTION,
+          path: "/compare-crm",
+        }),
+        {
+          "@context": "https://schema.org",
+          "@type": "ItemList",
+          name: "Growth Monster App compared with other CRMs",
+          itemListElement: [
+            ...CRM_COMPETITORS.map((competitor, index) => ({
+              "@type": "ListItem",
+              position: index + 1,
+              name: `Growth Monster App vs ${competitor.name}`,
+              url: `${absoluteUrl("/compare-crm")}#${competitor.id}`,
+            })),
+            {
+              "@type": "ListItem",
+              position: CRM_COMPETITORS.length + 1,
+              name: "Growth Monster App vs a stack of small tools",
+              url: `${absoluteUrl("/compare-crm")}#stack`,
+            },
+          ],
         },
         {
           "@context": "https://schema.org",

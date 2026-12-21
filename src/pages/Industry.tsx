@@ -2,6 +2,7 @@ import { useParams } from "react-router-dom";
 import { SEOHead } from "@/components/SEOHead";
 import { IndustryPage } from "@/components/saas/IndustryPage";
 import { industryBySlug } from "@/components/saas/industries";
+import { webPageSchema } from "@/lib/seo";
 import NotFound from "./NotFound";
 
 const Industry = () => {
@@ -16,19 +17,16 @@ const Industry = () => {
         title={industry.metaTitle}
         description={industry.metaDescription}
         canonical={`/industries/${industry.slug}`}
+        breadcrumbs={[
+          { name: "Home", path: "/" },
+          { name: industry.name, path: `/industries/${industry.slug}` },
+        ]}
         schemaJson={[
-          {
-            "@context": "https://schema.org",
-            "@type": "WebPage",
+          webPageSchema({
             name: industry.metaTitle,
             description: industry.metaDescription,
-            url: `https://growthmonster.org/industries/${industry.slug}`,
-            isPartOf: {
-              "@type": "WebSite",
-              name: "Growth Monster App",
-              url: "https://growthmonster.org",
-            },
-          },
+            path: `/industries/${industry.slug}`,
+          }),
           {
             "@context": "https://schema.org",
             "@type": "FAQPage",

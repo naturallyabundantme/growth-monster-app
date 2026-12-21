@@ -1,17 +1,23 @@
 import { SEOHead } from "@/components/SEOHead";
 import ManagedCrmProposalPage from "@/components/saas/ManagedCrmProposalPage";
 import { WAVING_MONSTER } from "@/components/saas/data";
+import { DEFAULT_OG_IMAGE, webPageSchema } from "@/lib/seo";
 
-const OG_IMAGE =
-  "https://vibe.filesafe.space/1797392340012962990/assets/d93a02a8-8d9a-4eaa-b0e7-996f44e95da0.png";
+const TITLE = "Managed CRM & Growth Systems — Growth Monster";
+const DESCRIPTION =
+  "We build, launch and manage your lead-to-booked-job engine: CRM, speed-to-lead SMS, newsletters and reactivation. From $1,997/mo AUD ex GST.";
 
 const ManagedCrm = () => (
   <>
     <SEOHead
-      title="Managed CRM & Growth Systems — Growth Monster"
-      description="We build, launch and manage your lead-to-booked-job engine: CRM, speed-to-lead SMS, newsletters and database reactivation. $1,997/mo ongoing AUD ex GST — Phase 1 is $2,997/mo month-to-month for the first 90 days."
+      title={TITLE}
+      description={DESCRIPTION}
       canonical="/managed-crm"
-      ogImage={OG_IMAGE}
+      ogImage={DEFAULT_OG_IMAGE}
+      breadcrumbs={[
+        { name: "Home", path: "/" },
+        { name: "Managed CRM & growth systems", path: "/managed-crm" },
+      ]}
       schemaJson={[
         {
           "@context": "https://schema.org",
@@ -21,7 +27,7 @@ const ManagedCrm = () => (
           provider: {
             "@type": "Organization",
             name: "Growth Monster",
-            url: "https://growthmonster.app",
+            url: "https://growthmonster.org",
             logo: WAVING_MONSTER,
           },
           areaServed: "AU",
@@ -54,6 +60,11 @@ const ManagedCrm = () => (
             },
           ],
         },
+        webPageSchema({
+          name: TITLE,
+          description: DESCRIPTION,
+          path: "/managed-crm",
+        }),
         {
           "@context": "https://schema.org",
           "@type": "FAQPage",

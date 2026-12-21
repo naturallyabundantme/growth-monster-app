@@ -49,7 +49,7 @@ export const INDUSTRIES: Industry[] = [
     sub: "You sell transformation, not software. The app handles the part you keep putting off — capturing enquiries, getting people to show up, onboarding clients and keeping every conversation in one record — so your week goes on coaching, not chasing.",
     metaTitle: "Growth Monster App for Coaches & Consultants",
     metaDescription:
-      "How coaches and consultants run growth on the Growth Monster App: discovery-call reminders, nurture sequences, client onboarding and one pipeline for every enquiry.",
+      "How coaches and consultants run growth on the Growth Monster App: discovery-call reminders, nurture sequences, onboarding and one pipeline.",
     quickFacts: [
       {
         label: "Best for",

@@ -1,17 +1,23 @@
 import { SEOHead } from "@/components/SEOHead";
 import CompareOptionsPage from "@/components/saas/CompareOptionsPage";
 import { WAVING_MONSTER } from "@/components/saas/data";
+import { DEFAULT_OG_IMAGE, webPageSchema } from "@/lib/seo";
 
-const OG_IMAGE =
-  "https://vibe.filesafe.space/1797392340012962990/assets/d93a02a8-8d9a-4eaa-b0e7-996f44e95da0.png";
+const TITLE = "Compare Your Options — Growth Monster";
+const DESCRIPTION =
+  "Four ways to run your growth: self-serve CRM from $7/mo, Managed CRM from $2,997/mo, a build inside your business, or the free portal.";
 
 const Compare = () => (
   <>
     <SEOHead
-      title="Compare Your Options — Growth Monster"
-      description="Four ways to run your growth: self-serve CRM from $7/mo, Managed CRM from $2,997/mo, a build inside your business, or the free Growth Portal. Compared side by side."
+      title={TITLE}
+      description={DESCRIPTION}
       canonical="/compare"
-      ogImage={OG_IMAGE}
+      ogImage={DEFAULT_OG_IMAGE}
+      breadcrumbs={[
+        { name: "Home", path: "/" },
+        { name: "Compare your options", path: "/compare" },
+      ]}
       schemaJson={[
         {
           "@context": "https://schema.org",
@@ -22,13 +28,18 @@ const Compare = () => (
           provider: {
             "@type": "Organization",
             name: "Growth Monster",
-            url: "https://growthmonster.app",
+            url: "https://growthmonster.org",
             logo: WAVING_MONSTER,
           },
           areaServed: "AU",
           description:
             "One platform, four ways to run it: unmanaged self-serve plans, a fully managed CRM service, a done-with-you build inside your business, and a free Growth Portal with templates, SOPs and training.",
         },
+        webPageSchema({
+          name: TITLE,
+          description: DESCRIPTION,
+          path: "/compare",
+        }),
         {
           "@context": "https://schema.org",
           "@type": "FAQPage",

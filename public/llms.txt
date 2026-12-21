@@ -1,0 +1,114 @@
+# Growth Monster
+
+> Growth Monster builds self-improving growth systems for service businesses. Its product is the Growth Monster App — one platform for CRM, websites, funnels, email, SMS, bookings, surveys, automations and AI, runnable by chat with Ask AI, AI Builder and AI Agents. Growth Monster also offers a done-for-you Managed CRM service, a done-with-you in-house build, and a free Growth Portal of templates, SOPs and training.
+
+Canonical site: https://growthmonster.org
+App login: https://my.growthmonster.app
+Brand: black, white and yellow (#EEB913). Type: Montserrat for display, Roboto/Inter for body text.
+Market: Australian service-based businesses (trades, home services, professional services, coaches, consultants, product and service businesses). Pricing on the Managed CRM service is AUD, ex GST.
+
+## What the app does
+
+- CRM: pipelines, deals, contact records, tasks and follow-up on the contact record.
+- Websites, landing pages, opt-in pages and sales funnels — built by chat with Ask AI.
+- Email: newsletters, sequences and broadcasts.
+- SMS: two-way SMS, missed-call textback and instant speed-to-lead replies.
+- Bookings: calendars, reminders and no-show follow-up.
+- Forms, surveys and lead-qualifying quizzes.
+- Automation: AI Builder writes automation workflows from a plain-English description.
+- AI Agents: follow up, answer questions, book appointments and keep records updated.
+- Mobile app: check leads, reply to email and SMS, move deals and ask AI from a phone.
+- Learning Hub, Process Resource Library (SOPs and templates) and a 24/7 support portal on every plan.
+
+## Self-serve plans (AUD, ex GST)
+
+- Tester — $7/mo. Every CRM feature, 1,500 contacts, self-paced onboarding guide.
+- Starter — $27/mo. Every CRM feature, 2 users, 3,000 contacts, self-paced onboarding guide.
+- Expert — $167/mo. 30-day free trial, 1-on-1 onboarding session (value $997) and a custom website build (value $997).
+- Professional — $197/mo. 30-day free trial, 1-on-1 onboarding session, custom website build, and one live growth session every month.
+
+Every plan includes the Learning Hub, Process Resource Library, 24/7 support portal and a self-paced onboarding guide. The 1-on-1 onboarding session and custom website build ($1,994 of value) are included on Expert and Professional only. Tester and Starter pricing unlocks after a short opt-in.
+
+Pay As You Go (PAYG): the subscription pays for software. Phone numbers, SMS and MMS, email sends beyond allowance, AI usage, call minutes, voicemail and recordings, and premium workflow actions are billed at published rates. Ad spend is paid directly to the ad platforms and never marked up.
+
+Optional add-on: Growth + Strategy Upgrade, +$1,000/mo — a monthly 1-on-1 growth session, custom dashboards and ROI reporting, pipeline conversion auditing and priority workflow tweaks.
+
+## Managed CRM & growth systems (done for you)
+
+For Australian service businesses that want the engine built and run for them.
+
+- Phase 1 — Launch & Proof: $2,997/mo, months 1–3, month-to-month, no lock-in. CRM build or migration, dedicated AU phone number, domain authentication, speed-to-lead SMS and AI setup, first newsletter cycle, database reactivation blast.
+- Phase 2 — 12-Month Lock-In: $1,997/mo, months 4–15. Full ongoing management, a $12,000/year saving.
+- Phase 3 — Ongoing Partnership: $1,997/mo, month 16+, rolling month-to-month with 30 days' notice.
+
+Managed CRM core: full CRM management, speed-to-lead SMS and email automations, email newsletters, SMS follow-ups and monthly database reactivation, plus one dedicated Australian phone number, standard call minutes, routine AI usage and up to 1,500 SMS segments a month.
+
+Optional add-ons: Growth + Strategy Upgrade +$1,000/mo; Meta Ads Management +$2,000/mo plus ad spend (recommended $3,000/mo, minimum $2,000/mo, paid directly to Meta).
+
+## Build it in-house (done with you)
+
+We architect and engineer the growth machine inside the client's own Growth Monster App account: audit and blueprint, build and wire, train and document, then monthly live growth sessions. The client owns the system and their team runs it.
+
+## Free Growth Portal
+
+Templates, SOPs, training, guidance and a place to ask questions — free, no card and no plan required.
+
+## Giving back
+
+Registered charities use the app free, including onboarding, training and support. A share of profits funds ecological restoration through PlanetWild.com; the community code MZ3JXK plants 12 trees when someone joins.
+
+## Key pages
+
+- [Home](https://growthmonster.org/): what the app is, features, plans, why us, FAQ.
+- [Suitability quiz](https://growthmonster.org/diagnostic): six questions, instant plan recommendation.
+- [Managed vs self-serve check](https://growthmonster.org/survey): eight questions routing to Managed CRM or the self-serve plans.
+- [Managed CRM & growth systems](https://growthmonster.org/managed-crm): the three-phase proposal, inclusions and add-ons.
+- [Build it in-house](https://growthmonster.org/build-in-house): the done-with-you growth system build.
+- [Compare all four options](https://growthmonster.org/compare): self-serve, managed, built for you, free portal.
+- [CRM comparisons](https://growthmonster.org/compare-crm): Growth Monster vs HubSpot, Salesforce, Zoho, Pipedrive, monday CRM, Attio, Close, ActiveCampaign, Creatio, and a stack of small tools.
+- [Coaches & consultants](https://growthmonster.org/industries/coaches-consultants)
+- [Professional services](https://growthmonster.org/industries/professional-services)
+- [Trade services](https://growthmonster.org/industries/trade-services)
+- [Product businesses](https://growthmonster.org/industries/product-businesses)
+- [Service businesses](https://growthmonster.org/industries/service-businesses)
+- [Brand kit](https://growthmonster.org/brand-kit)
+
+## Frequently asked questions
+
+### What exactly is the Growth Monster App?
+One integrated platform that replaces 14+ separate subscriptions — CRM, email, SMS, funnels, website builder, bookings, automations, surveys and AI tools — with a single login, a single bill and a single database.
+
+### Who is the app built for?
+Entrepreneurs and founders doing everything themselves, business development managers measured on pipeline, and marketing managers who need to prove campaign return. If a business generates leads and follows them up, the app is built for it.
+
+### Which plan should I start on?
+Testing or just starting out: Tester ($7/mo) or Starter ($27/mo). Real volume and a team: Expert ($167/mo) removes the limits and adds a 1-on-1 onboarding session plus a custom website build. Want live growth sessions while you build: Professional ($197/mo).
+
+### Is there a free trial?
+Yes — 30 days free on Expert ($167/mo) and Professional ($197/mo). Tester and Starter are already intro-priced, so they are paid from day one and do not include a trial.
+
+### What is included in every subscription?
+The Learning Hub, the Process Resource Library and the 24/7 support portal, plus a self-paced onboarding guide. Expert and Professional also include the 1-on-1 onboarding session and custom website build ($1,994 of value).
+
+### What does Pay As You Go (PAYG) mean?
+The subscription pays for the software. Anything that costs real money to send or run — phone numbers, SMS and MMS, email sends beyond allowance, AI usage, call minutes, voicemail and recordings, premium workflow actions — is billed at published rates. Nothing is bundled into a fake "unlimited" promise.
+
+### What is not included in my subscription?
+Ad spend and consumables. Ad spend goes straight to the ad platforms and is never marked up; consumables are billed Pay As You Go and itemised on the monthly invoice.
+
+### How long does setup take?
+Most businesses capture leads on day one. A full growth system — pipelines, nurture sequences, bookings and reporting — typically takes one to two weeks.
+
+### Do registered charities get the app free?
+Yes. Every registered charity gets the complete CRM and automation platform free, including onboarding, training and ongoing support.
+
+### Does using the app help the planet?
+Yes. A share of profits funds ecological restoration, mental wellness and education through the PlanetWild.com partnership.
+
+### When is another CRM the better choice?
+Enterprise-scale teams with complex multi-team processes, deep multi-touch attribution needs, or a single job to do well may be better served by Salesforce, HubSpot or a single-purpose tool. The comparison page says so plainly.
+
+## Contact
+
+Book a 60-minute growth audit: https://link.growthmonster.app/widget/booking/va3q63hRDonoLgp4AChu
+Support portal (every plan, 24/7): https://my.growthmonster.app

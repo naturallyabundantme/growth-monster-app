@@ -1,14 +1,22 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-AU">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Growth Monster App — One App to Run &amp; Grow Your Business</title>
+    <!-- Per-page description and canonical are injected by SEOHead (react-helmet)
+         so every route gets its own. Static duplicates here would win the crawl. -->
     <meta
-      name="description"
-      content="The all-in-one growth app: CRM, funnels, email, SMS, bookings, automations and AI. Run it from chat with Ask AI, AI Builder and AI Agents. Intro plans unlock after a quick opt-in, live growth sessions on Expert."
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
     />
-    <link rel="canonical" href="https://growthmonster.org/" />
+    <meta name="theme-color" content="#EEB913" />
+    <link
+      rel="alternate"
+      type="text/plain"
+      href="/llms.txt"
+      title="LLM summary of Growth Monster"
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -30,9 +38,11 @@
     />
     <meta
       property="og:description"
-      content="CRM, funnels, email, SMS, bookings, automations and AI in one app — run it all from chat with Ask AI, AI Builder and AI Agents. Intro plans unlock after a quick opt-in, Learning Hub included."
+      content="CRM, funnels, email, SMS, bookings, automations and AI in one app — run it all from chat with Ask AI, AI Builder and AI Agents. Learning Hub included on every plan."
     />
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Growth Monster App" />
+    <meta property="og:locale" content="en_AU" />
     <meta
       property="og:image"
       content="https://vibe.filesafe.space/1797392340012962990/assets/d93a02a8-8d9a-4eaa-b0e7-996f44e95da0.png"
@@ -45,12 +55,56 @@
     />
     <meta
       name="twitter:description"
-      content="CRM, funnels, email, SMS, bookings, automations and AI in one app — run it all from chat with Ask AI, AI Builder and AI Agents. Intro plans unlock after a quick opt-in, Learning Hub included."
+      content="CRM, funnels, email, SMS, bookings, automations and AI in one app — run it all from chat with Ask AI, AI Builder and AI Agents. Learning Hub included on every plan."
     />
     <meta
       name="twitter:image"
       content="https://vibe.filesafe.space/1797392340012962990/assets/d93a02a8-8d9a-4eaa-b0e7-996f44e95da0.png"
     />
+
+    <!-- Static entity graph: readable by crawlers that do not execute JavaScript -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://growthmonster.org/#organization",
+        "name": "Growth Monster",
+        "alternateName": "Growth Monster App",
+        "url": "https://growthmonster.org",
+        "logo": {
+          "@type": "ImageObject",
+          "@id": "https://growthmonster.org/#logo",
+          "url": "https://storage.googleapis.com/msgsndr/uDrkCUWr9CIY1iBpi0Qc/media/32b0721e-91f9-44c2-90ce-c170959627a0.png"
+        },
+        "image": "https://storage.googleapis.com/msgsndr/uDrkCUWr9CIY1iBpi0Qc/media/32b0721e-91f9-44c2-90ce-c170959627a0.png",
+        "slogan": "One app to run — and grow — your entire business.",
+        "description": "Growth Monster builds self-improving growth systems for service businesses: the all-in-one Growth Monster App (CRM, funnels, email, SMS, bookings, automations and AI), a managed CRM service, an in-house growth system build, and a free Growth Portal.",
+        "sameAs": [
+          "https://www.facebook.com/growthmonsterorg",
+          "https://www.instagram.com/growthmonsterorg",
+          "https://www.linkedin.com/company/growthmonsterorg"
+        ],
+        "areaServed": [
+          { "@type": "Country", "name": "Australia" },
+          { "@type": "Country", "name": "New Zealand" },
+          { "@type": "Country", "name": "United States" },
+          { "@type": "Country", "name": "United Kingdom" }
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://growthmonster.org/#website",
+        "name": "Growth Monster App",
+        "alternateName": "Growth Monster",
+        "url": "https://growthmonster.org",
+        "inLanguage": "en-AU",
+        "publisher": { "@id": "https://growthmonster.org/#organization" }
+      }
+    </script>
+
     <!-- Google tag (gtag.js) -->
     <script
       async
@@ -123,6 +177,50 @@
     /></noscript>
     <!-- End Meta Pixel Code (noscript) -->
     <div id="root"></div>
+    <noscript>
+      <main>
+        <h1>Growth Monster App — one app to run and grow your business</h1>
+        <p>
+          Growth Monster App is an all-in-one growth platform for service
+          businesses: CRM, websites, funnels, email, SMS, booking calendars,
+          surveys, automations and AI in one login. Ask AI builds pages, funnels
+          and lead magnets from chat, AI Builder writes automation workflows,
+          and AI Agents follow up, answer and book appointments.
+        </p>
+        <p>
+          Plans start at $7/mo (Tester) and $27/mo (Starter), with Expert at
+          $167/mo and Professional at $197/mo. Every plan includes the Learning
+          Hub, Process Resource Library and a 24/7 support portal. Email, SMS
+          and AI usage is billed Pay As You Go at published rates.
+        </p>
+        <p>
+          For Australian service businesses that want it handled, Managed CRM
+          and growth systems start at $2,997/mo for the first 90 days, then
+          $1,997/mo. You can also build the growth system in-house with our
+          team, or use the free Growth Portal for templates, SOPs and training.
+        </p>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/diagnostic">Suitability quiz</a></li>
+          <li><a href="/survey">Managed vs self-serve check</a></li>
+          <li><a href="/managed-crm">Managed CRM &amp; growth systems</a></li>
+          <li><a href="/build-in-house">Build it in-house</a></li>
+          <li><a href="/compare">Compare all four options</a></li>
+          <li>
+            <a href="/compare-crm"
+              >Growth Monster vs HubSpot, Salesforce and more</a
+            >
+          </li>
+          <li><a href="/industries/trade-services">For trade services</a></li>
+          <li>
+            <a href="/industries/professional-services"
+              >For professional services</a
+            >
+          </li>
+          <li><a href="/llms.txt">Machine-readable summary</a></li>
+        </ul>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
     <script
       src="https://widgets.leadconnectorhq.com/loader.js"

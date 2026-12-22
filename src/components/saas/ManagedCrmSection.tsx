@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, ChevronDown, CircleCheck, Compass } from "lucide-react";
 import {
@@ -36,6 +36,16 @@ export const ManagedCrmSection = () => {
     }
   };
 
+  /* /#leadgen lands on the Consistent Lead Flow card and opens its breakdown. */
+  useEffect(() => {
+    const onSection = (event: Event) => {
+      const detail = (event as CustomEvent<{ id?: string }>).detail;
+      if (detail?.id === "leadgen") setLeadGenOpen(true);
+    };
+    window.addEventListener("gm:section", onSection);
+    return () => window.removeEventListener("gm:section", onSection);
+  }, []);
+
   return (
     <section
       id="managed-crm"
@@ -61,7 +71,8 @@ export const ManagedCrmSection = () => {
           {MANAGED_CRM_OFFERS.map((offer) => (
             <div
               key={offer.name}
-              className="flex flex-col rounded-3xl border border-border/60 bg-card p-7 shadow-sm sm:p-9"
+              id={offer.id === "leadgen" ? "leadgen" : undefined}
+              className="flex scroll-mt-28 flex-col rounded-3xl border border-border/60 bg-card p-7 shadow-sm sm:p-9"
             >
               <div className="mb-6 flex items-start justify-between gap-4">
                 <div className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">

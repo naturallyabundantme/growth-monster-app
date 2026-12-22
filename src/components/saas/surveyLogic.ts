@@ -6,7 +6,7 @@
  * SMS, newsletters and reactivation. Australian service businesses only.
  * Route 2 — Self-serve: the app platform, run by your own team or VA.
  *
- * Eight questions, two outcomes. Every answer carries a weight toward each
+ * Nine questions, two outcomes. Every answer carries a weight toward each
  * route, so the result is a genuine split rather than a pass/fail score.
  */
 
@@ -256,6 +256,50 @@ export const STEPS: SurveyStep[] = [
         managed: 2,
         selfserve: 2,
         addOn: "meta",
+      },
+    ],
+  },
+  {
+    id: "future",
+    title: "In 12 months, what does winning look like?",
+    subtitle:
+      "Not where you are today — where you want the business to be. The two answers often point at different routes.",
+    choices: [
+      {
+        label: "It runs without me — jobs book themselves",
+        hint: "The machine runs without you",
+        managed: 3,
+        selfserve: 0,
+        reason: "You want the machine running without you",
+      },
+      {
+        label: "My team runs a growth system we own",
+        hint: "Built inside the business, ours to improve",
+        managed: 1,
+        selfserve: 3,
+        reason: "You want your team running a system you own",
+      },
+      {
+        label: "I run it myself, with templates and SOPs",
+        hint: "You want the system, not a retainer",
+        managed: 0,
+        selfserve: 3,
+        reason: "You want to run it yourself with templates and SOPs",
+      },
+      {
+        label: "More of the right enquiries every week",
+        hint: "The calendar needs filling",
+        managed: 2,
+        selfserve: 2,
+        addOn: "meta",
+        reason: "You want more of the right enquiries coming in",
+      },
+      {
+        label: "I just want to learn the basics first",
+        hint: "No commitment yet",
+        managed: 0,
+        selfserve: 3,
+        reason: "You want to learn the basics before committing to a plan",
       },
     ],
   },

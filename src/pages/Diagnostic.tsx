@@ -6,7 +6,7 @@ import { DEFAULT_OG_IMAGE, webPageSchema } from "@/lib/seo";
 
 const TITLE = "Is the Growth Monster App Right for You? | Suitability Quiz";
 const DESCRIPTION =
-  "Free 60-second suitability quiz: six questions on your role, team, bottleneck and budget, then an honest plan recommendation.";
+  "Free 60-second suitability quiz: eight questions on your role, team, biggest pain, budget and where you want to be, then an honest solution recommendation.";
 
 const Diagnostic = () => (
   <div className="min-h-screen bg-background text-foreground">
@@ -25,7 +25,7 @@ const Diagnostic = () => (
           "@type": "WebApplication",
           name: "Growth Monster App Suitability Quiz",
           description:
-            "Free six-question quiz that scores how suitable the Growth Monster App is for your role, team size, bottleneck and budget, and recommends a plan.",
+            "Free eight-question quiz that scores how suitable the Growth Monster App is for your role, team size, biggest pain, budget and desired future state, then recommends the right solution — self-serve plan, managed CRM, lead generation, strategy upgrade, in-house build or the free Growth Portal.",
           url: "https://growthmonster.org/diagnostic",
           applicationCategory: "BusinessApplication",
           isAccessibleForFree: true,

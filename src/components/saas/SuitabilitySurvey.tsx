@@ -47,8 +47,9 @@ const ROUTE_ICON: Record<RouteId, typeof Target> = {
 };
 
 /**
- * Managed vs self-serve fit check — eight questions that route an Australian
- * service business to the done-for-you managed build or the self-serve app.
+ * Managed vs self-serve fit check — nine questions that route an Australian
+ * service business to the done-for-you managed build or the self-serve app,
+ * weighing the pain they are in against the future state they want.
  */
 export const SuitabilitySurvey = () => {
   // Opens straight on question 1 — no welcome screen to click through.
@@ -125,7 +126,7 @@ export const SuitabilitySurvey = () => {
           <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
             {result.managedPoints} managed points vs {result.selfservePoints}{" "}
             self-serve points across business, location, team, enquiry volume,
-            follow-up, challenge, budget and readiness.
+            follow-up, challenge, desired future, budget and readiness.
             {result.closeCall &&
               " This one is close — a 60-minute growth audit will settle it faster than another quiz."}
           </p>

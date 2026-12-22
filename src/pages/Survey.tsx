@@ -6,7 +6,7 @@ import { DEFAULT_OG_IMAGE, webPageSchema } from "@/lib/seo";
 
 const TITLE = "Managed vs Self-Serve Check | Growth Monster";
 const DESCRIPTION =
-  "A 90-second check for Australian service businesses: eight questions route you to Managed CRM or the four self-serve plans.";
+  "A 90-second check for Australian service businesses: nine questions on your pain and the future state you want route you to Managed CRM or the four self-serve plans.";
 
 const Survey = () => (
   <div className="min-h-screen bg-background text-foreground">

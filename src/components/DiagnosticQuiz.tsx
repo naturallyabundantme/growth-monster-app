@@ -2,18 +2,22 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
 import {
-  ArrowRight,
-  RotateCcw,
-  Sparkles,
-  CircleCheck,
   AlertCircle,
+  ArrowRight,
+  Briefcase,
+  CircleCheck,
   ClipboardCheck,
   Lock,
+  RotateCcw,
+  Sparkles,
 } from "lucide-react";
 import { hasIntroAccess } from "@/lib/introAccess";
 import {
-  PLANS,
+  GROWTH_AUDIT_LINK,
+  IN_HOUSE_LINK,
   INTRO_OPTIN_LINK,
+  MANAGED_CRM_PROPOSAL_LINK,
+  PLANS,
   SURVEY_LINK,
   planCheckoutLink,
 } from "@/components/saas/data";
@@ -22,9 +26,13 @@ import { GrowthPortalPaths } from "@/components/saas/GrowthPortalPaths";
 import { AddOnServices } from "@/components/saas/AddOnServices";
 import { UsageNote } from "@/components/saas/UsageDisclosure";
 import { SectionLink } from "@/components/saas/SectionLink";
+import { GrowthAddonCard } from "@/components/saas/GrowthAddonCard";
+import { PROPOSAL_PHASES } from "@/components/saas/managedCrmProposal";
+import { GROWTH_PORTAL_LINK } from "@/components/saas/portalLinks";
 import {
   QUESTIONS,
   PLAN_REASONS,
+  SOLUTION_COPY,
   scoreQuiz,
 } from "@/components/saas/quizLogic";
 
@@ -71,7 +79,9 @@ const DiagnosticQuiz = () => {
 
   /* Results */
   if (isResults) {
-    const { planScores, ranked, fitPct, addOns } = scoreAnswers();
+    const { planScores, ranked, fitPct, addOns, solution, reasons, notes } =
+      scoreAnswers();
+    const copy = SOLUTION_COPY[solution];
     const topId = ranked[0];
     const topPlan = PLANS.find((p) => p.id === topId) ?? PLANS[0];
     const others = ranked.slice(1, 3).map((id) => ({
@@ -89,6 +99,29 @@ const DiagnosticQuiz = () => {
       : isIntro
         ? "Select plan — collect payment"
         : "Start 30-day free trial";
+
+    const showsPlan = solution === "selfserve" || solution === "strategy";
+    const showsManaged = solution === "managed" || solution === "leadgen";
+
+    const solutionCta = showsManaged
+      ? {
+          href: GROWTH_AUDIT_LINK,
+          label: "Book a 60-minute growth audit",
+          external: true,
+        }
+      : solution === "inhouse"
+        ? {
+            href: IN_HOUSE_LINK,
+            label: "See the in-house build",
+            external: false,
+          }
+        : solution === "portal"
+          ? {
+              href: GROWTH_PORTAL_LINK,
+              label: "Open the Growth Portal",
+              external: true,
+            }
+          : { href: ctaHref, label: ctaLabel, external: false };
 
     const verdict =
       fitPct >= 75
@@ -118,12 +151,95 @@ const DiagnosticQuiz = () => {
               <Sparkles className="h-8 w-8 text-primary" />
             </div>
             <h1 className="mb-3 text-3xl font-extrabold tracking-tight text-foreground md:text-5xl">
-              Your recommended <span className="text-gradient-brand">plan</span>
+              Your recommended{" "}
+              <span className="text-gradient-brand">solution</span>
             </h1>
             <p className="mx-auto max-w-xl text-lg text-muted-foreground">
-              Based on your role, team size, bottleneck, budget and how much
-              help you want — here is where we would start.
+              Based on your role, team, biggest pain, budget and where you want
+              to be in 12 months — here is the one thing we would do first.
             </p>
+          </div>
+
+          {/* Recommended solution */}
+          <div className="mb-6 rounded-3xl border-2 border-primary/30 bg-gradient-to-br from-primary/5 to-transparent p-7 shadow-lg md:p-9">
+            <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-primary px-3 py-1 text-xs font-bold uppercase tracking-wider text-primary-foreground">
+              <Sparkles className="h-3.5 w-3.5" /> Best match
+            </div>
+            <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary">
+              {copy.label}
+            </p>
+            <h2 className="mt-2 text-2xl font-bold text-foreground md:text-3xl">
+              {copy.headline}
+            </h2>
+            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+              {copy.body}
+            </p>
+
+            {reasons.length > 0 && (
+              <div className="mt-5 rounded-2xl border border-border/60 bg-background/70 p-4">
+                <p className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
+                  Why this fits
+                </p>
+                <ul className="mt-2 space-y-1.5">
+                  {reasons.map((reason) => (
+                    <li
+                      key={reason.question}
+                      className="flex items-start gap-2 text-sm"
+                    >
+                      <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                      <span className="text-muted-foreground">
+                        <span className="font-semibold text-foreground">
+                          {reason.question}:
+                        </span>{" "}
+                        {reason.answer}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            {notes.length > 0 && (
+              <div className="mt-4 space-y-2">
+                {notes.map((note) => (
+                  <p
+                    key={note}
+                    className="flex items-start gap-2 text-xs leading-relaxed text-muted-foreground"
+                  >
+                    <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-muted-foreground" />
+                    <span>{note}</span>
+                  </p>
+                ))}
+              </div>
+            )}
+
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row">
+              <Button
+                asChild
+                size="lg"
+                className="rounded-full px-8 py-6 text-base font-bold shadow-[0_0_30px_-5px_hsl(var(--primary))]"
+              >
+                <a
+                  href={solutionCta.href}
+                  {...(solutionCta.external
+                    ? { target: "_blank", rel: "noopener noreferrer" }
+                    : {})}
+                >
+                  {solutionCta.label}
+                  <ArrowRight className="ml-2 h-5 w-5" />
+                </a>
+              </Button>
+              <Button
+                asChild
+                size="lg"
+                variant="outline"
+                className="rounded-full border-primary/25 px-8 py-6 text-base font-bold hover:bg-primary/10 hover:text-primary"
+              >
+                <SectionLink href="/#compare-plans">
+                  Compare all plans
+                </SectionLink>
+              </Button>
+            </div>
           </div>
 
           {/* Suitability score */}
@@ -142,83 +258,152 @@ const DiagnosticQuiz = () => {
             </p>
           </div>
 
-          {/* Recommended plan */}
-          <div className="mb-6 rounded-3xl border-2 border-primary/30 bg-gradient-to-br from-primary/5 to-transparent p-7 shadow-lg md:p-9">
-            <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-primary px-3 py-1 text-xs font-bold uppercase tracking-wider text-primary-foreground">
-              <Sparkles className="h-3.5 w-3.5" /> Best match
-            </div>
-            <div className="flex flex-wrap items-baseline justify-between gap-3">
-              <h2 className="text-2xl font-bold text-foreground md:text-3xl">
-                {topPlan.name}
-              </h2>
-              {introLocked ? (
-                <span className="inline-flex items-center gap-2 rounded-full border border-border/60 bg-muted px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-muted-foreground">
-                  <Lock className="h-3.5 w-3.5" />
-                  Pricing after opt-in
-                </span>
-              ) : (
-                <div className="flex items-baseline gap-1">
-                  <span className="text-3xl font-black text-foreground">
-                    {topPlan.price}
-                  </span>
-                  <span className="text-sm text-muted-foreground">/month</span>
-                </div>
-              )}
-            </div>
-            <p className="mt-1 text-sm font-semibold text-primary">
-              {topPlan.bestFor}
-            </p>
-            <ul className="mt-5 space-y-2.5">
-              {PLAN_REASONS[topId].map((r) => (
-                <li key={r} className="flex items-start gap-2 text-sm">
-                  <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                  <span className="text-muted-foreground">{r}</span>
-                </li>
-              ))}
-              <li className="flex items-start gap-2 text-sm">
-                <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                <span className="text-muted-foreground">
-                  Learning Hub, Resource Library and 24/7 support portal
-                  included
-                </span>
-              </li>
-              <li className="flex items-start gap-2 text-sm">
-                <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                <span className="text-muted-foreground">
-                  {isIntro
-                    ? "Self-paced onboarding guide — step-by-step setup"
-                    : "1-on-1 onboarding session + custom website ($1,994 value)"}
-                </span>
-              </li>
-            </ul>
-            <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-              <Button
-                asChild
-                size="lg"
-                className="rounded-full px-8 py-6 text-base font-bold shadow-[0_0_30px_-5px_hsl(var(--primary))]"
-              >
-                <a href={ctaHref}>
-                  {ctaLabel}
-                  <ArrowRight className="ml-2 h-5 w-5" />
+          {/* Managed pricing */}
+          {showsManaged && (
+            <div className="mb-6">
+              <h3 className="mb-2 text-center text-sm font-bold uppercase tracking-wider text-muted-foreground">
+                Managed pricing
+              </h3>
+              <p className="mx-auto mb-5 max-w-lg text-center text-sm text-muted-foreground">
+                Start month-to-month for 90 days. Once the system is booking
+                jobs, the rate drops by $1,000 a month for the year ahead.
+              </p>
+              <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+                {PROPOSAL_PHASES.map((phase) => (
+                  <div
+                    key={phase.id}
+                    className={`flex flex-col rounded-2xl border bg-card p-5 ${
+                      phase.badge === "Start here"
+                        ? "border-primary/40 ring-1 ring-primary/20"
+                        : "border-border/60"
+                    }`}
+                  >
+                    <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-primary">
+                      {phase.phase}
+                    </span>
+                    <h4 className="mt-1 text-base font-bold text-foreground">
+                      {phase.name}
+                    </h4>
+                    <p className="mt-0.5 text-[11px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
+                      {phase.term}
+                    </p>
+                    <div className="mt-3 flex items-baseline gap-1">
+                      <span className="text-2xl font-black text-foreground">
+                        {phase.price}
+                      </span>
+                      <span className="text-xs font-bold text-muted-foreground">
+                        {phase.unit}
+                      </span>
+                    </div>
+                    <p className="mt-2 flex-1 text-xs leading-relaxed text-muted-foreground">
+                      {phase.desc}
+                    </p>
+                  </div>
+                ))}
+              </div>
+              <p className="mt-3 text-center text-xs leading-relaxed text-muted-foreground">
+                All pricing in AUD, ex GST. Optional on top: Growth + Strategy
+                +$1,000/mo · Consistent Lead Flow +$2,000/mo + ad spend.{" "}
+                <a
+                  href={MANAGED_CRM_PROPOSAL_LINK}
+                  className="font-semibold text-primary hover:underline"
+                >
+                  Read the full proposal
                 </a>
-              </Button>
-              <Button
-                asChild
-                size="lg"
-                variant="outline"
-                className="rounded-full border-primary/25 px-8 py-6 text-base font-bold hover:bg-primary/10 hover:text-primary"
-              >
-                <SectionLink href="/#compare-plans">
-                  Compare all plans
-                </SectionLink>
-              </Button>
+              </p>
             </div>
-          </div>
+          )}
+
+          {/* Self-serve plan */}
+          {showsPlan && (
+            <div className="mb-6 rounded-3xl border-2 border-primary/30 bg-gradient-to-br from-primary/5 to-transparent p-7 shadow-lg md:p-9">
+              <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-primary px-3 py-1 text-xs font-bold uppercase tracking-wider text-primary-foreground">
+                <Sparkles className="h-3.5 w-3.5" /> Best plan
+              </div>
+              <div className="flex flex-wrap items-baseline justify-between gap-3">
+                <h3 className="text-2xl font-bold text-foreground md:text-3xl">
+                  {topPlan.name}
+                </h3>
+                {introLocked ? (
+                  <span className="inline-flex items-center gap-2 rounded-full border border-border/60 bg-muted px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-muted-foreground">
+                    <Lock className="h-3.5 w-3.5" />
+                    Pricing after opt-in
+                  </span>
+                ) : (
+                  <div className="flex items-baseline gap-1">
+                    <span className="text-3xl font-black text-foreground">
+                      {topPlan.price}
+                    </span>
+                    <span className="text-sm text-muted-foreground">
+                      /month
+                    </span>
+                  </div>
+                )}
+              </div>
+              <p className="mt-1 text-sm font-semibold text-primary">
+                {topPlan.bestFor}
+              </p>
+              <ul className="mt-5 space-y-2.5">
+                {PLAN_REASONS[topId].map((r) => (
+                  <li key={r} className="flex items-start gap-2 text-sm">
+                    <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                    <span className="text-muted-foreground">{r}</span>
+                  </li>
+                ))}
+                <li className="flex items-start gap-2 text-sm">
+                  <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                  <span className="text-muted-foreground">
+                    Learning Hub, Resource Library and 24/7 support portal
+                    included
+                  </span>
+                </li>
+                {!PLAN_REASONS[topId].some((r) =>
+                  r.toLowerCase().includes("onboarding"),
+                ) && (
+                  <li className="flex items-start gap-2 text-sm">
+                    <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                    <span className="text-muted-foreground">
+                      {isIntro
+                        ? "Self-paced onboarding guide — step-by-step setup"
+                        : "1-on-1 onboarding session + custom website ($1,994 value)"}
+                    </span>
+                  </li>
+                )}
+              </ul>
+              <div className="mt-7 flex flex-col gap-3 sm:flex-row">
+                <Button
+                  asChild
+                  size="lg"
+                  className="rounded-full px-8 py-6 text-base font-bold shadow-[0_0_30px_-5px_hsl(var(--primary))]"
+                >
+                  <a href={ctaHref}>
+                    {ctaLabel}
+                    <ArrowRight className="ml-2 h-5 w-5" />
+                  </a>
+                </Button>
+                <Button
+                  asChild
+                  size="lg"
+                  variant="outline"
+                  className="rounded-full border-primary/25 px-8 py-6 text-base font-bold hover:bg-primary/10 hover:text-primary"
+                >
+                  <SectionLink href="/#compare-plans">
+                    Compare all plans
+                  </SectionLink>
+                </Button>
+              </div>
+            </div>
+          )}
+
+          {solution === "strategy" && <GrowthAddonCard className="mb-6" />}
+
+          {/* Free portal */}
+          {solution === "portal" && <GrowthPortalPaths className="mb-6" />}
 
           <UsageNote className="mb-6" />
 
-          {/* Other options */}
-          {others.length > 0 && (
+          {/* Other plans */}
+          {showsPlan && others.length > 0 && (
             <div className="mb-6">
               <h3 className="mb-4 text-center text-sm font-bold uppercase tracking-wider text-muted-foreground">
                 Also worth considering
@@ -269,14 +454,28 @@ const DiagnosticQuiz = () => {
             </p>
           </div>
 
-          {/* Managed vs in-house paths */}
-          <NextStepPaths />
+          {/* Alternatives — one clear path, not a second menu */}
+          {(solution === "selfserve" || solution === "strategy") && (
+            <NextStepPaths recommended="none" />
+          )}
+          {(solution === "managed" || solution === "leadgen") && (
+            <p className="mb-6 text-center text-sm leading-relaxed text-muted-foreground">
+              Prefer to own it?{" "}
+              <a
+                href={IN_HOUSE_LINK}
+                className="font-semibold text-primary hover:underline"
+              >
+                Build the growth machine in-house
+              </a>{" "}
+              with your own team.
+            </p>
+          )}
 
           {/* Free DIY path: the Growth Portal, templates and SOPs */}
-          <GrowthPortalPaths className="mb-6" />
+          {solution !== "portal" && <GrowthPortalPaths className="mb-6" />}
 
-          {/* Paid add-ons: Reduce Marketing Overwhelm and Consistent Lead Flow */}
-          <AddOnServices recommended={addOns} className="mb-6" />
+          {/* Paid add-ons sit on top of a self-serve plan, not a managed one */}
+          {showsPlan && <AddOnServices recommended={addOns} className="mb-6" />}
 
           {/* Deeper survey */}
           <div className="rounded-2xl border border-border/60 bg-card p-6 text-center shadow-sm">

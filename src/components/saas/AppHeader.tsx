@@ -15,6 +15,7 @@ import {
   IN_HOUSE_LINK,
   COMPARE_LINK,
 } from "./data";
+import { BOOK_DEMO_LINK } from "./demoCalendar";
 import { SectionLink } from "./SectionLink";
 import { INDUSTRIES } from "./industries";
 
@@ -78,9 +79,9 @@ export const AppHeader = () => (
           asChild
           className="h-10 rounded-full px-3 text-xs font-bold shadow-lg shadow-primary/25 sm:h-11 sm:px-5 sm:text-sm"
         >
-          <a href={SIGNUP_LINK}>
-            <span className="sm:hidden">Start</span>
-            <span className="hidden sm:inline">Get started</span>
+          <a href={BOOK_DEMO_LINK} target="_blank" rel="noopener noreferrer">
+            <span className="sm:hidden">Demo</span>
+            <span className="hidden sm:inline">Book demo</span>
           </a>
         </Button>
 
@@ -170,8 +171,18 @@ export const AppHeader = () => (
               </SheetClose>
               <SheetClose asChild>
                 <a
-                  href={SIGNUP_LINK}
+                  href={BOOK_DEMO_LINK}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="mt-4 inline-flex w-full items-center justify-center rounded-full bg-primary px-6 py-3.5 text-base font-bold text-primary-foreground shadow-lg shadow-primary/25"
+                >
+                  Book demo
+                </a>
+              </SheetClose>
+              <SheetClose asChild>
+                <a
+                  href={SIGNUP_LINK}
+                  className="mt-2 inline-flex w-full items-center justify-center rounded-full border-2 border-border px-6 py-3 text-base font-bold text-foreground transition-colors hover:border-primary hover:text-primary"
                 >
                   Get started
                 </a>

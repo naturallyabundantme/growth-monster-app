@@ -20,7 +20,7 @@ import { INDUSTRIES } from "./industries";
 
 const NAV = [
   ["Features", "/#features"],
-  ["AI chat", "/#ai"],
+  ["AI", "/#ai"],
   ["Who it's for", "/#who"],
   ["Industries", "/#industries"],
   ["Pricing", "/#pricing"],

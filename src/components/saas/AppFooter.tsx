@@ -31,7 +31,7 @@ const LINKEDIN_URL = buildUtmUrl(
 
 const PRODUCT_LINKS = [
   ["Features", "/#features"],
-  ["AI chat", "/#ai"],
+  ["AI", "/#ai"],
   ["Who it's for", "/#who"],
   ["Pricing", "/#pricing"],
   ["Reduce marketing overwhelm", "/managed-crm"],

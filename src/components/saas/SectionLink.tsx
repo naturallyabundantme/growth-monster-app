@@ -16,10 +16,12 @@ export const scrollToSection = (
 ) => {
   const id = decodeURIComponent(hash.replace(/^#/, ""));
   if (!id) return false;
+  // Collapsible sections (e.g. the plan comparison, the lead generation
+  // breakdown) listen for this and open. Dispatched before the lookup so a
+  // target that only renders once opened can be found on the next attempt.
+  window.dispatchEvent(new CustomEvent("gm:section", { detail: { id } }));
   const el = document.getElementById(id);
   if (!el) return false;
-  // Collapsible sections (e.g. the plan comparison) listen for this and open.
-  window.dispatchEvent(new CustomEvent("gm:section", { detail: { id } }));
   const header = document.querySelector("header");
   const offset = (header?.getBoundingClientRect().height ?? 0) + HEADER_GAP;
   const top = Math.max(

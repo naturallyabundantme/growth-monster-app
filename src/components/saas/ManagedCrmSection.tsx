@@ -36,11 +36,22 @@ export const ManagedCrmSection = () => {
     }
   };
 
-  /* /#leadgen lands on the Consistent Lead Flow card and opens its breakdown. */
+  /* /#leadgen opens the breakdown and lands on "Consistent Lead Flow — the
+     detail" itself, not the card above it. */
   useEffect(() => {
     const onSection = (event: Event) => {
       const detail = (event as CustomEvent<{ id?: string }>).detail;
-      if (detail?.id === "leadgen") setLeadGenOpen(true);
+      if (detail?.id !== "leadgen") return;
+      setLeadGenOpen(true);
+      // The panel only exists once open — scroll to it after it renders.
+      requestAnimationFrame(() =>
+        requestAnimationFrame(() =>
+          leadGenRef.current?.scrollIntoView({
+            behavior: "smooth",
+            block: "start",
+          }),
+        ),
+      );
     };
     window.addEventListener("gm:section", onSection);
     return () => window.removeEventListener("gm:section", onSection);
@@ -71,7 +82,6 @@ export const ManagedCrmSection = () => {
           {MANAGED_CRM_OFFERS.map((offer) => (
             <div
               key={offer.name}
-              id={offer.id === "leadgen" ? "leadgen" : undefined}
               className="flex scroll-mt-28 flex-col rounded-3xl border border-border/60 bg-card p-7 shadow-sm sm:p-9"
             >
               <div className="mb-6 flex items-start justify-between gap-4">
@@ -151,7 +161,7 @@ export const ManagedCrmSection = () => {
 
         {/* Hidden breakdown — opens from "Learn more" on Consistent Lead Flow */}
         {leadGenOpen && (
-          <div ref={leadGenRef} className="mt-6 scroll-mt-28">
+          <div id="leadgen" ref={leadGenRef} className="mt-6 scroll-mt-28">
             <LeadGenDetails onClose={() => setLeadGenOpen(false)} />
           </div>
         )}

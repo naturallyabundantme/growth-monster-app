@@ -12,6 +12,7 @@ import {
 import { PROPOSAL_PHASES } from "./managedCrmProposal";
 import { GrowthAddonCard } from "./GrowthAddonCard";
 import { LeadGenDetails } from "./LeadGenDetails";
+import { AddOnComparison } from "./AddOnComparison";
 
 /**
  * The done-for-you side of the business: managed CRM and the lead generation
@@ -183,6 +184,8 @@ export const ManagedCrmSection = () => {
           </div>
           <GrowthAddonCard />
         </div>
+
+        <AddOnComparison className="mt-12" />
 
         <p className="mx-auto mt-6 max-w-3xl text-center text-xs leading-relaxed text-muted-foreground">
           {MANAGED_CRM_NOTE}

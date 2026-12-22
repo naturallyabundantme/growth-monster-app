@@ -4,6 +4,7 @@ import { AppHeader } from "./AppHeader";
 import { AppFooter } from "./AppFooter";
 import { GROWTH_AUDIT_LINK } from "./data";
 import { ManagedCrmComparison } from "./ManagedCrmComparison";
+import { AddOnComparison } from "./AddOnComparison";
 import {
   PROPOSAL_ADDONS,
   PROPOSAL_AD_SPEND_NOTE,
@@ -294,6 +295,13 @@ export const ManagedCrmProposalPage = () => (
           <p className="mx-auto mt-6 max-w-3xl text-center text-xs leading-relaxed text-muted-foreground">
             {PROPOSAL_AD_SPEND_NOTE} {PROPOSAL_AUD_NOTE}.
           </p>
+        </div>
+      </section>
+
+      {/* Add-ons compared side by side */}
+      <section className="border-b border-border/40 bg-muted/40 py-20 lg:py-28">
+        <div className="container mx-auto px-4">
+          <AddOnComparison />
         </div>
       </section>
 

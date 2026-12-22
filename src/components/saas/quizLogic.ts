@@ -232,25 +232,31 @@ export const QUESTIONS: Question[] = [
     subtitle: "Be honest — a plan you resent is a plan you cancel.",
     options: [
       {
-        label: "Under $30",
+        label: "Under $100",
         scores: { tester: 3, starter: 1 },
         solutions: { portal: 2, selfserve: 2 },
         fit: 2,
       },
       {
-        label: "$30 – $100",
-        scores: { starter: 3 },
+        label: "$100 – $200",
+        scores: { starter: 2, expert: 1 },
         solutions: { selfserve: 3 },
         fit: 2,
       },
       {
-        label: "$100 – $200",
-        scores: { expert: 2, professional: 2 },
+        label: "$200 – $500",
+        scores: { expert: 2, professional: 1 },
         solutions: { selfserve: 3, strategy: 1 },
         fit: 2,
       },
       {
-        label: "$200+",
+        label: "$500 – $1,000",
+        scores: { expert: 2, professional: 2 },
+        solutions: { selfserve: 2, strategy: 2 },
+        fit: 2,
+      },
+      {
+        label: "$1,000 – $2,000",
         scores: { professional: 3 },
         solutions: { selfserve: 2, strategy: 2, managed: 1 },
         fit: 1,

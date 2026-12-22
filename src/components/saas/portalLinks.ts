@@ -19,3 +19,13 @@ export const GROWTH_PORTAL_SOPS_LINK = buildUtmUrl(
     medium: "referral",
   },
 );
+
+/** The free-portal offer card that sits where the paid add-on used to. */
+export const GROWTH_PORTAL_OFFER_LINK = buildUtmUrl(
+  "https://mygrowthmonster.com",
+  {
+    campaign: "growth-portal-free",
+    content: "pricing-free-portal-offer",
+    medium: "referral",
+  },
+);

@@ -43,7 +43,7 @@ import { IndustriesSection } from "./IndustriesSection";
 import { GivingBackSection } from "./GivingBackSection";
 import { ManagedCrmSection } from "./ManagedCrmSection";
 import { PlanComparison } from "./PlanComparison";
-import { GrowthAddonCard } from "./GrowthAddonCard";
+import { GrowthPortalCard } from "./GrowthPortalCard";
 import { SectionLink } from "./SectionLink";
 
 const SectionHeading = ({
@@ -358,7 +358,9 @@ const SaaSPage = () => {
               .
             </p>
 
-            <GrowthAddonCard className="mx-auto mt-8 max-w-3xl" />
+            {/* Free path first — the paid Growth + Strategy add-on lives with
+                the other add-ons in the Managed CRM section. */}
+            <GrowthPortalCard className="mx-auto mt-8 max-w-3xl" />
 
             <div className="mx-auto mt-10 flex max-w-3xl flex-col items-center justify-between gap-4 rounded-2xl border border-border/60 bg-muted/50 p-6 sm:flex-row">
               <p className="text-sm leading-relaxed text-muted-foreground">

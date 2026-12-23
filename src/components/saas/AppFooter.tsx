@@ -93,7 +93,7 @@ export const AppFooter = () => (
             A growth consultancy for ambitious founders and service businesses.
             We build self-improving growth systems — strategy, systems and the
             team to run them — on one ascension model from the first dollar to
-            $2M+ a month, without burning out the person running the business.
+            $200k+ a year, without burning out the person running the business.
           </p>
           <div className="mt-6 flex items-center gap-4">
             <a

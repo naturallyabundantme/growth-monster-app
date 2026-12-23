@@ -9,10 +9,9 @@ import {
   webPageSchema,
 } from "@/lib/seo";
 
-const HOME_TITLE =
-  "Growth Monster — Growth Systems for Founders, $0 to $2M+ a Month";
+const HOME_TITLE = "Growth Monster — Growth Systems, $0 to $200k+ a Year";
 const HOME_DESCRIPTION =
-  "We help ambitious founders and service businesses grow sustainably without burnout — strategy, systems and the team to run them. One ascension model from the first dollar to $2M+ a month.";
+  "We help ambitious founders and service businesses grow sustainably without burnout — strategy, systems and the team to run them. One ascension model from the first dollar to $200k+ a year.";
 
 const Index = () => (
   <>
@@ -35,7 +34,7 @@ const Index = () => (
           "@id": "https://growthmonster.org/#consultancy",
           name: "Growth Monster",
           description:
-            "Growth consultancy for ambitious founders and service businesses: self-improving growth systems, managed CRM, managed ads, in-house growth system builds, fractional CRO and monthly growth coaching — one ascension model from the first dollar to $2M+ a month.",
+            "Growth consultancy for ambitious founders and service businesses: self-improving growth systems, managed CRM, managed ads, in-house growth system builds, fractional CRO and monthly growth coaching — one ascension model from the first dollar to $200k+ a year.",
           url: "https://growthmonster.org",
           image: WAVING_MONSTER,
           priceRange: "$0 – $2,997+/mo",

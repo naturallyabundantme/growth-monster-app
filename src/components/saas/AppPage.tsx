@@ -332,7 +332,7 @@ const AppPage = () => (
         <div className="container mx-auto px-4">
           <SectionHeading
             eyebrow="App pricing"
-            sub="Start where you are. Every tier includes every CRM feature and the three no-brainer extras — Learning Hub, Process Resource Library and 24/7 support portal — plus a self-paced onboarding guide. Expert and Professional add a 1-on-1 onboarding session and a custom website build ($1,994 of value). Move up when the volume — or the ambition — does."
+            sub="Start where you are. Every tier includes every CRM feature and the three no-brainer extras — Learning Hub, Process Resource Library and 24/7 support portal — plus a self-paced onboarding guide. Expert and Professional add a 1-on-1 onboarding session and a custom website build ($1,994 of value). Professional also includes a live group growth session every month — live coaching with a small group of founders on your real numbers."
           >
             Simple, transparent{" "}
             <span className="italic text-primary">pricing</span>

@@ -25,36 +25,10 @@ import {
 } from "lucide-react";
 import { buildUtmUrl } from "@/lib/utm";
 
-/* Every plan CTA collects payment on that plan's own payment page. The two
-   standard links are named by price, not tier name: Expert is $167 and
-   Professional is $197. */
-export const TESTER_PAYMENT_LINK =
-  "https://link.growthmonster.app/payment-link/6a03ea238c3f15f97515adc4";
-export const STARTER_PAYMENT_LINK =
-  "https://link.growthmonster.app/payment-link/6a46d564d6425bc946847ad4";
-export const PLAN_167_PAYMENT_LINK =
-  "https://link.growthmonster.app/payment-link/6a026303c58f48c13d666a40";
-export const PLAN_197_PAYMENT_LINK =
-  "https://link.growthmonster.app/payment-link/684a5a324ad9c93891a6a89d";
-
-/** Default "start trial" CTA — the $167 Expert payment page. */
-export const SIGNUP_LINK = PLAN_167_PAYMENT_LINK;
+/* Plan payment links live in ./paymentLinks and are re-exported here so the
+   rest of the site keeps importing them from one place. */
+export * from "./paymentLinks";
 export const LOGIN_LINK = "https://my.growthmonster.app";
-export const PRICING_LINK = SIGNUP_LINK;
-
-/** Payment page for a plan id, so quiz and survey results collect payment. */
-export const planCheckoutLink = (id: string) => {
-  switch (id) {
-    case "tester":
-      return TESTER_PAYMENT_LINK;
-    case "starter":
-      return STARTER_PAYMENT_LINK;
-    case "professional":
-      return PLAN_197_PAYMENT_LINK;
-    default:
-      return PLAN_167_PAYMENT_LINK;
-  }
-};
 export const INTRO_PLANS_LINK = "/intro-pricing";
 export const INTRO_OPTIN_LINK = "/intro-pricing-optin";
 export const DIAGNOSTIC_LINK = "/diagnostic";
@@ -401,88 +375,9 @@ export const SETUP_EXTRAS = [
 /** Everything included on every plan, extras first. */
 export const WHY_US = [...NO_BRAINER_EXTRAS, ...SETUP_EXTRAS];
 
-export const PLANS = [
-  {
-    id: "tester",
-    name: "Tester Intro",
-    price: "$7",
-    yearly: "$70/year",
-    bestFor: "Just testing the waters",
-    badge: null as string | null,
-    highlight: false,
-    locked: true,
-    cta: "Start with Tester",
-    href: TESTER_PAYMENT_LINK,
-    features: [
-      "All CRM features",
-      "1 user · 1,500 contacts",
-      "Learning Hub — courses and walkthroughs",
-      "Process Resource Library — SOPs and templates",
-      "24/7 support portal — ask anything",
-      "Self-paced onboarding guide — step-by-step setup",
-      "Billed Pay As You Go (PAYG): email, SMS, AI",
-    ],
-  },
-  {
-    id: "starter",
-    name: "Starter Intro",
-    price: "$27",
-    yearly: "$270/year",
-    bestFor: "Ready to start building",
-    badge: "Best for beginners",
-    highlight: false,
-    locked: true,
-    cta: "Start with Starter",
-    href: STARTER_PAYMENT_LINK,
-    features: [
-      "All CRM features",
-      "2 users · 3,000 contacts",
-      "Learning Hub — courses and walkthroughs",
-      "Process Resource Library — SOPs and templates",
-      "24/7 support portal — ask anything",
-      "Self-paced onboarding guide — step-by-step setup",
-      "Billed Pay As You Go (PAYG): email, SMS, AI",
-    ],
-  },
-  {
-    id: "expert",
-    name: "Expert",
-    price: "$167",
-    yearly: "$1,670/year",
-    bestFor: "Established teams with real volume",
-    badge: null,
-    highlight: false,
-    locked: false,
-    cta: "Start 30-day trial",
-    href: PLAN_167_PAYMENT_LINK,
-    features: [
-      "Everything in Starter",
-      "10 users · 10,000 contacts",
-      "Unlimited automations",
-      "1-on-1 onboarding session (value $997) + custom website (value $997)",
-      "Standard PAYG rates (email, SMS, AI)",
-    ],
-  },
-  {
-    id: "professional",
-    name: "Professional",
-    price: "$197",
-    yearly: "$1,970/year",
-    bestFor: "Scale + live group growth sessions",
-    badge: "Most popular",
-    highlight: true,
-    locked: false,
-    cta: "Start 30-day trial",
-    href: PLAN_197_PAYMENT_LINK,
-    features: [
-      "Everything in Expert",
-      "Unlimited users & contacts",
-      "Priority support",
-      "Lowest PAYG rates (email, SMS, AI)",
-      "1 live group growth session every month",
-    ],
-  },
-];
+/* Plan data lives in ./plans so this file stays focused on site copy. */
+export { PLANS } from "./plans";
+export type { Plan } from "./plans";
 
 export const EXPERT_POINTS = [
   "Architect your own self-improving growth system",

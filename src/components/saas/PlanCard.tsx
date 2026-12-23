@@ -1,11 +1,10 @@
 import { Button } from "@/components/ui/button";
-import { CircleCheck, Lock, Sparkles } from "lucide-react";
+import { CalendarClock, CircleCheck, Lock, Sparkles } from "lucide-react";
 import { PLANS, INTRO_OPTIN_LINK } from "./data";
+import type { Plan } from "./plans";
 import { UsageFeatureButton } from "./UsageDisclosure";
 
 const USAGE_PREFIX = "Billed Pay As You Go";
-
-type Plan = (typeof PLANS)[number];
 
 const PlanCard = ({ plan }: { plan: Plan }) => (
   <div
@@ -29,6 +28,14 @@ const PlanCard = ({ plan }: { plan: Plan }) => (
       <span className="text-sm text-muted-foreground">/month</span>
     </div>
     <p className="text-xs text-muted-foreground">or {plan.yearly}</p>
+    {plan.spotlight && (
+      <div className="mt-4 flex items-start gap-2 rounded-xl border border-primary/30 bg-primary/10 p-3">
+        <CalendarClock className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+        <p className="text-xs font-semibold leading-relaxed text-foreground">
+          {plan.spotlight}
+        </p>
+      </div>
+    )}
     <ul className="mt-5 flex-1 space-y-2.5">
       {plan.features.map((f) =>
         f.startsWith(USAGE_PREFIX) ? (

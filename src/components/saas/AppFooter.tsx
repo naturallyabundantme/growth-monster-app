@@ -69,7 +69,7 @@ const INDUSTRY_LINKS = [
 
 /**
  * The search-intent pages, in the order buyers search them: the problem, the
- * leak, then the tool, then the price. Wave 3 adds the rest of the ten.
+ * leak, then the tool, then the price. Wave 4 adds the consultant page.
  */
 const GUIDE_LINKS: [string, string][] = [
   ["How to get more clients", "/guides/how-to-get-more-clients"],
@@ -79,6 +79,9 @@ const GUIDE_LINKS: [string, string][] = [
   ],
   ["Lead generation for service businesses", "/lead-generation"],
   ["Missed call text back & speed to lead", "/speed-to-lead"],
+  ["Quote follow-up automation", "/quote-follow-up"],
+  ["Get more Google reviews automatically", "/google-reviews-automation"],
+  ["Online booking for tradies & clinics", "/booking-system"],
   ["CRM for service businesses", "/crm-for-service-businesses"],
   ["CRM pricing in AUD", "/crm-pricing-australia"],
 ];

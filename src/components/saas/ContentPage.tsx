@@ -88,6 +88,21 @@ export const CheckList = ({
   </ul>
 );
 
+/** A compact two-up list of feature names, used by the leak pages. */
+export const FeatureGrid = ({ items }: { items: string[] }) => (
+  <div className="mx-auto grid max-w-5xl grid-cols-1 gap-3 sm:grid-cols-2">
+    {items.map((item) => (
+      <div
+        key={item}
+        className="flex items-center gap-2.5 rounded-xl border border-border/60 bg-card px-4 py-3 text-sm font-semibold text-foreground shadow-sm"
+      >
+        <CircleCheck className="h-4 w-4 shrink-0 text-primary" />
+        {item}
+      </div>
+    ))}
+  </div>
+);
+
 export const CardGrid = ({
   items,
   columns = 2,

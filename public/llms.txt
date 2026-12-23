@@ -88,6 +88,9 @@ Registered charities use the app free, including onboarding, training and suppor
 - [Consistent leads, not a referral lottery](https://growthmonster.org/guides/consistent-leads-not-referrals): the four parts of a lead generation system, plus the lead maths for how many enquiries you need.
 - [Lead generation for service businesses](https://growthmonster.org/lead-generation): the three channels that work in Australia, what managed Meta ads cost, and when they pay for themselves.
 - [Missed call text back & speed to lead](https://growthmonster.org/speed-to-lead): answer every enquiry in seconds and stop losing leads to slow follow-up.
+- [Quote follow-up automation](https://growthmonster.org/quote-follow-up): the day 2, 5, 10 and 21 cadence that stops quotes going quiet, and how to report on quote-to-win.
+- [Get more Google reviews automatically](https://growthmonster.org/google-reviews-automation): ask at the moment the job is done, one-tap links, a private path for unhappy customers, and why fresh reviews beat old ones.
+- [Online booking for tradies & clinics](https://growthmonster.org/booking-system): self-serve booking, availability rules, reminders, no-show follow-up and deposits.
 - [CRM for service businesses](https://growthmonster.org/crm-for-service-businesses): what a service business needs from a CRM, and why most fail.
 - [CRM pricing in AUD](https://growthmonster.org/crm-pricing-australia): every plan, every inclusion, and what is billed separately.
 - [Coaches & consultants](https://growthmonster.org/industries/coaches-consultants)

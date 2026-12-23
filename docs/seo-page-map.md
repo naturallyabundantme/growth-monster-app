@@ -5,12 +5,13 @@ One URL per intent (no cannibalisation): **guides** own informational intent,
 **money pages** own commercial intent.
 
 **Status:** wave 1 shipped (pages 4, 8, 9 — `/speed-to-lead`,
-`/crm-for-service-businesses`, `/crm-pricing-australia`) and wave 2 shipped
+`/crm-for-service-businesses`, `/crm-pricing-australia`), wave 2 shipped
 (pages 1, 2, 3 — `/guides/how-to-get-more-clients`,
-`/guides/consistent-leads-not-referrals`, `/lead-generation`). All six are in the
-footer Guides block, in the sitemap and in `llms.txt`; the guides link down to
-the money pages and each money page links back to one guide. Waves 3–4
-outstanding.
+`/guides/consistent-leads-not-referrals`, `/lead-generation`) and wave 3 shipped
+(pages 5, 6, 7 — `/quote-follow-up`, `/google-reviews-automation`,
+`/booking-system`). All nine are in the footer Guides block, in the sitemap and
+in `llms.txt`; the guides link down to the money pages and each money page links
+back to one guide. Wave 4 (page 10, `/business-growth-consultant`) outstanding.
 
 | # | Bucket | URL | Title tag | H1 | Primary terms | Stage | Primary CTA |
 |---|---|---|---|---|---|---|---|

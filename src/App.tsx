@@ -21,6 +21,9 @@ import CrmPricingAustralia from "./pages/CrmPricingAustralia";
 import HowToGetMoreClients from "./pages/HowToGetMoreClients";
 import ConsistentLeads from "./pages/ConsistentLeads";
 import LeadGeneration from "./pages/LeadGeneration";
+import QuoteFollowUp from "./pages/QuoteFollowUp";
+import GoogleReviewsAutomation from "./pages/GoogleReviewsAutomation";
+import BookingSystem from "./pages/BookingSystem";
 import BrandKit from "./pages/BrandKit";
 import NotFound from "./pages/NotFound";
 import { CookieConsent } from "./components/saas/CookieConsent";
@@ -66,6 +69,12 @@ const App = () => (
             element={<ConsistentLeads />}
           />
           <Route path="/lead-generation" element={<LeadGeneration />} />
+          <Route path="/quote-follow-up" element={<QuoteFollowUp />} />
+          <Route
+            path="/google-reviews-automation"
+            element={<GoogleReviewsAutomation />}
+          />
+          <Route path="/booking-system" element={<BookingSystem />} />
           <Route path="/brand-kit" element={<BrandKit />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />

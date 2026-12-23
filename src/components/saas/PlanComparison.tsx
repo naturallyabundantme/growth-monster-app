@@ -320,9 +320,9 @@ export const PlanComparison = ({
                 <span className="font-bold text-foreground">
                   Not sure which one is right?
                 </span>{" "}
-                Take the suitability quiz — 60 seconds, and it recommends a plan
-                based on your role, team size and budget. It will also tell you
-                honestly if the app is not the right fit.
+                Take the suitability quiz — twelve questions on your growth
+                stage, bottleneck and budget, and it recommends a plan. It will
+                also tell you honestly if the app is not the right fit.
               </p>
             </div>
             <div className="flex shrink-0 flex-col gap-2 sm:flex-row">

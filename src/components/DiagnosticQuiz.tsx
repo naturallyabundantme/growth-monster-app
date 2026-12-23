@@ -79,8 +79,17 @@ const DiagnosticQuiz = () => {
 
   /* Results */
   if (isResults) {
-    const { planScores, ranked, fitPct, addOns, solution, reasons, notes } =
-      scoreAnswers();
+    const {
+      planScores,
+      ranked,
+      fitPct,
+      addOns,
+      solution,
+      reasons,
+      notes,
+      stage,
+      diagnosis,
+    } = scoreAnswers();
     const copy = SOLUTION_COPY[solution];
     const topId = ranked[0];
     const topPlan = PLANS.find((p) => p.id === topId) ?? PLANS[0];
@@ -155,8 +164,9 @@ const DiagnosticQuiz = () => {
               <span className="text-gradient-brand">solution</span>
             </h1>
             <p className="mx-auto max-w-xl text-lg text-muted-foreground">
-              Based on your role, team, biggest pain, budget and where you want
-              to be in 12 months — here is the one thing we would do first.
+              Based on your growth stage, speed to lead, biggest pain, budget
+              and where you want to be in 12 months — here is the one thing we
+              would do first.
             </p>
           </div>
 
@@ -241,6 +251,81 @@ const DiagnosticQuiz = () => {
               </Button>
             </div>
           </div>
+
+          {/* Growth stage */}
+          {stage && (
+            <div className="mb-6 rounded-2xl border border-border/60 bg-card p-6 shadow-sm">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <p className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
+                  Your growth stage
+                </p>
+                <span className="rounded-full border border-primary/25 bg-primary/10 px-3 py-1 text-xs font-bold text-primary">
+                  {stage.range}
+                </span>
+              </div>
+              <h3 className="mt-2 text-lg font-bold text-foreground">
+                {stage.stage}
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                {stage.reality}
+              </p>
+              <div className="mt-4 grid gap-3 sm:grid-cols-2">
+                <div className="rounded-xl border border-border/60 bg-muted/40 p-3">
+                  <p className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground">
+                    The level of help that fits
+                  </p>
+                  <p className="mt-1 text-sm font-bold text-foreground">
+                    {stage.help}
+                  </p>
+                  <p className="mt-0.5 text-xs font-semibold text-primary">
+                    {stage.price} · {stage.priceNote}
+                  </p>
+                </div>
+                <div className="rounded-xl border border-border/60 bg-muted/40 p-3">
+                  <p className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground">
+                    What that looks like
+                  </p>
+                  <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
+                    {stage.helpDetail}
+                  </p>
+                </div>
+              </div>
+              <a
+                href={stage.href}
+                {...(stage.external
+                  ? { target: "_blank", rel: "noopener noreferrer" }
+                  : {})}
+                className="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:underline"
+              >
+                {stage.cta}
+                <ArrowRight className="h-4 w-4" />
+              </a>
+            </div>
+          )}
+
+          {/* What we heard — the bottleneck, in their own words */}
+          {diagnosis.length > 0 && (
+            <div className="mb-6 rounded-2xl border border-border/60 bg-muted/40 p-6">
+              <p className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
+                Where it is leaking
+              </p>
+              <dl className="mt-3 space-y-2">
+                {diagnosis.map((row) => (
+                  <div
+                    key={row.label}
+                    className="flex flex-wrap items-baseline justify-between gap-2 border-b border-border/40 pb-2 last:border-0 last:pb-0"
+                  >
+                    <dt className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+                      {row.label}
+                    </dt>
+                    <dd className="text-sm font-semibold text-foreground">
+                      {row.value}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          )}
 
           {/* Suitability score */}
           <div className="mb-6 rounded-2xl border border-border/60 bg-card p-6 shadow-sm">

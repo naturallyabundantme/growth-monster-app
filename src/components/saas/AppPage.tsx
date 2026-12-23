@@ -112,7 +112,7 @@ const AppPage = () => (
                 >
                   <a href={DIAGNOSTIC_LINK}>
                     <Compass className="mr-2 h-5 w-5" />
-                    Take the 60-second suitability quiz
+                    Take the suitability quiz
                   </a>
                 </Button>
               </div>
@@ -364,9 +364,9 @@ const AppPage = () => (
           <div className="mx-auto mt-10 flex max-w-3xl flex-col items-center justify-between gap-4 rounded-2xl border border-border/60 bg-muted/50 p-6 sm:flex-row">
             <p className="text-sm leading-relaxed text-muted-foreground">
               <span className="font-bold text-foreground">Not sure yet?</span>{" "}
-              The suitability quiz recommends a tier based on your role, team
-              size and budget — and tells you honestly if the app is not right
-              for you.
+              The suitability quiz recommends a tier based on your growth stage,
+              role, team size and budget — and tells you honestly if the app is
+              not right for you.
             </p>
             <Button
               asChild
@@ -503,9 +503,9 @@ const AppPage = () => (
               Not sure if the app suits your business?
             </h2>
             <p className="relative mx-auto mb-8 max-w-xl text-lg text-primary-foreground/80">
-              Find out in 60 seconds. The quiz scores your role, team size,
-              bottleneck and budget against every plan — then tells you where to
-              start, or whether to wait.
+              Find out in a few minutes. The quiz scores your growth stage,
+              role, team size, bottleneck and budget against every plan — then
+              tells you where to start, or whether to wait.
             </p>
             <div className="relative flex flex-col items-center justify-center gap-3 sm:flex-row">
               <Button

@@ -1,341 +1,14 @@
 import type { AddOnId } from "./AddOnServices";
+import { ASCENSION_STAGES, type AscensionStage } from "./homeContent";
+import { QUESTIONS, type PlanId, type SolutionId } from "./quizQuestions";
 
-export type PlanId = "tester" | "starter" | "professional" | "expert";
-
-/**
- * The six things someone can actually buy or use. The quiz's real output is a
- * solution, not a plan tier: the plan only matters once self-serve wins.
- */
-export type SolutionId =
-  "managed" | "leadgen" | "strategy" | "inhouse" | "selfserve" | "portal";
-
-export interface AnswerOption {
-  label: string;
-  hint?: string;
-  scores: Partial<Record<PlanId, number>>;
-  /** Signals for the paid add-on services (managed CRM, lead generation). */
-  addOns?: Partial<Record<AddOnId, number>>;
-  /** Weight toward each solution — this is what the recommendation is built on. */
-  solutions?: Partial<Record<SolutionId, number>>;
-  /**
-   * The solution this answer is asking for outright. Only the desired-future
-   * question sets it: intent routes the result, pain and budget qualify it.
-   */
-  intent?: SolutionId;
-  fit: number;
-}
-
-export interface Question {
-  id: string;
-  /** Short label used when echoing the answer back as a reason. */
-  short: string;
-  title: string;
-  subtitle?: string;
-  options: AnswerOption[];
-}
-
-export const QUESTIONS: Question[] = [
-  {
-    id: "role",
-    short: "Your role",
-    title: "Which best describes your role?",
-    subtitle: "The app is built for three kinds of growth people.",
-    options: [
-      {
-        label: "Entrepreneur or founder",
-        hint: "You are the whole growth team",
-        scores: { tester: 2, starter: 2, expert: 1 },
-        solutions: { selfserve: 2, managed: 1, portal: 1 },
-        fit: 2,
-      },
-      {
-        label: "Business development manager",
-        hint: "You are measured on pipeline",
-        scores: { expert: 2, professional: 1 },
-        solutions: { selfserve: 2, strategy: 1 },
-        fit: 2,
-      },
-      {
-        label: "Marketing manager",
-        hint: "You need to prove campaign return",
-        scores: { expert: 2, professional: 1 },
-        solutions: { selfserve: 2, strategy: 1 },
-        fit: 2,
-      },
-      {
-        label: "Operations or team lead",
-        hint: "You keep the systems running",
-        scores: { starter: 1, expert: 2 },
-        solutions: { selfserve: 2, inhouse: 1 },
-        fit: 1,
-      },
-    ],
-  },
-  {
-    id: "team",
-    short: "Team size",
-    title: "How many people will use it?",
-    options: [
-      {
-        label: "Just me",
-        scores: { tester: 3, starter: 2 },
-        solutions: { selfserve: 2, managed: 1, portal: 1 },
-        fit: 2,
-      },
-      {
-        label: "2 – 5 people",
-        scores: { starter: 3, expert: 1 },
-        solutions: { selfserve: 2, managed: 2 },
-        fit: 2,
-      },
-      {
-        label: "6 – 20 people",
-        scores: { expert: 3 },
-        solutions: { selfserve: 2, inhouse: 2, strategy: 1 },
-        fit: 2,
-      },
-      {
-        label: "More than 20",
-        scores: { professional: 3, expert: 1 },
-        solutions: { selfserve: 1, inhouse: 3, strategy: 1 },
-        fit: 2,
-      },
-    ],
-  },
-  {
-    id: "stack",
-    short: "How you manage leads today",
-    title: "How do you manage leads and follow-up today?",
-    options: [
-      {
-        label: "Spreadsheets, inbox and memory",
-        hint: "Nothing is really connected",
-        scores: { tester: 2, starter: 2 },
-        solutions: { managed: 3, selfserve: 2 },
-        fit: 2,
-      },
-      {
-        label: "A patchwork of 5+ tools",
-        hint: "They do not talk to each other",
-        scores: { expert: 3 },
-        solutions: { selfserve: 3, strategy: 1 },
-        fit: 3,
-      },
-      {
-        label: "One CRM, but it is not automated",
-        scores: { expert: 2, professional: 1 },
-        solutions: { selfserve: 3, managed: 1 },
-        fit: 2,
-      },
-      {
-        label: "Mostly automated already",
-        scores: { professional: 3 },
-        solutions: { selfserve: 2, strategy: 2 },
-        fit: 1,
-      },
-    ],
-  },
-  {
-    id: "bottleneck",
-    short: "Biggest pain",
-    title: "What is costing you the most growth right now?",
-    subtitle: "This is the pain we build the recommendation around.",
-    options: [
-      {
-        label: "Not enough leads",
-        scores: { expert: 2, professional: 1 },
-        addOns: { leadgen: 2 },
-        solutions: { leadgen: 3, selfserve: 1 },
-        fit: 2,
-      },
-      {
-        label: "Leads slip through follow-up",
-        scores: { starter: 2, expert: 2 },
-        solutions: { managed: 2, selfserve: 2 },
-        fit: 3,
-      },
-      {
-        label: "Too many disconnected tools",
-        scores: { expert: 3 },
-        solutions: { selfserve: 3 },
-        fit: 3,
-      },
-      {
-        label: "No visibility into what is working",
-        scores: { expert: 2, professional: 2 },
-        solutions: { strategy: 3, selfserve: 1 },
-        fit: 3,
-      },
-      {
-        label: "No time to build the systems",
-        scores: { professional: 3 },
-        addOns: { managed: 2 },
-        solutions: { managed: 3 },
-        fit: 2,
-      },
-    ],
-  },
-  {
-    id: "future",
-    short: "Where you want to be",
-    title: "In 12 months, what does winning look like?",
-    subtitle:
-      "Not where you are today — where you want the business to be. The two answers often point at different solutions.",
-    options: [
-      {
-        label: "Jobs book themselves — I never chase a lead",
-        hint: "The machine runs without me",
-        scores: { professional: 2, expert: 1 },
-        solutions: { managed: 3, selfserve: 1 },
-        intent: "managed",
-        fit: 3,
-      },
-      {
-        label: "My team runs a growth system we own",
-        hint: "Built inside the business, ours to improve",
-        scores: { professional: 2, expert: 1 },
-        solutions: { inhouse: 3, selfserve: 1 },
-        intent: "inhouse",
-        fit: 3,
-      },
-      {
-        label: "I run it myself, with templates and SOPs",
-        hint: "I want the system, not a retainer",
-        scores: { starter: 2, expert: 1 },
-        solutions: { selfserve: 3, portal: 1 },
-        intent: "selfserve",
-        fit: 2,
-      },
-      {
-        label: "More of the right enquiries every week",
-        hint: "The calendar needs filling",
-        scores: { professional: 2, expert: 1 },
-        addOns: { leadgen: 2 },
-        solutions: { leadgen: 3, managed: 1 },
-        intent: "leadgen",
-        fit: 2,
-      },
-      {
-        label: "I just want to learn the basics first",
-        hint: "No commitment yet",
-        scores: { tester: 3, starter: 1 },
-        solutions: { portal: 3, selfserve: 1 },
-        intent: "portal",
-        fit: 1,
-      },
-    ],
-  },
-  {
-    id: "budget",
-    short: "Budget",
-    title: "What monthly spend feels right?",
-    subtitle: "Be honest — a plan you resent is a plan you cancel.",
-    options: [
-      {
-        label: "Under $100",
-        scores: { tester: 3, starter: 1 },
-        solutions: { portal: 2, selfserve: 2 },
-        fit: 2,
-      },
-      {
-        label: "$100 – $200",
-        scores: { starter: 2, expert: 1 },
-        solutions: { selfserve: 3 },
-        fit: 2,
-      },
-      {
-        label: "$200 – $500",
-        scores: { expert: 2, professional: 1 },
-        solutions: { selfserve: 3, strategy: 1 },
-        fit: 2,
-      },
-      {
-        label: "$500 – $1,000",
-        scores: { expert: 2, professional: 2 },
-        solutions: { selfserve: 2, strategy: 2 },
-        fit: 2,
-      },
-      {
-        label: "$1,000 – $2,000",
-        scores: { professional: 3 },
-        solutions: { selfserve: 2, strategy: 2, managed: 1 },
-        fit: 1,
-      },
-      {
-        label: "$2,000+ — I want it handled",
-        hint: "Managed service territory",
-        scores: { professional: 3, expert: 1 },
-        solutions: { managed: 3, leadgen: 1 },
-        fit: 1,
-      },
-    ],
-  },
-  {
-    id: "help",
-    short: "How much help you want",
-    title: "How much hands-on help do you want?",
-    options: [
-      {
-        label: "I will figure it out myself",
-        scores: { tester: 2, starter: 2 },
-        solutions: { portal: 2, selfserve: 2 },
-        fit: 2,
-      },
-      {
-        label: "Give me templates and SOPs",
-        scores: { starter: 2, expert: 2 },
-        solutions: { selfserve: 2, portal: 1 },
-        fit: 2,
-      },
-      {
-        label: "I want live group growth sessions",
-        hint: "Professional plan, $197/mo",
-        scores: { professional: 3 },
-        solutions: { selfserve: 2, strategy: 3 },
-        fit: 2,
-      },
-      {
-        label: "Run it for me — Reduce Marketing Overwhelm",
-        hint: "Managed service, $1,997/mo ongoing (AUD)",
-        scores: { expert: 2, professional: 1 },
-        addOns: { managed: 3 },
-        solutions: { managed: 3 },
-        fit: 2,
-      },
-    ],
-  },
-  {
-    id: "leadgen",
-    short: "Lead generation",
-    title: "Do you need more leads at the top of the funnel?",
-    subtitle:
-      "This is what decides whether Consistent Lead Flow is worth quoting.",
-    options: [
-      {
-        label: "No — we already get enough enquiries",
-        hint: "Follow-up and conversion are the real problem",
-        scores: {},
-        solutions: { selfserve: 1 },
-        fit: 2,
-      },
-      {
-        label: "Yes — we need more qualified leads",
-        hint: "Meta ads add-on, +$2,000/mo + ad spend",
-        scores: { expert: 1, professional: 1 },
-        addOns: { leadgen: 3 },
-        solutions: { leadgen: 3 },
-        fit: 2,
-      },
-      {
-        label: "Not sure — we have never tested paid lead gen",
-        scores: {},
-        addOns: { leadgen: 1 },
-        solutions: { leadgen: 1, selfserve: 1 },
-        fit: 1,
-      },
-    ],
-  },
-];
+export { QUESTIONS };
+export type {
+  AnswerOption,
+  PlanId,
+  Question,
+  SolutionId,
+} from "./quizQuestions";
 
 export const PLAN_RANK: PlanId[] = [
   "professional",
@@ -419,6 +92,8 @@ const SOLUTION_ORDER: SolutionId[] = [
   "portal",
 ];
 
+export type DiagnosisRow = { label: string; value: string };
+
 export type QuizResult = {
   planScores: Record<PlanId, number>;
   ranked: PlanId[];
@@ -430,13 +105,18 @@ export type QuizResult = {
   reasons: { question: string; answer: string }[];
   /** Honest constraints that ruled a solution out. */
   notes: string[];
+  /** The revenue band they picked, with what actually fits at that stage. */
+  stage?: AscensionStage;
+  /** The bottleneck, read back in plain English. */
+  diagnosis: DiagnosisRow[];
 };
 
 /**
  * Scores the answers against six possible solutions, then applies the hard
  * constraints that decide what is genuinely available: managed needs a managed
  * budget, an in-house build needs people to run it, and strategy needs a plan
- * underneath it.
+ * underneath it. Growth stage is read back separately so the visitor can see
+ * where they sit and what fits there.
  */
 export const scoreQuiz = (answers: Record<string, number>): QuizResult => {
   const planScores: Record<PlanId, number> = {
@@ -487,6 +167,13 @@ export const scoreQuiz = (answers: Record<string, number>): QuizResult => {
   ];
   const budgetHigh = budgetOption?.label.startsWith("$2,000") ?? false;
   const hasTeam = (answers.team ?? 0) >= 2;
+
+  /* The revenue band the visitor picked — the spine of the readout. */
+  const stageId = QUESTIONS.find((q) => q.id === "stage")?.options[
+    answers.stage
+  ]?.stage;
+  const stage = ASCENSION_STAGES.find((s) => s.id === stageId);
+  const stageIndex = stage ? ASCENSION_STAGES.indexOf(stage) : -1;
 
   const eligible: Record<SolutionId, boolean> = {
     managed: budgetHigh,
@@ -541,12 +228,42 @@ export const scoreQuiz = (answers: Record<string, number>): QuizResult => {
     solution = "strategy";
   }
 
+  /* Stage honesty: the free portal is a start, not a destination, once there is
+     real revenue on the table. */
+  if (stage && stageIndex >= 3 && solution === "portal") {
+    notes.push(
+      `At ${stage.range} the free portal is a starting point, not the destination — the app pays for itself at this volume, and the missing system is what is holding growth back.`,
+    );
+  }
+
+  /* Stage honesty: past $50k/mo, most owners hand the running over. */
+  if (
+    stage &&
+    stageIndex >= 4 &&
+    (solution === "selfserve" || solution === "strategy")
+  ) {
+    notes.push(
+      `At ${stage.range} most businesses this size hand the running of it over. Worth a growth audit before you commit to running it yourself — the audit carries no obligation either way.`,
+    );
+  }
+
   const reasons = QUESTIONS.flatMap((q) => {
     const option = q.options[answers[q.id]];
     if (!option) return [];
     if ((option.solutions?.[solution] ?? 0) <= 0) return [];
     return [{ question: q.short, answer: option.label }];
   }).slice(0, 5);
+
+  /* The bottleneck, read back in the visitor's own words. */
+  const diagnosis = [
+    { id: "bottleneck", label: "Biggest pain" },
+    { id: "speed", label: "Speed to lead" },
+    { id: "database", label: "Existing database" },
+    { id: "stack", label: "Follow-up today" },
+  ].flatMap(({ id, label }) => {
+    const option = QUESTIONS.find((q) => q.id === id)?.options[answers[id]];
+    return option ? [{ label, value: option.label }] : [];
+  });
 
   return {
     planScores,
@@ -557,5 +274,7 @@ export const scoreQuiz = (answers: Record<string, number>): QuizResult => {
     solutionScores,
     reasons,
     notes,
+    stage,
+    diagnosis,
   };
 };

@@ -73,7 +73,7 @@ Registered charities use the app free, including onboarding, training and suppor
 
 - [Home](https://growthmonster.org/): the consultancy, what fits at each stage from $0 to $1M a month, ways to work with us, results and FAQ.
 - [The Growth Monster App](https://growthmonster.org/app): features, AI, plans, pay-per-use rates and app FAQ.
-- [Suitability quiz](https://growthmonster.org/diagnostic): eight questions, instant plan recommendation.
+- [Suitability quiz](https://growthmonster.org/diagnostic): twelve questions on growth stage, speed to lead, database and bottleneck, instant plan recommendation.
 - [Managed vs self-serve check](https://growthmonster.org/survey): nine questions routing to Managed CRM or the self-serve plans.
 - [Managed CRM & growth systems](https://growthmonster.org/managed-crm): the three-phase proposal, inclusions and add-ons.
 - [Build it in-house](https://growthmonster.org/build-in-house): the done-with-you growth system build.

@@ -391,7 +391,7 @@ export const EXPERT_POINTS = [
 export const STEPS: { title: string; body: string; lockedBody?: string }[] = [
   {
     title: "Check your suitability",
-    body: "Take the 60-second quiz or the deeper survey. You get an honest recommendation — including when the app is not the right answer for you.",
+    body: "Take the suitability quiz or the deeper survey. You get an honest recommendation — including when the app is not the right answer for you.",
   },
   {
     title: "Pick your plan",

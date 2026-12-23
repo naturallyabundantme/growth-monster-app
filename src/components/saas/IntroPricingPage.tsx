@@ -186,8 +186,8 @@ const IntroPricingPage = () => {
                 <span className="font-bold text-foreground">
                   Not sure which tier?
                 </span>{" "}
-                The suitability quiz matches your role, team size and budget to
-                a plan in 60 seconds.
+                The suitability quiz matches your growth stage, role, team size
+                and budget to a plan — twelve questions, no sign-up.
               </p>
               <Button
                 asChild

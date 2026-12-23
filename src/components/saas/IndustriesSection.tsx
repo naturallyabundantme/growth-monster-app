@@ -53,8 +53,8 @@ export const IndustriesSection = () => (
             Not sure which one you are?
           </h3>
           <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-            The suitability quiz asks about your role, team and bottleneck —
-            then recommends a plan, not just a page.
+            The suitability quiz asks about your growth stage, role, team and
+            bottleneck — then recommends a plan, not just a page.
           </p>
           <a
             href="/diagnostic"

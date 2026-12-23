@@ -427,9 +427,9 @@ export const IndustryPage = ({ industry }: { industry: Industry }) => {
                 Is the app right for your business?
               </h2>
               <p className="relative mx-auto mb-8 max-w-xl text-lg text-primary-foreground/80">
-                The suitability quiz scores your role, team size, bottleneck and
-                budget against every plan — and tells you honestly if the app is
-                not the right answer.
+                The suitability quiz scores your growth stage, role, team size,
+                bottleneck and budget against every plan — and tells you
+                honestly if the app is not the right answer.
               </p>
               <div className="relative flex flex-col items-center justify-center gap-3 sm:flex-row">
                 <Button

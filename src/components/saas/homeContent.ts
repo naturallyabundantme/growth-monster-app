@@ -4,6 +4,7 @@ import {
   Hammer,
   Handshake,
   Layers,
+  Megaphone,
   Rocket,
   ShieldCheck,
   Sparkles,
@@ -20,9 +21,9 @@ import {
 import { GROWTH_PORTAL_LINK } from "./portalLinks";
 
 /**
- * The homepage is consultancy-led: one ascension model from $0 to $10M ARR.
- * Revenue stage is the spine; the level of help that fits that stage sits
- * inside it.
+ * The homepage is consultancy-led: one ascension model from the first dollar to
+ * $2M+ a month. Revenue stage is the spine; the level of help that fits that
+ * stage sits inside it.
  */
 
 export type AscensionStage = {
@@ -45,20 +46,20 @@ export type AscensionStage = {
 };
 
 export const ASCENSION_INTRO =
-  "You do not need a different agency at every stage — you need the right level of help at the right stage. Here is the ladder we walk with founders and service businesses, from the first $1 to $10M ARR, and what changes at each rung.";
+  "You do not need a different agency at every stage — you need the right level of help at the right stage. Here is the ladder we walk with founders and service businesses, from the first dollar to $2M+ a month, and what changes at each rung. Bands are monthly revenue.";
 
 export const ASCENSION_STAGES: AscensionStage[] = [
   {
     id: "stage-0",
-    range: "$0 – $250k",
-    stage: "Find the thing that works",
+    range: "$0 — just starting",
+    stage: "Start free and get the basics right",
     reality:
-      "You are the whole growth team. Leads arrive by referral and luck, follow-up is whatever you remember to do, and a quiet week feels like the end of the business.",
+      "You are the whole growth team. Leads arrive by referral and luck, follow-up is whatever you remember to do, and there is no system to hand anyone.",
     help: "Free Growth Portal",
     helpDetail:
-      "Our templates, SOPs, training and guidance — free, no card. Build the first version of your lead capture and follow-up yourself, then move onto a self-serve plan when the volume justifies it.",
+      "Our templates, SOPs, training and guidance — free, no card. Build the first version of your lead capture and follow-up yourself, then move onto the app once revenue is coming in.",
     price: "$0",
-    priceNote: "Tester $7/mo · Starter $27/mo when you are ready",
+    priceNote: "No card, no trial clock",
     bullets: [
       "Free templates, SOPs and workflow blueprints",
       "Training and a place to ask questions",
@@ -70,32 +71,52 @@ export const ASCENSION_STAGES: AscensionStage[] = [
     icon: GraduationCap,
   },
   {
-    id: "stage-250k",
-    range: "$250k – $1M",
-    stage: "Plug the follow-up leak",
+    id: "stage-1k",
+    range: "$1 – $1,000/mo",
+    stage: "Get online and automate",
     reality:
-      "Demand exists, but it leaks: enquiries answered hours late, quotes never chased, a database full of people who already said yes once and never heard from you again.",
-    help: "Self-serve app + coaching",
+      "You have your first customers, but the business lives in your head, a notebook and a phone. Nothing is tracked, so you cannot tell what actually produced the work.",
+    help: "Growth Monster App",
     helpDetail:
-      "You run the system, we coach it. Expert and Professional include the 1-on-1 onboarding session, the custom website build and — on Professional — a live growth session every month where we architect the system with you.",
-    price: "From $167/mo",
-    priceNote: "Expert $167 · Professional $197 + PAYG usage",
+      "The app takes you online and puts the basics on rails: a website, funnels and booking calendar, a CRM, speed-to-lead follow-up and tracking that shows what is producing work. Tester ($7) or Starter ($27), self-paced onboarding, no lock-in.",
+    price: "From $7/mo",
+    priceNote: "Tester $7 · Starter $27 + PAYG usage",
     bullets: [
-      "Speed-to-lead SMS and email the moment an enquiry lands",
-      "Pipelines, nurture sequences and database reactivation",
-      "Monthly live growth session on Professional",
+      "Website, funnels and booking calendar",
+      "CRM with automatic speed-to-lead follow-up",
+      "Tracking that shows what produced the work",
     ],
     cta: "See the app plans",
     href: INTRO_OPTIN_LINK,
     icon: Rocket,
   },
   {
-    id: "stage-1m",
-    range: "$1M – $3M",
+    id: "stage-10k",
+    range: "$1,000 – $10,000/mo",
+    stage: "Run it with coaching",
+    reality:
+      "Demand is real but it leaks: enquiries answered hours late, quotes never chased, a database full of people who already said yes once and never heard from you again.",
+    help: "$197 app + coaching",
+    helpDetail:
+      "Professional ($197/mo) gives you the full app plus a live growth session every month, where we coach you on architecting and engineering your own self-improving growth system — using your real pipelines, funnels, automations and numbers.",
+    price: "$197/mo",
+    priceNote: "Professional plan + PAYG usage",
+    bullets: [
+      "One live growth session every month",
+      "1-on-1 onboarding + custom website ($1,994 value)",
+      "Unlimited users, contacts and automations",
+    ],
+    cta: "See the app plans",
+    href: INTRO_OPTIN_LINK,
+    icon: Target,
+  },
+  {
+    id: "stage-50k",
+    range: "$10,000 – $50,000/mo",
     stage: "Take marketing off your plate",
     reality:
       "There is a team, more channels and no single source of truth. Marketing has quietly become a second job nobody owns, and the reporting you need for decisions does not exist.",
-    help: "Managed CRM — done for you",
+    help: "Managed for you — growth systems",
     helpDetail:
       "We build, launch and run the whole lead-to-booked-job engine: CRM, speed-to-lead, newsletters, reactivation and reporting, on one invoice. Month-to-month for the first 90 days, then a $1,000/mo discount when you lock in.",
     price: "$2,997/mo",
@@ -110,12 +131,32 @@ export const ASCENSION_STAGES: AscensionStage[] = [
     icon: Layers,
   },
   {
-    id: "stage-3m",
-    range: "$3M – $10M",
+    id: "stage-500k",
+    range: "$50,000 – $500,000/mo",
+    stage: "Buy the pipeline",
+    reality:
+      "The system works, so the constraint is volume. You need more of the right conversations every week, and someone accountable for the cost per booked job.",
+    help: "Ads — Consistent Lead Flow",
+    helpDetail:
+      "Meta lead-generation and retargeting campaigns built, written and managed for you, wired straight into your CRM so every lead lands in the pipeline and is followed up within seconds. Recommended ad spend $100/day, paid directly to Meta.",
+    price: "+$2,000/mo",
+    priceNote: "+ ad spend — recommended $100/day",
+    bullets: [
+      "Facebook and Instagram campaigns managed end to end",
+      "Ad copy, static graphics and video captions",
+      "Leads land in the CRM, followed up in seconds",
+    ],
+    cta: "See the lead generation offer",
+    href: "/#leadgen",
+    icon: Megaphone,
+  },
+  {
+    id: "stage-2m",
+    range: "$500,000 – $2M/mo",
     stage: "Own the machine",
     reality:
-      "Growth now depends on systems your team can run without you. You need the engine built inside your business, documented, trained — and a growth partner in the room every month to keep improving it.",
-    help: "Built for you, in-house",
+      "Growth now depends on systems your team can run without you. You need the engine built inside your business, documented and trained — and a growth partner in the room every month to keep improving it.",
+    help: "Built for you — your team, your systems",
     helpDetail:
       "We audit and blueprint, build and wire, train your people and document every process as an SOP — then coach it month by month. You own the system and the data, and it keeps improving without us.",
     price: "Scoped on your audit",
@@ -129,10 +170,31 @@ export const ASCENSION_STAGES: AscensionStage[] = [
     href: IN_HOUSE_LINK,
     icon: Hammer,
   },
+  {
+    id: "stage-2m-plus",
+    range: "$2M+/mo",
+    stage: "Own the revenue number",
+    reality:
+      "Marketing, sales and retention are separate departments with separate numbers, and nobody owns the revenue number end to end.",
+    help: "Fractional CRO",
+    helpDetail:
+      "A fractional chief revenue officer in the room: owning the growth number across marketing, sales and retention, with your team running the systems we built. Board-ready reporting, forecasting and the accountability that comes with it.",
+    price: "By engagement",
+    priceNote: "Scoped after your growth audit",
+    bullets: [
+      "Owns the revenue number across marketing and sales",
+      "Board-ready reporting, forecasting and pipeline audits",
+      "Coaches your leaders, not just your campaigns",
+    ],
+    cta: "Book a 60-minute growth audit",
+    href: GROWTH_AUDIT_LINK,
+    external: true,
+    icon: Compass,
+  },
 ];
 
 export const ASCENSION_NOTE =
-  "Every stage runs on the same engine — the Growth Monster App. What changes is how much of the build and the running you hand over. All pricing in AUD, ex GST.";
+  "Every stage runs on the same engine — the Growth Monster App. What changes is how much of the build and the running you hand over. Revenue bands are monthly revenue; all pricing in AUD, ex GST.";
 
 /** The consultancy promises — why founders stay. */
 export const CONSULTANCY_PROMISES: {
@@ -157,14 +219,14 @@ export const CONSULTANCY_PROMISES: {
   },
   {
     icon: Users,
-    title: "One partner from $0 to $10M",
-    body: "No re-tendering your marketing every 12 months. The same team, the same engine, and a level of help that steps up as your business does.",
+    title: "One partner from $0 to $2M+ a month",
+    body: "No re-tendering your marketing every 12 months. The same team, the same engine, and a level of help that steps up as your business does — from a free portal to a fractional CRO.",
   },
 ];
 
 export const HOME_HERO_STATS = [
-  { value: "$0 → $10M", label: "ARR ascension model" },
-  { value: "4 stages", label: "One partner, one engine" },
+  { value: "$0 → $2M+", label: "Monthly revenue model" },
+  { value: "7 stages", label: "One partner, one engine" },
   { value: "60 min", label: "Growth audit, no pitch" },
 ];
 
@@ -175,7 +237,7 @@ export const HOME_FAQS: { q: string; a: string }[] = [
   },
   {
     q: "What is the ascension model?",
-    a: "One ladder from $0 to $10M ARR. At $0–$250k you start free in the Growth Portal and build the basics yourself. At $250k–$1M you run the app with coaching and a monthly live growth session. At $1M–$3M we take marketing off your plate with Managed CRM. At $3M–$10M we build the system inside your business, train your team and coach it monthly. You move up when the business needs it, not when a contract renews.",
+    a: "One ladder from your first dollar to $2M+ a month, measured on monthly revenue. At $0 you start free in the Growth Portal. At $1–$1,000/mo the Growth Monster App takes you online, automating and tracking your performance. At $1,000–$10,000/mo you run the app with coaching on the $197 plan. At $10,000–$50,000/mo we take marketing off your plate with Managed for you growth systems. At $50,000–$500,000/mo we buy the pipeline with managed ads. At $500,000–$2M/mo we build the growth system inside your business — your team, your systems for life. Above $2M/mo a fractional CRO owns the revenue number. You move up when the business needs it, not when a contract renews.",
   },
   {
     q: "Do I have to buy software to work with you?",

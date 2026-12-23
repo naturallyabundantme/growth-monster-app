@@ -176,7 +176,7 @@ export const HomePage = () => (
                       What fits where you are
                     </p>
                     <p className="text-sm font-bold text-foreground">
-                      One team, seven levels of help
+                      One partner, seven levels of help
                     </p>
                   </div>
                 </div>

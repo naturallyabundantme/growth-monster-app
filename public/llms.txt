@@ -1,6 +1,6 @@
 # Growth Monster
 
-> Growth Monster is a growth consultancy for ambitious founders and service businesses. It helps them grow sustainably, without burning out the person running the business, with one team from the first dollar to $200k+ a month of revenue. The engine underneath is the Growth Monster App — one platform for CRM, websites, funnels, email, SMS, bookings, surveys, automations and AI, runnable by chat with Ask AI, AI Builder and AI Agents. Growth Monster also offers a done-for-you Managed CRM service, managed ads, a done-with-you in-house build, fractional CRO, and a free Growth Portal of templates, SOPs and training.
+> Growth Monster is a growth consultancy for ambitious founders and service businesses. It helps them grow sustainably, without burning out the person running the business, with one partner from the first dollar to $200k+ a month of revenue. The engine underneath is the Growth Monster App — one platform for CRM, websites, funnels, email, SMS, bookings, surveys, automations and AI, runnable by chat with Ask AI, AI Builder and AI Agents. Growth Monster also offers a done-for-you Managed CRM service, managed ads, a done-with-you in-house build, fractional CRO, and a free Growth Portal of templates, SOPs and training.
 
 Canonical site: https://growthmonster.org
 App login: https://my.growthmonster.app

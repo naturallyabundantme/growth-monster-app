@@ -226,7 +226,7 @@ export const CONSULTANCY_PROMISES: {
 
 export const HOME_HERO_STATS = [
   { value: "$0 → $200k+", label: "Monthly revenue covered" },
-  { value: "7 stages", label: "One team, all the way up" },
+  { value: "7 stages", label: "One partner, all the way up" },
   { value: "60 min", label: "Growth audit, no pitch" },
 ];
 

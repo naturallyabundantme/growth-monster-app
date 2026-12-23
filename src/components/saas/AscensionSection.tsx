@@ -10,7 +10,7 @@ import {
 
 /**
  * Revenue stage is the spine, and the level of help that fits that stage sits
- * inside it. One team from the first dollar to $200k+ a month.
+ * inside it. One partner from the first dollar to $200k+ a month.
  */
 export const AscensionSection = () => (
   <section

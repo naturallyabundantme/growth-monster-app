@@ -11,7 +11,7 @@ import {
 
 const HOME_TITLE = "Growth Monster — Growth Systems, $0 to $200k+ a Month";
 const HOME_DESCRIPTION =
-  "We help ambitious founders and service businesses grow sustainably without burnout — strategy, systems and the team to run them. One team from your first dollar to $200k+ a month.";
+  "We help ambitious founders and service businesses grow sustainably without burnout — strategy, systems and the team to run them. One partner from your first dollar to $200k+ a month.";
 
 const Index = () => (
   <>

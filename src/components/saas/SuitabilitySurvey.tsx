@@ -440,7 +440,7 @@ export const SuitabilitySurvey = () => {
                   variant="outline"
                   className="rounded-full border-primary/25 px-8 py-6 text-base font-bold hover:bg-primary/10 hover:text-primary"
                 >
-                  <SectionLink href="/#pricing">
+                  <SectionLink href="/app#pricing">
                     See plans on the homepage
                   </SectionLink>
                 </Button>

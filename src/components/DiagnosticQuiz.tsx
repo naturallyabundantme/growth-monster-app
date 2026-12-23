@@ -235,7 +235,7 @@ const DiagnosticQuiz = () => {
                 variant="outline"
                 className="rounded-full border-primary/25 px-8 py-6 text-base font-bold hover:bg-primary/10 hover:text-primary"
               >
-                <SectionLink href="/#compare-plans">
+                <SectionLink href="/app#compare-plans">
                   Compare all plans
                 </SectionLink>
               </Button>
@@ -387,7 +387,7 @@ const DiagnosticQuiz = () => {
                   variant="outline"
                   className="rounded-full border-primary/25 px-8 py-6 text-base font-bold hover:bg-primary/10 hover:text-primary"
                 >
-                  <SectionLink href="/#compare-plans">
+                  <SectionLink href="/app#compare-plans">
                     Compare all plans
                   </SectionLink>
                 </Button>
@@ -413,7 +413,7 @@ const DiagnosticQuiz = () => {
                   plan ? (
                     <SectionLink
                       key={id}
-                      href="/#pricing"
+                      href="/app#pricing"
                       className="group rounded-2xl border border-border/60 bg-card p-5 transition-all hover:border-primary/30 hover:shadow-md"
                     >
                       <div className="flex items-baseline justify-between">

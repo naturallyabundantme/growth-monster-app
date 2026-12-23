@@ -1,11 +1,20 @@
 # Growth Monster
 
-> Growth Monster builds self-improving growth systems for service businesses. Its product is the Growth Monster App — one platform for CRM, websites, funnels, email, SMS, bookings, surveys, automations and AI, runnable by chat with Ask AI, AI Builder and AI Agents. Growth Monster also offers a done-for-you Managed CRM service, a done-with-you in-house build, and a free Growth Portal of templates, SOPs and training.
+> Growth Monster is a growth consultancy for ambitious founders and service businesses. It helps them grow sustainably, without burning out the person running the business, on one ascension model from $0 to $10M ARR. The engine underneath is the Growth Monster App — one platform for CRM, websites, funnels, email, SMS, bookings, surveys, automations and AI, runnable by chat with Ask AI, AI Builder and AI Agents. Growth Monster also offers a done-for-you Managed CRM service, a done-with-you in-house build, and a free Growth Portal of templates, SOPs and training.
 
 Canonical site: https://growthmonster.org
 App login: https://my.growthmonster.app
 Brand: black, white and yellow (#EEB913). Type: Montserrat for display, Roboto/Inter for body text.
 Market: Australian service-based businesses (trades, home services, professional services, coaches, consultants, product and service businesses). Pricing on the Managed CRM service is AUD, ex GST.
+
+## The ascension model ($0 to $10M ARR)
+
+Revenue stage is the spine; the level of help that fits that stage sits inside it.
+
+- $0–$250k — Find the thing that works. Free Growth Portal: templates, SOPs, training and guidance at no cost. Self-serve app plans from $7/mo when volume justifies it.
+- $250k–$1M — Plug the follow-up leak. Self-serve app plus coaching: Expert $167/mo or Professional $197/mo, with a 1-on-1 onboarding session, custom website build and, on Professional, a live growth session every month.
+- $1M–$3M — Take marketing off your plate. Managed CRM: $2,997/mo for the first 90 days, then $1,997/mo, plus the Consistent Lead Flow add-on when the pipeline needs volume.
+- $3M–$10M — Own the machine. Built for you, in-house: audit and blueprint, build and wire, train and document, then monthly live growth sessions. The client owns the system.
 
 ## What the app does
 
@@ -59,9 +68,10 @@ Registered charities use the app free, including onboarding, training and suppor
 
 ## Key pages
 
-- [Home](https://growthmonster.org/): what the app is, features, plans, why us, FAQ.
-- [Suitability quiz](https://growthmonster.org/diagnostic): six questions, instant plan recommendation.
-- [Managed vs self-serve check](https://growthmonster.org/survey): eight questions routing to Managed CRM or the self-serve plans.
+- [Home](https://growthmonster.org/): the consultancy, the ascension model from $0 to $10M ARR, ways to work with us, results and FAQ.
+- [The Growth Monster App](https://growthmonster.org/app): features, AI, plans, pay-per-use rates and app FAQ.
+- [Suitability quiz](https://growthmonster.org/diagnostic): eight questions, instant plan recommendation.
+- [Managed vs self-serve check](https://growthmonster.org/survey): nine questions routing to Managed CRM or the self-serve plans.
 - [Managed CRM & growth systems](https://growthmonster.org/managed-crm): the three-phase proposal, inclusions and add-ons.
 - [Build it in-house](https://growthmonster.org/build-in-house): the done-with-you growth system build.
 - [Compare all four options](https://growthmonster.org/compare): self-serve, managed, built for you, free portal.

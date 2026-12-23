@@ -44,7 +44,7 @@ const Survey = () => (
       <p>
         Managed CRM &amp; growth systems · All pricing in AUD, ex GST ·{" "}
         <SectionLink
-          href="/#pricing"
+          href="/app#pricing"
           className="font-semibold text-primary hover:underline"
         >
           See the app plans

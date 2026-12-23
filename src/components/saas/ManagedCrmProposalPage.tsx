@@ -361,7 +361,7 @@ export const ManagedCrmProposalPage = () => (
                 variant="outline"
                 className="w-full rounded-full border-2 border-secondary-foreground/25 bg-transparent px-7 py-6 text-base font-bold text-secondary-foreground hover:bg-primary/10 hover:text-primary sm:w-auto"
               >
-                <a href="/#pricing">See the app plans</a>
+                <a href="/app#pricing">See the app plans</a>
               </Button>
             </div>
             <p className="mt-5 text-xs uppercase tracking-[0.16em] text-secondary-foreground/50">

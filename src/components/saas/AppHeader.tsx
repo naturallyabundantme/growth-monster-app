@@ -20,12 +20,12 @@ import { SectionLink } from "./SectionLink";
 import { INDUSTRIES } from "./industries";
 
 const NAV = [
-  ["Features", "/#features"],
-  ["AI", "/#ai"],
-  ["Who it's for", "/#who"],
+  ["How we help", "/#ascension"],
+  ["Ways to work", "/#options"],
+  ["Managed CRM", "/#managed-crm"],
   ["Industries", "/#industries"],
-  ["Pricing", "/#pricing"],
-  ["Why us", "/#why-us"],
+  ["App", "/app"],
+  ["Results", "/#testimonials"],
   ["FAQ", "/#faq"],
 ];
 
@@ -38,7 +38,7 @@ export const AppHeader = () => (
           alt="Growth Monster logo"
           className="h-8 w-8 shrink-0 object-contain drop-shadow-[0_0_12px_rgba(6,226,122,0.35)] min-[360px]:h-9 min-[360px]:w-9 sm:h-11 sm:w-11"
         />
-        <span className="min-w-0 truncate font-display text-[11px] font-extrabold uppercase tracking-tight text-foreground min-[360px]:text-sm sm:text-2xl">
+        <span className="min-w-0 truncate font-display text-[11px] font-extrabold uppercase tracking-tight text-foreground min-[360px]:text-sm sm:text-xl 2xl:text-2xl">
           Growth<span className="text-primary">Monster</span>
         </span>
         <span className="shrink-0 rounded-full border border-border/70 px-1 py-0.5 text-[8px] font-bold tracking-[0.1em] text-muted-foreground min-[360px]:px-1.5 min-[360px]:text-[9px] min-[360px]:tracking-[0.14em] sm:px-2 sm:text-[10px] sm:tracking-[0.18em]">
@@ -48,13 +48,13 @@ export const AppHeader = () => (
 
       <nav
         aria-label="Main"
-        className="hidden items-center justify-center gap-1 xl:flex"
+        className="hidden items-center justify-center gap-0.5 xl:flex"
       >
         {NAV.map(([label, href]) => (
           <SectionLink
             key={label}
             href={href}
-            className="rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-accent/50 hover:text-foreground"
+            className="whitespace-nowrap rounded-md px-2.5 py-2 text-[13px] font-medium text-muted-foreground transition-colors hover:bg-accent/50 hover:text-foreground"
           >
             {label}
           </SectionLink>
@@ -64,7 +64,7 @@ export const AppHeader = () => (
       <div className="flex shrink-0 items-center gap-1.5 sm:gap-3">
         <a
           href={DIAGNOSTIC_LINK}
-          className="hidden items-center gap-1.5 rounded-full px-3 py-2 text-sm font-semibold text-muted-foreground transition-colors hover:text-primary md:inline-flex"
+          className="hidden items-center gap-1.5 rounded-full px-3 py-2 text-sm font-semibold text-muted-foreground transition-colors hover:text-primary 2xl:inline-flex"
         >
           <Compass className="h-4 w-4" />
           Suitability quiz
@@ -107,6 +107,14 @@ export const AppHeader = () => (
                   </SectionLink>
                 </SheetClose>
               ))}
+              <SheetClose asChild>
+                <a
+                  href="/app#pricing"
+                  className="rounded-lg px-3 py-3 text-lg font-semibold text-foreground transition-colors hover:bg-accent/60 hover:text-primary"
+                >
+                  App pricing
+                </a>
+              </SheetClose>
               <p className="mt-4 px-3 text-[10px] font-bold uppercase tracking-[0.18em] text-muted-foreground">
                 Industry playbooks
               </p>

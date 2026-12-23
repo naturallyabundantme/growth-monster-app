@@ -30,13 +30,13 @@ const LINKEDIN_URL = buildUtmUrl(
 );
 
 const PRODUCT_LINKS = [
-  ["Features", "/#features"],
-  ["AI", "/#ai"],
-  ["Who it's for", "/#who"],
-  ["Pricing", "/#pricing"],
+  ["How we help", "/#ascension"],
+  ["Ways to work with us", "/#options"],
   ["Reduce marketing overwhelm", "/managed-crm"],
   ["Compare all four options", "/compare"],
   ["Build it in-house", "/build-in-house"],
+  ["The app", "/app"],
+  ["App pricing", "/app#pricing"],
   ["Giving back", "/#giving-back"],
   ["Brand kit", "/brand-kit"],
   ["Why us", "/#why-us"],
@@ -90,9 +90,10 @@ export const AppFooter = () => (
             </span>
           </a>
           <p className="mt-4 max-w-md text-sm leading-relaxed text-secondary-foreground/70">
-            One app to run and grow your business — CRM, funnels, email, SMS,
-            bookings, automations and AI you can run by chat, plus the training
-            and live growth sessions to actually use it.
+            A growth consultancy for ambitious founders and service businesses.
+            We build self-improving growth systems — strategy, systems and the
+            team to run them — on one ascension model from $0 to $10M ARR,
+            without burning out the person running the business.
           </p>
           <div className="mt-6 flex items-center gap-4">
             <a
@@ -127,7 +128,7 @@ export const AppFooter = () => (
 
         <div>
           <h3 className="mb-4 text-sm font-bold uppercase tracking-[0.18em] text-secondary-foreground">
-            The app
+            How we help
           </h3>
           <ul className="space-y-2.5 text-sm text-secondary-foreground/70">
             {PRODUCT_LINKS.map(([label, href]) => (
@@ -140,7 +141,7 @@ export const AppFooter = () => (
                     {label}
                   </SectionLink>
                 </li>
-                {label === "Pricing" && (
+                {label === "App pricing" && (
                   <li>
                     <UsageDialogLink className="transition-colors hover:text-primary">
                       Usage &amp; rates

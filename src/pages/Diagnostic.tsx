@@ -48,7 +48,7 @@ const Diagnostic = () => (
       <p>
         Growth Monster App · Intro pricing available ·{" "}
         <SectionLink
-          href="/#pricing"
+          href="/app#pricing"
           className="font-semibold text-primary hover:underline"
         >
           See all plans

@@ -308,7 +308,7 @@ export const IndustryPage = ({ industry }: { industry: Industry }) => {
                   <a href={planHref}>{planCta}</a>
                 </Button>
                 <SectionLink
-                  href="/#compare-plans"
+                  href="/app#compare-plans"
                   className="mt-4 block text-center text-sm font-semibold text-muted-foreground transition-colors hover:text-primary"
                 >
                   Compare all plans

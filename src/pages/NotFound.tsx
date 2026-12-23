@@ -27,14 +27,14 @@ const NEXT_STEPS = [
     icon: LayoutGrid,
     title: "The app & what's included",
     desc: "CRM, funnels, email, SMS, bookings, automations and AI — one login, one bill.",
-    href: "/#features",
+    href: "/app#features",
     label: "See the platform",
   },
   {
     icon: Tag,
     title: "Plans & pricing",
     desc: "Tester, Starter, Expert and Professional — every plan includes the Learning Hub, Resource Library and 24/7 support portal.",
-    href: "/#pricing",
+    href: "/app#pricing",
     label: "View plans",
   },
   {

@@ -12,12 +12,8 @@ import {
   Users,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
-import {
-  GROWTH_AUDIT_LINK,
-  IN_HOUSE_LINK,
-  INTRO_OPTIN_LINK,
-  MANAGED_CRM_LINK,
-} from "./data";
+import { GROWTH_AUDIT_LINK, IN_HOUSE_LINK, MANAGED_CRM_LINK } from "./data";
+import { APP_PRICING_LINK } from "./appPricingLink";
 import { GROWTH_PORTAL_LINK } from "./portalLinks";
 
 /**
@@ -87,7 +83,7 @@ export const ASCENSION_STAGES: AscensionStage[] = [
       "Tracking that shows what produced the work",
     ],
     cta: "See the app plans",
-    href: INTRO_OPTIN_LINK,
+    href: APP_PRICING_LINK,
     icon: Rocket,
   },
   {
@@ -107,7 +103,7 @@ export const ASCENSION_STAGES: AscensionStage[] = [
       "Unlimited users, contacts and automations",
     ],
     cta: "See the app plans",
-    href: INTRO_OPTIN_LINK,
+    href: APP_PRICING_LINK,
     icon: Target,
   },
   {

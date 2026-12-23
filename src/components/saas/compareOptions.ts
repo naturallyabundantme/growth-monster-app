@@ -8,12 +8,8 @@ import {
   Users,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
-import {
-  GROWTH_AUDIT_LINK,
-  IN_HOUSE_LINK,
-  INTRO_OPTIN_LINK,
-  MANAGED_CRM_LINK,
-} from "./data";
+import { GROWTH_AUDIT_LINK, IN_HOUSE_LINK, MANAGED_CRM_LINK } from "./data";
+import { APP_PRICING_LINK } from "./appPricingLink";
 import { GROWTH_PORTAL_LINK } from "./portalLinks";
 
 /**
@@ -60,7 +56,7 @@ export const COMPARE_TIERS: CompareTier[] = [
       "Email, SMS and AI billed Pay As You Go at published rates",
     ],
     cta: "See the app plans",
-    href: INTRO_OPTIN_LINK,
+    href: APP_PRICING_LINK,
     icon: Users,
   },
   {
@@ -249,7 +245,7 @@ export const COMPARE_DECISION: CompareDecision[] = [
     title: "Choose CRM unmanaged if…",
     body: "You or your team will build and run it. You want every feature, the full Learning Hub and support portal, and the lowest monthly cost — paying only for the email, SMS and AI you actually use.",
     cta: "See the app plans",
-    href: INTRO_OPTIN_LINK,
+    href: APP_PRICING_LINK,
   },
   {
     icon: Briefcase,

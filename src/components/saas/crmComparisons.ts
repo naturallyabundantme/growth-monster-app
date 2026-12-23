@@ -1,4 +1,5 @@
-import { GROWTH_AUDIT_LINK, INTRO_OPTIN_LINK, MANAGED_CRM_LINK } from "./data";
+import { GROWTH_AUDIT_LINK, MANAGED_CRM_LINK } from "./data";
+import { APP_PRICING_LINK } from "./appPricingLink";
 
 /**
  * Growth Monster compared with the CRMs people actually shortlist — one by one —
@@ -522,6 +523,6 @@ export const CRM_COMPARE_CLOSING = {
     label: "Book a 60-minute growth audit",
     href: GROWTH_AUDIT_LINK,
   },
-  tertiary: { label: "See the app plans", href: INTRO_OPTIN_LINK },
+  tertiary: { label: "See the app plans", href: APP_PRICING_LINK },
   managed: { label: "See the managed proposal", href: MANAGED_CRM_LINK },
 };

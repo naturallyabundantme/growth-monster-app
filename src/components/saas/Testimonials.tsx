@@ -6,6 +6,14 @@ import { TESTIMONIALS, type Testimonial } from "./data";
 const VIDEO_TESTIMONIALS = TESTIMONIALS.filter((t) => t.video);
 const QUOTE_TESTIMONIALS = TESTIMONIALS.filter((t) => t.quote);
 
+/* Short quotes sit three across; the two long-form stories sit underneath,
+   centred, two across. The two longest quotes are always the ones below. */
+const QUOTES_BY_LENGTH = [...QUOTE_TESTIMONIALS].sort(
+  (a, b) => (a.quote?.length ?? 0) - (b.quote?.length ?? 0),
+);
+const LONG_QUOTES = QUOTES_BY_LENGTH.slice(-2);
+const SHORT_QUOTES = QUOTES_BY_LENGTH.slice(0, -2);
+
 const VideoCard = ({
   testimonial,
   onPlay,
@@ -41,11 +49,27 @@ const VideoCard = ({
   </button>
 );
 
-const QuoteCard = ({ testimonial }: { testimonial: Testimonial }) => (
-  <figure className="flex h-full flex-col justify-between rounded-2xl border border-border/60 bg-card p-7 shadow-sm">
+const QuoteCard = ({
+  testimonial,
+  large = false,
+}: {
+  testimonial: Testimonial;
+  large?: boolean;
+}) => (
+  <figure
+    className={`flex h-full flex-col justify-between rounded-2xl border border-border/60 bg-card shadow-sm ${
+      large ? "p-8" : "p-7"
+    }`}
+  >
     <div>
-      <Quote className="mb-4 h-7 w-7 shrink-0 text-primary/40" />
-      <blockquote className="text-base italic leading-relaxed text-foreground">
+      <Quote
+        className={`mb-4 shrink-0 text-primary/40 ${large ? "h-8 w-8" : "h-7 w-7"}`}
+      />
+      <blockquote
+        className={`italic leading-relaxed text-foreground ${
+          large ? "text-lg" : "text-base"
+        }`}
+      >
         &ldquo;{testimonial.quote}&rdquo;
       </blockquote>
     </div>
@@ -90,11 +114,19 @@ export const Testimonials = () => {
           ))}
         </div>
 
-        <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {QUOTE_TESTIMONIALS.map((t) => (
+        <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-3">
+          {SHORT_QUOTES.map((t) => (
             <QuoteCard key={t.name} testimonial={t} />
           ))}
         </div>
+
+        {LONG_QUOTES.length > 0 && (
+          <div className="mx-auto mt-6 grid max-w-4xl grid-cols-1 gap-6 md:grid-cols-2">
+            {LONG_QUOTES.map((t) => (
+              <QuoteCard key={t.name} testimonial={t} large />
+            ))}
+          </div>
+        )}
       </div>
 
       <Dialog

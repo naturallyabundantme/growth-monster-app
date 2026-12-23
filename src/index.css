@@ -198,4 +198,12 @@ All colors MUST be HSL.
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+  /* Italic glyph overhang sits outside the inline box, and with
+     background-clip: text anything outside the box paints nothing — which
+     clips the last letter. A little padding plus cloned decoration keeps the
+     whole word inside the painted background, on every line. */
+  padding-right: 0.08em;
+  padding-bottom: 0.04em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }

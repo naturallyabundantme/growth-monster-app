@@ -67,6 +67,16 @@ const INDUSTRY_LINKS = [
   ["Service businesses", "/industries/service-businesses"],
 ];
 
+/**
+ * The search-intent pages, in the order buyers search them: the leak, then the
+ * tool, then the price. Wave 2 and 3 add the rest of the ten.
+ */
+const GUIDE_LINKS: [string, string][] = [
+  ["Missed call text back & speed to lead", "/speed-to-lead"],
+  ["CRM for service businesses", "/crm-for-service-businesses"],
+  ["CRM pricing in AUD", "/crm-pricing-australia"],
+];
+
 const START_LINKS = [
   ["Suitability quiz", DIAGNOSTIC_LINK],
   ["Managed vs self-serve check", SURVEY_LINK],
@@ -196,6 +206,21 @@ export const AppFooter = () => (
       </div>
 
       <div className="mt-12 border-t border-secondary-foreground/10 pt-8">
+        <h3 className="mb-4 text-sm font-bold uppercase tracking-[0.18em] text-secondary-foreground">
+          Guides
+        </h3>
+        <ul className="grid grid-cols-1 gap-x-8 gap-y-2.5 text-sm text-secondary-foreground/70 sm:grid-cols-2 lg:grid-cols-3">
+          {GUIDE_LINKS.map(([label, href]) => (
+            <li key={label}>
+              <a href={href} className="transition-colors hover:text-primary">
+                {label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div className="mt-10 border-t border-secondary-foreground/10 pt-8">
         <h3 className="mb-4 text-sm font-bold uppercase tracking-[0.18em] text-secondary-foreground">
           Comparisons
         </h3>

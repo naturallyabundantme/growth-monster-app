@@ -15,6 +15,9 @@ import InHouseBuild from "./pages/InHouseBuild";
 import Cro from "./pages/Cro";
 import Compare from "./pages/Compare";
 import CompareCrm from "./pages/CompareCrm";
+import SpeedToLead from "./pages/SpeedToLead";
+import CrmForServiceBusinesses from "./pages/CrmForServiceBusinesses";
+import CrmPricingAustralia from "./pages/CrmPricingAustralia";
 import BrandKit from "./pages/BrandKit";
 import NotFound from "./pages/NotFound";
 import { CookieConsent } from "./components/saas/CookieConsent";
@@ -42,6 +45,15 @@ const App = () => (
           <Route path="/cro" element={<Cro />} />
           <Route path="/compare" element={<Compare />} />
           <Route path="/compare-crm" element={<CompareCrm />} />
+          <Route path="/speed-to-lead" element={<SpeedToLead />} />
+          <Route
+            path="/crm-for-service-businesses"
+            element={<CrmForServiceBusinesses />}
+          />
+          <Route
+            path="/crm-pricing-australia"
+            element={<CrmPricingAustralia />}
+          />
           <Route path="/brand-kit" element={<BrandKit />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />

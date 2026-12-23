@@ -4,6 +4,10 @@ Mapped to the four search buckets, in the order buyers actually search them.
 One URL per intent (no cannibalisation): **guides** own informational intent,
 **money pages** own commercial intent.
 
+**Status:** wave 1 shipped (pages 4, 8, 9 — `/speed-to-lead`,
+`/crm-for-service-businesses`, `/crm-pricing-australia`), linked from the footer
+Guides block and from each other. Waves 2–4 outstanding.
+
 | # | Bucket | URL | Title tag | H1 | Primary terms | Stage | Primary CTA |
 |---|---|---|---|---|---|---|---|
 | 1 | Problem | `/guides/how-to-get-more-clients` | How to Get More Clients — Consistent Work \| Growth Monster | How to get more clients (without relying on referrals) | how to get more clients; how to get more clients for my business; how to get more clients for a service business | $0–$10k/mo | Free Growth Portal → audit |

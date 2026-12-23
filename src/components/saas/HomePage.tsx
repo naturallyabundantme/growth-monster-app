@@ -108,8 +108,7 @@ export const HomePage = () => (
             <div className="max-w-2xl">
               <div className="mb-6 inline-flex flex-wrap items-center gap-2 rounded-full border border-primary/25 bg-primary/10 px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.14em] text-primary sm:text-xs">
                 <Sparkles className="h-3.5 w-3.5 shrink-0" />
-                Self-improving growth systems for service businesses · $0 →
-                $1M/month
+                Self-improving growth systems for service businesses
               </div>
               <h1 className="mb-6 text-4xl font-extrabold leading-[1.05] tracking-tight text-foreground sm:text-5xl lg:text-6xl">
                 Build a business that improves itself.{" "}

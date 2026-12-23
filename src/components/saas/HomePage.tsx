@@ -14,7 +14,9 @@ import { AscensionSection } from "./AscensionSection";
 import { ManagedCrmSection } from "./ManagedCrmSection";
 import { IndustriesSection } from "./IndustriesSection";
 import { GivingBackSection } from "./GivingBackSection";
+import { HeroCopy } from "./HeroCopy";
 import { SectionLink } from "./SectionLink";
+import { resolveHeroVariant, trackHeroCta } from "@/lib/heroTest";
 import {
   COMPARE_FREE_TIER,
   COMPARE_PAID_TIERS,
@@ -110,18 +112,7 @@ export const HomePage = () => (
                 <Sparkles className="h-4 w-4" />
                 Growth consultancy · $0 → $200k+ a month
               </div>
-              <h1 className="mb-6 text-4xl font-extrabold leading-[1.05] tracking-tight text-foreground sm:text-5xl lg:text-6xl">
-                Grow the business{" "}
-                <span className="text-gradient-brand italic">without</span>{" "}
-                burning out the person running it.
-              </h1>
-              <p className="mb-8 max-w-xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
-                We help ambitious founders and service businesses build
-                self-improving growth systems — the strategy, the systems and
-                the team to run them. Start free, run it yourself with coaching,
-                or have us build and run it for you. One partner from your first
-                dollar to $200k+ a month.
-              </p>
+              <HeroCopy />
               <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
                 <Button
                   asChild
@@ -131,6 +122,9 @@ export const HomePage = () => (
                     href={HOME_CLOSING.primary.href}
                     target="_blank"
                     rel="noopener noreferrer"
+                    onClick={() =>
+                      trackHeroCta(resolveHeroVariant(), "growth_audit")
+                    }
                   >
                     Book a growth audit
                     <ArrowRight className="ml-2 h-5 w-5" />
@@ -141,7 +135,14 @@ export const HomePage = () => (
                   variant="outline"
                   className="h-14 rounded-full border-2 border-border px-8 text-base font-bold hover:bg-primary/10 hover:text-primary"
                 >
-                  <a href={DIAGNOSTIC_LINK}>Take the suitability quiz</a>
+                  <a
+                    href={DIAGNOSTIC_LINK}
+                    onClick={() =>
+                      trackHeroCta(resolveHeroVariant(), "suitability_quiz")
+                    }
+                  >
+                    Take the suitability quiz
+                  </a>
                 </Button>
               </div>
               <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3">

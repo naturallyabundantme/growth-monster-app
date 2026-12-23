@@ -9,9 +9,9 @@ import {
   webPageSchema,
 } from "@/lib/seo";
 
-const HOME_TITLE = "Growth Monster — Growth Systems, $0 to $200k+ a Month";
+const HOME_TITLE = "Growth Monster — Growth Systems, $0 to $1M a Month";
 const HOME_DESCRIPTION =
-  "We help ambitious founders and service businesses grow sustainably without burnout — strategy, systems and the team to run them. One partner from your first dollar to $200k+ a month.";
+  "We help ambitious founders and service businesses grow sustainably without burnout — strategy, systems and the team to run them. One partner from your first dollar to $1M a month.";
 
 const Index = () => (
   <>
@@ -34,7 +34,7 @@ const Index = () => (
           "@id": "https://growthmonster.org/#consultancy",
           name: "Growth Monster",
           description:
-            "Growth consultancy for ambitious founders and service businesses: self-improving growth systems, managed CRM, managed ads, in-house growth system builds, fractional CRO and monthly growth coaching — one team from your first dollar to $200k+ a month.",
+            "Growth consultancy for ambitious founders and service businesses: self-improving growth systems, managed CRM, managed ads, in-house growth system builds, fractional CRO and monthly growth coaching — one team from your first dollar to $1M a month.",
           url: "https://growthmonster.org",
           image: WAVING_MONSTER,
           priceRange: "$0 – $2,997+/mo",
@@ -81,10 +81,10 @@ const Index = () => (
               },
               {
                 "@type": "Offer",
-                name: "Built for you, in-house",
+                name: "Built for you — system + team",
                 priceCurrency: "AUD",
                 description:
-                  "We architect and engineer the growth system inside your business, train your team, document every process and coach it monthly.",
+                  "We architect and engineer the growth system inside your business, train your team, document every process and coach it monthly — the system and the team that runs it.",
               },
               {
                 "@type": "Offer",

@@ -21,7 +21,7 @@ import {
 import { GROWTH_PORTAL_LINK } from "./portalLinks";
 
 /**
- * The homepage is consultancy-led: one path from the first dollar to $200k+ a
+ * The homepage is consultancy-led: one path from the first dollar to $1M a
  * month. Revenue stage is the spine; the level of help that fits that stage sits
  * inside it.
  */
@@ -151,14 +151,14 @@ export const ASCENSION_STAGES: AscensionStage[] = [
     icon: Megaphone,
   },
   {
-    id: "stage-200k",
-    range: "$100,000 – $200,000/mo",
+    id: "stage-100k-1m",
+    range: "$100,000 – $1,000,000/mo",
     stage: "Own the machine",
     reality:
       "Growth now depends on systems your team can run without you. You need the engine built inside your business, documented and trained — and a growth partner in the room every month to keep improving it.",
-    help: "Built for you — your team, your systems",
+    help: "Built for you — system + team",
     helpDetail:
-      "We audit and blueprint, build and wire, train your people and document every process as an SOP — then coach it month by month. You own the system and the data, and it keeps improving without us.",
+      "We audit and blueprint, build and wire, train your people and document every process as an SOP — then coach it month by month. You own the system, the data and the team that runs it, and it keeps improving without us.",
     price: "Scoped on your audit",
     priceNote: "Build engagement + your app plan — AUD ex GST",
     bullets: [
@@ -171,8 +171,8 @@ export const ASCENSION_STAGES: AscensionStage[] = [
     icon: Hammer,
   },
   {
-    id: "stage-200k-plus",
-    range: "$200,000+/mo",
+    id: "stage-1m-plus",
+    range: "$1,000,000+/mo",
     stage: "Own the revenue number",
     reality:
       "Marketing, sales and retention are separate departments with separate numbers, and nobody owns the revenue number end to end.",
@@ -219,13 +219,13 @@ export const CONSULTANCY_PROMISES: {
   },
   {
     icon: Users,
-    title: "One partner from $0 to $200k+ a month",
+    title: "One partner from $0 to $1M a month",
     body: "No re-tendering your marketing every 12 months. The same team, the same engine, and a level of help that steps up as your business does — from a free portal to a fractional CRO.",
   },
 ];
 
 export const HOME_HERO_STATS = [
-  { value: "$0 → $200k+", label: "Monthly revenue covered" },
+  { value: "$0 → $1M", label: "Monthly revenue covered" },
   { value: "7 stages", label: "One partner, all the way up" },
   { value: "60 min", label: "Growth audit, no pitch" },
 ];

@@ -94,7 +94,7 @@ const OptionCard = ({ tier }: { tier: CompareTier }) => (
 
 /**
  * The homepage: a growth consultancy first. The path from the first dollar to
- * $200k+ a month is the spine; the app is the engine underneath it, and its
+ * $1M a month is the spine; the app is the engine underneath it, and its
  * features and pricing live on /app.
  */
 export const HomePage = () => (
@@ -110,7 +110,7 @@ export const HomePage = () => (
             <div className="max-w-2xl">
               <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/10 px-4 py-1.5 text-sm font-semibold text-primary">
                 <Sparkles className="h-4 w-4" />
-                Growth consultancy · $0 → $200k+ a month
+                Growth consultancy · $0 → $1M a month
               </div>
               <HeroCopy />
               <div className="flex flex-col gap-3 sm:flex-row sm:items-center">

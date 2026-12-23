@@ -92,7 +92,7 @@ export const AppFooter = () => (
           <p className="mt-4 max-w-md text-sm leading-relaxed text-secondary-foreground/70">
             A growth consultancy for ambitious founders and service businesses.
             We build self-improving growth systems — strategy, systems and the
-            team to run them — from your first dollar to $200k+ a month, without
+            team to run them — from your first dollar to $1M a month, without
             burning out the person running the business.
           </p>
           <div className="mt-6 flex items-center gap-4">

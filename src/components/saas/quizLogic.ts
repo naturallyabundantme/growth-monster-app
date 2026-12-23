@@ -390,7 +390,7 @@ export const SOLUTION_COPY: Record<
   strategy: {
     label: "App plan + Growth + Strategy",
     headline: "You want the system and the thinking",
-    body: "Your answers point to the app plus the strategy layer: you will run the platform, but the gap is knowing what to fix next and proving it with reporting. The Growth + Strategy upgrade adds a monthly session, custom dashboards and a pipeline conversion audit.",
+    body: "Your answers point to the app plus the strategy layer: you will run the platform, but the gap is knowing what to fix next and proving it with reporting. The Growth + Strategy upgrade adds a monthly 1-on-1 growth session, custom dashboards and reporting, and pipeline conversion audits with recommendations.",
   },
   inhouse: {
     label: "Build it in-house — done with you",

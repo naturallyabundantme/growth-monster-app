@@ -270,9 +270,9 @@ export const PROPOSAL_ADDONS = [
     tagline: "Higher-level strategy",
     desc: "For businesses that want the thinking, not just the running of the machine.",
     bullets: [
-      "1x monthly 1-on-1 strategy session (45–60 min)",
-      "Custom performance & ROI reporting dashboard",
-      "Pipeline conversion audit",
+      "1x monthly 1-on-1 growth session (45–60 min)",
+      "Custom dashboards & reporting — performance and ROI",
+      "Pipeline conversion audits with recommendations",
       "Priority workflow tweaks",
     ],
   },

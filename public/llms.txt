@@ -1,23 +1,23 @@
 # Growth Monster
 
-> Growth Monster is a growth consultancy for ambitious founders and service businesses. It helps them grow sustainably, without burning out the person running the business, on one ascension model from the first dollar to $200k+ a year of revenue. The engine underneath is the Growth Monster App — one platform for CRM, websites, funnels, email, SMS, bookings, surveys, automations and AI, runnable by chat with Ask AI, AI Builder and AI Agents. Growth Monster also offers a done-for-you Managed CRM service, managed ads, a done-with-you in-house build, fractional CRO, and a free Growth Portal of templates, SOPs and training.
+> Growth Monster is a growth consultancy for ambitious founders and service businesses. It helps them grow sustainably, without burning out the person running the business, on one ascension model from the first dollar to $200k+ a month of revenue. The engine underneath is the Growth Monster App — one platform for CRM, websites, funnels, email, SMS, bookings, surveys, automations and AI, runnable by chat with Ask AI, AI Builder and AI Agents. Growth Monster also offers a done-for-you Managed CRM service, managed ads, a done-with-you in-house build, fractional CRO, and a free Growth Portal of templates, SOPs and training.
 
 Canonical site: https://growthmonster.org
 App login: https://my.growthmonster.app
 Brand: black, white and yellow (#EEB913). Type: Montserrat for display, Roboto/Inter for body text.
 Market: Australian service-based businesses (trades, home services, professional services, coaches, consultants, product and service businesses). Pricing on the Managed CRM service is AUD, ex GST.
 
-## The ascension model ($0 to $200k+ a year)
+## The ascension model ($0 to $200k+ a month)
 
-Revenue stage is the spine; the level of help that fits that stage sits inside it. Bands are annual revenue.
+Revenue stage is the spine; the level of help that fits that stage sits inside it. Bands are monthly revenue.
 
 - $0 — Just starting. Free Growth Portal: templates, SOPs, training and guidance at no cost.
-- $1–$1,000/yr — Get online and automate. Growth Monster App from $7/mo (Tester) or $27/mo (Starter): website, funnels, CRM, speed-to-lead follow-up and tracking.
-- $1,000–$10,000/yr — Run it with coaching. $197/mo Professional plan plus a live growth session every month, 1-on-1 onboarding and a custom website build.
-- $10,000–$50,000/yr — Take marketing off your plate. Managed for you growth systems: $2,997/mo for the first 90 days, then $1,997/mo.
-- $50,000–$100,000/yr — Buy the pipeline. Managed ads (Consistent Lead Flow): +$2,000/mo plus ad spend, recommended $100/day.
-- $100,000–$200,000/yr — Own the machine. Built for you in-house: audit and blueprint, build and wire, train and document. Your team, your systems for life.
-- $200,000+/yr — Fractional CRO: owns the revenue number across marketing, sales and retention, with board-ready reporting and forecasting.
+- $1–$1,000/mo — Get online and automate. Growth Monster App from $7/mo (Tester) or $27/mo (Starter): website, funnels, CRM, speed-to-lead follow-up and tracking.
+- $1,000–$10,000/mo — Run it with coaching. $197/mo Professional plan plus a live growth session every month, 1-on-1 onboarding and a custom website build.
+- $10,000–$50,000/mo — Take marketing off your plate. Managed for you growth systems: $2,997/mo for the first 90 days, then $1,997/mo.
+- $50,000–$100,000/mo — Buy the pipeline. Managed ads (Consistent Lead Flow): +$2,000/mo plus ad spend, recommended $100/day.
+- $100,000–$200,000/mo — Own the machine. Built for you in-house: audit and blueprint, build and wire, train and document. Your team, your systems for life.
+- $200,000+/mo — Fractional CRO: owns the revenue number across marketing, sales and retention, with board-ready reporting and forecasting.
 
 ## What the app does
 
@@ -71,7 +71,7 @@ Registered charities use the app free, including onboarding, training and suppor
 
 ## Key pages
 
-- [Home](https://growthmonster.org/): the consultancy, the ascension model from $0 to $200k+ a year, ways to work with us, results and FAQ.
+- [Home](https://growthmonster.org/): the consultancy, the ascension model from $0 to $200k+ a month, ways to work with us, results and FAQ.
 - [The Growth Monster App](https://growthmonster.org/app): features, AI, plans, pay-per-use rates and app FAQ.
 - [Suitability quiz](https://growthmonster.org/diagnostic): eight questions, instant plan recommendation.
 - [Managed vs self-serve check](https://growthmonster.org/survey): nine questions routing to Managed CRM or the self-serve plans.

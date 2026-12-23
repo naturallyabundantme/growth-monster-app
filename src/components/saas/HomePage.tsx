@@ -92,8 +92,8 @@ const OptionCard = ({ tier }: { tier: CompareTier }) => (
 
 /**
  * The homepage: a growth consultancy first. The ascension model from the first
- * dollar to $200k+ a year is the spine; the app is the engine underneath it, and
- * its features and pricing live on /app.
+ * dollar to $200k+ a month is the spine; the app is the engine underneath it,
+ * and its features and pricing live on /app.
  */
 export const HomePage = () => (
   <div className="min-h-screen bg-background text-foreground">
@@ -108,7 +108,7 @@ export const HomePage = () => (
             <div className="max-w-2xl">
               <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/10 px-4 py-1.5 text-sm font-semibold text-primary">
                 <Sparkles className="h-4 w-4" />
-                Growth consultancy · $0 → $200k+ a year
+                Growth consultancy · $0 → $200k+ a month
               </div>
               <h1 className="mb-6 text-4xl font-extrabold leading-[1.05] tracking-tight text-foreground sm:text-5xl lg:text-6xl">
                 Grow the business{" "}
@@ -120,7 +120,7 @@ export const HomePage = () => (
                 self-improving growth systems — the strategy, the systems and
                 the team to run them. Start free, run it yourself with coaching,
                 or have us build and run it for you. One partner from your first
-                dollar to $200k+ a year.
+                dollar to $200k+ a month.
               </p>
               <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
                 <Button

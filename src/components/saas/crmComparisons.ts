@@ -39,7 +39,7 @@ export const GROWTH_MONSTER_VALUES = [
   "Booking calendars, reminders and no-show follow-up built in.",
   "Workflows built by AI Builder or by hand, across every channel.",
   "Ask AI builds pages, funnels and workflows; AI agents answer and follow up.",
-  "Learning Hub, SOP library and 24/7 support portal on every plan. Professional adds a monthly live growth session.",
+  "Learning Hub, SOP library and 24/7 support portal on every plan. Professional adds a monthly live group growth session.",
   "Self-paced onboarding guide; 1-on-1 setup session plus a custom website on Expert and Professional.",
 ];
 
@@ -82,7 +82,7 @@ export const CRM_COMPETITORS: CrmCompetitor[] = [
       "One price, every feature — no hub-by-hub upgrade ladder.",
       "SMS, missed-call textback and speed-to-lead are native, not an integration.",
       "Websites, funnels, bookings and AI build in the same app as the CRM.",
-      "Human help included: SOP library, 24/7 portal and a live growth session.",
+      "Human help included: SOP library, 24/7 portal and a live group growth session.",
     ],
     values: [
       "Free tier, then paid hubs from ~$20/user/mo (USD). Costs climb with contacts and each hub you add.",
@@ -277,7 +277,7 @@ export const CRM_COMPETITORS: CrmCompetitor[] = [
       "Built for lead-to-booked-job service businesses, not product-led SaaS.",
       "Native SMS, newsletters, funnels and booking calendars.",
       "No per-seat maths as your team grows — unlimited users on Professional.",
-      "Human onboarding, SOPs and a live growth session.",
+      "Human onboarding, SOPs and a live group growth session.",
     ],
     values: [
       "Free tier, then ~$36/user/mo (USD).",

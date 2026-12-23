@@ -476,7 +476,7 @@ export const SELF_SERVE_TIERS: SelfServeTier[] = [
     group: "pro",
     onboarding:
       "1-on-1 onboarding session (value $997) + custom website build (value $997)",
-    note: "Unlimited users & contacts · 1 live growth session a month",
+    note: "Unlimited users & contacts · 1 live group growth session a month",
     intro: false,
   },
 ];

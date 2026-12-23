@@ -57,7 +57,7 @@ const Compare = () => (
               name: "What does Built for you include?",
               acceptedAnswer: {
                 "@type": "Answer",
-                text: "We architect and engineer the growth system inside your own account: audit and blueprint, build and wire, train and document, then a monthly live growth session. Your team runs it and you own it. The build is scoped on your 60-minute growth audit.",
+                text: "We architect and engineer the growth system inside your own account: audit and blueprint, build and wire, train and document, then a monthly live group growth session. Your team runs it and you own it. The build is scoped on your 60-minute growth audit.",
               },
             },
             {

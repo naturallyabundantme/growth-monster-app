@@ -13,7 +13,7 @@ Revenue stage is the spine; the level of help that fits that stage sits inside i
 
 - $0 — Just starting. Free Growth Portal: templates, SOPs, training and guidance at no cost.
 - $1–$1,000/mo — Get online and automate. Growth Monster App from $7/mo (Tester) or $27/mo (Starter): website, funnels, CRM, speed-to-lead follow-up and tracking.
-- $1,000–$10,000/mo — Run it with coaching. $197/mo Professional plan plus a live growth session every month, 1-on-1 onboarding and a custom website build.
+- $1,000–$10,000/mo — Run it with coaching. $197/mo Professional plan plus one live group growth session every month, 1-on-1 onboarding and a custom website build.
 - $10,000–$50,000/mo — Take marketing off your plate. Managed for you growth systems: $2,997/mo for the first 90 days, then $1,997/mo.
 - $50,000–$100,000/mo — Buy the pipeline. Managed ads (Consistent Lead Flow): +$2,000/mo plus ad spend, recommended $100/day.
 - $100,000–$200,000/mo — Own the machine. Built for you — system + team: audit and blueprint, build and wire, train and document. Your team runs it, and it keeps improving.
@@ -37,7 +37,7 @@ Revenue stage is the spine; the level of help that fits that stage sits inside i
 - Tester — $7/mo. Every CRM feature, 1,500 contacts, self-paced onboarding guide.
 - Starter — $27/mo. Every CRM feature, 2 users, 3,000 contacts, self-paced onboarding guide.
 - Expert — $167/mo. 30-day free trial, 1-on-1 onboarding session (value $997) and a custom website build (value $997).
-- Professional — $197/mo. 30-day free trial, 1-on-1 onboarding session, custom website build, and one live growth session every month.
+- Professional — $197/mo. 30-day free trial, 1-on-1 onboarding session, custom website build, and one live group growth session every month.
 
 Every plan includes the Learning Hub, Process Resource Library, 24/7 support portal and a self-paced onboarding guide. The 1-on-1 onboarding session and custom website build ($1,994 of value) are included on Expert and Professional only. Tester and Starter pricing unlocks after a short opt-in.
 
@@ -59,7 +59,7 @@ Optional add-ons: Growth + Strategy Upgrade +$1,000/mo; Meta Ads Management +$2,
 
 ## Build it in-house (done with you)
 
-We architect and engineer the growth machine inside the client's own Growth Monster App account: audit and blueprint, build and wire, train and document, then monthly live growth sessions. The client owns the system and their team runs it.
+We architect and engineer the growth machine inside the client's own Growth Monster App account: audit and blueprint, build and wire, train and document, then monthly live group growth sessions. The client owns the system and their team runs it.
 
 ## Free Growth Portal
 
@@ -95,7 +95,7 @@ One integrated platform that replaces 14+ separate subscriptions — CRM, email,
 Entrepreneurs and founders doing everything themselves, business development managers measured on pipeline, and marketing managers who need to prove campaign return. If a business generates leads and follows them up, the app is built for it.
 
 ### Which plan should I start on?
-Testing or just starting out: Tester ($7/mo) or Starter ($27/mo). Real volume and a team: Expert ($167/mo) removes the limits and adds a 1-on-1 onboarding session plus a custom website build. Want live growth sessions while you build: Professional ($197/mo).
+Testing or just starting out: Tester ($7/mo) or Starter ($27/mo). Real volume and a team: Expert ($167/mo) removes the limits and adds a 1-on-1 onboarding session plus a custom website build. Want live group growth sessions while you build: Professional ($197/mo).
 
 ### Is there a free trial?
 Yes — 30 days free on Expert ($167/mo) and Professional ($197/mo). Tester and Starter are already intro-priced, so they are paid from day one and do not include a trial.

@@ -57,7 +57,7 @@ const COLUMNS: Column[] = [
   {
     name: "Professional",
     price: "$197",
-    bestFor: "Scale + live growth sessions",
+    bestFor: "Scale + live group growth sessions",
     highlight: true,
   },
 ];
@@ -94,7 +94,7 @@ const ROWS: { label: string; values: Cell[] }[] = [
     values: ["PAYG", "PAYG", "Standard", "Lowest"],
   },
   {
-    label: "Live growth session",
+    label: "Live group growth session",
     values: [false, false, false, "1 per month"],
   },
   { label: "30-day free trial", values: [false, false, true, true] },

@@ -90,7 +90,7 @@ export const COMPARE_TIERS: CompareTier[] = [
       "Audit and blueprint, build and wire, train and document",
       "CRM, pipelines, speed-to-lead, funnels and dashboards built in your account",
       "Your team trained and every process written as an SOP",
-      "Monthly live growth session keeps it improving",
+      "Monthly live group growth session keeps it improving",
     ],
     cta: "See the in-house build",
     href: IN_HOUSE_LINK,
@@ -221,7 +221,7 @@ export const COMPARE_ROWS: CompareRow[] = [
     values: [
       "24/7 support portal",
       "Dedicated management + 24/7 portal",
-      "Monthly live growth session + 24/7 portal",
+      "Monthly live group growth session + 24/7 portal",
       "Guidance and resources",
     ],
   },

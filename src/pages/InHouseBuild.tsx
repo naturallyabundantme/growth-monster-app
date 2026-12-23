@@ -32,7 +32,7 @@ const InHouseBuild = () => (
           },
           areaServed: "AU",
           description:
-            "A four-stage build: audit and blueprint, build and wire, train and document, then monthly live growth sessions. The system is built inside the client's own account and run by their team.",
+            "A four-stage build: audit and blueprint, build and wire, train and document, then monthly live group growth sessions. The system is built inside the client's own account and run by their team.",
         },
         webPageSchema({
           name: TITLE,
@@ -64,7 +64,7 @@ const InHouseBuild = () => (
               name: "How does the ongoing coaching work?",
               acceptedAnswer: {
                 "@type": "Answer",
-                text: "The Professional plan ($197/mo) includes one live growth session every month, where we review your real pipelines, funnels and numbers and set the next 30-day plan.",
+                text: "The Professional plan ($197/mo) includes one live group growth session every month, where we review your real pipelines, funnels and numbers and set the next 30-day plan.",
               },
             },
           ],

@@ -160,7 +160,7 @@ export const softwareApplicationSchema = () => ({
       priceCurrency: "AUD",
       availability: "https://schema.org/InStock",
       description:
-        "30-day free trial, 1-on-1 onboarding session, custom website build and one live growth session every month.",
+        "30-day free trial, 1-on-1 onboarding session, custom website build and one live group growth session every month.",
     },
   ],
 });

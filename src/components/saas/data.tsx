@@ -468,7 +468,7 @@ export const PLANS = [
     name: "Professional",
     price: "$197",
     yearly: "$1,970/year",
-    bestFor: "Scale + live growth sessions",
+    bestFor: "Scale + live group growth sessions",
     badge: "Most popular",
     highlight: true,
     locked: false,
@@ -479,7 +479,7 @@ export const PLANS = [
       "Unlimited users & contacts",
       "Priority support",
       "Lowest PAYG rates (email, SMS, AI)",
-      "1 live growth session every month",
+      "1 live group growth session every month",
     ],
   },
 ];
@@ -500,9 +500,9 @@ export const STEPS: { title: string; body: string; lockedBody?: string }[] = [
   },
   {
     title: "Pick your plan",
-    body: "Unlock intro pricing to test the waters, move up as you grow, or go Expert for unlimited scale plus live growth sessions.",
+    body: "Unlock intro pricing to test the waters, move up as you grow, or go Expert for unlimited scale plus live group growth sessions.",
     lockedBody:
-      "Start on Professional as your volume grows, or go Expert for unlimited scale plus live growth sessions.",
+      "Start on Professional as your volume grows, or go Expert for unlimited scale plus live group growth sessions.",
   },
   {
     title: "Build your growth system",
@@ -633,9 +633,9 @@ export const FAQS: { q: string; a: string; lockedA?: string }[] = [
   },
   {
     q: "Which plan should I start on?",
-    a: "If you are testing or just starting out, unlock intro pricing and start on Tester or Starter — you still get every CRM feature plus the Learning Hub, Process Resource Library, support portal and a self-paced onboarding guide. Once you have real volume and a team, Expert ($167/mo) removes the limits and adds a 1-on-1 onboarding session plus a custom website build ($1,994 of value). If you want live growth sessions while you build, go Professional ($197/mo).",
+    a: "If you are testing or just starting out, unlock intro pricing and start on Tester or Starter — you still get every CRM feature plus the Learning Hub, Process Resource Library, support portal and a self-paced onboarding guide. Once you have real volume and a team, Expert ($167/mo) removes the limits and adds a 1-on-1 onboarding session plus a custom website build ($1,994 of value). If you want live group growth sessions while you build, go Professional ($197/mo).",
     lockedA:
-      "Once you have real volume and a team, Expert ($167/mo) removes the limits and includes every CRM feature plus the Learning Hub, Process Resource Library, support portal, a 1-on-1 onboarding session and a custom website build ($1,994 of value). If you want live growth sessions while you build, go Professional ($197/mo).",
+      "Once you have real volume and a team, Expert ($167/mo) removes the limits and includes every CRM feature plus the Learning Hub, Process Resource Library, support portal, a 1-on-1 onboarding session and a custom website build ($1,994 of value). If you want live group growth sessions while you build, go Professional ($197/mo).",
   },
   {
     q: "Is there a free trial?",
@@ -658,8 +658,8 @@ export const FAQS: { q: string; a: string; lockedA?: string }[] = [
     a: "It depends on the plan. Tester ($7) and Starter ($27) include a self-paced onboarding guide — step-by-step setup instructions plus the full Learning Hub and 24/7 support to get you off to a great start. Expert ($167) and Professional ($197) include a 1-on-1 onboarding account setup session (value $997) where we connect your domain, import your leads, build your pipeline and switch on your first automations with you — plus a custom website build (value $997).",
   },
   {
-    q: "What are the live growth sessions?",
-    a: "The Professional plan ($197/mo) includes one live growth session every month, where we coach you on how to architect and engineer your own self-improving growth system inside your business — using your real pipelines, funnels, automations and numbers, not generic theory.",
+    q: "What are the live group growth sessions?",
+    a: "The Professional plan ($197/mo) includes one live group growth session every month, where we coach you and a small group of founders on how to architect and engineer your own self-improving growth system inside your business — using your real pipelines, funnels, automations and numbers, not generic theory.",
   },
   {
     q: "How do I know if the app is suitable for my business?",

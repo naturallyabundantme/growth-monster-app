@@ -96,9 +96,9 @@ export const IN_HOUSE_STAGES: BuildStage[] = [
     stage: "Stage 4",
     name: "Coach & improve",
     term: "Monthly",
-    desc: "Monthly live growth sessions review the numbers, find the next leak and fix it. The system keeps improving because someone is accountable for it.",
+    desc: "Monthly live group growth sessions review the numbers, find the next leak and fix it. The system keeps improving because someone is accountable for it.",
     bullets: [
-      "One live growth session every month",
+      "One live group growth session every month",
       "Numbers review and next 30-day plan",
       "Workflow and automation tuning",
     ],
@@ -143,8 +143,8 @@ export const IN_HOUSE_INCLUDES = [
   },
   {
     icon: CalendarClock,
-    title: "Monthly live growth session",
-    body: "Included on the Professional plan ($197/mo): one live session a month where we review your real pipelines and numbers with you.",
+    title: "Monthly live group growth session",
+    body: "Included on the Professional plan ($197/mo): one live group session a month where we review your real pipelines and numbers with you.",
   },
 ];
 
@@ -177,7 +177,7 @@ export const IN_HOUSE_COMPARISON: InHouseComparisonRow[] = [
   },
   {
     label: "Ongoing rhythm",
-    inHouse: "Monthly live growth session",
+    inHouse: "Monthly live group growth session",
     managed: "Full ongoing management and reporting",
   },
   {
@@ -188,7 +188,7 @@ export const IN_HOUSE_COMPARISON: InHouseComparisonRow[] = [
 ];
 
 export const IN_HOUSE_PLAN_NOTE =
-  "The build runs alongside your Growth Monster App plan — Professional ($197/mo) includes one live growth session every month. The build engagement itself is scoped on your 60-minute growth audit, and nothing is added to your plan without a signed scope.";
+  "The build runs alongside your Growth Monster App plan — Professional ($197/mo) includes one live group growth session every month. The build engagement itself is scoped on your 60-minute growth audit, and nothing is added to your plan without a signed scope.";
 
 export const IN_HOUSE_CLOSING =
   "Book a 60-minute growth audit and we will tell you honestly whether building it in-house is the right call — or whether managed, or the app on its own, is the better answer for your business.";

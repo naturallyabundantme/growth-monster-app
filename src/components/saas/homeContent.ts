@@ -92,13 +92,13 @@ export const ASCENSION_STAGES: AscensionStage[] = [
     stage: "Run it with coaching",
     reality:
       "Demand is real but it leaks: enquiries answered hours late, quotes never chased, a database full of people who already said yes once and never heard from you again.",
-    help: "$197 app + coaching",
+    help: "$197 app + group coaching",
     helpDetail:
-      "Professional ($197/mo) gives you the full app plus a live growth session every month, where we coach you on architecting and engineering your own self-improving growth system — using your real pipelines, funnels, automations and numbers.",
+      "Professional ($197/mo) gives you the full app plus one live group growth session every month, where we coach you on architecting and engineering your own self-improving growth system — using your real pipelines, funnels, automations and numbers.",
     price: "$197/mo",
     priceNote: "Professional plan + PAYG usage",
     bullets: [
-      "One live growth session every month",
+      "One live group growth session every month",
       "1-on-1 onboarding + custom website ($1,994 value)",
       "Unlimited users, contacts and automations",
     ],
@@ -160,7 +160,7 @@ export const ASCENSION_STAGES: AscensionStage[] = [
     bullets: [
       "Architecture, build and wiring inside your own account",
       "Team trained and every process written as an SOP",
-      "Monthly live growth session keeps it compounding",
+      "Monthly live group growth session keeps it compounding",
     ],
     cta: "See the in-house build",
     href: IN_HOUSE_LINK,

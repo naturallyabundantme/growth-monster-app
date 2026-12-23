@@ -288,7 +288,7 @@ export const QUESTIONS: Question[] = [
         fit: 2,
       },
       {
-        label: "I want live growth sessions",
+        label: "I want live group growth sessions",
         hint: "Professional plan, $197/mo",
         scores: { professional: 3 },
         solutions: { selfserve: 2, strategy: 3 },
@@ -362,7 +362,7 @@ export const PLAN_REASONS: Record<PlanId, string[]> = {
   ],
   professional: [
     "Unlimited users and contacts",
-    "1 live growth session every month",
+    "1 live group growth session every month",
     "Priority support and lowest PAYG rates",
   ],
 };

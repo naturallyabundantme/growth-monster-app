@@ -247,7 +247,7 @@ export const INDUSTRIES: Industry[] = [
     ],
     planId: "professional",
     planReason:
-      "Firms usually need more than one seat, so Expert is the natural fit: 10 users, 10,000 contacts, unlimited automations and standard usage rates. Professional adds unlimited users, priority support and a live growth session every month.",
+      "Firms usually need more than one seat, so Expert is the natural fit: 10 users, 10,000 contacts, unlimited automations and standard usage rates. Professional adds unlimited users, priority support and a live group growth session every month.",
     first30Days: [
       "One pipeline for every enquiry and proposal",
       "Follow-up running on every proposal sent",

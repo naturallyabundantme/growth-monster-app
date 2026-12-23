@@ -61,7 +61,7 @@ const Index = () => (
                 price: "167",
                 priceCurrency: "AUD",
                 description:
-                  "Run the app yourself with a 1-on-1 onboarding session, a custom website build and, on Professional, a live growth session every month.",
+                  "Run the app yourself with a 1-on-1 onboarding session, a custom website build and, on Professional, a live group growth session every month.",
               },
               {
                 "@type": "Offer",

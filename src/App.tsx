@@ -27,6 +27,7 @@ import BookingSystem from "./pages/BookingSystem";
 import BrandKit from "./pages/BrandKit";
 import NotFound from "./pages/NotFound";
 import { CookieConsent } from "./components/saas/CookieConsent";
+import { BookingGuard } from "./components/saas/BookingGuard";
 import { ScrollToHash } from "./components/saas/SectionLink";
 
 const queryClient = new QueryClient();
@@ -38,6 +39,7 @@ const App = () => (
       <Sonner />
       <BrowserRouter>
         <ScrollToHash />
+        <BookingGuard />
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/app" element={<AppPlans />} />

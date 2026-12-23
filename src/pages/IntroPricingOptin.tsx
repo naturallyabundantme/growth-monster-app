@@ -22,14 +22,17 @@ import {
   isValidFullName,
 } from "@/lib/tracking";
 import { grantIntroAccess } from "@/lib/introAccess";
+import { isHumanVerified, markHumanVerified } from "@/lib/humanCheck";
 import { SEOHead } from "@/components/SEOHead";
 import { FlowHeader } from "@/components/saas/FlowHeader";
+import { HumanCheck } from "@/components/saas/HumanCheck";
 
 const INTRO_PRICING_URL = "/intro-pricing";
 
 type FieldErrors = {
   name?: string;
   email?: string;
+  human?: string;
 };
 
 const IntroPricingOptin = () => {
@@ -38,6 +41,7 @@ const IntroPricingOptin = () => {
   const [errors, setErrors] = useState<FieldErrors>({});
   const [submitted, setSubmitted] = useState(false);
   const [honeypot, setHoneypot] = useState("");
+  const [human, setHuman] = useState(() => isHumanVerified());
 
   const validate = (): FieldErrors => {
     const next: FieldErrors = {};
@@ -52,6 +56,10 @@ const IntroPricingOptin = () => {
       next.email = "Enter your email address.";
     } else if (!isValidEmail(email)) {
       next.email = "That email address does not look right.";
+    }
+
+    if (!human) {
+      next.human = "Press and hold the button below to confirm you're human.";
     }
 
     return next;
@@ -114,6 +122,7 @@ const IntroPricingOptin = () => {
       },
     });
 
+    markHumanVerified();
     setSubmitted(true);
     grantIntroAccess();
     setTimeout(() => {
@@ -260,6 +269,26 @@ const IntroPricingOptin = () => {
                     ) : (
                       <p className="text-xs text-muted-foreground">
                         We send your plan link here — no spam, ever.
+                      </p>
+                    )}
+                  </div>
+
+                  <div className="space-y-1.5">
+                    <HumanCheck
+                      verified={human}
+                      onVerified={() => {
+                        markHumanVerified();
+                        setHuman(true);
+                        clearError("human");
+                      }}
+                    />
+                    {errors.human && (
+                      <p
+                        id="intro-human-error"
+                        className="flex items-start gap-1.5 text-xs font-semibold text-destructive"
+                      >
+                        <AlertCircle className="mt-0.5 h-3.5 w-3.5 shrink-0" />
+                        {errors.human}
                       </p>
                     )}
                   </div>

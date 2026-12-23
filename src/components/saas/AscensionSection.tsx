@@ -9,19 +9,18 @@ import {
 } from "./homeContent";
 
 /**
- * The ascension model: revenue stage is the spine, and the level of help that
- * fits that stage sits inside it. One partner from the first dollar to $200k+ a
- * month.
+ * Revenue stage is the spine, and the level of help that fits that stage sits
+ * inside it. One team from the first dollar to $200k+ a month.
  */
 export const AscensionSection = () => (
   <section
-    id="ascension"
+    id="how-we-help"
     className="scroll-mt-24 border-b border-border/40 bg-muted/40 py-20 lg:py-28"
   >
     <div className="container mx-auto px-4">
       <div className="mb-14 text-center">
         <p className="mb-3 text-xs font-bold uppercase tracking-[0.22em] text-primary">
-          The ascension model · monthly revenue
+          What fits at each stage · monthly revenue
         </p>
         <h2 className="mb-4 text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl lg:text-5xl">
           From your first dollar to{" "}

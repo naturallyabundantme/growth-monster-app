@@ -91,9 +91,9 @@ const OptionCard = ({ tier }: { tier: CompareTier }) => (
 );
 
 /**
- * The homepage: a growth consultancy first. The ascension model from the first
- * dollar to $200k+ a month is the spine; the app is the engine underneath it,
- * and its features and pricing live on /app.
+ * The homepage: a growth consultancy first. The path from the first dollar to
+ * $200k+ a month is the spine; the app is the engine underneath it, and its
+ * features and pricing live on /app.
  */
 export const HomePage = () => (
   <div className="min-h-screen bg-background text-foreground">
@@ -173,10 +173,10 @@ export const HomePage = () => (
                   />
                   <div>
                     <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-primary">
-                      The ascension model
+                      What fits where you are
                     </p>
                     <p className="text-sm font-bold text-foreground">
-                      One engine, seven levels of help
+                      One team, seven levels of help
                     </p>
                   </div>
                 </div>
@@ -206,7 +206,7 @@ export const HomePage = () => (
                   ))}
                 </ul>
                 <SectionLink
-                  href="/#ascension"
+                  href="/#how-we-help"
                   className="mt-4 flex items-center justify-center gap-1.5 text-sm font-bold text-primary hover:underline"
                 >
                   See what changes at each stage
@@ -239,7 +239,7 @@ export const HomePage = () => (
       {/* Client results */}
       <Testimonials />
 
-      {/* The ascension model */}
+      {/* What fits at each stage */}
       <AscensionSection />
 
       {/* Ways to work with us */}

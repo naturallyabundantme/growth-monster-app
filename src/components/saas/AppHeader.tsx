@@ -20,7 +20,7 @@ import { SectionLink } from "./SectionLink";
 import { INDUSTRIES } from "./industries";
 
 const NAV = [
-  ["How we help", "/#ascension"],
+  ["How we help", "/#how-we-help"],
   ["Ways to work", "/#options"],
   ["Managed CRM", "/#managed-crm"],
   ["Industries", "/#industries"],

@@ -30,7 +30,7 @@ const LINKEDIN_URL = buildUtmUrl(
 );
 
 const PRODUCT_LINKS = [
-  ["How we help", "/#ascension"],
+  ["How we help", "/#how-we-help"],
   ["Ways to work with us", "/#options"],
   ["Reduce marketing overwhelm", "/managed-crm"],
   ["Compare all four options", "/compare"],
@@ -92,8 +92,8 @@ export const AppFooter = () => (
           <p className="mt-4 max-w-md text-sm leading-relaxed text-secondary-foreground/70">
             A growth consultancy for ambitious founders and service businesses.
             We build self-improving growth systems — strategy, systems and the
-            team to run them — on one ascension model from the first dollar to
-            $200k+ a month, without burning out the person running the business.
+            team to run them — from your first dollar to $200k+ a month, without
+            burning out the person running the business.
           </p>
           <div className="mt-6 flex items-center gap-4">
             <a

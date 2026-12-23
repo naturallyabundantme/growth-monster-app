@@ -66,7 +66,7 @@ const SectionHeading = ({
 
 /**
  * The app page: everything about the engine itself — features, AI, plans and
- * pay-per-use — with the consultancy and ascension model living on the
+ * pay-per-use — with the consultancy and the stage-by-stage help living on the
  * homepage. Intro plan pricing stays behind the opt-in.
  */
 const AppPage = () => (

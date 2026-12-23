@@ -21,9 +21,9 @@ import {
 import { GROWTH_PORTAL_LINK } from "./portalLinks";
 
 /**
- * The homepage is consultancy-led: one ascension model from the first dollar to
- * $200k+ a month. Revenue stage is the spine; the level of help that fits that
- * stage sits inside it.
+ * The homepage is consultancy-led: one path from the first dollar to $200k+ a
+ * month. Revenue stage is the spine; the level of help that fits that stage sits
+ * inside it.
  */
 
 export type AscensionStage = {
@@ -46,7 +46,7 @@ export type AscensionStage = {
 };
 
 export const ASCENSION_INTRO =
-  "You do not need a different agency at every stage — you need the right level of help at the right stage. Here is the ladder we walk with founders and service businesses, from the first dollar to $200k+ a month, and what changes at each rung. Bands are monthly revenue.";
+  "Wherever the business is right now, there is a level of help that fits it — and that changes as you grow. Here is what each stage looks like from the inside, and what actually makes sense to do about it. Bands are monthly revenue.";
 
 export const ASCENSION_STAGES: AscensionStage[] = [
   {
@@ -194,7 +194,7 @@ export const ASCENSION_STAGES: AscensionStage[] = [
 ];
 
 export const ASCENSION_NOTE =
-  "Every stage runs on the same engine — the Growth Monster App. What changes is how much of the build and the running you hand over. Revenue bands are monthly revenue; all pricing in AUD, ex GST.";
+  "Everything here runs on the same app. What changes is how much of the building and the running you hand over. Bands are monthly revenue; all pricing in AUD, ex GST.";
 
 /** The consultancy promises — why founders stay. */
 export const CONSULTANCY_PROMISES: {
@@ -225,8 +225,8 @@ export const CONSULTANCY_PROMISES: {
 ];
 
 export const HOME_HERO_STATS = [
-  { value: "$0 → $200k+", label: "Monthly revenue model" },
-  { value: "7 stages", label: "One partner, one engine" },
+  { value: "$0 → $200k+", label: "Monthly revenue covered" },
+  { value: "7 stages", label: "One team, all the way up" },
   { value: "60 min", label: "Growth audit, no pitch" },
 ];
 
@@ -236,8 +236,8 @@ export const HOME_FAQS: { q: string; a: string }[] = [
     a: "We help ambitious founders and service businesses grow sustainably — without burning out the person running the business. That means growth systems: lead capture, speed-to-lead follow-up, nurture, pipelines, reporting and the team to run them. We deliver them three ways: self-serve on the Growth Monster App, fully managed for you, or built inside your business and handed over.",
   },
   {
-    q: "What is the ascension model?",
-    a: "One ladder from your first dollar to $200k+ a month, measured on monthly revenue. At $0 you start free in the Growth Portal. At $1–$1,000/mo the Growth Monster App takes you online, automating and tracking your performance. At $1,000–$10,000/mo you run the app with coaching on the $197 plan. At $10,000–$50,000/mo we take marketing off your plate with Managed for you growth systems. At $50,000–$100,000/mo we buy the pipeline with managed ads. At $100,000–$200,000/mo we build the growth system inside your business — your team, your systems for life. Above $200,000/mo a fractional CRO owns the revenue number. You move up when the business needs it, not when a contract renews.",
+    q: "How do I know which level of help is right for me?",
+    a: "It comes down to two things: what the business is doing each month, and how much of the work you want to keep doing yourself. Under $1,000/mo you start free in the Growth Portal, and the app from $7/mo takes you online, automating and tracking your performance. At $1,000–$10,000/mo you run the app with coaching on the $197 plan. At $10,000–$50,000/mo we take marketing off your plate and run it for you. Above that we buy the pipeline with ads, build the system inside your business, or put a fractional CRO in the room. You move up when the business needs it, not when a contract renews.",
   },
   {
     q: "Do I have to buy software to work with you?",
@@ -268,7 +268,7 @@ export const HOME_FAQS: { q: string; a: string }[] = [
 export const HOME_CLOSING = {
   icon: Compass,
   title: "Find out which stage you are at",
-  body: "Book a 60-minute growth audit and we will map your funnel, follow-up and numbers against the ascension model — then tell you the honest next step, including when it is the free one.",
+  body: "Book a 60-minute growth audit and we will look at your funnel, your follow-up and your numbers, then tell you the honest next step — including when the free option is the right one.",
   primary: { label: "Book a 60-minute growth audit", href: GROWTH_AUDIT_LINK },
   secondary: { label: "Take the suitability quiz", href: "/diagnostic" },
 };

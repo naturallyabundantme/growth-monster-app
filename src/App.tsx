@@ -18,6 +18,9 @@ import CompareCrm from "./pages/CompareCrm";
 import SpeedToLead from "./pages/SpeedToLead";
 import CrmForServiceBusinesses from "./pages/CrmForServiceBusinesses";
 import CrmPricingAustralia from "./pages/CrmPricingAustralia";
+import HowToGetMoreClients from "./pages/HowToGetMoreClients";
+import ConsistentLeads from "./pages/ConsistentLeads";
+import LeadGeneration from "./pages/LeadGeneration";
 import BrandKit from "./pages/BrandKit";
 import NotFound from "./pages/NotFound";
 import { CookieConsent } from "./components/saas/CookieConsent";
@@ -54,6 +57,15 @@ const App = () => (
             path="/crm-pricing-australia"
             element={<CrmPricingAustralia />}
           />
+          <Route
+            path="/guides/how-to-get-more-clients"
+            element={<HowToGetMoreClients />}
+          />
+          <Route
+            path="/guides/consistent-leads-not-referrals"
+            element={<ConsistentLeads />}
+          />
+          <Route path="/lead-generation" element={<LeadGeneration />} />
           <Route path="/brand-kit" element={<BrandKit />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />

@@ -189,6 +189,39 @@ export const faqSchema = (faqs: { q: string; a: string }[]) => ({
 });
 
 /**
+ * Article — for the guides. `author` and `publisher` both point at the brand
+ * entity so a guide is attributed to Growth Monster rather than to nobody.
+ */
+export const articleSchema = ({
+  headline,
+  description,
+  path,
+  datePublished,
+  dateModified,
+}: {
+  headline: string;
+  description: string;
+  path: string;
+  datePublished: string;
+  dateModified?: string;
+}) => ({
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": `${absoluteUrl(path)}#article`,
+  headline,
+  description,
+  inLanguage: SITE_LANGUAGE,
+  datePublished,
+  dateModified: dateModified ?? datePublished,
+  mainEntityOfPage: { "@id": `${absoluteUrl(path)}#webpage` },
+  author: { "@id": ORGANIZATION_ID },
+  publisher: { "@id": ORGANIZATION_ID },
+  image: DEFAULT_OG_IMAGE,
+  isPartOf: { "@id": WEBSITE_ID },
+  about: { "@id": APP_ID },
+});
+
+/**
  * A WebPage node that ties a URL to the brand entity.
  * Pass `speakable` selectors to mark the passages an assistant should quote.
  */

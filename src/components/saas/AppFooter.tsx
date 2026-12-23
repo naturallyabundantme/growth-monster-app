@@ -68,10 +68,16 @@ const INDUSTRY_LINKS = [
 ];
 
 /**
- * The search-intent pages, in the order buyers search them: the leak, then the
- * tool, then the price. Wave 2 and 3 add the rest of the ten.
+ * The search-intent pages, in the order buyers search them: the problem, the
+ * leak, then the tool, then the price. Wave 3 adds the rest of the ten.
  */
 const GUIDE_LINKS: [string, string][] = [
+  ["How to get more clients", "/guides/how-to-get-more-clients"],
+  [
+    "Consistent leads, not a referral lottery",
+    "/guides/consistent-leads-not-referrals",
+  ],
+  ["Lead generation for service businesses", "/lead-generation"],
   ["Missed call text back & speed to lead", "/speed-to-lead"],
   ["CRM for service businesses", "/crm-for-service-businesses"],
   ["CRM pricing in AUD", "/crm-pricing-australia"],

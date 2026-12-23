@@ -151,8 +151,8 @@ export const ASCENSION_STAGES: AscensionStage[] = [
     icon: Megaphone,
   },
   {
-    id: "stage-100k-1m",
-    range: "$100,000 – $1,000,000/mo",
+    id: "stage-100k-200k",
+    range: "$100,000 – $200,000/mo",
     stage: "Own the machine",
     reality:
       "Growth now depends on systems your team can run without you. You need the engine built inside your business, documented and trained — and a growth partner in the room every month to keep improving it.",
@@ -171,11 +171,11 @@ export const ASCENSION_STAGES: AscensionStage[] = [
     icon: Hammer,
   },
   {
-    id: "stage-1m-plus",
-    range: "$1,000,000+/mo",
+    id: "stage-200k-plus",
+    range: "$200,000+/mo",
     stage: "Own the revenue number",
     reality:
-      "Marketing, sales and retention are separate departments with separate numbers, and nobody owns the revenue number end to end.",
+      "Marketing, sales and retention are separate departments with separate numbers, and nobody owns the revenue number end to end. This is the stage a fractional CRO earns its keep — from $200,000 a month, and beyond $1M/m.",
     help: "Fractional CRO",
     helpDetail:
       "A fractional chief revenue officer in the room: owning the growth number across marketing, sales and retention, with your team running the systems we built. Board-ready reporting, forecasting and the accountability that comes with it.",

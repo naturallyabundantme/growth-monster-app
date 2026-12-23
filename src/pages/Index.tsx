@@ -9,9 +9,10 @@ import {
   webPageSchema,
 } from "@/lib/seo";
 
-const HOME_TITLE = "Growth Monster — Growth Systems, $0 to $1M a Month";
+const HOME_TITLE =
+  "Growth Monster | Growth Systems & CRM for Service Businesses";
 const HOME_DESCRIPTION =
-  "We help ambitious founders and service businesses grow sustainably without burnout — strategy, systems and the team to run them. One partner from your first dollar to $1M a month.";
+  "Growth systems, CRM and coaching for Australian service businesses. One team from your first dollar to $1M a month — start free, no lock-in.";
 
 const Index = () => (
   <>
@@ -90,8 +91,9 @@ const Index = () => (
                 "@type": "Offer",
                 name: "Fractional CRO",
                 priceCurrency: "AUD",
+                url: "https://growthmonster.org/cro",
                 description:
-                  "A fractional chief revenue officer owning the growth number across marketing, sales and retention, with board-ready reporting and forecasting.",
+                  "A fractional chief revenue officer owning the growth number across marketing, sales and retention, with board-ready reporting and forecasting. Offered at $200,000+/mo revenue only.",
               },
             ],
           },

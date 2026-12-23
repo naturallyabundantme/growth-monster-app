@@ -1,6 +1,6 @@
 # Growth Monster
 
-> Growth Monster is a growth consultancy for ambitious founders and service businesses. It helps them grow sustainably, without burning out the person running the business, with one partner from the first dollar to $1M a month of revenue. The engine underneath is the Growth Monster App — one platform for CRM, websites, funnels, email, SMS, bookings, surveys, automations and AI, runnable by chat with Ask AI, AI Builder and AI Agents. Growth Monster also offers a done-for-you Managed CRM service, managed ads, a done-with-you in-house build, fractional CRO, and a free Growth Portal of templates, SOPs and training.
+> Growth Monster is a growth consultancy for ambitious founders and service businesses. It helps them grow sustainably, without burning out the person running the business, with one team from the first dollar to $1M a month of revenue. The engine underneath is the Growth Monster App — one platform for CRM, websites, funnels, email, SMS, bookings, surveys, automations and AI, runnable by chat with Ask AI, AI Builder and AI Agents. Growth Monster also offers a done-for-you Managed CRM service, managed ads, a done-with-you in-house build, fractional CRO, and a free Growth Portal of templates, SOPs and training.
 
 Canonical site: https://growthmonster.org
 App login: https://my.growthmonster.app
@@ -61,6 +61,10 @@ Optional add-ons: Growth + Strategy Upgrade +$1,000/mo; Meta Ads Management +$2,
 
 We architect and engineer the growth machine inside the client's own Growth Monster App account: audit and blueprint, build and wire, train and document, then monthly live group growth sessions. The client owns the system and their team runs it.
 
+## Fractional CRO (only at $200,000+/mo)
+
+A fractional chief revenue officer for businesses past $200,000 a month (≈$2.4M ARR): owns the revenue number across marketing, sales and retention, runs a 90-day revenue plan and a monthly leadership cadence, and delivers board-ready reporting, forecasting and pipeline conversion audits. Priced by engagement, scoped after a growth audit and agreed in writing. This is the only offer where the commercial model differs from the app plans — it is never the model for the $7–$197 plans.
+
 ## Free Growth Portal
 
 Templates, SOPs, training, guidance and a place to ask questions — free, no card and no plan required.
@@ -77,6 +81,7 @@ Registered charities use the app free, including onboarding, training and suppor
 - [Managed vs self-serve check](https://growthmonster.org/survey): nine questions routing to Managed CRM or the self-serve plans.
 - [Managed CRM & growth systems](https://growthmonster.org/managed-crm): the three-phase proposal, inclusions and add-ons.
 - [Build it in-house](https://growthmonster.org/build-in-house): the done-with-you growth system build.
+- [Fractional CRO](https://growthmonster.org/cro): the $200,000+/mo revenue offer — revenue ownership, forecasting and pipeline audits.
 - [Compare all four options](https://growthmonster.org/compare): self-serve, managed, built for you, free portal.
 - [CRM comparisons](https://growthmonster.org/compare-crm): Growth Monster vs HubSpot, Salesforce, Zoho, Pipedrive, monday CRM, Attio, Close, ActiveCampaign, Creatio, and a stack of small tools.
 - [Coaches & consultants](https://growthmonster.org/industries/coaches-consultants)

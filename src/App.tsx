@@ -12,6 +12,7 @@ import Survey from "./pages/Survey";
 import Industry from "./pages/Industry";
 import ManagedCrm from "./pages/ManagedCrm";
 import InHouseBuild from "./pages/InHouseBuild";
+import Cro from "./pages/Cro";
 import Compare from "./pages/Compare";
 import CompareCrm from "./pages/CompareCrm";
 import BrandKit from "./pages/BrandKit";
@@ -38,6 +39,7 @@ const App = () => (
           <Route path="/industries/:slug" element={<Industry />} />
           <Route path="/managed-crm" element={<ManagedCrm />} />
           <Route path="/build-in-house" element={<InHouseBuild />} />
+          <Route path="/cro" element={<Cro />} />
           <Route path="/compare" element={<Compare />} />
           <Route path="/compare-crm" element={<CompareCrm />} />
           <Route path="/brand-kit" element={<BrandKit />} />

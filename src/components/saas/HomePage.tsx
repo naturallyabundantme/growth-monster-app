@@ -14,9 +14,7 @@ import { AscensionSection } from "./AscensionSection";
 import { ManagedCrmSection } from "./ManagedCrmSection";
 import { IndustriesSection } from "./IndustriesSection";
 import { GivingBackSection } from "./GivingBackSection";
-import { HeroCopy } from "./HeroCopy";
 import { SectionLink } from "./SectionLink";
-import { resolveHeroVariant, trackHeroCta } from "@/lib/heroTest";
 import {
   COMPARE_FREE_TIER,
   COMPARE_PAID_TIERS,
@@ -108,11 +106,22 @@ export const HomePage = () => (
         <div className="container relative z-10 mx-auto px-4">
           <div className="grid grid-cols-1 items-center gap-14 lg:grid-cols-[1.05fr_0.95fr]">
             <div className="max-w-2xl">
-              <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/10 px-4 py-1.5 text-sm font-semibold text-primary">
-                <Sparkles className="h-4 w-4" />
-                Growth consultancy · $0 → $1M a month
+              <div className="mb-6 inline-flex flex-wrap items-center gap-2 rounded-full border border-primary/25 bg-primary/10 px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.14em] text-primary sm:text-xs">
+                <Sparkles className="h-3.5 w-3.5 shrink-0" />
+                Self-improving growth systems for service businesses · $0 →
+                $1M/month
               </div>
-              <HeroCopy />
+              <h1 className="mb-6 text-4xl font-extrabold leading-[1.05] tracking-tight text-foreground sm:text-5xl lg:text-6xl">
+                Build a business that improves itself.{" "}
+                <span className="text-gradient-brand italic">
+                  Stop being the system.
+                </span>
+              </h1>
+              <p className="mb-8 max-w-xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
+                For founder-led service businesses stuck in the hustle: we
+                design the CRM, tracking, lead follow-up and team rhythms that
+                drive profit while reducing burnout.
+              </p>
               <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
                 <Button
                   asChild
@@ -122,9 +131,6 @@ export const HomePage = () => (
                     href={HOME_CLOSING.primary.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    onClick={() =>
-                      trackHeroCta(resolveHeroVariant(), "growth_audit")
-                    }
                   >
                     Book a growth audit
                     <ArrowRight className="ml-2 h-5 w-5" />
@@ -135,21 +141,14 @@ export const HomePage = () => (
                   variant="outline"
                   className="h-14 rounded-full border-2 border-border px-8 text-base font-bold hover:bg-primary/10 hover:text-primary"
                 >
-                  <a
-                    href={DIAGNOSTIC_LINK}
-                    onClick={() =>
-                      trackHeroCta(resolveHeroVariant(), "suitability_quiz")
-                    }
-                  >
-                    Take the suitability quiz
-                  </a>
+                  <a href={DIAGNOSTIC_LINK}>Take the suitability quiz</a>
                 </Button>
               </div>
               <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3">
                 {[
-                  "No lock-in to start",
-                  "We tell you when it is not a fit",
-                  "Free Growth Portal to start today",
+                  "$0 → $1M/month",
+                  "One system, 7 stages",
+                  "Start free, no lock-in",
                 ].map((point) => (
                   <div
                     key={point}
@@ -177,7 +176,7 @@ export const HomePage = () => (
                       What fits where you are
                     </p>
                     <p className="text-sm font-bold text-foreground">
-                      One partner, seven levels of help
+                      One team, seven levels of help
                     </p>
                   </div>
                 </div>

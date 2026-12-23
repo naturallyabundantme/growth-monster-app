@@ -35,6 +35,7 @@ const PRODUCT_LINKS = [
   ["Reduce marketing overwhelm", "/managed-crm"],
   ["Compare all four options", "/compare"],
   ["Build it in-house", "/build-in-house"],
+  ["Fractional CRO ($200k+/mo)", "/cro"],
   ["The app", "/app"],
   ["App pricing", "/app#pricing"],
   ["Giving back", "/#giving-back"],

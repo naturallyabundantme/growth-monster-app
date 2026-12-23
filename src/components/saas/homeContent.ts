@@ -12,7 +12,12 @@ import {
   Users,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
-import { GROWTH_AUDIT_LINK, IN_HOUSE_LINK, MANAGED_CRM_LINK } from "./data";
+import {
+  CRO_LINK,
+  GROWTH_AUDIT_LINK,
+  IN_HOUSE_LINK,
+  MANAGED_CRM_LINK,
+} from "./data";
 import { APP_PRICING_LINK } from "./appPricingLink";
 import { GROWTH_PORTAL_LINK } from "./portalLinks";
 
@@ -182,9 +187,8 @@ export const ASCENSION_STAGES: AscensionStage[] = [
       "Board-ready reporting, forecasting and pipeline audits",
       "Coaches your leaders, not just your campaigns",
     ],
-    cta: "Book a 60-minute growth audit",
-    href: GROWTH_AUDIT_LINK,
-    external: true,
+    cta: "See the fractional CRO offer",
+    href: CRO_LINK,
     icon: Compass,
   },
 ];
@@ -215,14 +219,14 @@ export const CONSULTANCY_PROMISES: {
   },
   {
     icon: Users,
-    title: "One partner from $0 to $1M a month",
+    title: "One team from $0 to $1M a month",
     body: "No re-tendering your marketing every 12 months. The same team, the same engine, and a level of help that steps up as your business does — from a free portal to a fractional CRO.",
   },
 ];
 
 export const HOME_HERO_STATS = [
   { value: "$0 → $1M", label: "Monthly revenue covered" },
-  { value: "7 stages", label: "One partner, all the way up" },
+  { value: "7 stages", label: "One team, all the way up" },
   { value: "60 min", label: "Growth audit, no pitch" },
 ];
 

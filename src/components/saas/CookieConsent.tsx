@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Cookie, ShieldCheck, X } from "lucide-react";
+import { PRIVACY_LINK, TERMS_LINK } from "./data";
 
 const CONSENT_KEY = "gm_cookie_consent";
 
@@ -141,14 +142,14 @@ export const CookieConsent = () => {
             <ShieldCheck className="h-3 w-3 text-primary" />
             We never sell your data.
             <a
-              href="/privacy"
+              href={PRIVACY_LINK}
               className="font-semibold text-primary underline decoration-dotted underline-offset-2 hover:decoration-solid"
             >
               Privacy policy
             </a>
             <span aria-hidden="true">·</span>
             <a
-              href="/terms"
+              href={TERMS_LINK}
               className="font-semibold text-primary underline decoration-dotted underline-offset-2 hover:decoration-solid"
             >
               Terms

@@ -29,6 +29,9 @@ import { buildUtmUrl } from "@/lib/utm";
    rest of the site keeps importing them from one place. */
 export * from "./paymentLinks";
 export const LOGIN_LINK = "https://my.growthmonster.app";
+/** The legal pages live on the app domain, so both sites point at one copy. */
+export const PRIVACY_LINK = "https://go.mygrowth.monster/privacy";
+export const TERMS_LINK = "https://go.mygrowth.monster/terms";
 export const INTRO_PLANS_LINK = "/intro-pricing";
 export const INTRO_OPTIN_LINK = "/intro-pricing-optin";
 export const DIAGNOSTIC_LINK = "/diagnostic";

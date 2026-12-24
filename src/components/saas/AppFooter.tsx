@@ -8,6 +8,8 @@ import {
   WAVING_MONSTER,
   SIGNUP_LINK,
   LOGIN_LINK,
+  PRIVACY_LINK,
+  TERMS_LINK,
   INTRO_OPTIN_LINK,
   DIAGNOSTIC_LINK,
   SURVEY_LINK,
@@ -199,12 +201,18 @@ export const AppFooter = () => (
               </li>
             ))}
             <li>
-              <a href="/privacy" className="transition-colors hover:text-primary">
+              <a
+                href={PRIVACY_LINK}
+                className="transition-colors hover:text-primary"
+              >
                 Privacy policy
               </a>
             </li>
             <li>
-              <a href="/terms" className="transition-colors hover:text-primary">
+              <a
+                href={TERMS_LINK}
+                className="transition-colors hover:text-primary"
+              >
                 Terms of service
               </a>
             </li>

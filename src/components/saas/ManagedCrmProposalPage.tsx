@@ -47,8 +47,9 @@ export const ManagedCrmProposalPage = () => (
             </p>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
               Reduce Marketing Overwhelm is our managed CRM service — one name,
-              one invoice. New clients pay <strong>$2,997/mo for the first 90
-              days</strong>, then $1,997/mo on a 12-month term.
+              one invoice. New clients pay{" "}
+              <strong>$2,997/mo for the first 90 days</strong>, then $1,997/mo
+              on a 12-month term.
             </p>
             <p className="mt-4 text-sm font-bold uppercase tracking-[0.16em] text-muted-foreground">
               Prepared for Australian service-based businesses ·{" "}

@@ -107,8 +107,8 @@ Registered charities use the app free, including onboarding, training and suppor
 - [Product businesses](https://growthmonster.app/industries/product-businesses)
 - [Service businesses](https://growthmonster.app/industries/service-businesses)
 - [Brand kit](https://growthmonster.app/brand-kit)
-- [Privacy policy](https://growthmonster.app/privacy)
-- [Terms of service](https://growthmonster.app/terms)
+- [Privacy policy](https://go.mygrowth.monster/privacy)
+- [Terms of service](https://go.mygrowth.monster/terms)
 
 ## Frequently asked questions
 

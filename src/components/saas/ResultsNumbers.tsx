@@ -1,4 +1,10 @@
-import { ArrowRight, Clock, MessageSquare, RefreshCw, ChartLine } from "lucide-react";
+import {
+  ArrowRight,
+  Clock,
+  MessageSquare,
+  RefreshCw,
+  ChartLine,
+} from "lucide-react";
 import { SectionLink } from "./SectionLink";
 import { Reveal } from "./Reveal";
 

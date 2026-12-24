@@ -1,25 +1,16 @@
 import { SEOHead } from "@/components/SEOHead";
-import LegalPage from "@/components/saas/LegalPage";
-import { PRIVACY_POLICY } from "@/components/saas/legalContent";
-import { webPageSchema } from "@/lib/seo";
+import LegalRedirect from "@/components/saas/LegalRedirect";
+import { PRIVACY_LINK } from "@/components/saas/data";
 
 const Privacy = () => (
   <>
     <SEOHead
-      title={PRIVACY_POLICY.metaTitle}
-      description={PRIVACY_POLICY.description}
-      canonical={PRIVACY_POLICY.slug}
-      breadcrumbs={[
-        { name: "Home", path: "/" },
-        { name: "Privacy policy", path: PRIVACY_POLICY.slug },
-      ]}
-      schemaJson={webPageSchema({
-        name: PRIVACY_POLICY.metaTitle,
-        description: PRIVACY_POLICY.description,
-        path: PRIVACY_POLICY.slug,
-      })}
+      title="Privacy Policy | Growth Monster"
+      description="Our privacy policy is hosted on the Growth Monster app domain — this link takes you straight there."
+      canonical="/privacy"
+      noIndex
     />
-    <LegalPage doc={PRIVACY_POLICY} />
+    <LegalRedirect href={PRIVACY_LINK} label="privacy policy" />
   </>
 );
 

@@ -67,9 +67,10 @@ export const HowWeHelpPage = () => (
               Not sure which stage you are at?
             </h2>
             <p className="mx-auto mt-2 max-w-xl text-sm leading-relaxed text-muted-foreground">
-              Book a 60-minute growth audit and we will look at your funnel, your
-              follow-up and your numbers, then name the stage and the honest next
-              step — including when the free option is the right one.
+              Book a 60-minute growth audit and we will look at your funnel,
+              your follow-up and your numbers, then name the stage and the
+              honest next step — including when the free option is the right
+              one.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <Button
@@ -90,7 +91,9 @@ export const HowWeHelpPage = () => (
                 variant="outline"
                 className="h-12 rounded-full border-2 border-primary/30 px-7 text-sm font-bold hover:bg-primary/10 hover:text-primary"
               >
-                <SectionLink href="/diagnostic">Take the suitability quiz</SectionLink>
+                <SectionLink href="/diagnostic">
+                  Take the suitability quiz
+                </SectionLink>
               </Button>
             </div>
           </div>

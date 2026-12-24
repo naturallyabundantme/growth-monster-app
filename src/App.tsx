@@ -25,7 +25,10 @@ import QuoteFollowUp from "./pages/QuoteFollowUp";
 import GoogleReviewsAutomation from "./pages/GoogleReviewsAutomation";
 import BookingSystem from "./pages/BookingSystem";
 import BusinessGrowthConsultant from "./pages/BusinessGrowthConsultant";
+import HowWeHelp from "./pages/HowWeHelp";
 import BrandKit from "./pages/BrandKit";
+import Privacy from "./pages/Privacy";
+import Terms from "./pages/Terms";
 import SpamLog from "./pages/SpamLog";
 import NotFound from "./pages/NotFound";
 import { CookieConsent } from "./components/saas/CookieConsent";
@@ -83,7 +86,10 @@ const App = () => (
             path="/business-growth-consultant"
             element={<BusinessGrowthConsultant />}
           />
+          <Route path="/how-we-help" element={<HowWeHelp />} />
           <Route path="/brand-kit" element={<BrandKit />} />
+          <Route path="/privacy" element={<Privacy />} />
+          <Route path="/terms" element={<Terms />} />
           <Route path="/spam-log" element={<SpamLog />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />

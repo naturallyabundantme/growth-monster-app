@@ -1,5 +1,5 @@
-# robots.txt — Growth Monster (https://growthmonster.org)
-# Machine-readable summary for AI assistants: https://growthmonster.org/llms.txt
+# robots.txt — Growth Monster (https://growthmonster.app)
+# Machine-readable summary for AI assistants: https://growthmonster.app/llms.txt
 
 User-agent: Googlebot
 Allow: /
@@ -49,4 +49,4 @@ Allow: /
 Disallow: /intro-pricing-optin
 Disallow: /intro-pricing
 
-Sitemap: https://growthmonster.org/sitemap.xml
+Sitemap: https://growthmonster.app/sitemap.xml

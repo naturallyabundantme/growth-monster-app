@@ -119,11 +119,11 @@ export const ASCENSION_STAGES: AscensionStage[] = [
     stage: "Take marketing off your plate",
     reality:
       "There is a team, more channels and no single source of truth. Marketing has quietly become a second job nobody owns, and the reporting you need for decisions does not exist.",
-    help: "Managed for you — growth systems",
+    help: "Reduce Marketing Overwhelm",
     helpDetail:
-      "We build, launch and run the whole lead-to-booked-job engine: CRM, speed-to-lead, newsletters, reactivation and reporting, on one invoice. Month-to-month for the first 90 days, then a $1,000/mo discount when you lock in.",
+      "We build, launch and run the whole lead-to-booked-job engine: CRM, speed-to-lead, newsletters, reactivation and reporting, on one invoice. Month-to-month at $2,997 for the first 90 days, then $1,997 from month 4.",
     price: "$2,997/mo",
-    priceNote: "First 90 days, then $1,997/mo — AUD ex GST",
+    priceNote: "First 90 days, then $1,997/mo on a 12-month term",
     bullets: [
       "Full CRM management and workflow maintenance",
       "Newsletters and reactivation written and scheduled for you",

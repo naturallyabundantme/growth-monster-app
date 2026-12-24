@@ -126,7 +126,8 @@ export const MANAGED_CRM_OFFERS = [
     id: "managed",
     icon: Briefcase,
     name: "Reduce Marketing Overwhelm",
-    price: "From $1,997/mo",
+    price: "$2,997/mo",
+    priceNote: "First 90 days, then $1,997/mo on a 12-month term",
     tagline: "We build it and run it",
     desc: "Our team builds, launches and manages your complete lead-to-booked-job engine — CRM, speed-to-lead SMS, newsletters and database reactivation — on one invoice with no surprise rebilling.",
     bullets: [
@@ -140,7 +141,8 @@ export const MANAGED_CRM_OFFERS = [
     id: "leadgen",
     icon: Megaphone,
     name: "Consistent Lead Flow",
-    price: "+$2,000/mo + ad spend",
+    price: "+$2,000/mo",
+    priceNote: "+ ad spend, paid directly to Meta",
     tagline: "More of the right conversations",
     desc: "An optional add-on to Reduce Marketing Overwhelm: full Meta lead-generation and retargeting campaigns, wired straight into your CRM so every lead lands in the pipeline.",
     bullets: [
@@ -153,7 +155,7 @@ export const MANAGED_CRM_OFFERS = [
 ];
 
 export const MANAGED_CRM_NOTE =
-  "Reduce Marketing Overwhelm and Consistent Lead Flow are services priced separately from your app subscription, in AUD ex GST. Phase 1 is $2,997/mo month-to-month for 90 days; from month 4 it drops to $1,997/mo on a 12-month term. Nothing is added to your plan without a signed scope.";
+  "Reduce Marketing Overwhelm is our managed CRM service — one name, one invoice. It is priced separately from your app subscription, in AUD ex GST: $2,997/mo for the first 90 days, month-to-month, then $1,997/mo on a 12-month term. Consistent Lead Flow is an optional add-on to it. Nothing is added to your plan without a signed scope.";
 
 export const GROWTH_AUDIT_NOTE =
   "Reduce Marketing Overwhelm is not right for every business, so we never quote it cold. Book a growth audit and we will review your funnel, follow-up and numbers, then tell you honestly whether Reduce Marketing Overwhelm — and Consistent Lead Flow — genuinely makes sense for you, or whether the app on its own is the better answer.";
@@ -501,7 +503,7 @@ export const TESTIMONIALS: Testimonial[] = [
   },
   {
     name: "Cheyne Kilburn",
-    role: "Google Review",
+    role: "Coaching client",
     quote:
       "Beautiful little taste of the quality heartfelt work that Kushner does. Even in a short time I was helped gain clarity and perspective and felt so heard. Very grateful for such an experience.",
   },

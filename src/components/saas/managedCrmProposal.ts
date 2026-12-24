@@ -82,18 +82,18 @@ export const PROPOSAL_PHASES: ProposalPhase[] = [
   {
     id: "lockin",
     phase: "Phase 2",
-    name: "12-Month Lock-In",
+    name: "12-Month Term",
     term: "Months 4–15 · 12-month term",
     price: "$1,997",
     unit: "/mo",
     badge: "Save $12,000/yr",
-    desc: "Once the system is booking jobs, commit for the year and the rate drops by $1,000 a month.",
+    desc: "From month 4 the rate drops by $1,000 a month. Take it month-to-month, or lock it in for 12 months — the term protects the rate.",
     bullets: [
       "Full ongoing management of the same core scope",
-      "$1,000/mo discount locked for the year ahead",
+      "$1,000/mo lower rate from month 4",
       "Same inclusions — nothing removed to hit the price",
     ],
-    note: "A $12,000/year saving as a reward for committing once the system is proven.",
+    note: "A $12,000/year saving against the Phase 1 rate. The 12-month term simply holds that rate for the year.",
   },
   {
     id: "ongoing",
@@ -102,7 +102,7 @@ export const PROPOSAL_PHASES: ProposalPhase[] = [
     term: "Month 16+ · Month-to-month",
     price: "$1,997",
     unit: "/mo",
-    desc: "The partnership rolls on at the same rate, with no re-signing friction and no surprise rebilling.",
+    desc: "The partnership rolls on at the same $1,997 rate, month-to-month, with no re-signing friction and no surprise rebilling.",
     bullets: [
       "Rolls automatically month-to-month",
       "30 days' notice to stop",
@@ -113,7 +113,7 @@ export const PROPOSAL_PHASES: ProposalPhase[] = [
 ];
 
 export const PROPOSAL_ROADMAP_NOTE =
-  "You shouldn't have to sign a 12-month contract on day one before seeing the machine run. Start with a flexible 90-day month-to-month launch, and once you've seen the system booking jobs, lock in a $1,000/month discount for the year ahead.";
+  "You shouldn't have to sign a 12-month contract on day one before seeing the machine run. Phase 1 is 90 days month-to-month at $2,997. From month 4 the rate drops to $1,997 — that is the $12,000 annual saving. You can take that rate month-to-month or lock it in for 12 months; the term protects the rate rather than buying a discount you would otherwise lose.";
 
 /* ------------------------------------------------------------------ *
  * Phase comparison — the three phases, side by side
@@ -152,7 +152,7 @@ export const PROPOSAL_COMPARISON_COLUMNS: ProposalComparisonColumn[] = [
   {
     id: "lockin",
     phase: "Phase 2",
-    name: "Lock-In",
+    name: "12-Month Term",
     term: "Months 4–15 · 12-month term",
     price: "$1,997",
     unit: "/mo",
@@ -214,8 +214,8 @@ export const PROPOSAL_COMPARISON_ROWS: {
     values: ["Included at launch", "On request", "On request"],
   },
   {
-    label: "Lock-in required",
-    values: ["No", "12 months", "No"],
+    label: "Term commitment",
+    values: ["None", "12 months", "None"],
   },
   {
     label: "Cancel policy",

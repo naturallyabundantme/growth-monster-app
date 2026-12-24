@@ -137,9 +137,22 @@ export const CookieConsent = () => {
             </ul>
           )}
 
-          <p className="mt-2 flex items-center gap-1.5 text-[10px] text-muted-foreground">
+          <p className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-[10px] text-muted-foreground">
             <ShieldCheck className="h-3 w-3 text-primary" />
             We never sell your data.
+            <a
+              href="/privacy"
+              className="font-semibold text-primary underline decoration-dotted underline-offset-2 hover:decoration-solid"
+            >
+              Privacy policy
+            </a>
+            <span aria-hidden="true">·</span>
+            <a
+              href="/terms"
+              className="font-semibold text-primary underline decoration-dotted underline-offset-2 hover:decoration-solid"
+            >
+              Terms
+            </a>
           </p>
         </div>
       </div>

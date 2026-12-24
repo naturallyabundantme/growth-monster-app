@@ -65,9 +65,9 @@ export const COMPARE_TIERS: CompareTier[] = [
   {
     id: "managed",
     eyebrow: "Option 2 · Done for you",
-    name: "Managed CRM",
+    name: "Reduce Marketing Overwhelm",
     price: "$2,997/mo",
-    priceNote: "Phase 1 for the first 90 days, then $1,997/mo — AUD ex GST",
+    priceNote: "First 90 days, then $1,997/mo on a 12-month term — AUD ex GST",
     tagline: "We build it and run it for you",
     bestFor: "No internal marketing or admin team",
     bullets: [
@@ -255,7 +255,7 @@ export const COMPARE_DECISION: CompareDecision[] = [
   },
   {
     icon: Briefcase,
-    title: "Choose Managed CRM if…",
+    title: "Choose Reduce Marketing Overwhelm if…",
     body: "You have no internal marketing or admin team and want the whole lead-to-booked-job engine built, launched and run for you — one invoice, no surprise rebilling.",
     cta: "See the managed proposal",
     href: MANAGED_CRM_LINK,

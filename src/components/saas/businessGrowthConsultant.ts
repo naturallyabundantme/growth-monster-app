@@ -157,7 +157,7 @@ export const CONSULTANT_STAGE_ROWS: string[][] = [
   ],
   [
     "$10,000–$50,000/mo",
-    "Managed for you: we build and run the engine",
+    "Reduce Marketing Overwhelm: we build and run the engine",
     "From $2,997/mo, then $1,997/mo",
     "Managed CRM",
   ],

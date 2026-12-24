@@ -36,7 +36,7 @@ export const ManagedCrmProposalPage = () => (
           <div className="max-w-3xl">
             <div className="mb-6 inline-flex flex-wrap items-center gap-2 rounded-full border border-primary/25 bg-primary/10 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.18em] text-primary">
               <Sparkles className="h-3.5 w-3.5" />
-              Managed CRM &amp; growth systems
+              Reduce Marketing Overwhelm
             </div>
             <h1 className="text-4xl font-extrabold leading-[1.05] tracking-tight text-foreground sm:text-5xl lg:text-6xl">
               Stop losing leads to slow follow-ups, scattered spreadsheets and{" "}
@@ -44,6 +44,11 @@ export const ManagedCrmProposalPage = () => (
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
               {PROPOSAL_INTRO}
+            </p>
+            <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+              Reduce Marketing Overwhelm is our managed CRM service — one name,
+              one invoice. New clients pay <strong>$2,997/mo for the first 90
+              days</strong>, then $1,997/mo on a 12-month term.
             </p>
             <p className="mt-4 text-sm font-bold uppercase tracking-[0.16em] text-muted-foreground">
               Prepared for Australian service-based businesses ·{" "}
@@ -188,8 +193,8 @@ export const ManagedCrmProposalPage = () => (
           </div>
 
           <p className="mx-auto mt-6 max-w-3xl text-center text-xs leading-relaxed text-muted-foreground">
-            {PROPOSAL_AUD_NOTE}. Managed CRM is a service priced separately from
-            your Growth Monster App subscription.
+            {PROPOSAL_AUD_NOTE}. Reduce Marketing Overwhelm is a service priced
+            separately from your Growth Monster App subscription.
           </p>
         </div>
       </section>
@@ -205,7 +210,7 @@ export const ManagedCrmProposalPage = () => (
               What's included
             </p>
             <h2 className="mb-4 text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl lg:text-5xl">
-              Your Managed CRM <span className="italic text-primary">core</span>
+              Your managed <span className="italic text-primary">core</span>
             </h2>
             <p className="mx-auto max-w-3xl text-lg leading-relaxed text-muted-foreground">
               Everything you need to capture, nurture and convert leads —
@@ -251,7 +256,7 @@ export const ManagedCrmProposalPage = () => (
             </h2>
             <p className="mx-auto max-w-3xl text-lg leading-relaxed text-muted-foreground">
               Add higher-level strategy or active lead generation whenever you
-              are ready — both sit on top of your Managed CRM core.
+              are ready — both sit on top of your managed core.
             </p>
           </div>
 

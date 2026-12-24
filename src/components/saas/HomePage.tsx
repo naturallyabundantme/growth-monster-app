@@ -10,9 +10,10 @@ import { AppHeader } from "./AppHeader";
 import { AppFooter } from "./AppFooter";
 import { ClientLogos } from "./ClientLogos";
 import { Testimonials } from "./Testimonials";
-import { AscensionSection } from "./AscensionSection";
 import { GrowthLeaksSection } from "./GrowthLeaksSection";
 import { Reveal } from "./Reveal";
+import { HeroWaysCard } from "./HeroWaysCard";
+import { ResultsNumbers } from "./ResultsNumbers";
 import { ManagedCrmSection } from "./ManagedCrmSection";
 import { IndustriesSection } from "./IndustriesSection";
 import { GivingBackSection } from "./GivingBackSection";
@@ -23,7 +24,6 @@ import {
   type CompareTier,
 } from "./compareOptions";
 import {
-  ASCENSION_STAGES,
   CONSULTANCY_PROMISES,
   HOME_CLOSING,
   HOME_FAQS,
@@ -183,64 +183,7 @@ export const HomePage = () => (
               </div>
             </div>
 
-            {/* The ladder, at a glance */}
-            <div className="relative mx-auto w-full max-w-md lg:ml-auto">
-              <div className="absolute -right-16 -top-16 h-72 w-72 rounded-full bg-primary/20 blur-3xl" />
-              <div className="relative overflow-hidden rounded-3xl border border-border/60 bg-card p-5 shadow-2xl sm:p-6">
-                <div className="flex items-center gap-3">
-                  <img
-                    src={WAVING_MONSTER}
-                    alt="Growth Monster mascot waving"
-                    className="h-12 w-12 shrink-0 object-contain"
-                  />
-                  <div>
-                    <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-primary">
-                      What fits where you are
-                    </p>
-                    <p className="text-sm font-bold text-foreground">
-                      One team, seven levels of help
-                    </p>
-                  </div>
-                </div>
-                <ul className="mt-5 space-y-2">
-                  {ASCENSION_STAGES.map((stage, index) => (
-                    <Reveal
-                      as="li"
-                      key={stage.id}
-                      delay={index * 45}
-                      className="group flex items-center justify-between gap-3 rounded-xl border border-border/60 bg-muted/40 px-3 py-2.5 transition-colors hover:border-primary/40 hover:bg-primary/5"
-                    >
-                      <span className="flex min-w-0 items-center gap-2.5">
-                        <span className="relative flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary/15 text-primary">
-                          <stage.icon className="h-3.5 w-3.5" />
-                          <span className="absolute -left-1 -top-1 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-primary text-[8px] font-black text-primary-foreground">
-                            {index + 1}
-                          </span>
-                        </span>
-                        <span className="min-w-0">
-                          <span className="block text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
-                            {stage.range}
-                          </span>
-                          <span className="block truncate text-xs font-semibold text-foreground">
-                            {stage.help}
-                          </span>
-                        </span>
-                      </span>
-                      <span className="shrink-0 text-xs font-black text-foreground">
-                        {stage.price}
-                      </span>
-                    </Reveal>
-                  ))}
-                </ul>
-                <SectionLink
-                  href="/#how-we-help"
-                  className="mt-4 flex items-center justify-center gap-1.5 text-sm font-bold text-primary hover:underline"
-                >
-                  See what changes at each stage
-                  <ArrowRight className="h-4 w-4" />
-                </SectionLink>
-              </div>
-            </div>
+            <HeroWaysCard />
           </div>
 
           <div className="mt-14 grid grid-cols-1 gap-4 sm:grid-cols-3">
@@ -275,8 +218,8 @@ export const HomePage = () => (
       {/* Client results */}
       <Testimonials />
 
-      {/* What fits at each stage */}
-      <AscensionSection />
+      {/* What actually changes — the numbers, before and after */}
+      <ResultsNumbers />
 
       {/* Ways to work with us */}
       <section

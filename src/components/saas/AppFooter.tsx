@@ -30,7 +30,7 @@ const LINKEDIN_URL = buildUtmUrl(
 );
 
 const PRODUCT_LINKS = [
-  ["How we help", "/#how-we-help"],
+  ["What fits at each stage", "/how-we-help"],
   ["Ways to work with us", "/#options"],
   ["Reduce marketing overwhelm", "/managed-crm"],
   ["Compare all four options", "/compare"],
@@ -199,12 +199,12 @@ export const AppFooter = () => (
               </li>
             ))}
             <li>
-              <a href="#" className="transition-colors hover:text-primary">
+              <a href="/privacy" className="transition-colors hover:text-primary">
                 Privacy policy
               </a>
             </li>
             <li>
-              <a href="#" className="transition-colors hover:text-primary">
+              <a href="/terms" className="transition-colors hover:text-primary">
                 Terms of service
               </a>
             </li>

@@ -96,6 +96,9 @@ export const ManagedCrmSection = () => {
                   <p className="mt-1 text-2xl font-black tracking-tight text-foreground">
                     {offer.price}
                   </p>
+                  <p className="mt-1 max-w-[14rem] text-[11px] leading-snug text-muted-foreground">
+                    {offer.priceNote}
+                  </p>
                 </div>
               </div>
               <h3 className="text-2xl font-extrabold tracking-tight text-foreground">
@@ -199,7 +202,7 @@ export const ManagedCrmSection = () => {
                 How it works
               </p>
               <h3 className="mt-2 text-2xl font-extrabold tracking-tight text-foreground">
-                A 3-phase roadmap, not a 12-month lock-in
+                A 3-phase roadmap — month-to-month to start
               </h3>
             </div>
             <a
@@ -235,9 +238,11 @@ export const ManagedCrmSection = () => {
             ))}
           </div>
           <p className="mt-5 text-xs leading-relaxed text-muted-foreground">
-            Start month-to-month for 90 days. Once the system is booking jobs,
-            lock in a $1,000/month discount for the year ahead — a $12,000
-            annual saving. All pricing in AUD, ex GST.
+            Start month-to-month at $2,997 for 90 days. From month 4 the rate
+            drops to $1,997 — a $12,000 annual saving. You can take that rate
+            month-to-month or lock it in for 12 months; the term protects the
+            rate rather than buying a discount you would otherwise lose. All
+            pricing in AUD, ex GST.
           </p>
         </div>
 

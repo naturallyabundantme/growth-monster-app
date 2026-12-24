@@ -9,7 +9,7 @@ import { WAVING_MONSTER } from "@/components/saas/data";
  * URL they land on.
  */
 
-export const SITE_ORIGIN = "https://growthmonster.org";
+export const SITE_ORIGIN = "https://growthmonster.app";
 export const SITE_NAME = "Growth Monster App";
 export const BRAND_NAME = "Growth Monster";
 export const SITE_LANGUAGE = "en-AU";

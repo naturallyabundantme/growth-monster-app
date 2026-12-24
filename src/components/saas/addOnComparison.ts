@@ -41,8 +41,8 @@ export const ADDON_COMPARISON_COLUMNS: AddOnComparisonColumn[] = [
   {
     id: "managed",
     name: "Reduce Marketing Overwhelm",
-    price: "From $1,997/mo",
-    billing: "$2,997/mo for the first 90 days, then $1,997/mo",
+    price: "$2,997/mo",
+    billing: "First 90 days, then $1,997/mo on a 12-month term",
     badge: "Done for you",
     highlight: true,
     included: [

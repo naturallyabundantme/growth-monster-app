@@ -27,7 +27,7 @@ import { APP_PRICING_LINK } from "./appPricingLink";
  */
 export const CrmForServiceBusinessesPage = () => (
   <ContentPage
-    breadcrumb="CRM for service businesses"
+    breadcrumb="CRM software Australia"
     eyebrow={CRM_FOR_SERVICE_HERO.eyebrow}
     icon={LayoutGrid}
     headline={CRM_FOR_SERVICE_HERO.headline}

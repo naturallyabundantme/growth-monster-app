@@ -44,9 +44,9 @@ phrases.** Retargeting is a copy change, not a rebuild.
 
 | Keyword | Vol | SD | CPC | Intent | Home |
 |---|---|---|---|---|---|
-| **gohighlevel pricing** | **590** | 15 | $1.59 | Commercial | `/crm-pricing-australia` |
+| **platform-name pricing** (branded) | **590** | 15 | $1.59 | Commercial | `/crm-pricing-australia` |
 | **digital marketing for tradies** | **110** | **12** | $51.24 | Commercial | `/industries/trade-services` |
-| **gohighlevel australia** | **110** | **7** | $29.77 | Navigational | `/crm-pricing-australia` |
+| **platform-name australia** (branded) | **110** | **7** | $29.77 | Navigational | `/crm-pricing-australia` |
 | **best crm for small business australia** | 70 | 15 | $29.79 | Commercial | `/crm-for-service-businesses` |
 | **business growth consultant** | 70 | **8** | $11.90 | Commercial | `/business-growth-consultant` (wave 4) |
 | **b2b lead generation australia** | 50 | 15 | $64.25 | Commercial | `/lead-generation` |
@@ -55,9 +55,11 @@ phrases.** Retargeting is a copy change, not a rebuild.
 | **best crm australia** | 30 | 18 | $18.30 | Commercial | `/compare-crm` |
 | **best crm software australia** | 30 | 13 | $0 | — | `/crm-for-service-businesses` |
 
-`gohighlevel pricing` at 590/mo and SD 15 is the single best term on the board,
-and it is *exactly* our differentiator: everyone else quotes USD, we quote AUD
-with setup included. That page should be retitled around it today.
+The branded platform-pricing term at 590/mo and SD 15 is the single best term on
+the board, and the intent behind it is *exactly* our differentiator: everyone
+else quotes USD, we quote AUD with setup included. We cannot use the brand in
+our own copy, so `/crm-pricing-australia` targets the generic `crm pricing`
+cluster and answers the same question.
 
 ### Tier 2 — worth the fight (SD 21–30)
 
@@ -90,7 +92,7 @@ with setup included. That page should be retitled around it today.
 
 | Page | Drop as primary | Use instead |
 |---|---|---|
-| `/crm-pricing-australia` | crm pricing australia (0) | **gohighlevel pricing** (590) + gohighlevel australia (110) |
+| `/crm-pricing-australia` | crm pricing australia (0) | **crm pricing** (590) + all-in-one crm pricing (branded platform term is off-limits on-site) |
 | `/crm-for-service-businesses` | crm for service businesses (~0) | **crm software australia** (210) + best crm for small business australia (70) |
 | `/industries/trade-services` | CRM & marketing for tradies (0) | **digital marketing for tradies** (110, SD 12) + marketing for tradies (260) |
 | `/speed-to-lead` | speed to lead (50, SD 38) | **missed call text back** (50, SD 26) as primary, speed to lead secondary |
@@ -111,8 +113,8 @@ automations for you"), otherwise it will attract tyre-kickers.
 
 ## What to do, in order
 
-1. **Retitle `/crm-pricing-australia` around `gohighlevel pricing`.** 590/mo at
-   SD 15 is the cheapest traffic on the board and it is our exact pitch.
+1. **Retitle `/crm-pricing-australia` around `crm pricing`.** 590/mo at SD 15 is
+   the cheapest traffic on the board and it is our exact pitch.
 2. **Retitle `/industries/trade-services` around `digital marketing for tradies`
    + `marketing for tradies`.** 370/mo combined at SD 12–18 — the biggest
    winnable cluster, and it already has the right content.
@@ -128,9 +130,35 @@ automations for you"), otherwise it will attract tyre-kickers.
 
 - Location: Australia (2036), language `en`. All volumes are AU-only.
 - `match_keywords` was run on 8 seed clusters (CRM, speed-to-lead, booking,
-  reviews, coaching, quote follow-up, lead gen, GHL/automation) plus 4 niche
-  clusters (coaches/clinics, tradies, CRM setup, AI automation).
+  reviews, coaching, quote follow-up, lead gen, platform pricing/automation)
+  plus 4 niche clusters (coaches/clinics, tradies, CRM setup, AI automation).
 - Zero-volume rows are reported as 0, not "no data" — Ubersuggest returns 0 for
   phrases below its reporting floor, which is why invented phrases read as 0.
 - Re-run quarterly; AU CRM volumes swing hard month to month (crm software
   australia ranged 90–590 across the last 13 months).
+
+## Applied — 24 Dec 2026
+
+Titles, H1s, breadcrumbs, footer anchors and `llms.txt` labels retargeted onto
+the Tier 1–2 terms. No URLs changed, no content rebuilt.
+
+| Page | New title | New H1 | Target terms |
+|---|---|---|---|
+| `/crm-pricing-australia` | CRM Pricing Australia — AUD, Setup Included | CRM pricing in Australia, in AUD, setup included | crm pricing; crm pricing australia; all-in-one crm pricing |
+| `/crm-for-service-businesses` | Best CRM for Small Business Australia | CRM software Australia — built for service businesses | best crm for small business australia; crm software australia |
+| `/industries/trade-services` | Digital Marketing for Tradies | Digital marketing for tradies — you are on the tools, the app answers the phone | digital marketing for tradies; marketing for tradies |
+| `/speed-to-lead` | Missed Call Text Back — Speed to Lead | Missed call text back and speed to lead (unchanged) | missed call text back; speed to lead |
+| `/quote-follow-up` | Quote Follow-Up Automation Australia | Quote follow-up automation that stops quotes going quiet | quote follow up; quote follow up email |
+| `/google-reviews-automation` | How to Get More Google Reviews | Get more Google reviews, automatically (unchanged) | how to get more google reviews |
+| `/booking-system` | Online Booking System for Small Business Australia | Online booking system that fills the calendar | online booking system for small business australia |
+| `/guides/consistent-leads-not-referrals` | How to Get More Customers — Consistent Work | How to get more customers — not a referral lottery | how to get more customers |
+| `/lead-generation` | Lead Generation Australia | Lead generation Australia — b2b and service businesses | b2b lead generation australia; lead generation australia |
+
+**Not applied:** the platform-branded pricing variant (590/mo) is off-limits as
+on-site copy, so `/crm-pricing-australia` targets the generic `crm pricing`
+cluster instead. `/guides/how-to-get-more-clients` keeps its primary term
+(20/mo, falling) because it is the top-of-funnel entry point.
+
+**Still outstanding:** wave 4 `/business-growth-consultant` on
+`business growth consultant` (70/mo, SD 8) with `business coach australia`
+(140/mo) as secondary.

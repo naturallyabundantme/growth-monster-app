@@ -27,7 +27,7 @@ import {
  */
 export const ConsistentLeadsPage = () => (
   <ContentPage
-    breadcrumb="Consistent leads"
+    breadcrumb="How to get more customers"
     eyebrow={CONSISTENT_LEADS_HERO.eyebrow}
     icon={Repeat}
     headline={CONSISTENT_LEADS_HERO.headline}

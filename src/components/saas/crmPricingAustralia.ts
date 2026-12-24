@@ -10,19 +10,19 @@ import { APP_PRICING_LINK } from "./appPricingLink";
  */
 
 export const CRM_PRICING_META = {
-  title: "All-in-One CRM Pricing in AUD | Growth Monster",
+  title: "CRM Pricing Australia — AUD, Setup Included | Growth Monster",
   description:
-    "CRM pricing in Australian dollars, ex GST: $7, $27, $167 and $197 a month, with setup included on the two standard plans. No USD, no per-contact surprises.",
+    "CRM pricing in Australia, in AUD ex GST: $7, $27, $167 and $197 a month, with setup included on the two standard plans. No USD, no per-contact surprises.",
   path: "/crm-pricing-australia",
 };
 
 export const CRM_PRICING_HERO = {
-  eyebrow: "The tool · Pricing",
+  eyebrow: "The tool · CRM pricing Australia",
   headline: {
-    lead: "All-in-one CRM pricing,",
+    lead: "CRM pricing in Australia,",
     accent: "in AUD, setup included",
   },
-  sub: "Every price on this page is in Australian dollars, ex GST, with the setup work included rather than sold back to you as a project. Here is exactly what each plan costs, what is inside it, and what is billed separately.",
+  sub: "All-in-one CRM pricing in Australia — every price on this page is in Australian dollars, ex GST, with the setup work included rather than sold back to you as a project. Here is exactly what each plan costs, what is inside it, and what is billed separately.",
   primary: { label: "See the app plans", href: APP_PRICING_LINK },
   secondary: {
     label: "Book a 60-minute growth audit",

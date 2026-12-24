@@ -35,17 +35,17 @@ import { APP_PRICING_LINK } from "./appPricingLink";
  */
 
 export const QUOTE_FOLLOW_UP_META = {
-  title: "Quote Follow-Up Automation | Growth Monster",
+  title: "Quote Follow-Up Automation Australia | Growth Monster",
   description:
-    "Stop quotes going quiet. Automatic quote follow-up for Australian service businesses: day 2, 5 and 10 reminders, expiry dates and a quote-to-win report.",
+    "Quote follow up that stops quotes going quiet. Automatic reminders for Australian service businesses: day 2, 5 and 10, expiry dates and a quote-to-win report.",
   path: "/quote-follow-up",
   published: "2026-12-23",
 };
 
 export const QUOTE_FOLLOW_UP_HERO = {
-  eyebrow: "The leak · Quotes you already sent",
+  eyebrow: "The leak · Quote follow up",
   headline: {
-    lead: "Quote follow-up that stops",
+    lead: "Quote follow-up automation that stops",
     accent: "quotes going quiet",
   },
   sub: "You did the site visit, priced the job and sent the quote. Then nothing. Most service businesses lose more work to silence than to price — because nobody chased. Here is the follow-up that runs without you remembering, in the app or with us running it.",

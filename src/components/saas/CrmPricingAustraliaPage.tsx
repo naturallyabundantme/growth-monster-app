@@ -30,7 +30,7 @@ import { APP_PRICING_LINK } from "./appPricingLink";
  */
 export const CrmPricingAustraliaPage = () => (
   <ContentPage
-    breadcrumb="CRM pricing in AUD"
+    breadcrumb="CRM pricing Australia"
     eyebrow={CRM_PRICING_HERO.eyebrow}
     icon={Receipt}
     headline={CRM_PRICING_HERO.headline}

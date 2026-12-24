@@ -35,9 +35,9 @@ import { APP_PRICING_LINK } from "./appPricingLink";
  */
 
 export const GOOGLE_REVIEWS_META = {
-  title: "Get More Google Reviews Automatically | Growth Monster",
+  title: "How to Get More Google Reviews | Growth Monster",
   description:
-    "How Australian service businesses get more Google reviews automatically: ask at the right moment, one-tap links by SMS, and a steady drip instead of a burst.",
+    "How to get more Google reviews automatically: ask at the right moment, one-tap links by SMS, and a steady drip instead of a burst. Australia-wide.",
   path: "/google-reviews-automation",
   published: "2026-12-23",
 };

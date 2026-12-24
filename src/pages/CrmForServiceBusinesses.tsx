@@ -14,7 +14,7 @@ const CrmForServiceBusinesses = () => (
       canonical={CRM_FOR_SERVICE_META.path}
       breadcrumbs={[
         { name: "Home", path: "/" },
-        { name: "CRM for service businesses", path: CRM_FOR_SERVICE_META.path },
+        { name: "CRM software Australia", path: CRM_FOR_SERVICE_META.path },
       ]}
       schemaJson={[
         webPageSchema({

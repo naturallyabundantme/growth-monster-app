@@ -15,7 +15,7 @@ back to one guide. Wave 4 (page 10, `/business-growth-consultant`) outstanding.
 
 > **Keyword validation (24 Dec 2026):** Ubersuggest AU data shows seven of the
 > ten primary terms below have zero or near-zero search volume. Titles and H1s
-> need retargeting onto the real demand — `gohighlevel pricing` (590/mo, SD 15),
+> need retargeting onto the real demand — `crm pricing` (590/mo, SD 15),
 > `digital marketing for tradies` (110, SD 12), `marketing for tradies` (260,
 > SD 18), `crm software australia` (210, SD 31). Full data, retarget table and
 > order of work: **`docs/keyword-research.md`**.

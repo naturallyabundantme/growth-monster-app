@@ -20,17 +20,17 @@ import { APP_PRICING_LINK } from "./appPricingLink";
  */
 
 export const CRM_FOR_SERVICE_META = {
-  title: "CRM for Australian Service Businesses | Growth Monster",
+  title: "Best CRM for Small Business Australia | Growth Monster",
   description:
-    "An all-in-one CRM for Australian service businesses: capture every enquiry, reply in seconds, chase quotes and see what produced the work. Priced in AUD, ex GST.",
+    "CRM software Australia: what a service business actually needs — capture every enquiry, reply in seconds, chase quotes. Priced in AUD, ex GST, setup included.",
   path: "/crm-for-service-businesses",
 };
 
 export const CRM_FOR_SERVICE_HERO = {
-  eyebrow: "The tool · Choosing a CRM",
+  eyebrow: "The tool · CRM software Australia",
   headline: {
-    lead: "The CRM for",
-    accent: "Australian service businesses",
+    lead: "CRM software Australia —",
+    accent: "built for service businesses",
   },
   sub: "Most CRMs are built for software sales teams and priced in US dollars per contact. A service business needs something different: every enquiry captured, answered in seconds, chased until it books, and reported honestly. Here is what to look for — and what we built instead.",
   primary: { label: "See the app plans", href: APP_PRICING_LINK },

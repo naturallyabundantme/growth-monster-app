@@ -36,17 +36,17 @@ import { APP_PRICING_LINK } from "./appPricingLink";
  */
 
 export const BOOKING_SYSTEM_META = {
-  title: "Online Booking for Tradies & Clinics | Growth Monster",
+  title: "Online Booking System for Small Business Australia",
   description:
-    "Online booking that fills the calendar: self-serve appointments, reminders, no-show follow-up and deposits — built for Australian trades, clinics and firms.",
+    "Online booking system for small business Australia: self-serve appointments, reminders, no-show follow-up and deposits for trades, clinics and firms.",
   path: "/booking-system",
   published: "2026-12-23",
 };
 
 export const BOOKING_SYSTEM_HERO = {
-  eyebrow: "The leak · Between enquiry and booked",
+  eyebrow: "The leak · Online booking system",
   headline: {
-    lead: "Online booking that",
+    lead: "Online booking system that",
     accent: "fills the calendar",
   },
   sub: "A warm lead who has to ring you during business hours is a lead you are asking to do admin. Self-serve booking, reminders and no-show follow-up turn interest into appointments — including at 9pm on a Sunday when your competitors are closed.",

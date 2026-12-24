@@ -284,14 +284,14 @@ export const INDUSTRIES: Industry[] = [
     name: "Trade Services",
     navLabel: "Trade services",
     icon: Wrench,
-    eyebrow: "Trade services",
-    headlineLead: "You are on the tools.",
-    headlineAccent: "The app",
-    headlineTail: "answers the phone.",
+    eyebrow: "Digital marketing for tradies",
+    headlineLead: "Digital marketing for tradies —",
+    headlineAccent: "you are on the tools,",
+    headlineTail: "the app answers the phone.",
     sub: "Plumbers, electricians, builders, landscapers and mobile trades lose work in the gap between a missed call and a written quote. The app closes that gap — text-back in seconds, quote follow-up, job reminders and review requests.",
-    metaTitle: "Growth Monster App for Trade Services",
+    metaTitle: "Digital Marketing for Tradies | Growth Monster",
     metaDescription:
-      "For plumbers, electricians, builders and landscapers: missed-call text-back, quote follow-up, job reminders and review requests in one app.",
+      "Marketing for tradies that books jobs: missed-call text-back, quote follow-up, job reminders and review requests in one app. Digital marketing, in AUD.",
     quickFacts: [
       {
         label: "Best for",

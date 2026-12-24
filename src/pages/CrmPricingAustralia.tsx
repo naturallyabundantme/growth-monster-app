@@ -14,7 +14,7 @@ const CrmPricingAustralia = () => (
       canonical={CRM_PRICING_META.path}
       breadcrumbs={[
         { name: "Home", path: "/" },
-        { name: "CRM pricing in AUD", path: CRM_PRICING_META.path },
+        { name: "CRM pricing Australia", path: CRM_PRICING_META.path },
       ]}
       schemaJson={[
         webPageSchema({

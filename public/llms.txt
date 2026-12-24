@@ -85,14 +85,14 @@ Registered charities use the app free, including onboarding, training and suppor
 - [Compare all four options](https://growthmonster.org/compare): self-serve, managed, built for you, free portal.
 - [CRM comparisons](https://growthmonster.org/compare-crm): Growth Monster vs HubSpot, Salesforce, Zoho, Pipedrive, monday CRM, Attio, Close, ActiveCampaign, Creatio, and a stack of small tools.
 - [How to get more clients](https://growthmonster.org/guides/how-to-get-more-clients): the five sources of new clients, the order to build them in, and what to do this week.
-- [Consistent leads, not a referral lottery](https://growthmonster.org/guides/consistent-leads-not-referrals): the four parts of a lead generation system, plus the lead maths for how many enquiries you need.
-- [Lead generation for service businesses](https://growthmonster.org/lead-generation): the three channels that work in Australia, what managed Meta ads cost, and when they pay for themselves.
+- [How to get more customers](https://growthmonster.org/guides/consistent-leads-not-referrals): the four parts of a lead generation system, plus the lead maths for how many enquiries you need.
+- [Lead generation Australia](https://growthmonster.org/lead-generation): the three channels that work in Australia, what managed Meta ads cost, and when they pay for themselves.
 - [Missed call text back & speed to lead](https://growthmonster.org/speed-to-lead): answer every enquiry in seconds and stop losing leads to slow follow-up.
 - [Quote follow-up automation](https://growthmonster.org/quote-follow-up): the day 2, 5, 10 and 21 cadence that stops quotes going quiet, and how to report on quote-to-win.
-- [Get more Google reviews automatically](https://growthmonster.org/google-reviews-automation): ask at the moment the job is done, one-tap links, a private path for unhappy customers, and why fresh reviews beat old ones.
-- [Online booking for tradies & clinics](https://growthmonster.org/booking-system): self-serve booking, availability rules, reminders, no-show follow-up and deposits.
-- [CRM for service businesses](https://growthmonster.org/crm-for-service-businesses): what a service business needs from a CRM, and why most fail.
-- [CRM pricing in AUD](https://growthmonster.org/crm-pricing-australia): every plan, every inclusion, and what is billed separately.
+- [How to get more Google reviews](https://growthmonster.org/google-reviews-automation): ask at the moment the job is done, one-tap links, a private path for unhappy customers, and why fresh reviews beat old ones.
+- [Online booking system for small business Australia](https://growthmonster.org/booking-system): self-serve booking, availability rules, reminders, no-show follow-up and deposits.
+- [CRM software Australia](https://growthmonster.org/crm-for-service-businesses): what a service business needs from a CRM, and why most fail.
+- [CRM pricing Australia](https://growthmonster.org/crm-pricing-australia): every plan, every inclusion, and what is billed separately, in AUD ex GST.
 - [Coaches & consultants](https://growthmonster.org/industries/coaches-consultants)
 - [Professional services](https://growthmonster.org/industries/professional-services)
 - [Trade services](https://growthmonster.org/industries/trade-services)

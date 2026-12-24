@@ -16,7 +16,7 @@ const ConsistentLeads = () => (
       breadcrumbs={[
         { name: "Home", path: "/" },
         {
-          name: "Consistent leads, not a referral lottery",
+          name: "How to get more customers",
           path: CONSISTENT_LEADS_META.path,
         },
       ]}

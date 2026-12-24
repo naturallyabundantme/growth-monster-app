@@ -20,18 +20,18 @@ import { DIAGNOSTIC_LINK, GROWTH_AUDIT_LINK } from "./data";
  */
 
 export const LEAD_GEN_META = {
-  title: "Lead Generation for Service Businesses | Growth Monster",
+  title: "Lead Generation Australia | Growth Monster",
   description:
-    "Lead generation for Australian service businesses: the three channels that work, what managed Meta ads cost, and how to tell whether it will pay for itself.",
+    "B2B lead generation Australia for service businesses: the three channels that work, what managed Meta ads cost, and how to tell if it pays for itself.",
   path: "/lead-generation",
   published: "2026-12-23",
 };
 
 export const LEAD_GEN_HERO = {
-  eyebrow: "The problem · Getting found",
+  eyebrow: "The problem · Lead generation Australia",
   headline: {
-    lead: "Lead generation for",
-    accent: "Australian service businesses",
+    lead: "Lead generation Australia —",
+    accent: "b2b and service businesses",
   },
   sub: "Three channels produce almost all the work in a service business: search, paid social and your own database. Each one has a different cost, a different speed and a different kind of lead. Here is what each actually does — and what we run when you would rather it was handled.",
   primary: { label: "Take the suitability quiz", href: DIAGNOSTIC_LINK },

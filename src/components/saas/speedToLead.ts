@@ -36,9 +36,9 @@ import { APP_PRICING_LINK } from "./appPricingLink";
  */
 
 export const SPEED_TO_LEAD_META = {
-  title: "Missed Call Text Back & Speed to Lead | Growth Monster",
+  title: "Missed Call Text Back — Speed to Lead | Growth Monster",
   description:
-    "How Australian service businesses answer every enquiry in seconds: missed call text back, instant SMS follow-up and a CRM that chases quotes until they book.",
+    "Missed call text back for Australian service businesses: answer every enquiry in seconds with instant SMS and email follow-up, then chase quotes until they book.",
   path: "/speed-to-lead",
 };
 

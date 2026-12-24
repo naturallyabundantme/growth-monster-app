@@ -73,17 +73,14 @@ const INDUSTRY_LINKS = [
  */
 const GUIDE_LINKS: [string, string][] = [
   ["How to get more clients", "/guides/how-to-get-more-clients"],
-  [
-    "Consistent leads, not a referral lottery",
-    "/guides/consistent-leads-not-referrals",
-  ],
-  ["Lead generation for service businesses", "/lead-generation"],
+  ["How to get more customers", "/guides/consistent-leads-not-referrals"],
+  ["Lead generation Australia", "/lead-generation"],
   ["Missed call text back & speed to lead", "/speed-to-lead"],
   ["Quote follow-up automation", "/quote-follow-up"],
-  ["Get more Google reviews automatically", "/google-reviews-automation"],
-  ["Online booking for tradies & clinics", "/booking-system"],
-  ["CRM for service businesses", "/crm-for-service-businesses"],
-  ["CRM pricing in AUD", "/crm-pricing-australia"],
+  ["How to get more Google reviews", "/google-reviews-automation"],
+  ["Online booking system for small business", "/booking-system"],
+  ["CRM software Australia", "/crm-for-service-businesses"],
+  ["CRM pricing Australia", "/crm-pricing-australia"],
 ];
 
 const START_LINKS = [

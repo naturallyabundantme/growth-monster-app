@@ -25,17 +25,17 @@ import { GROWTH_PORTAL_LINK } from "./portalLinks";
  */
 
 export const CONSISTENT_LEADS_META = {
-  title: "Consistent Leads, Not a Referral Lottery | Growth Monster",
+  title: "How to Get More Customers — Consistent Work | Growth Monster",
   description:
-    "How to get consistent leads for a service business: the four parts of a lead generation system, how many enquiries you need, and the order to build it in.",
+    "How to get more customers for a service business: the four parts of a lead generation system, how many enquiries you need, and the order to build it in.",
   path: "/guides/consistent-leads-not-referrals",
   published: "2026-12-23",
 };
 
 export const CONSISTENT_LEADS_HERO = {
-  eyebrow: "The problem · Predictable pipeline",
+  eyebrow: "The problem · How to get more customers",
   headline: {
-    lead: "Predictable client flow,",
+    lead: "How to get more customers —",
     accent: "not a referral lottery",
   },
   sub: "A referral lottery is a business where next month's revenue depends on who happens to mention your name. It feels fine in a good month and terrifying in a quiet one. A lead generation system replaces the lottery with four parts you can see, measure and turn up.",

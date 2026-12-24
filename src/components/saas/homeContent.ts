@@ -81,8 +81,8 @@ export const ASCENSION_STAGES: AscensionStage[] = [
       "You have your first customers, but the business lives in your head, a notebook and a phone. Nothing is tracked, so you cannot tell what actually produced the work.",
     help: "Growth Monster App",
     helpDetail:
-      "Forms, websites, funnels and a booking calendar plus so much more: the app takes you online and puts the basics on rails — CRM, speed-to-lead follow-up and tracking that shows what is producing work. Tester or Starter intro plans (pricing unlocks after a quick opt-in), self-paced onboarding, no lock-in.",
-    price: "From $167/mo",
+      "Forms, websites, funnels and a booking calendar plus so much more: the app takes you online and puts the basics on rails — CRM, speed-to-lead follow-up and tracking that shows what is producing work. Expert or Professional, 1-on-1 onboarding included, no lock-in.",
+    price: "$167/mo",
     priceNote: "Expert $167 · Professional $197 + PAYG usage",
     bullets: [
       "Forms, websites, funnels and booking calendar",

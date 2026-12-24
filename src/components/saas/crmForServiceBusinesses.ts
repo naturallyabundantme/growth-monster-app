@@ -39,7 +39,7 @@ export const CRM_FOR_SERVICE_HERO = {
     href: "/compare-crm",
   },
   heroNote:
-    "All pricing in AUD, ex GST. Tester and Starter are intro plans — unlock intro pricing to see them.",
+    "All pricing in AUD, ex GST. Lower-cost intro plans unlock after a quick opt-in.",
   heroCard: {
     title: "At a glance",
     facts: [
@@ -125,20 +125,6 @@ export const CRM_FAILURES: CardItem[] = [
 
 export const CRM_PLAN_ROWS: string[][] = [
   [
-    "Tester Intro",
-    "Intro pricing after opt-in",
-    "1 user · 1,500 contacts",
-    "Self-paced onboarding guide",
-    "Just testing the waters",
-  ],
-  [
-    "Starter Intro",
-    "Intro pricing after opt-in",
-    "2 users · 3,000 contacts",
-    "Self-paced onboarding guide",
-    "Ready to start building",
-  ],
-  [
     "Expert",
     "$167/mo",
     "10 users · 10,000 contacts",
@@ -163,13 +149,13 @@ export const CRM_PLAN_HEAD = [
 ];
 
 export const CRM_PLAN_CAPTION =
-  "Tester and Starter are intro plans — unlock intro pricing to see them. The 30-day free trial applies to Expert and Professional. Email, SMS and AI are billed Pay As You Go at published rates, so the plan price is the software only.";
+  "The 30-day free trial applies to Expert and Professional. Email, SMS and AI are billed Pay As You Go at published rates, so the plan price is the software only.";
 
 export const CRM_FIT: CardItem[] = [
   {
     icon: Users,
     title: "Under $1,000 a month?",
-    body: "Start on Tester or Starter — the two intro plans, whose pricing unlocks after a quick opt-in. Every CRM feature is included, with a self-paced onboarding guide and the Learning Hub to build it step by step. Move up when the volume does.",
+    body: "Start on Expert — every CRM feature, a 1-on-1 onboarding session, a custom website build and the Learning Hub to build it step by step. Move to Professional when you want a live group growth session every month.",
   },
   {
     icon: ShieldCheck,
@@ -194,7 +180,7 @@ export const CRM_FOR_SERVICE_FAQS: PageFaq[] = [
   },
   {
     q: "How much does a CRM cost in Australia?",
-    a: "Growth Monster plans are $167 (Expert) and $197 (Professional) per month, in AUD, ex GST, with lower-cost Tester and Starter intro plans unlocked after a quick opt-in. Email, SMS and AI usage is billed Pay As You Go at published rates, so you only pay for what you actually send. Expert and Professional include a 1-on-1 onboarding session and a custom website build — $1,994 of setup value — and carry a 30-day free trial.",
+    a: "Growth Monster plans are $167 (Expert) and $197 (Professional) per month, in AUD, ex GST, with lower-cost intro plans unlocked after a quick opt-in. Email, SMS and AI usage is billed Pay As You Go at published rates, so you only pay for what you actually send. Expert and Professional include a 1-on-1 onboarding session and a custom website build — $1,994 of setup value — and carry a 30-day free trial.",
   },
   {
     q: "Do I need to be technical to use it?",

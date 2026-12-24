@@ -30,7 +30,7 @@ export const CRM_PRICING_HERO = {
     external: true,
   },
   heroNote:
-    "Tester and Starter are intro plans — unlock intro pricing to see them. All pricing in AUD, ex GST.",
+    "All pricing in AUD, ex GST. Lower-cost intro plans unlock after a quick opt-in.",
   heroCard: {
     title: "The short version",
     facts: [
@@ -41,8 +41,7 @@ export const CRM_PRICING_HERO = {
       },
       {
         label: "Trial",
-        value:
-          "30 days free on Expert and Professional. Tester and Starter are paid from day one.",
+        value: "30 days free on Expert and Professional.",
       },
       {
         label: "Setup",
@@ -67,20 +66,6 @@ export const CRM_PRICING_HEAD = [
 ];
 
 export const CRM_PRICING_ROWS: string[][] = [
-  [
-    "Tester Intro",
-    "Intro pricing after opt-in",
-    "All CRM features · 1 user · 1,500 contacts",
-    "Self-paced onboarding guide",
-    "Testing the waters",
-  ],
-  [
-    "Starter Intro",
-    "Intro pricing after opt-in",
-    "All CRM features · 2 users · 3,000 contacts",
-    "Self-paced onboarding guide",
-    "Ready to start building",
-  ],
   [
     "Expert",
     "$167/mo",
@@ -131,7 +116,7 @@ export const CRM_PRICING_SETUP = [
   "1-on-1 onboarding account setup session — value $997",
   "Custom website build, connected to your funnels and bookings — value $997",
   "Included on Expert ($167) and Professional ($197), not sold as an extra",
-  "Tester and Starter get a self-paced onboarding guide instead",
+  "Every plan also includes a self-paced onboarding guide",
 ];
 
 export const CRM_PRICING_MANAGED = {
@@ -153,11 +138,11 @@ export const CRM_PRICING_MANAGED = {
 export const CRM_PRICING_FAQS: PageFaq[] = [
   {
     q: "How much does the Growth Monster App cost in Australia?",
-    a: "Expert is $167/mo and Professional is $197/mo — all in Australian dollars, ex GST. Tester and Starter are lower-cost intro plans with self-paced onboarding, and their pricing unlocks after a quick opt-in. Expert and Professional include a 1-on-1 onboarding session and a custom website build ($1,994 of value) plus a 30-day free trial.",
+    a: "Expert is $167/mo and Professional is $197/mo — all in Australian dollars, ex GST. Both include a 1-on-1 onboarding session and a custom website build ($1,994 of value) plus a 30-day free trial. Lower-cost intro plans are available, with pricing unlocked after a quick opt-in.",
   },
   {
     q: "Is there a free trial?",
-    a: "Yes — 30 days free on Expert ($167) and Professional ($197). Tester and Starter are already priced as intro plans, so they are paid from day one and do not include a trial. You can cancel any plan at any time.",
+    a: "Yes — 30 days free on Expert ($167) and Professional ($197). You can cancel any plan at any time.",
   },
   {
     q: "What is billed separately from the plan?",
@@ -173,7 +158,7 @@ export const CRM_PRICING_FAQS: PageFaq[] = [
   },
   {
     q: "Is setup really included?",
-    a: "On Expert and Professional, yes: a 1-on-1 onboarding account setup session (value $997) and a custom website build (value $997) are inside the plan price — $1,994 of value. On Tester and Starter you get a self-paced onboarding guide, the Learning Hub and 24/7 support instead, which is why they are priced as intro plans.",
+    a: "On Expert and Professional, yes: a 1-on-1 onboarding account setup session (value $997) and a custom website build (value $997) are inside the plan price — $1,994 of value. Every plan also includes a self-paced onboarding guide, the Learning Hub and 24/7 support.",
   },
   {
     q: "Can I change or cancel my plan?",

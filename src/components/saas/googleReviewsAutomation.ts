@@ -186,7 +186,7 @@ export const GOOGLE_REVIEWS_OPTIONS: OptionItem[] = [
     body: "Every SMS, email and automation feature, plus the Learning Hub and Process Resource Library with a review request template. Expert and Professional add a 1-on-1 setup session.",
     bullets: [
       "Review request template included",
-      "Self-paced onboarding guide on Tester and Starter",
+      "Self-paced onboarding guide on every plan",
       "1-on-1 setup + custom website on Expert and Professional",
     ],
     cta: "See the app plans",

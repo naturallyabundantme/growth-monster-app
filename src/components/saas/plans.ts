@@ -79,7 +79,7 @@ export const PLANS: Plan[] = [
     href: PLAN_167_PAYMENT_LINK,
     spotlight: null,
     features: [
-      "Everything in Starter",
+      "All CRM features",
       "10 users · 10,000 contacts",
       "Unlimited automations",
       "1-on-1 onboarding session (value $997) + custom website (value $997)",

@@ -149,7 +149,7 @@ export const SPEED_TO_LEAD_OPTIONS: OptionItem[] = [
     body: "Every CRM, SMS and automation feature, plus the Learning Hub and Process Resource Library to build it step by step. Expert and Professional add a 1-on-1 setup session.",
     bullets: [
       "Missed call text back and speed-to-lead templates",
-      "Self-paced onboarding guide on Tester and Starter",
+      "Self-paced onboarding guide on every plan",
       "1-on-1 setup + custom website on Expert and Professional",
     ],
     cta: "See the app plans",

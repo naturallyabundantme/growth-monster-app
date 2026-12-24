@@ -44,12 +44,11 @@ Revenue stage is the spine; the level of help that fits that stage sits inside i
 
 ## Self-serve plans (AUD, ex GST)
 
-- Tester — intro plan, pricing unlocks after a quick opt-in. Every CRM feature, 1,500 contacts, self-paced onboarding guide.
-- Starter — intro plan, pricing unlocks after a quick opt-in. Every CRM feature, 2 users, 3,000 contacts, self-paced onboarding guide.
+- Intro plans — lower-cost plans whose pricing unlocks after a quick opt-in. Every CRM feature, self-paced onboarding guide, no trial.
 - Expert — $167/mo. 30-day free trial, 1-on-1 onboarding session (value $997) and a custom website build (value $997).
 - Professional — $197/mo. 30-day free trial, 1-on-1 onboarding session, custom website build, and one live group growth session every month.
 
-Every plan includes the Learning Hub, Process Resource Library, 24/7 support portal and a self-paced onboarding guide. The 1-on-1 onboarding session and custom website build ($1,994 of value) are included on Expert and Professional only. Tester and Starter pricing unlocks after a short opt-in.
+Every plan includes the Learning Hub, Process Resource Library, 24/7 support portal and a self-paced onboarding guide. The 1-on-1 onboarding session and custom website build ($1,994 of value) are included on Expert and Professional only. Lower-cost intro plan pricing unlocks after a short opt-in.
 
 Pay As You Go (PAYG): the subscription pays for software. Phone numbers, SMS and MMS, email sends beyond allowance, AI usage, call minutes, voicemail and recordings, and premium workflow actions are billed at published rates. Ad spend is paid directly to the ad platforms and never marked up.
 
@@ -125,10 +124,10 @@ One integrated platform that replaces 14+ separate subscriptions — CRM, email,
 Entrepreneurs and founders doing everything themselves, business development managers measured on pipeline, and marketing managers who need to prove campaign return. If a business generates leads and follows them up, the app is built for it.
 
 ### Which plan should I start on?
-Testing or just starting out: the Tester or Starter intro plans, whose pricing unlocks after a quick opt-in. Real volume and a team: Expert ($167/mo) removes the limits and adds a 1-on-1 onboarding session plus a custom website build. Want live group growth sessions while you build: Professional ($197/mo).
+Testing or just starting out: lower-cost intro plans, whose pricing unlocks after a quick opt-in. Real volume and a team: Expert ($167/mo) removes the limits and adds a 1-on-1 onboarding session plus a custom website build. Want live group growth sessions while you build: Professional ($197/mo).
 
 ### Is there a free trial?
-Yes — 30 days free on Expert ($167/mo) and Professional ($197/mo). Tester and Starter are already intro-priced, so they are paid from day one and do not include a trial.
+Yes — 30 days free on Expert ($167/mo) and Professional ($197/mo). Intro plans are already intro-priced, so they are paid from day one and do not include a trial.
 
 ### What is the difference between a business coach and a business consultant?
 A business consultant improves systems and processes — the CRM, follow-up, reporting and handoffs. A business coach improves leadership thinking and cadence. Most founder-led service businesses need the system fixed first, because a coach cannot fix a follow-up process that loses half the enquiries. Growth Monster does both: the system build, then a monthly live group growth session to hold the cadence.

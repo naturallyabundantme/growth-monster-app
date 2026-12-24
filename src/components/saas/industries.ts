@@ -124,9 +124,9 @@ export const INDUSTRIES: Industry[] = [
       "AI content creation",
       "Courses & memberships",
     ],
-    planId: "starter",
+    planId: "expert",
     planReason:
-      "Most coaches start on Starter — two users, 3,000 contacts and every CRM feature, including bookings and automations. Move to Expert when you add a VA or a second offer, or go Professional if you want a live session every month to architect the system with you.",
+      "Most coaches start on Expert — ten users, 10,000 contacts and every CRM feature, including bookings and automations. Go Professional if you want a live group growth session every month to architect the system with you.",
     first30Days: [
       "Every enquiry answered in minutes, not days",
       "Reminders switched on for every booked call",
@@ -367,9 +367,9 @@ export const INDUSTRIES: Industry[] = [
       "Sales funnels",
       "Tracking & analytics",
     ],
-    planId: "starter",
+    planId: "expert",
     planReason:
-      "Trades usually start on Starter — two users, 3,000 contacts and every CRM feature, including missed-call text-back and review requests. Move to Expert when you add office staff or run multiple crews.",
+      "Trades usually start on Expert — ten users, 10,000 contacts and every CRM feature, including missed-call text-back and review requests. Go Professional when you want a live group growth session every month alongside it.",
     first30Days: [
       "Missed calls texting back automatically",
       "Every quote followed up three times",
@@ -387,7 +387,7 @@ export const INDUSTRIES: Industry[] = [
       },
       {
         q: "Can my office staff use it too?",
-        a: "Yes. Starter includes two users; Expert covers ten, with pipelines and assignment per crew.",
+        a: "Yes. Expert covers ten users, with pipelines and assignment per crew.",
       },
       {
         q: "Does it work on my phone?",
@@ -604,9 +604,9 @@ export const INDUSTRIES: Industry[] = [
       "Surveys & forms",
       "Tracking & analytics",
     ],
-    planId: "starter",
+    planId: "expert",
     planReason:
-      "Most single-location service businesses start on Starter: two users, 3,000 contacts and every CRM feature. Multi-site or multi-team operations move to Expert for 10 users and 10,000 contacts.",
+      "Most single-location service businesses start on Expert: ten users, 10,000 contacts and every CRM feature. Multi-site or multi-team operations stay on Expert and add Professional for the monthly live group growth session.",
     first30Days: [
       "Online booking live with SMS reminders",
       "Rebooking prompts at every checkout",
@@ -628,7 +628,7 @@ export const INDUSTRIES: Industry[] = [
       },
       {
         q: "Do we need multiple locations?",
-        a: "Starter suits a single location. Expert covers ten users and 10,000 contacts, which is where most multi-site operators land.",
+        a: "Expert covers ten users and 10,000 contacts, which is where most multi-site operators land. Professional adds a live group growth session every month.",
       },
     ],
   },

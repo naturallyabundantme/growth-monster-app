@@ -186,7 +186,7 @@ export const QUOTE_FOLLOW_UP_OPTIONS: OptionItem[] = [
     body: "Every CRM, SMS and automation feature, plus the Learning Hub and Process Resource Library with a quote follow-up template you can copy. Expert and Professional add a 1-on-1 setup session.",
     bullets: [
       "Quote follow-up template included",
-      "Self-paced onboarding guide on Tester and Starter",
+      "Self-paced onboarding guide on every plan",
       "1-on-1 setup + custom website on Expert and Professional",
     ],
     cta: "See the app plans",

@@ -31,7 +31,7 @@ const AppPlans = () => (
           path: "/app",
           speakable: ["#faq", "h1"],
         }),
-        faqSchema(FAQS.map(({ q, a }) => ({ q, a }))),
+        faqSchema(FAQS.map(({ q, a, lockedA }) => ({ q, a: lockedA ?? a }))),
         {
           "@context": "https://schema.org",
           "@type": "Product",
@@ -43,9 +43,9 @@ const AppPlans = () => (
           offers: {
             "@type": "AggregateOffer",
             priceCurrency: "AUD",
-            lowPrice: "7",
+            lowPrice: "167",
             highPrice: "197",
-            offerCount: "4",
+            offerCount: "2",
             availability: "https://schema.org/InStock",
           },
         },

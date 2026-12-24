@@ -187,7 +187,7 @@ export const BOOKING_SYSTEM_OPTIONS: OptionItem[] = [
     body: "Every calendar, form and automation feature, plus the Learning Hub and Process Resource Library with a booking setup checklist. Expert and Professional add a 1-on-1 setup session.",
     bullets: [
       "Booking page and reminder templates included",
-      "Self-paced onboarding guide on Tester and Starter",
+      "Self-paced onboarding guide on every plan",
       "1-on-1 setup + custom website on Expert and Professional",
     ],
     cta: "See the app plans",

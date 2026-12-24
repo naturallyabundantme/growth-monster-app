@@ -33,7 +33,7 @@ const NEXT_STEPS = [
   {
     icon: Tag,
     title: "Plans & pricing",
-    desc: "Tester, Starter, Expert and Professional — every plan includes the Learning Hub, Resource Library and 24/7 support portal.",
+    desc: "Expert and Professional — every plan includes the Learning Hub, Resource Library and 24/7 support portal.",
     href: "/app#pricing",
     label: "View plans",
   },

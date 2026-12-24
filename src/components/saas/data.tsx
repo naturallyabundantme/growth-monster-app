@@ -55,7 +55,7 @@ export const COMPARE_LINK = "/compare";
 export const PAY_PER_USE_LINK = "https://go.mygrowth.monster/payperuse";
 /** The 30-day free trial is only available on the two standard plans. */
 export const TRIAL_NOTE =
-  "30-day free trial on Expert ($167) and Professional ($197) only — Tester and Starter are paid from day one.";
+  "30-day free trial on Expert ($167) and Professional ($197) only.";
 
 /* ------------------------------------------------------------------ *
  * Giving back: registered charities + PlanetWild rewilding partner
@@ -172,7 +172,7 @@ export const MANAGED_CRM_NOTE =
 export const GROWTH_AUDIT_NOTE =
   "Reduce Marketing Overwhelm is not right for every business, so we never quote it cold. Book a growth audit and we will review your funnel, follow-up and numbers, then tell you honestly whether Reduce Marketing Overwhelm — and Consistent Lead Flow — genuinely makes sense for you, or whether the app on its own is the better answer.";
 
-/** Included on every plan, Tester included — no upsell, no unlock fee. */
+/** Included on every plan — no upsell, no unlock fee. */
 export const INCLUDED_EVERY_PLAN = [
   "Learning Hub",
   "Process Resource Library",
@@ -181,7 +181,7 @@ export const INCLUDED_EVERY_PLAN = [
 ];
 
 export const INCLUDED_EVERY_PLAN_NOTE =
-  "Every plan — Tester included — comes with the Learning Hub, the Process Resource Library, the 24/7 support portal and a self-paced onboarding guide to get you off to a great start. The 1-on-1 onboarding account setup session (value $997) and the custom website build (value $997) — $1,994 of value — come with Expert ($167) and Professional ($197).";
+  "Every plan comes with the Learning Hub, the Process Resource Library, the 24/7 support portal and a self-paced onboarding guide to get you off to a great start. The 1-on-1 onboarding account setup session (value $997) and the custom website build (value $997) — $1,994 of value — come with Expert ($167) and Professional ($197).";
 export const WAVING_MONSTER =
   "https://storage.googleapis.com/msgsndr/uDrkCUWr9CIY1iBpi0Qc/media/32b0721e-91f9-44c2-90ce-c170959627a0.png";
 
@@ -351,14 +351,14 @@ export const NO_BRAINER_EXTRAS = [
     bullets: [
       "Ask your questions 24/7",
       "Real humans plus a searchable help centre",
-      "Included on every plan, Tester included",
+      "Included on every plan",
     ],
   },
 ];
 
 export const NO_BRAINER_HEADLINE = "Three extras no other app bundles in";
 export const NO_BRAINER_SUB =
-  "Most software sells you a login and leaves you to figure the rest out. These three come with every plan — Tester included — and they are why ambitious, growth-minded businesses stop comparing and just start.";
+  "Most software sells you a login and leaves you to figure the rest out. These three come with every plan, and they are why ambitious, growth-minded businesses stop comparing and just start.";
 
 /** Expert & Professional only — $1,994 of done-with-you setup value. */
 export const SETUP_EXTRAS = [
@@ -562,11 +562,15 @@ export const FAQS: { q: string; a: string; lockedA?: string }[] = [
   },
   {
     q: "Do I get a website built for me?",
-    a: "Yes, on Expert ($167/mo) and Professional ($197/mo). Both plans include a custom website build (value $997) — branded, mobile-ready and connected to your funnels, forms and booking calendar — plus a 1-on-1 onboarding session (value $997), so $1,994 of setup value is included in the plan price. Tester and Starter come with a self-paced onboarding guide instead.",
+    a: "Yes, on Expert ($167/mo) and Professional ($197/mo). Both plans include a custom website build (value $997) — branded, mobile-ready and connected to your funnels, forms and booking calendar — plus a 1-on-1 onboarding session (value $997), so $1,994 of setup value is included in the plan price.",
+    lockedA:
+      "Yes, on Expert ($167/mo) and Professional ($197/mo). Both plans include a custom website build (value $997) — branded, mobile-ready and connected to your funnels, forms and booking calendar — plus a 1-on-1 onboarding session (value $997), so $1,994 of setup value is included in the plan price.",
   },
   {
     q: "What onboarding do I get?",
-    a: "It depends on the plan. Tester ($7) and Starter ($27) include a self-paced onboarding guide — step-by-step setup instructions plus the full Learning Hub and 24/7 support to get you off to a great start. Expert ($167) and Professional ($197) include a 1-on-1 onboarding account setup session (value $997) where we connect your domain, import your leads, build your pipeline and switch on your first automations with you — plus a custom website build (value $997).",
+    a: "Expert ($167) and Professional ($197) include a 1-on-1 onboarding account setup session (value $997) where we connect your domain, import your leads, build your pipeline and switch on your first automations with you — plus a custom website build (value $997). Every plan also includes a self-paced onboarding guide, the full Learning Hub and 24/7 support.",
+    lockedA:
+      "Expert ($167) and Professional ($197) include a 1-on-1 onboarding account setup session (value $997) where we connect your domain, import your leads, build your pipeline and switch on your first automations with you — plus a custom website build (value $997). Every plan also includes a self-paced onboarding guide, the full Learning Hub and 24/7 support.",
   },
   {
     q: "What are the live group growth sessions?",

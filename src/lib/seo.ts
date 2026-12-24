@@ -138,7 +138,7 @@ export const softwareApplicationSchema = () => ({
   offers: [
     {
       "@type": "Offer",
-      name: "Intro plans (Tester and Starter)",
+      name: "Intro plans",
       priceCurrency: "AUD",
       availability: "https://schema.org/InStock",
       description:

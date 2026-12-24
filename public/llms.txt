@@ -93,6 +93,7 @@ Registered charities use the app free, including onboarding, training and suppor
 - [Online booking system for small business Australia](https://growthmonster.org/booking-system): self-serve booking, availability rules, reminders, no-show follow-up and deposits.
 - [CRM software Australia](https://growthmonster.org/crm-for-service-businesses): what a service business needs from a CRM, and why most fail.
 - [CRM pricing Australia](https://growthmonster.org/crm-pricing-australia): every plan, every inclusion, and what is billed separately, in AUD ex GST.
+- [Business growth consultant](https://growthmonster.org/business-growth-consultant): what a business growth consultant does versus a business coach, the five steps from audit to a business that improves itself, and the level of help that fits each revenue stage.
 - [Coaches & consultants](https://growthmonster.org/industries/coaches-consultants)
 - [Professional services](https://growthmonster.org/industries/professional-services)
 - [Trade services](https://growthmonster.org/industries/trade-services)
@@ -113,6 +114,9 @@ Testing or just starting out: Tester ($7/mo) or Starter ($27/mo). Real volume an
 
 ### Is there a free trial?
 Yes — 30 days free on Expert ($167/mo) and Professional ($197/mo). Tester and Starter are already intro-priced, so they are paid from day one and do not include a trial.
+
+### What is the difference between a business coach and a business consultant?
+A business consultant improves systems and processes — the CRM, follow-up, reporting and handoffs. A business coach improves leadership thinking and cadence. Most founder-led service businesses need the system fixed first, because a coach cannot fix a follow-up process that loses half the enquiries. Growth Monster does both: the system build, then a monthly live group growth session to hold the cadence.
 
 ### What is included in every subscription?
 The Learning Hub, the Process Resource Library and the 24/7 support portal, plus a self-paced onboarding guide. Expert and Professional also include the 1-on-1 onboarding session and custom website build ($1,994 of value).

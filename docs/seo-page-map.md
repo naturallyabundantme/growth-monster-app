@@ -4,14 +4,14 @@ Mapped to the four search buckets, in the order buyers actually search them.
 One URL per intent (no cannibalisation): **guides** own informational intent,
 **money pages** own commercial intent.
 
-**Status:** wave 1 shipped (pages 4, 8, 9 — `/speed-to-lead`,
-`/crm-for-service-businesses`, `/crm-pricing-australia`), wave 2 shipped
-(pages 1, 2, 3 — `/guides/how-to-get-more-clients`,
-`/guides/consistent-leads-not-referrals`, `/lead-generation`) and wave 3 shipped
-(pages 5, 6, 7 — `/quote-follow-up`, `/google-reviews-automation`,
-`/booking-system`). All nine are in the footer Guides block, in the sitemap and
-in `llms.txt`; the guides link down to the money pages and each money page links
-back to one guide. Wave 4 (page 10, `/business-growth-consultant`) outstanding.
+**Status:** all four waves shipped. Wave 1 (pages 4, 8, 9 —
+`/speed-to-lead`, `/crm-for-service-businesses`, `/crm-pricing-australia`),
+wave 2 (pages 1, 2, 3 — `/guides/how-to-get-more-clients`,
+`/guides/consistent-leads-not-referrals`, `/lead-generation`), wave 3 (pages 5,
+6, 7 — `/quote-follow-up`, `/google-reviews-automation`, `/booking-system`) and
+wave 4 (page 10 — `/business-growth-consultant`). All ten are in the footer
+Guides block, in the sitemap and in `llms.txt`; the guides link down to the
+money pages and each money page links back to one guide.
 
 > **Keyword validation (24 Dec 2026):** Ubersuggest AU data shows seven of the
 > ten primary terms below have zero or near-zero search volume. Titles and H1s
@@ -31,7 +31,7 @@ back to one guide. Wave 4 (page 10, `/business-growth-consultant`) outstanding.
 | 7 | Leak | `/booking-system` | Online Booking for Tradies & Clinics \| Growth Monster | Online booking that fills the calendar | online booking system for tradies; online booking system for clinics; appointment booking software Australia | $1k–$50k/mo | App pricing |
 | 8 | Tool | `/crm-for-service-businesses` | CRM for Australian Service Businesses \| Growth Monster | The CRM for Australian service businesses | best CRM for small business Australia; best CRM software for Australian businesses; CRM for tradies; CRM for coaches; CRM for clinics; marketing automation software Australia | $1k–$100k/mo | App pricing → compare |
 | 9 | Tool | `/crm-pricing-australia` | All-in-One CRM Pricing in AUD \| Growth Monster | All-in-one CRM pricing, in AUD, setup included | all-in-one CRM pricing Australia; CRM pricing AUD; CRM setup Australia; done for you CRM Australia | $1k–$100k/mo | App pricing → Managed CRM |
-| 10 | Person | `/business-growth-consultant` | Business Growth Consultant Australia \| Growth Monster | A business growth consultant for founder-led service businesses | business growth consultant; business consultant Australia; business coach Australia; business coach Brisbane / Sydney; fractional COO | $100k+/mo | Growth audit → Fractional CRO |
+| 10 | Person | `/business-growth-consultant` | Business Growth Consultant Australia \| Growth Monster | A business growth consultant for founder-led service businesses | business growth consultant; business coach australia; business consultant Australia; fractional COO | $10k–$200k+/mo | Growth audit → Fractional CRO |
 
 ## Internal links per page
 

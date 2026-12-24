@@ -69,7 +69,7 @@ const INDUSTRY_LINKS = [
 
 /**
  * The search-intent pages, in the order buyers search them: the problem, the
- * leak, then the tool, then the price. Wave 4 adds the consultant page.
+ * leak, then the tool, then the price, then the person.
  */
 const GUIDE_LINKS: [string, string][] = [
   ["How to get more clients", "/guides/how-to-get-more-clients"],
@@ -81,6 +81,7 @@ const GUIDE_LINKS: [string, string][] = [
   ["Online booking system for small business", "/booking-system"],
   ["CRM software Australia", "/crm-for-service-businesses"],
   ["CRM pricing Australia", "/crm-pricing-australia"],
+  ["Business growth consultant", "/business-growth-consultant"],
 ];
 
 const START_LINKS = [

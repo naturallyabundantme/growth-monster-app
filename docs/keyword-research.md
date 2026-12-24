@@ -159,6 +159,15 @@ on-site copy, so `/crm-pricing-australia` targets the generic `crm pricing`
 cluster instead. `/guides/how-to-get-more-clients` keeps its primary term
 (20/mo, falling) because it is the top-of-funnel entry point.
 
-**Still outstanding:** wave 4 `/business-growth-consultant` on
-`business growth consultant` (70/mo, SD 8) with `business coach australia`
-(140/mo) as secondary.
+**Wave 4 shipped — 24 Dec 2026:** `/business-growth-consultant` built on
+`business growth consultant` (70/mo, SD 8) as the primary term, with
+`business coach australia` (140/mo) as the secondary. The page answers the
+consultant-vs-coach distinction directly (the exact thing the AU results show
+people researching), maps the seven revenue stages to the level of help and its
+price, and links down to `/managed-crm`, `/build-in-house`, `/cro` and
+`/crm-pricing-australia`. Schema: `Service` + `Offer` catalogue, `FAQPage`,
+`WebPage` with speakable selectors, `BreadcrumbList`.
+
+**Nothing outstanding.** All ten page-map URLs are live. Next review: re-run the
+seed clusters quarterly and watch `crm pricing` and `digital marketing for
+tradies` for movement before adding new pages.

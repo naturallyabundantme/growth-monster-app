@@ -217,6 +217,10 @@ export const CONSULTANT_FAQS: PageFaq[] = [
     a: "A consultant improves systems and processes; a coach improves leadership thinking and cadence. In practice, a coach helps you make better decisions and keeps accountability, while a consultant changes the machine so those decisions have something to land on. Most founder-led businesses need the machine fixed first.",
   },
   {
+    q: "How do I know whether I need a coach, a consultant or a fractional CRO?",
+    a: "Take the four-question check on this page. In short: if every decision still comes back to you, you need the cadence of a coach; if enquiries and quotes are going quiet, you need a consultant to fix the machine; and past $200,000 a month, if marketing, sales and retention each report somewhere different, you need a fractional CRO to own the revenue number. The growth audit confirms it either way.",
+  },
+  {
     q: "How much does a business growth consultant cost?",
     a: "At Growth Monster it depends on your stage rather than a day rate: the app from $7/mo, Managed CRM from $2,997/mo for the first 90 days then $1,997/mo, an in-house build scoped on your audit, and fractional CRO by engagement at $200,000+/mo. The 60-minute growth audit is where the number gets specific.",
   },

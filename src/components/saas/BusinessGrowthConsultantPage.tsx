@@ -7,6 +7,7 @@ import {
   SectionHeading,
   StepList,
 } from "./ContentPage";
+import { CoachConsultantCroQuiz } from "./CoachConsultantCroQuiz";
 import {
   CONSULTANT_CLOSING,
   CONSULTANT_DIFFERENT,
@@ -59,6 +60,24 @@ export const BusinessGrowthConsultantPage = () => (
           <p className="text-sm leading-relaxed text-muted-foreground">
             {CONSULTANT_ROLES_NOTE}
           </p>
+        </div>
+
+        {/* Coach, consultant or CRO? — four questions, one recommendation */}
+        <div id="coach-quiz" className="scroll-mt-24">
+          <div className="mx-auto mt-14 max-w-2xl text-center">
+            <p className="mb-2 text-xs font-bold uppercase tracking-[0.22em] text-primary">
+              Four questions
+            </p>
+            <h3 className="text-2xl font-extrabold tracking-tight text-foreground sm:text-3xl">
+              Coach, consultant or{" "}
+              <span className="italic text-primary">CRO</span>?
+            </h3>
+            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+              Answer four questions and we will name the seat that fits — then
+              you can book the growth audit and check it with us.
+            </p>
+          </div>
+          <CoachConsultantCroQuiz />
         </div>
       </div>
     </section>

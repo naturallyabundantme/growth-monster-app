@@ -13,6 +13,13 @@ One URL per intent (no cannibalisation): **guides** own informational intent,
 in `llms.txt`; the guides link down to the money pages and each money page links
 back to one guide. Wave 4 (page 10, `/business-growth-consultant`) outstanding.
 
+> **Keyword validation (24 Dec 2026):** Ubersuggest AU data shows seven of the
+> ten primary terms below have zero or near-zero search volume. Titles and H1s
+> need retargeting onto the real demand — `gohighlevel pricing` (590/mo, SD 15),
+> `digital marketing for tradies` (110, SD 12), `marketing for tradies` (260,
+> SD 18), `crm software australia` (210, SD 31). Full data, retarget table and
+> order of work: **`docs/keyword-research.md`**.
+
 | # | Bucket | URL | Title tag | H1 | Primary terms | Stage | Primary CTA |
 |---|---|---|---|---|---|---|---|
 | 1 | Problem | `/guides/how-to-get-more-clients` | How to Get More Clients — Consistent Work \| Growth Monster | How to get more clients (without relying on referrals) | how to get more clients; how to get more clients for my business; how to get more clients for a service business | $0–$10k/mo | Free Growth Portal → audit |

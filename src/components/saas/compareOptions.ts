@@ -37,6 +37,8 @@ export type CompareTier = {
   external?: boolean;
   highlight?: boolean;
   icon: LucideIcon;
+  /** Rough split of who does the day-to-day work, as a percentage. */
+  effort?: { you: number; us: number };
 };
 
 export const COMPARE_TIERS: CompareTier[] = [
@@ -57,6 +59,7 @@ export const COMPARE_TIERS: CompareTier[] = [
     ],
     cta: "See the app plans",
     href: APP_PRICING_LINK,
+    effort: { you: 100, us: 0 },
     icon: Users,
   },
   {
@@ -76,6 +79,7 @@ export const COMPARE_TIERS: CompareTier[] = [
     cta: "See the managed proposal",
     href: MANAGED_CRM_LINK,
     highlight: true,
+    effort: { you: 10, us: 90 },
     icon: Briefcase,
   },
   {
@@ -94,6 +98,7 @@ export const COMPARE_TIERS: CompareTier[] = [
     ],
     cta: "See the in-house build",
     href: IN_HOUSE_LINK,
+    effort: { you: 50, us: 50 },
     icon: Hammer,
   },
   {
@@ -113,6 +118,7 @@ export const COMPARE_TIERS: CompareTier[] = [
     cta: "Open the Growth Portal",
     href: GROWTH_PORTAL_LINK,
     external: true,
+    effort: { you: 100, us: 0 },
     icon: Library,
   },
 ];

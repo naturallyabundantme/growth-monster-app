@@ -1,4 +1,5 @@
 import {
+  Clock,
   Compass,
   GraduationCap,
   Hammer,
@@ -9,6 +10,7 @@ import {
   ShieldCheck,
   Sparkles,
   Target,
+  TrendingUp,
   Users,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
@@ -224,10 +226,14 @@ export const CONSULTANCY_PROMISES: {
   },
 ];
 
-export const HOME_HERO_STATS = [
-  { value: "$0 → $1M", label: "Monthly revenue covered" },
-  { value: "7 stages", label: "One team, all the way up" },
-  { value: "60 min", label: "Growth audit, no pitch" },
+export const HOME_HERO_STATS: {
+  value: string;
+  label: string;
+  icon: LucideIcon;
+}[] = [
+  { value: "$0 → $1M", label: "Monthly revenue covered", icon: TrendingUp },
+  { value: "7 stages", label: "One team, all the way up", icon: Layers },
+  { value: "60 min", label: "Growth audit, no pitch", icon: Clock },
 ];
 
 export const HOME_FAQS: { q: string; a: string }[] = [

@@ -11,6 +11,8 @@ import { AppFooter } from "./AppFooter";
 import { ClientLogos } from "./ClientLogos";
 import { Testimonials } from "./Testimonials";
 import { AscensionSection } from "./AscensionSection";
+import { GrowthLeaksSection } from "./GrowthLeaksSection";
+import { Reveal } from "./Reveal";
 import { ManagedCrmSection } from "./ManagedCrmSection";
 import { IndustriesSection } from "./IndustriesSection";
 import { GivingBackSection } from "./GivingBackSection";
@@ -58,6 +60,27 @@ const OptionCard = ({ tier }: { tier: CompareTier }) => (
     <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
       Best for: {tier.bestFor}
     </p>
+    {tier.effort && (
+      <div className="mt-4">
+        <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-muted-foreground">
+          Who does the work
+        </p>
+        <div className="mt-1.5 flex h-2 overflow-hidden rounded-full bg-muted">
+          <div
+            className="h-full bg-foreground/25"
+            style={{ width: `${tier.effort.you}%` }}
+          />
+          <div
+            className="h-full bg-primary"
+            style={{ width: `${tier.effort.us}%` }}
+          />
+        </div>
+        <div className="mt-1 flex justify-between text-[10px] font-bold text-muted-foreground">
+          <span>You {tier.effort.you}%</span>
+          <span className="text-primary">Us {tier.effort.us}%</span>
+        </div>
+      </div>
+    )}
     <ul className="mt-4 flex-1 space-y-2 border-t border-border/60 pt-4">
       {tier.bullets.map((bullet) => (
         <li key={bullet} className="flex items-start gap-2 text-xs">
@@ -181,13 +204,18 @@ export const HomePage = () => (
                 </div>
                 <ul className="mt-5 space-y-2">
                   {ASCENSION_STAGES.map((stage, index) => (
-                    <li
+                    <Reveal
+                      as="li"
                       key={stage.id}
-                      className="flex items-center justify-between gap-3 rounded-xl border border-border/60 bg-muted/40 px-3 py-2.5"
+                      delay={index * 45}
+                      className="group flex items-center justify-between gap-3 rounded-xl border border-border/60 bg-muted/40 px-3 py-2.5 transition-colors hover:border-primary/40 hover:bg-primary/5"
                     >
-                      <span className="flex min-w-0 items-center gap-2">
-                        <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary/15 text-[11px] font-black text-primary">
-                          {index + 1}
+                      <span className="flex min-w-0 items-center gap-2.5">
+                        <span className="relative flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary/15 text-primary">
+                          <stage.icon className="h-3.5 w-3.5" />
+                          <span className="absolute -left-1 -top-1 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-primary text-[8px] font-black text-primary-foreground">
+                            {index + 1}
+                          </span>
                         </span>
                         <span className="min-w-0">
                           <span className="block text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
@@ -201,7 +229,7 @@ export const HomePage = () => (
                       <span className="shrink-0 text-xs font-black text-foreground">
                         {stage.price}
                       </span>
-                    </li>
+                    </Reveal>
                   ))}
                 </ul>
                 <SectionLink
@@ -216,24 +244,33 @@ export const HomePage = () => (
           </div>
 
           <div className="mt-14 grid grid-cols-1 gap-4 sm:grid-cols-3">
-            {HOME_HERO_STATS.map((stat) => (
-              <div
+            {HOME_HERO_STATS.map((stat, index) => (
+              <Reveal
                 key={stat.label}
-                className="rounded-2xl border border-border/60 bg-card px-5 py-4 text-center shadow-sm"
+                delay={index * 90}
+                className="flex items-center justify-center gap-3 rounded-2xl border border-border/60 bg-card px-5 py-4 shadow-sm"
               >
-                <p className="text-2xl font-black tracking-tight text-primary">
-                  {stat.value}
-                </p>
-                <p className="mt-1 text-[11px] font-bold uppercase tracking-[0.16em] text-muted-foreground">
-                  {stat.label}
-                </p>
-              </div>
+                <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
+                  <stat.icon className="h-4 w-4" />
+                </span>
+                <span className="text-left">
+                  <span className="block text-2xl font-black tracking-tight text-primary">
+                    {stat.value}
+                  </span>
+                  <span className="mt-0.5 block text-[11px] font-bold uppercase tracking-[0.16em] text-muted-foreground">
+                    {stat.label}
+                  </span>
+                </span>
+              </Reveal>
             ))}
           </div>
         </div>
       </section>
 
       <ClientLogos />
+
+      {/* The problem, made visual */}
+      <GrowthLeaksSection />
 
       {/* Client results */}
       <Testimonials />
@@ -364,10 +401,11 @@ export const HomePage = () => (
             </p>
           </div>
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-            {CONSULTANCY_PROMISES.map((promise) => (
-              <div
+            {CONSULTANCY_PROMISES.map((promise, index) => (
+              <Reveal
                 key={promise.title}
-                className="flex flex-col rounded-2xl border border-border/60 bg-card p-7 shadow-sm"
+                delay={index * 80}
+                className="flex flex-col rounded-2xl border border-border/60 bg-card p-7 shadow-sm transition-all hover:-translate-y-1 hover:border-primary/40 hover:shadow-lg"
               >
                 <div className="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
                   <promise.icon className="h-6 w-6" />
@@ -378,7 +416,7 @@ export const HomePage = () => (
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                   {promise.body}
                 </p>
-              </div>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -430,6 +468,13 @@ export const HomePage = () => (
         <div className="container mx-auto px-4">
           <div className="relative mx-auto max-w-4xl overflow-hidden rounded-3xl bg-gradient-to-br from-primary to-primary/70 p-10 text-center shadow-2xl shadow-primary/25 md:p-16">
             <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-background/20 blur-2xl" />
+            <img
+              src={WAVING_MONSTER}
+              alt=""
+              aria-hidden="true"
+              loading="lazy"
+              className="animate-float pointer-events-none absolute bottom-4 right-4 hidden h-28 w-28 object-contain lg:block"
+            />
             <h2 className="relative mb-4 text-3xl font-extrabold tracking-tight text-primary-foreground sm:text-4xl lg:text-5xl">
               {HOME_CLOSING.title}
             </h2>

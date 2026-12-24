@@ -34,14 +34,14 @@ const CompareCrm = () => (
           author: {
             "@type": "Organization",
             name: "Growth Monster",
-            url: "https://growthmonster.org",
+            url: "https://growthmonster.app",
           },
           publisher: {
             "@type": "Organization",
             name: "Growth Monster",
             logo: { "@type": "ImageObject", url: WAVING_MONSTER },
           },
-          mainEntityOfPage: "https://growthmonster.org/compare-crm",
+          mainEntityOfPage: "https://growthmonster.app/compare-crm",
         },
         webPageSchema({
           name: TITLE,

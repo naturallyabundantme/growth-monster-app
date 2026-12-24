@@ -25,7 +25,7 @@ const BrandKit = () => (
           about: {
             "@type": "Organization",
             name: "Growth Monster",
-            url: "https://growthmonster.org",
+            url: "https://growthmonster.app",
           },
         }),
         {

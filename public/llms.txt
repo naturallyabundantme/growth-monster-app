@@ -7,6 +7,12 @@ App login: https://my.growthmonster.app
 Brand: black, white and yellow (#EEB913). Type: Montserrat for display, Roboto/Inter for body text.
 Market: Australian service-based businesses (trades, home services, professional services, coaches, consultants, product and service businesses). Pricing on the managed service is AUD, ex GST.
 
+## Two sites, one business
+
+growthmonster.app — this site — is the **product and service site**: the Growth Monster App plans, Reduce Marketing Overwhelm (the managed service), managed ads, the in-house growth system build, fractional CRO, the suitability quizzes, the comparisons and the guides. Every canonical URL, schema @id and price on this site belongs to growthmonster.app.
+
+growthmonster.org is the **brand, charity and rewilding site**: the company story, the charity programme and the PlanetWild partnership. It is linked from here, never duplicated here, so the two domains do not compete for the same entity or the same offer.
+
 ## Naming
 
 One service, one name. The done-for-you service is called **Reduce Marketing Overwhelm**. "Managed CRM" is only a plain-English description of what it is, not a second product. The four ways to work with Growth Monster are: the self-serve app plans, Reduce Marketing Overwhelm, Built for you (in-house build), and the free Growth Portal.
@@ -77,7 +83,7 @@ Templates, SOPs, training, guidance and a place to ask questions — free, no ca
 
 ## Giving back
 
-Registered charities use the app free, including onboarding, training and support. A share of profits funds ecological restoration through PlanetWild.com; the community code MZ3JXK plants 12 trees when someone joins.
+Registered charities use the app free, including onboarding, training and support. A share of profits funds ecological restoration through PlanetWild.com; the community code MZ3JXK plants 12 trees when someone joins. The full brand and giving story lives at https://growthmonster.org.
 
 ## Key pages
 

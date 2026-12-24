@@ -26,7 +26,7 @@ const Survey = () => (
           name: "Growth Monster Managed vs Self-Serve Check",
           description:
             "Self-qualification quiz that routes an Australian service business to the done-for-you Managed CRM phases or the four self-serve plans, based on team, enquiry volume, follow-up, budget and readiness.",
-          url: "https://growthmonster.org/survey",
+          url: "https://growthmonster.app/survey",
           applicationCategory: "BusinessApplication",
           isAccessibleForFree: true,
           offers: { "@type": "Offer", price: "0", priceCurrency: "AUD" },

@@ -28,7 +28,7 @@ const Compare = () => (
           provider: {
             "@type": "Organization",
             name: "Growth Monster",
-            url: "https://growthmonster.org",
+            url: "https://growthmonster.app",
             logo: WAVING_MONSTER,
           },
           areaServed: "AU",

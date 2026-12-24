@@ -32,18 +32,18 @@ const Index = () => (
         {
           "@context": "https://schema.org",
           "@type": "ProfessionalService",
-          "@id": "https://growthmonster.org/#consultancy",
+          "@id": "https://growthmonster.app/#consultancy",
           name: "Growth Monster",
           description:
             "Growth consultancy for ambitious founders and service businesses: self-improving growth systems, managed CRM, managed ads, in-house growth system builds, fractional CRO and monthly growth coaching — one team from your first dollar to $1M a month.",
-          url: "https://growthmonster.org",
+          url: "https://growthmonster.app",
           image: WAVING_MONSTER,
           priceRange: "$0 – $2,997+/mo",
           areaServed: [
             { "@type": "Country", name: "Australia" },
             { "@type": "Country", name: "New Zealand" },
           ],
-          provider: { "@id": "https://growthmonster.org/#organization" },
+          provider: { "@id": "https://growthmonster.app/#organization" },
           hasOfferCatalog: {
             "@type": "OfferCatalog",
             name: "Ways to work with Growth Monster",
@@ -91,7 +91,7 @@ const Index = () => (
                 "@type": "Offer",
                 name: "Fractional CRO",
                 priceCurrency: "AUD",
-                url: "https://growthmonster.org/cro",
+                url: "https://growthmonster.app/cro",
                 description:
                   "A fractional chief revenue officer owning the growth number across marketing, sales and retention, with board-ready reporting and forecasting. Offered at $200,000+/mo revenue only.",
               },

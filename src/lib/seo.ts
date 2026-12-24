@@ -14,6 +14,15 @@ export const SITE_NAME = "Growth Monster App";
 export const BRAND_NAME = "Growth Monster";
 export const SITE_LANGUAGE = "en-AU";
 
+/**
+ * The split between the two domains, stated once and reused everywhere:
+ * growthmonster.app is the product and service site (app plans, managed
+ * service, in-house build, CRO, guides). growthmonster.org is the brand,
+ * charity and rewilding site. Every canonical, @id and schema URL on this
+ * site points at .app so the two never compete for the same entity.
+ */
+export const BRAND_SITE = "https://growthmonster.org";
+
 export const DEFAULT_OG_IMAGE =
   "https://vibe.filesafe.space/1797392340012962990/assets/d93a02a8-8d9a-4eaa-b0e7-996f44e95da0.png";
 
@@ -27,6 +36,7 @@ export const SOCIAL_PROFILES = [
   "https://www.facebook.com/growthmonsterorg",
   "https://www.instagram.com/growthmonsterorg",
   "https://www.linkedin.com/company/growthmonsterorg",
+  BRAND_SITE,
 ];
 
 export const absoluteUrl = (path: string) =>
@@ -53,7 +63,7 @@ export const organizationSchema = () => ({
   image: LOGO_URL,
   slogan: "One app to run — and grow — your entire business.",
   description:
-    "Growth Monster builds self-improving growth systems for service businesses: the all-in-one Growth Monster App (CRM, funnels, email, SMS, bookings, automations and AI), a managed CRM service, an in-house growth system build, and a free Growth Portal.",
+    "Growth Monster builds self-improving growth systems for service businesses. growthmonster.app is the product and service site: the all-in-one Growth Monster App (CRM, funnels, email, SMS, bookings, automations and AI), Reduce Marketing Overwhelm (the managed service), managed ads, an in-house growth system build, fractional CRO and the free Growth Portal.",
   sameAs: SOCIAL_PROFILES,
   areaServed: [
     { "@type": "Country", name: "Australia" },
@@ -128,21 +138,11 @@ export const softwareApplicationSchema = () => ({
   offers: [
     {
       "@type": "Offer",
-      name: "Tester",
-      price: "7",
+      name: "Intro plans (Tester and Starter)",
       priceCurrency: "AUD",
       availability: "https://schema.org/InStock",
       description:
-        "Intro plan with every CRM feature, 1,500 contacts, the Learning Hub, Process Resource Library, support portal and a self-paced onboarding guide.",
-    },
-    {
-      "@type": "Offer",
-      name: "Starter",
-      price: "27",
-      priceCurrency: "AUD",
-      availability: "https://schema.org/InStock",
-      description:
-        "Intro plan with every CRM feature, 2 users, 3,000 contacts and self-paced onboarding.",
+        "Lower-cost intro plans with every CRM feature, the Learning Hub, Process Resource Library, support portal and a self-paced onboarding guide. Pricing unlocks after a quick opt-in.",
     },
     {
       "@type": "Offer",

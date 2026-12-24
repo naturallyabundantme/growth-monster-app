@@ -9,6 +9,7 @@ import {
   Trees,
 } from "lucide-react";
 import {
+  BRAND_SITE_LINK,
   CHARITY_APPLY_LINK,
   CHARITY_NOTE,
   CHARITY_POINTS,
@@ -234,6 +235,17 @@ export const GivingBackSection = () => {
             </div>
           </div>
         </div>
+
+        <p className="mt-8 text-center text-sm leading-relaxed text-muted-foreground">
+          The full brand, charity and rewilding story lives at{" "}
+          <a
+            href={BRAND_SITE_LINK}
+            className="font-bold text-primary hover:underline"
+          >
+            growthmonster.org
+          </a>
+          .
+        </p>
       </div>
     </section>
   );

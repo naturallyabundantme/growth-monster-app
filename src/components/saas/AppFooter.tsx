@@ -10,6 +10,7 @@ import {
   LOGIN_LINK,
   PRIVACY_LINK,
   TERMS_LINK,
+  BRAND_SITE_LINK,
   INTRO_OPTIN_LINK,
   DIAGNOSTIC_LINK,
   SURVEY_LINK,
@@ -298,7 +299,21 @@ export const AppFooter = () => (
         </p>
       </div>
 
-      <div className="mt-8 border-t border-secondary-foreground/10 pt-6 text-xs leading-relaxed text-secondary-foreground/50">
+      <div className="mt-8 border-t border-secondary-foreground/10 pt-6">
+        <p className="text-sm leading-relaxed text-secondary-foreground/70">
+          This is the product and service site — the app, the managed service
+          and the growth work. Our brand, charity and rewilding story lives at{" "}
+          <a
+            href={BRAND_SITE_LINK}
+            className="font-bold text-primary hover:underline"
+          >
+            growthmonster.org
+          </a>
+          .
+        </p>
+      </div>
+
+      <div className="mt-6 border-t border-secondary-foreground/10 pt-6 text-xs leading-relaxed text-secondary-foreground/50">
         <p className="max-w-4xl">
           All third-party trademarks (including logos and icons) referenced by
           Growth Monster remain the property of their respective owners. Unless

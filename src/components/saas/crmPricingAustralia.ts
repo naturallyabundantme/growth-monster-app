@@ -36,7 +36,8 @@ export const CRM_PRICING_HERO = {
     facts: [
       {
         label: "Plans",
-        value: "$167 · $197 per month, AUD ex GST, plus intro plans after opt-in.",
+        value:
+          "$167 · $197 per month, AUD ex GST, plus intro plans after opt-in.",
       },
       {
         label: "Trial",

@@ -26,7 +26,7 @@ const Diagnostic = () => (
           name: "Growth Monster App Suitability Quiz",
           description:
             "Free twelve-question quiz that scores how suitable the Growth Monster App is for your growth stage, role, team size, speed to lead, existing database, biggest bottleneck, budget and desired future state, then recommends the right solution — self-serve plan, managed CRM, lead generation, strategy upgrade, in-house build or the free Growth Portal.",
-          url: "https://growthmonster.org/diagnostic",
+          url: "https://growthmonster.app/diagnostic",
           applicationCategory: "BusinessApplication",
           isAccessibleForFree: true,
           offers: {

@@ -25,6 +25,7 @@ import QuoteFollowUp from "./pages/QuoteFollowUp";
 import GoogleReviewsAutomation from "./pages/GoogleReviewsAutomation";
 import BookingSystem from "./pages/BookingSystem";
 import BrandKit from "./pages/BrandKit";
+import SpamLog from "./pages/SpamLog";
 import NotFound from "./pages/NotFound";
 import { CookieConsent } from "./components/saas/CookieConsent";
 import { BookingGuard } from "./components/saas/BookingGuard";
@@ -78,6 +79,7 @@ const App = () => (
           />
           <Route path="/booking-system" element={<BookingSystem />} />
           <Route path="/brand-kit" element={<BrandKit />} />
+          <Route path="/spam-log" element={<SpamLog />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

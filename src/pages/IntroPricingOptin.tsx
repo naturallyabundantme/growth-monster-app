@@ -23,6 +23,7 @@ import {
 } from "@/lib/tracking";
 import { grantIntroAccess } from "@/lib/introAccess";
 import { isHumanVerified, markHumanVerified } from "@/lib/humanCheck";
+import { recordSpamEvent } from "@/lib/spamLog";
 import { SEOHead } from "@/components/SEOHead";
 import { FlowHeader } from "@/components/saas/FlowHeader";
 import { HumanCheck } from "@/components/saas/HumanCheck";
@@ -70,6 +71,11 @@ const IntroPricingOptin = () => {
 
     // Honeypot: a bot filled the hidden field — pretend success, never send.
     if (isHoneypotFilled(honeypot)) {
+      recordSpamEvent({
+        kind: "honeypot",
+        label: "Honeypot field filled",
+        detail: "Intro pricing opt-in",
+      });
       setSubmitted(true);
       grantIntroAccess();
       setTimeout(() => {
@@ -80,6 +86,13 @@ const IntroPricingOptin = () => {
 
     const found = validate();
     if (Object.keys(found).length > 0) {
+      if (found.human) {
+        recordSpamEvent({
+          kind: "human_check_failed",
+          label: "Submitted without the human check",
+          detail: "Intro pricing opt-in",
+        });
+      }
       setErrors(found);
       return;
     }

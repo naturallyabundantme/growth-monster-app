@@ -14,6 +14,7 @@ import {
   isHumanVerified,
   markHumanVerified,
 } from "@/lib/humanCheck";
+import { recordSpamEvent } from "@/lib/spamLog";
 
 /**
  * Global gate in front of every booking link on the site. A click on the
@@ -38,6 +39,11 @@ export const BookingGuard = () => {
 
       event.preventDefault();
       event.stopPropagation();
+      recordSpamEvent({
+        kind: "booking_blocked",
+        label: "Booking click held for the human check",
+        detail: "Calendar link",
+      });
       setVerified(false);
       setPending(href);
     };

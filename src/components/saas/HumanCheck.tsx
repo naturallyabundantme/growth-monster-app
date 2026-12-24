@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Hand, ShieldCheck } from "lucide-react";
 import { HOLD_MS } from "@/lib/humanCheck";
+import { recordSpamEvent } from "@/lib/spamLog";
 
 type HumanCheckProps = {
   verified: boolean;
@@ -24,6 +25,7 @@ export const HumanCheck = ({
   const [holding, setHolding] = useState(false);
   const frame = useRef<number | null>(null);
   const startedAt = useRef(0);
+  const progressRef = useRef(0);
 
   const stopFrame = () => {
     if (frame.current !== null) {
@@ -37,12 +39,27 @@ export const HumanCheck = ({
   const release = () => {
     stopFrame();
     setHolding(false);
-    if (!verified) setProgress(0);
+    if (verified) return;
+
+    // A hold that got part way and then let go is the signal we log — a plain
+    // tap or a stray blur never reaches this threshold, so the log stays clean.
+    const reached = progressRef.current;
+    if (reached >= 0.25 && reached < 1) {
+      recordSpamEvent({
+        kind: "human_check_failed",
+        label: "Human check released early",
+        detail: `Released at ${Math.round(reached * 100)}%`,
+      });
+    }
+
+    progressRef.current = 0;
+    setProgress(0);
   };
 
   const step = () => {
     const elapsed = performance.now() - startedAt.current;
     const next = Math.min(1, elapsed / HOLD_MS);
+    progressRef.current = next;
     setProgress(next);
 
     if (next >= 1) {
@@ -57,6 +74,7 @@ export const HumanCheck = ({
 
   const begin = () => {
     if (verified || frame.current !== null) return;
+    progressRef.current = 0;
     startedAt.current = performance.now();
     setHolding(true);
     frame.current = requestAnimationFrame(step);

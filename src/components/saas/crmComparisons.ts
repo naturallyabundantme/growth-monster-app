@@ -31,7 +31,7 @@ export const CRM_ROW_LABELS = [
 
 /** The Growth Monster column — identical in every comparison. */
 export const GROWTH_MONSTER_VALUES = [
-  "From $7/mo AUD ex GST. Every feature on every tier; email, SMS and AI billed PAYG at published rates.",
+  "From $167/mo AUD ex GST. Every feature on every tier; email, SMS and AI billed PAYG at published rates.",
   "1,500 contacts on Tester up to unlimited on Professional, with database reactivation built in.",
   "Newsletters, sequences and broadcasts included — PAYG per send, no separate email platform.",
   "Two-way SMS, missed-call textback and instant speed-to-lead included — PAYG per segment.",

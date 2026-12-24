@@ -73,7 +73,7 @@ export const GOOGLE_REVIEWS_HERO = {
       {
         label: "What it costs",
         value:
-          "Included in every app plan from $7/mo; SMS billed PAYG. Managed from $2,997/mo.",
+          "Included in every app plan from $167/mo; SMS billed PAYG. Managed from $2,997/mo.",
       },
       {
         label: "What good looks like",
@@ -182,7 +182,7 @@ export const GOOGLE_REVIEWS_OPTIONS: OptionItem[] = [
   {
     eyebrow: "Option 1 · Self-serve",
     name: "Do it yourself in the app",
-    price: "From $7/mo",
+    price: "From $167/mo",
     body: "Every SMS, email and automation feature, plus the Learning Hub and Process Resource Library with a review request template. Expert and Professional add a 1-on-1 setup session.",
     bullets: [
       "Review request template included",
@@ -256,7 +256,7 @@ export const GOOGLE_REVIEWS_FAQS: PageFaq[] = [
   },
   {
     q: "What does it cost?",
-    a: "Review requests are included on every app plan from $7/mo, with SMS billed Pay As You Go at published rates. Expert ($167) and Professional ($197) include a 1-on-1 onboarding session where we set the workflow up with you. Managed CRM, where we build and run it, is $2,997/mo for the first 90 days, then $1,997/mo.",
+    a: "Review requests are included on every app plan from $167/mo, with SMS billed Pay As You Go at published rates. Expert ($167) and Professional ($197) include a 1-on-1 onboarding session where we set the workflow up with you. Managed CRM, where we build and run it, is $2,997/mo for the first 90 days, then $1,997/mo.",
   },
 ];
 

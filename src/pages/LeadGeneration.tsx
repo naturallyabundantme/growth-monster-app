@@ -37,7 +37,7 @@ const serviceSchema = {
       priceCurrency: "AUD",
       availability: "https://schema.org/InStock",
       description:
-        "CRM, forms, funnels, booking calendar, SMS and email automation with speed-to-lead and missed call text back, from $7/mo in AUD, ex GST.",
+        "CRM, forms, funnels, booking calendar, SMS and email automation with speed-to-lead and missed call text back, from $167/mo in AUD, ex GST.",
     },
   ],
 };

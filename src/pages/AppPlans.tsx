@@ -10,7 +10,7 @@ import {
 
 const TITLE = "The Growth Monster App — CRM, Funnels, AI & Automation";
 const DESCRIPTION =
-  "One app for CRM, funnels, email, SMS, bookings, automations and AI — run by chat. Plans from $7/mo, 30-day trial on Expert and Professional.";
+  "One app for CRM, funnels, email, SMS, bookings, automations and AI — run by chat. Plans from $167/mo, 30-day trial on Expert and Professional.";
 
 const AppPlans = () => (
   <>

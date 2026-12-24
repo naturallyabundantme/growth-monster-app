@@ -74,7 +74,7 @@ export const BOOKING_SYSTEM_HERO = {
       {
         label: "What it costs",
         value:
-          "Included in every app plan from $7/mo; SMS reminders billed PAYG. Managed from $2,997/mo.",
+          "Included in every app plan from $167/mo; SMS reminders billed PAYG. Managed from $2,997/mo.",
       },
       {
         label: "Typical win",
@@ -183,7 +183,7 @@ export const BOOKING_SYSTEM_OPTIONS: OptionItem[] = [
   {
     eyebrow: "Option 1 · Self-serve",
     name: "Do it yourself in the app",
-    price: "From $7/mo",
+    price: "From $167/mo",
     body: "Every calendar, form and automation feature, plus the Learning Hub and Process Resource Library with a booking setup checklist. Expert and Professional add a 1-on-1 setup session.",
     bullets: [
       "Booking page and reminder templates included",
@@ -257,7 +257,7 @@ export const BOOKING_SYSTEM_FAQS: PageFaq[] = [
   },
   {
     q: "What does it cost?",
-    a: "Calendars, booking pages and reminders are included on every app plan from $7/mo, with SMS billed Pay As You Go at published rates. Expert ($167) and Professional ($197) include a 1-on-1 onboarding session where we configure the calendar with you. Managed CRM, where we build and run it, is $2,997/mo for the first 90 days, then $1,997/mo.",
+    a: "Calendars, booking pages and reminders are included on every app plan from $167/mo, with SMS billed Pay As You Go at published rates. Expert ($167) and Professional ($197) include a 1-on-1 onboarding session where we configure the calendar with you. Managed CRM, where we build and run it, is $2,997/mo for the first 90 days, then $1,997/mo.",
   },
 ];
 

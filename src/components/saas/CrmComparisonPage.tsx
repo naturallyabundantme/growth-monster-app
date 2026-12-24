@@ -130,7 +130,7 @@ const CompetitorSection = ({
                   Growth Monster
                 </span>
                 <span className="mt-1 block text-[11px] font-semibold text-primary">
-                  From $7/mo · AUD ex GST
+                  From $167/mo · AUD ex GST
                 </span>
               </th>
               <th
@@ -357,7 +357,7 @@ export const CrmComparisonPage = () => (
                     Service businesses that want one app
                   </td>
                   <td className="hidden px-5 py-4 text-xs font-semibold text-foreground sm:table-cell">
-                    From $7/mo (AUD)
+                    From $167/mo (AUD)
                   </td>
                   <td className="px-4 py-4 text-xs leading-relaxed text-foreground/80 sm:px-5">
                     One price, every feature — CRM, email, SMS, funnels,
@@ -505,11 +505,11 @@ export const CrmComparisonPage = () => (
                   <td className="px-4 py-4 text-xs font-semibold text-foreground sm:px-5">
                     One app, one login, one bill
                     <span className="mt-1 block text-[11px] font-bold text-primary sm:hidden">
-                      From $7/mo + PAYG
+                      From $167/mo + PAYG
                     </span>
                   </td>
                   <td className="hidden px-5 py-4 text-xs font-bold text-foreground sm:table-cell">
-                    From $7/mo + PAYG
+                    From $167/mo + PAYG
                   </td>
                   <td className="hidden px-5 py-4 text-xs font-semibold text-foreground lg:table-cell">
                     Every job above, in one place

@@ -62,7 +62,7 @@ export const CONSULTANT_HERO = {
       {
         label: "What it costs",
         value:
-          "App from $7/mo · Managed CRM from $2,997/mo · in-house build scoped on your audit · fractional CRO at $200,000+/mo.",
+          "App from $167/mo · Managed CRM from $2,997/mo · in-house build scoped on your audit · fractional CRO at $200,000+/mo.",
       },
       {
         label: "What it is not",
@@ -146,7 +146,7 @@ export const CONSULTANT_STAGE_ROWS: string[][] = [
   [
     "$1–$1,000/mo",
     "Get online and automate: forms, funnels, booking calendar",
-    "From $7/mo",
+    "From $167/mo",
     "The app",
   ],
   [
@@ -203,7 +203,7 @@ export const CONSULTANT_DIFFERENT: CardItem[] = [
   {
     icon: ClipboardCheck,
     title: "We will tell you not to hire us",
-    body: "If the free Growth Portal or a $7 plan solves it, that is the answer we give. A consultant who needs every business to become a consulting project is measuring the wrong thing.",
+    body: "If the free Growth Portal or a $167 plan solves it, that is the answer we give. A consultant who needs every business to become a consulting project is measuring the wrong thing.",
   },
 ];
 
@@ -222,7 +222,7 @@ export const CONSULTANT_FAQS: PageFaq[] = [
   },
   {
     q: "How much does a business growth consultant cost?",
-    a: "At Growth Monster it depends on your stage rather than a day rate: the app from $7/mo, Managed CRM from $2,997/mo for the first 90 days then $1,997/mo, an in-house build scoped on your audit, and fractional CRO by engagement at $200,000+/mo. The 60-minute growth audit is where the number gets specific.",
+    a: "At Growth Monster it depends on your stage rather than a day rate: the app from $167/mo, Managed CRM from $2,997/mo for the first 90 days then $1,997/mo, an in-house build scoped on your audit, and fractional CRO by engagement at $200,000+/mo. The 60-minute growth audit is where the number gets specific.",
   },
   {
     q: "How long before we see results?",
@@ -238,7 +238,7 @@ export const CONSULTANT_FAQS: PageFaq[] = [
   },
   {
     q: "What if we cannot afford a consultant yet?",
-    a: "Then do not hire one. The free Growth Portal has the templates, SOPs and training, and the app starts at $7/mo. Book the audit anyway — we will tell you what to fix first with what you already have.",
+    a: "Then do not hire one. The free Growth Portal has the templates, SOPs and training, and the app starts at $167/mo. Book the audit anyway — we will tell you what to fix first with what you already have.",
   },
 ];
 

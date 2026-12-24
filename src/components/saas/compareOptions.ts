@@ -46,9 +46,9 @@ export const COMPARE_TIERS: CompareTier[] = [
     id: "unmanaged",
     eyebrow: "Option 1 · Self-serve",
     name: "CRM unmanaged",
-    price: "From $7/mo",
+    price: "From $167/mo",
     priceNote:
-      "Tester $7 · Starter $27 · Expert $167 · Professional $197 + PAYG",
+      "Expert $167 · Professional $197 + PAYG · intro plans after opt-in",
     tagline: "You build it, you run it",
     bestFor: "An internal team or VA who will own the system",
     bullets: [
@@ -162,7 +162,7 @@ export const COMPARE_ROWS: CompareRow[] = [
   {
     label: "Investment",
     values: [
-      "From $7/mo + PAYG usage",
+      "From $167/mo + PAYG usage",
       "$2,997/mo, then $1,997/mo",
       "App plan + build scoped on your audit",
       "Free",

@@ -73,7 +73,7 @@ export const SPEED_TO_LEAD_HERO = {
       {
         label: "What it costs",
         value:
-          "Included in every app plan from $7/mo; SMS and email billed PAYG. Managed from $2,997/mo.",
+          "Included in every app plan from $167/mo; SMS and email billed PAYG. Managed from $2,997/mo.",
       },
       {
         label: "Time to live",
@@ -145,7 +145,7 @@ export const SPEED_TO_LEAD_OPTIONS: OptionItem[] = [
   {
     eyebrow: "Option 1 · Self-serve",
     name: "Do it yourself in the app",
-    price: "From $7/mo",
+    price: "From $167/mo",
     body: "Every CRM, SMS and automation feature, plus the Learning Hub and Process Resource Library to build it step by step. Expert and Professional add a 1-on-1 setup session.",
     bullets: [
       "Missed call text back and speed-to-lead templates",
@@ -215,7 +215,7 @@ export const SPEED_TO_LEAD_FAQS: PageFaq[] = [
   },
   {
     q: "How much does it cost to set up?",
-    a: "On a self-serve plan, the features are included from $7/mo and you build the workflows yourself with the Learning Hub and Process Resource Library — Expert ($167) and Professional ($197) include a 1-on-1 onboarding session where we switch the first automations on with you. If you want it built and run for you, Managed CRM starts at $2,997/mo for the first 90 days, then $1,997/mo.",
+    a: "On a self-serve plan, the features are included from $167/mo and you build the workflows yourself with the Learning Hub and Process Resource Library — Expert ($167) and Professional ($197) include a 1-on-1 onboarding session where we switch the first automations on with you. If you want it built and run for you, Managed CRM starts at $2,997/mo for the first 90 days, then $1,997/mo.",
   },
   {
     q: "How long until it is live?",

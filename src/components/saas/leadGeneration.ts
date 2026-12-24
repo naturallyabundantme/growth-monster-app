@@ -145,7 +145,7 @@ export const LEAD_GEN_COST_HEAD = [
 export const LEAD_GEN_COST_ROWS: string[][] = [
   [
     "Do it yourself in the app",
-    "From $7/mo",
+    "From $167/mo",
     "Your call — no minimum",
     "You, with the Learning Hub",
   ],

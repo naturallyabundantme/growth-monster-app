@@ -51,7 +51,7 @@ export const CRM_FOR_SERVICE_HERO = {
       {
         label: "Plans",
         value:
-          "Tester $7 · Starter $27 · Expert $167 · Professional $197 per month.",
+          "Expert $167 · Professional $197 per month, with lower-cost intro plans after a quick opt-in.",
       },
       {
         label: "Setup included",
@@ -126,14 +126,14 @@ export const CRM_FAILURES: CardItem[] = [
 export const CRM_PLAN_ROWS: string[][] = [
   [
     "Tester Intro",
-    "$7/mo",
+    "Intro pricing after opt-in",
     "1 user · 1,500 contacts",
     "Self-paced onboarding guide",
     "Just testing the waters",
   ],
   [
     "Starter Intro",
-    "$27/mo",
+    "Intro pricing after opt-in",
     "2 users · 3,000 contacts",
     "Self-paced onboarding guide",
     "Ready to start building",
@@ -169,7 +169,7 @@ export const CRM_FIT: CardItem[] = [
   {
     icon: Users,
     title: "Under $1,000 a month?",
-    body: "Start on Tester ($7) or Starter ($27). Every CRM feature is included, with a self-paced onboarding guide and the Learning Hub to build it step by step. Move up when the volume does.",
+    body: "Start on Tester or Starter — the two intro plans, whose pricing unlocks after a quick opt-in. Every CRM feature is included, with a self-paced onboarding guide and the Learning Hub to build it step by step. Move up when the volume does.",
   },
   {
     icon: ShieldCheck,
@@ -186,7 +186,7 @@ export const CRM_FIT: CardItem[] = [
 export const CRM_FOR_SERVICE_FAQS: PageFaq[] = [
   {
     q: "What is the best CRM for a small business in Australia?",
-    a: "The best CRM is the one your team will actually use, priced in the currency you earn in. For an Australian service business that usually means one system that captures enquiries, replies in seconds, chases quotes, books jobs and reports on what produced the work — with setup included rather than sold back to you as a project. That is what the Growth Monster App is: every CRM, funnel, email, SMS, booking and automation feature from $7/mo, in AUD, ex GST.",
+    a: "The best CRM is the one your team will actually use, priced in the currency you earn in. For an Australian service business that usually means one system that captures enquiries, replies in seconds, chases quotes, books jobs and reports on what produced the work — with setup included rather than sold back to you as a project. That is what the Growth Monster App is: every CRM, funnel, email, SMS, booking and automation feature from $167/mo, in AUD, ex GST.",
   },
   {
     q: "Is this built for tradies and clinics, or for sales teams?",
@@ -194,7 +194,7 @@ export const CRM_FOR_SERVICE_FAQS: PageFaq[] = [
   },
   {
     q: "How much does a CRM cost in Australia?",
-    a: "Growth Monster plans are $7 (Tester), $27 (Starter), $167 (Expert) and $197 (Professional) per month, in AUD, ex GST. Email, SMS and AI usage is billed Pay As You Go at published rates, so you only pay for what you actually send. Expert and Professional include a 1-on-1 onboarding session and a custom website build — $1,994 of setup value — and carry a 30-day free trial.",
+    a: "Growth Monster plans are $167 (Expert) and $197 (Professional) per month, in AUD, ex GST, with lower-cost Tester and Starter intro plans unlocked after a quick opt-in. Email, SMS and AI usage is billed Pay As You Go at published rates, so you only pay for what you actually send. Expert and Professional include a 1-on-1 onboarding session and a custom website build — $1,994 of setup value — and carry a 30-day free trial.",
   },
   {
     q: "Do I need to be technical to use it?",

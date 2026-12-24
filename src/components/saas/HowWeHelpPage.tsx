@@ -24,7 +24,7 @@ export const HowWeHelpPage = () => (
             {[
               {
                 label: "Run it yourself",
-                body: "Self-serve app plans from $7/mo. You build and run it, with the Learning Hub, Process Resource Library and 24/7 support portal.",
+                body: "Self-serve app plans from $167/mo, with lower-cost intro plans after a quick opt-in. You build and run it, with the Learning Hub, Process Resource Library and 24/7 support portal.",
                 href: "/app#pricing",
                 cta: "See the app plans",
               },

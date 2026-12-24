@@ -84,7 +84,7 @@ const CompareCrm = () => (
               name: "Is Growth Monster cheaper than Pipedrive or Zoho?",
               acceptedAnswer: {
                 "@type": "Answer",
-                text: "Growth Monster starts at $7/mo AUD ex GST, which is below the entry price of most per-seat CRMs. Pipedrive starts around $24/user/mo and Zoho around $20/user/mo in USD, and both need separate tools for SMS, funnels and bookings.",
+                text: "Growth Monster starts at $167/mo AUD ex GST, which is below the entry price of most per-seat CRMs once you add the tools it replaces. Pipedrive starts around $24/user/mo and Zoho around $20/user/mo in USD, and both need separate tools for SMS, funnels and bookings.",
               },
             },
             {

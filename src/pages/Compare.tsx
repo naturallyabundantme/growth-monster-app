@@ -5,7 +5,7 @@ import { DEFAULT_OG_IMAGE, webPageSchema } from "@/lib/seo";
 
 const TITLE = "Compare Your Options — Growth Monster";
 const DESCRIPTION =
-  "Four ways to run your growth: self-serve CRM from $7/mo, Managed CRM from $2,997/mo, a build inside your business, or the free portal.";
+  "Four ways to run your growth: self-serve CRM from $167/mo, Managed CRM from $2,997/mo, a build inside your business, or the free portal.";
 
 const Compare = () => (
   <>
@@ -49,7 +49,7 @@ const Compare = () => (
               name: "What is the difference between CRM unmanaged and Managed CRM?",
               acceptedAnswer: {
                 "@type": "Answer",
-                text: "On the unmanaged self-serve plans you build and run the system yourself, from $7/mo plus Pay As You Go usage. With Managed CRM we build, launch and run the whole lead-to-booked-job engine for you — $2,997/mo for the first 90 days, then $1,997/mo.",
+                text: "On the unmanaged self-serve plans you build and run the system yourself, from $167/mo plus Pay As You Go usage. With Managed CRM we build, launch and run the whole lead-to-booked-job engine for you — $2,997/mo for the first 90 days, then $1,997/mo.",
               },
             },
             {

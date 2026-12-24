@@ -81,9 +81,9 @@ export const ASCENSION_STAGES: AscensionStage[] = [
       "You have your first customers, but the business lives in your head, a notebook and a phone. Nothing is tracked, so you cannot tell what actually produced the work.",
     help: "Growth Monster App",
     helpDetail:
-      "Forms, websites, funnels and a booking calendar plus so much more: the app takes you online and puts the basics on rails — CRM, speed-to-lead follow-up and tracking that shows what is producing work. Tester ($7) or Starter ($27), self-paced onboarding, no lock-in.",
-    price: "From $7/mo",
-    priceNote: "Tester $7 · Starter $27 + PAYG usage",
+      "Forms, websites, funnels and a booking calendar plus so much more: the app takes you online and puts the basics on rails — CRM, speed-to-lead follow-up and tracking that shows what is producing work. Tester or Starter intro plans (pricing unlocks after a quick opt-in), self-paced onboarding, no lock-in.",
+    price: "From $167/mo",
+    priceNote: "Expert $167 · Professional $197 + PAYG usage",
     bullets: [
       "Forms, websites, funnels and booking calendar",
       "CRM with automatic speed-to-lead follow-up",
@@ -243,11 +243,11 @@ export const HOME_FAQS: { q: string; a: string }[] = [
   },
   {
     q: "How do I know which level of help is right for me?",
-    a: "It comes down to two things: what the business is doing each month, and how much of the work you want to keep doing yourself. Under $1,000/mo you start free in the Growth Portal, and the app from $7/mo takes you online, automating and tracking your performance. At $1,000–$10,000/mo you run the app with coaching on the $197 plan. At $10,000–$50,000/mo we take marketing off your plate and run it for you. Above that we buy the pipeline with ads, build the system inside your business, or put a fractional CRO in the room. You move up when the business needs it, not when a contract renews.",
+    a: "It comes down to two things: what the business is doing each month, and how much of the work you want to keep doing yourself. Under $1,000/mo you start free in the Growth Portal, and the app from $167/mo takes you online, automating and tracking your performance. At $1,000–$10,000/mo you run the app with coaching on the $197 plan. At $10,000–$50,000/mo we take marketing off your plate and run it for you. Above that we buy the pipeline with ads, build the system inside your business, or put a fractional CRO in the room. You move up when the business needs it, not when a contract renews.",
   },
   {
     q: "Do I have to buy software to work with you?",
-    a: "No. You can start free in the Growth Portal with our templates, SOPs and training, and never pay us a cent. If you want the engine, the Growth Monster App plans start at $7/mo. If you want us to do the work, Managed CRM starts at $2,997/mo for the first 90 days. The audit tells you which one genuinely fits.",
+    a: "No. You can start free in the Growth Portal with our templates, SOPs and training, and never pay us a cent. If you want the engine, the Growth Monster App plans start at $167/mo, with lower-cost intro plans unlocked after a quick opt-in. If you want us to do the work, Managed CRM starts at $2,997/mo for the first 90 days. The audit tells you which one genuinely fits.",
   },
   {
     q: "How is this different from hiring an agency?",

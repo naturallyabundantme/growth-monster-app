@@ -63,7 +63,7 @@ export const MORE_CLIENTS_HERO = {
       {
         label: "What it costs",
         value:
-          "Nothing to start. The app is from $7/mo; managed help starts at $2,997/mo.",
+          "Nothing to start. The app is from $167/mo; managed help starts at $2,997/mo.",
       },
       {
         label: "Time to first result",
@@ -184,7 +184,7 @@ export const MORE_CLIENTS_OPTIONS: OptionItem[] = [
   {
     eyebrow: "Option 2 · Self-serve",
     name: "Growth Monster App",
-    price: "From $7/mo",
+    price: "From $167/mo",
     body: "The system underneath: CRM, booking calendar, forms, funnels, review requests, SMS and email automation. You build it with the Learning Hub — Expert and Professional add a 1-on-1 setup session.",
     bullets: [
       "Booking calendar, forms and funnels",

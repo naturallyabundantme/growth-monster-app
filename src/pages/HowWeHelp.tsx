@@ -7,7 +7,7 @@ const PATH = "/how-we-help";
 const HELP_FAQS = [
   {
     q: "What fits a business under $1,000 a month?",
-    a: "Start free in the Growth Portal with our templates, SOPs and training. Once revenue is coming in, the Growth Monster App from $7/mo takes you online, automating and tracking your performance.",
+    a: "Start free in the Growth Portal with our templates, SOPs and training. Once revenue is coming in, the Growth Monster App from $167/mo takes you online, automating and tracking your performance.",
   },
   {
     q: "What fits a business between $1,000 and $10,000 a month?",

@@ -4,7 +4,7 @@ import type { LucideIcon } from "lucide-react";
 /**
  * The fractional CRO offer. It is deliberately quarantined on its own page:
  * it is only sold at $200,000+/mo revenue, so it must never lead the homepage
- * or be read as the commercial model for the $7–$197 app plans.
+ * or be read as the commercial model for the $167–$197 app plans.
  */
 
 export const CRO_INTRO =

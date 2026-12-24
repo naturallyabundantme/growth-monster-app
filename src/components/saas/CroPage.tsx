@@ -21,7 +21,7 @@ import {
 
 /**
  * Fractional CRO — the $200,000+/mo offer, on its own page so the commercial
- * model is never confused with the $7–$197 app plans. Linked from the final
+ * model is never confused with the $167–$197 app plans. Linked from the final
  * stage of the homepage ladder and the footer, never from the hero.
  */
 export const CroPage = () => (

@@ -67,7 +67,7 @@ export const CONSISTENT_LEADS_HERO = {
       {
         label: "What it costs",
         value:
-          "Free to start in the Growth Portal. The app is from $7/mo. Managed lead generation is +$2,000/mo plus ad spend.",
+          "Free to start in the Growth Portal. The app is from $167/mo. Managed lead generation is +$2,000/mo plus ad spend.",
       },
       {
         label: "How long it takes",
@@ -182,7 +182,7 @@ export const CONSISTENT_LEADS_OPTIONS: OptionItem[] = [
   {
     eyebrow: "Option 2 · Self-serve",
     name: "Growth Monster App",
-    price: "From $7/mo",
+    price: "From $167/mo",
     body: "The capture and follow-up engine: CRM, forms, funnels, booking calendar, SMS and email automation, with reporting on what each source produced.",
     bullets: [
       "One pipeline with the source attached",

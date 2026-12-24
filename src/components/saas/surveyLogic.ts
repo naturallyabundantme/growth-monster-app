@@ -307,7 +307,7 @@ export const STEPS: SurveyStep[] = [
     id: "budget",
     title: "What monthly investment feels right?",
     subtitle:
-      "Managed starts at $2,997/mo for the first 90 days, then $1,997/mo. Self-serve starts at $7/mo. All pricing in AUD, ex GST.",
+      "Managed starts at $2,997/mo for the first 90 days, then $1,997/mo. Self-serve starts at $167/mo, with lower-cost intro plans after a quick opt-in. All pricing in AUD, ex GST.",
     choices: [
       {
         label: "Under $500",

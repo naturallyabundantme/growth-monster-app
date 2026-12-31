@@ -1,4 +1,8 @@
-import { GROWTH_AUDIT_LINK, MANAGED_CRM_PROPOSAL_LINK } from "./data";
+import {
+  LEADERSHIP_COACHING_LINK,
+  LEAD_GEN_PROPOSAL_LINK,
+  MANAGED_CRM_PROPOSAL_LINK,
+} from "./data";
 import { LEADERSHIP_COACHING } from "./leadershipCoaching";
 import { LEAD_GEN_OFFER } from "./leadGenOffer";
 
@@ -62,9 +66,8 @@ export const ADDON_COMPARISON_COLUMNS: AddOnComparisonColumn[] = [
     worksWith:
       "Runs alongside Reduce Marketing Overwhelm — paid leads without a follow-up engine just get wasted",
     cta: {
-      label: "Book a demo",
-      href: GROWTH_AUDIT_LINK,
-      external: true,
+      label: "See the full proposal",
+      href: LEAD_GEN_PROPOSAL_LINK,
     },
   },
   {
@@ -80,9 +83,8 @@ export const ADDON_COMPARISON_COLUMNS: AddOnComparisonColumn[] = [
     worksWith:
       "Any app plan, and it pairs naturally with Reduce Marketing Overwhelm — the system runs, the people run it better",
     cta: {
-      label: "Book a demo",
-      href: GROWTH_AUDIT_LINK,
-      external: true,
+      label: "See the full proposal",
+      href: LEADERSHIP_COACHING_LINK,
     },
   },
 ];

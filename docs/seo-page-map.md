@@ -77,4 +77,25 @@ money pages and each money page links back to one guide.
 - 800–1,200 words per guide, one primary term, one CTA block, breadcrumbs.
 - Footer gets a **Guides** column listing all 10 once wave 2 ships.
 - Never target the same term on two URLs; guides link to money pages, money pages link back to one guide.
-- Pricing pages always state AUD, ex GST, and that setup is included — that is the differentiator against US-priced tools.
+- Pricing pages always state AUD (no GST is added) and that setup is included — that is the differentiator against US-priced tools.
+
+## Wave 5 — add-on proposals (built 31 Dec 2026)
+
+Each add-on now has its own full proposal page, so the add-on detail can rank
+instead of hiding inside `/managed-crm`. One primary term per page, no overlap
+with the wave 1–4 pages.
+
+| URL | Primary term | Secondary | Schema | Links to |
+|---|---|---|---|---|
+| `/consistent-lead-flow` | facebook ads management australia | google ads management australia, meta ads agency | `Service` + `Offer` + `FAQPage` + `BreadcrumbList` | `/managed-crm`, `/lead-generation`, `/quote-follow-up`, `/speed-to-lead` |
+| `/leadership-performance-coaching` | business coaching for business owners | leadership coaching australia, accountability coaching | `Service` + `Offer` + `FAQPage` + `BreadcrumbList` | `/managed-crm`, `/business-growth-consultant`, `/how-we-help` |
+
+- `/managed-crm` is retargeted to **managed crm australia** so it no longer
+  competes with `/crm-pricing-australia` (crm pricing australia) or
+  `/crm-for-service-businesses` (crm for service businesses).
+- `/lead-generation` keeps the informational intent (lead generation for service
+  businesses); `/consistent-lead-flow` takes the commercial ads-management intent.
+- `/business-growth-consultant` keeps the consultant intent;
+  `/leadership-performance-coaching` takes the coaching intent.
+- Footer "Add-ons" column lists both pages; the add-on comparison table on the
+  homepage and `/managed-crm` links each column to its proposal page.

@@ -104,6 +104,8 @@ Registered charities use the app free, including onboarding, training and suppor
 - [Suitability quiz](https://growthmonster.app/diagnostic): twelve questions on growth stage, speed to lead, database and bottleneck, instant plan recommendation.
 - [Managed vs self-serve check](https://growthmonster.app/survey): nine questions routing to Reduce Marketing Overwhelm or the self-serve plans.
 - [Reduce Marketing Overwhelm](https://growthmonster.app/managed-crm): the three-phase proposal, inclusions, add-ons and side-by-side comparison.
+- [Consistent Lead Flow — managed Meta ads](https://growthmonster.app/consistent-lead-flow): the full proposal — what is included, the $2,997 → $1,997 ladder, ad spend floors, entry ads versus the full engine, and who it is not for.
+- [Leadership Performance Coaching](https://growthmonster.app/leadership-performance-coaching): the full proposal — what each session covers, the per-leader ladder, and what is not included.
 - [Build it in-house](https://growthmonster.app/build-in-house): the done-with-you growth system build.
 - [Fractional CRO](https://growthmonster.app/cro): the $200,000+/mo revenue offer — revenue ownership, forecasting and pipeline audits.
 - [Compare all four options](https://growthmonster.app/compare): self-serve, managed, built for you, free portal.

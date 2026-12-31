@@ -25,6 +25,8 @@ import QuoteFollowUp from "./pages/QuoteFollowUp";
 import GoogleReviewsAutomation from "./pages/GoogleReviewsAutomation";
 import BookingSystem from "./pages/BookingSystem";
 import BusinessGrowthConsultant from "./pages/BusinessGrowthConsultant";
+import ConsistentLeadFlow from "./pages/ConsistentLeadFlow";
+import LeadershipCoaching from "./pages/LeadershipCoaching";
 import HowWeHelp from "./pages/HowWeHelp";
 import BrandKit from "./pages/BrandKit";
 import Privacy from "./pages/Privacy";
@@ -85,6 +87,14 @@ const App = () => (
           <Route
             path="/business-growth-consultant"
             element={<BusinessGrowthConsultant />}
+          />
+          <Route
+            path="/consistent-lead-flow"
+            element={<ConsistentLeadFlow />}
+          />
+          <Route
+            path="/leadership-performance-coaching"
+            element={<LeadershipCoaching />}
           />
           <Route path="/how-we-help" element={<HowWeHelp />} />
           <Route path="/brand-kit" element={<BrandKit />} />

@@ -3,9 +3,9 @@ import ManagedCrmProposalPage from "@/components/saas/ManagedCrmProposalPage";
 import { WAVING_MONSTER } from "@/components/saas/data";
 import { DEFAULT_OG_IMAGE, webPageSchema } from "@/lib/seo";
 
-const TITLE = "Managed CRM & Growth Systems — Growth Monster";
+const TITLE = "Managed CRM Australia | Reduce Marketing Overwhelm";
 const DESCRIPTION =
-  "We build, launch and manage your lead-to-booked-job engine: CRM, speed-to-lead SMS, newsletters and reactivation. From $1,997/mo.";
+  "Managed CRM and marketing automation in Australia: we build, launch and run your lead-to-booked-job engine. $2,997/mo for 90 days, then $1,997/mo.";
 
 const ManagedCrm = () => (
   <>

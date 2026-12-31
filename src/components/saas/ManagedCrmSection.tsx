@@ -5,6 +5,7 @@ import {
   GROWTH_AUDIT_LINK,
   GROWTH_AUDIT_NOTE,
   IN_HOUSE_LINK,
+  LEAD_GEN_PROPOSAL_LINK,
   MANAGED_CRM_NOTE,
   MANAGED_CRM_OFFERS,
   MANAGED_CRM_PROPOSAL_LINK,
@@ -133,15 +134,24 @@ export const ManagedCrmSection = () => {
                       }`}
                     />
                   </Button>
-                  <a
-                    href={GROWTH_AUDIT_LINK}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-3 flex items-center justify-center gap-1.5 text-sm font-bold text-primary hover:underline"
-                  >
-                    Book a demo
-                    <ArrowRight className="h-4 w-4" />
-                  </a>
+                  <div className="mt-3 flex flex-col items-center gap-2 sm:flex-row sm:justify-center sm:gap-5">
+                    <a
+                      href={LEAD_GEN_PROPOSAL_LINK}
+                      className="flex items-center gap-1.5 text-sm font-bold text-primary hover:underline"
+                    >
+                      See the full proposal
+                      <ArrowRight className="h-4 w-4" />
+                    </a>
+                    <a
+                      href={GROWTH_AUDIT_LINK}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-1.5 text-sm font-bold text-primary hover:underline"
+                    >
+                      Book a demo
+                      <ArrowRight className="h-4 w-4" />
+                    </a>
+                  </div>
                 </div>
               ) : (
                 <Button

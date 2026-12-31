@@ -36,6 +36,8 @@ const PRODUCT_LINKS = [
   ["What fits at each stage", "/how-we-help"],
   ["Ways to work with us", "/#options"],
   ["Reduce marketing overwhelm", "/managed-crm"],
+  ["Consistent Lead Flow (Meta ads)", "/consistent-lead-flow"],
+  ["Leadership performance coaching", "/leadership-performance-coaching"],
   ["Compare all four options", "/compare"],
   ["Build it in-house", "/build-in-house"],
   ["Fractional CRO ($200k+/mo)", "/cro"],

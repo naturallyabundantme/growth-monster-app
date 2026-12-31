@@ -135,6 +135,8 @@ export const GROWTH_AUDIT_LINK = BOOK_DEMO_LINK;
 
 /** The full managed CRM proposal page. */
 export const MANAGED_CRM_PROPOSAL_LINK = "/managed-crm";
+export const LEAD_GEN_PROPOSAL_LINK = "/consistent-lead-flow";
+export const LEADERSHIP_COACHING_LINK = "/leadership-performance-coaching";
 
 export const MANAGED_CRM_OFFERS = [
   {

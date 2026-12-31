@@ -1,5 +1,5 @@
 import { CircleCheck, Users } from "lucide-react";
-import { GROWTH_AUDIT_LINK } from "./data";
+import { GROWTH_AUDIT_LINK, LEADERSHIP_COACHING_LINK } from "./data";
 import { LEADERSHIP_COACHING } from "./leadershipCoaching";
 
 /**
@@ -60,7 +60,15 @@ export const LeadershipCoachingCard = ({
         className="font-semibold text-primary underline decoration-dotted underline-offset-2 hover:decoration-solid"
       >
         Book a demo
+      </a>{" "}
+      or{" "}
+      <a
+        href={LEADERSHIP_COACHING_LINK}
+        className="font-semibold text-primary underline decoration-dotted underline-offset-2 hover:decoration-solid"
+      >
+        see the full proposal
       </a>
+      .
     </p>
   </div>
 );

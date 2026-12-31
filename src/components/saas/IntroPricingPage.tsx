@@ -170,15 +170,15 @@ const IntroPricingPage = () => {
             <GrowthPortalCard className="mx-auto mt-8 max-w-4xl" />
 
             <p className="mx-auto mt-4 max-w-4xl text-center text-sm leading-relaxed text-muted-foreground">
-              Want the strategy layer on top?{" "}
+              Want more than the app?{" "}
               <SectionLink
                 href="/#managed-crm"
                 className="font-bold text-primary underline decoration-dotted underline-offset-2 hover:decoration-solid"
               >
                 See the optional add-ons
               </SectionLink>{" "}
-              — Growth + Strategy Upgrade (+$1,000/mo), Reduce Marketing
-              Overwhelm and Consistent Lead Flow.
+              — Reduce Marketing Overwhelm, Consistent Lead Flow and Leadership
+              Performance Coaching.
             </p>
 
             <div className="mx-auto mt-10 flex max-w-4xl flex-col items-center justify-between gap-4 rounded-2xl border border-border/60 bg-muted/50 p-6 sm:flex-row">

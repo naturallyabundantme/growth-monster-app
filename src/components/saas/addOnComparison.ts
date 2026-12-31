@@ -1,10 +1,9 @@
 import { GROWTH_AUDIT_LINK, MANAGED_CRM_PROPOSAL_LINK } from "./data";
-import { GROWTH_ADDON } from "./growthAddon";
 import { LEADERSHIP_COACHING } from "./leadershipCoaching";
 import { LEAD_GEN_OFFER } from "./leadGenOffer";
 
 /**
- * The four paid add-ons, side by side: price, what is included and who each
+ * The three paid add-ons, side by side: price, what is included and who each
  * one is actually for. Composed from the single-source offer data so the table
  * can never drift from the cards above it.
  */
@@ -23,23 +22,6 @@ export type AddOnComparisonColumn = {
 
 export const ADDON_COMPARISON_COLUMNS: AddOnComparisonColumn[] = [
   {
-    id: "growth-strategy",
-    name: GROWTH_ADDON.name,
-    price: GROWTH_ADDON.price,
-    billing: "Monthly, on top of any app plan",
-    badge: "Strategy layer",
-    included: GROWTH_ADDON.bullets,
-    bestFor:
-      "You have the system — or the team — and want the thinking: what to fix next, what to double down on, and the reporting to prove it.",
-    worksWith:
-      "Any Growth Monster App plan, on its own or alongside Reduce Marketing Overwhelm",
-    cta: {
-      label: "Book a demo",
-      href: GROWTH_AUDIT_LINK,
-      external: true,
-    },
-  },
-  {
     id: "managed",
     name: "Reduce Marketing Overwhelm",
     price: "$2,997/mo",
@@ -56,7 +38,7 @@ export const ADDON_COMPARISON_COLUMNS: AddOnComparisonColumn[] = [
     bestFor:
       "You want the whole lead-to-booked-job engine built, launched and run for you — no internal ops team, no software to babysit.",
     worksWith:
-      "Stands alone as a managed service; Consistent Lead Flow and Growth + Strategy sit on top of it",
+      "Stands alone as a managed service; Consistent Lead Flow and Leadership Performance Coaching sit on top of it",
     cta: {
       label: "See the full proposal",
       href: MANAGED_CRM_PROPOSAL_LINK,
@@ -106,4 +88,4 @@ export const ADDON_COMPARISON_COLUMNS: AddOnComparisonColumn[] = [
 ];
 
 export const ADDON_COMPARISON_NOTE =
-  "All four are priced in AUD, separately from your app subscription. Nothing is added to your account without a signed scope after a demo call.";
+  "All three are priced in AUD, separately from your app subscription. Nothing is added to your account without a signed scope after a demo call.";

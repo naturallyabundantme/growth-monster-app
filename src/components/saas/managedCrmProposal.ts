@@ -13,7 +13,6 @@ import {
   Rocket,
   ShieldCheck,
   Star,
-  TrendingUp,
   Users,
   Zap,
 } from "lucide-react";
@@ -264,19 +263,6 @@ export const PROPOSAL_FAIR_USE_NOTE =
   "Large one-off database blasts above the 1,500 SMS segment allowance are approved in advance and billed at cost.";
 
 export const PROPOSAL_ADDONS = [
-  {
-    icon: TrendingUp,
-    name: "Growth + Strategy Upgrade",
-    price: "+$1,000/mo",
-    tagline: "Higher-level strategy",
-    desc: "For businesses that want the thinking, not just the running of the machine.",
-    bullets: [
-      "1x monthly 1-on-1 growth session (45–60 min)",
-      "Custom dashboards & reporting — performance and ROI",
-      "Pipeline conversion audits with recommendations",
-      "Priority workflow tweaks",
-    ],
-  },
   {
     icon: Megaphone,
     name: "Meta Ads Management",

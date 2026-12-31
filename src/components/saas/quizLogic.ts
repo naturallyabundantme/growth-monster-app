@@ -60,11 +60,6 @@ export const SOLUTION_COPY: Record<
     headline: "You need the engine and more enquiries",
     body: "Your answers point to the managed engine plus active lead generation: build the follow-up machine first, then feed it with Meta campaigns. Both are quoted together after a demo call, so you never pay for leads your follow-up cannot handle.",
   },
-  strategy: {
-    label: "App plan + Growth + Strategy",
-    headline: "You want the system and the thinking",
-    body: "Your answers point to the app plus the strategy layer: you will run the platform, but the gap is knowing what to fix next and proving it with reporting. The Growth + Strategy upgrade adds a monthly 1-on-1 growth session, custom dashboards and reporting, and pipeline conversion audits with recommendations.",
-  },
   inhouse: {
     label: "Build it in-house — done with you",
     headline: "You want to own the machine",
@@ -86,7 +81,6 @@ export const SOLUTION_COPY: Record<
 const SOLUTION_ORDER: SolutionId[] = [
   "leadgen",
   "managed",
-  "strategy",
   "inhouse",
   "selfserve",
   "portal",
@@ -112,11 +106,10 @@ export type QuizResult = {
 };
 
 /**
- * Scores the answers against six possible solutions, then applies the hard
+ * Scores the answers against five possible solutions, then applies the hard
  * constraints that decide what is genuinely available: managed needs a managed
- * budget, an in-house build needs people to run it, and strategy needs a plan
- * underneath it. Growth stage is read back separately so the visitor can see
- * where they sit and what fits there.
+ * budget, and an in-house build needs people to run it. Growth stage is read
+ * back separately so the visitor can see where they sit and what fits there.
  */
 export const scoreQuiz = (answers: Record<string, number>): QuizResult => {
   const planScores: Record<PlanId, number> = {
@@ -129,7 +122,6 @@ export const scoreQuiz = (answers: Record<string, number>): QuizResult => {
   const solutionScores: Record<SolutionId, number> = {
     managed: 0,
     leadgen: 0,
-    strategy: 0,
     inhouse: 0,
     selfserve: 0,
     portal: 0,
@@ -178,7 +170,6 @@ export const scoreQuiz = (answers: Record<string, number>): QuizResult => {
   const eligible: Record<SolutionId, boolean> = {
     managed: budgetHigh,
     leadgen: budgetHigh,
-    strategy: solutionScores.selfserve >= 2,
     inhouse: hasTeam,
     selfserve: true,
     portal: true,
@@ -219,14 +210,7 @@ export const scoreQuiz = (answers: Record<string, number>): QuizResult => {
     solution = "selfserve";
   }
 
-  /* Pain adds the strategy layer on top of a self-serve plan. */
-  if (
-    solution === "selfserve" &&
-    solutionScores.strategy >= 3 &&
-    answers.help === 2
-  ) {
-    solution = "strategy";
-  }
+  /* Nothing else to re-route: the app plan carries the coaching. */
 
   /* Stage honesty: the free portal is a start, not a destination, once there is
      real revenue on the table. */
@@ -237,11 +221,7 @@ export const scoreQuiz = (answers: Record<string, number>): QuizResult => {
   }
 
   /* Stage honesty: past $50k/mo, most owners hand the running over. */
-  if (
-    stage &&
-    stageIndex >= 4 &&
-    (solution === "selfserve" || solution === "strategy")
-  ) {
+  if (stage && stageIndex >= 4 && solution === "selfserve") {
     notes.push(
       `At ${stage.range} most businesses this size hand the running of it over. Worth a demo call before you commit to running it yourself — the demo carries no obligation either way.`,
     );

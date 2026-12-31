@@ -3,8 +3,8 @@ import { GROWTH_PORTAL_OFFER_LINK } from "./portalLinks";
 
 /**
  * The free Growth Portal offer — templates, SOPs, training and a place to ask
- * questions, with no plan required. Sits where the paid Growth + Strategy
- * add-on used to, so the first thing beside the plans is something free.
+ * questions, with no plan required. The first thing beside the plans is
+ * something free.
  */
 export const GrowthPortalCard = ({
   className = "",

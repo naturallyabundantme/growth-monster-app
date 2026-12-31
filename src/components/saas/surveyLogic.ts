@@ -11,7 +11,7 @@
  */
 
 export type RouteId = "managed" | "selfserve";
-export type AddOnSignal = "strategy" | "meta";
+export type AddOnSignal = "meta" | "coaching";
 
 export interface Choice {
   label: string;
@@ -130,6 +130,7 @@ export const STEPS: SurveyStep[] = [
         managed: 1,
         selfserve: 3,
         reason: "A team of 6–20 with people who can run the pipeline",
+        addOn: "coaching",
       },
       {
         label: "More than 20",
@@ -241,7 +242,6 @@ export const STEPS: SurveyStep[] = [
         managed: 1,
         selfserve: 3,
         reason: "No visibility into what is working",
-        addOn: "strategy",
       },
       {
         label: "No time or team to build and run it",

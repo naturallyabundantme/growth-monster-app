@@ -10,7 +10,6 @@ import {
   MANAGED_CRM_PROPOSAL_LINK,
 } from "./data";
 import { PROPOSAL_PHASES } from "./managedCrmProposal";
-import { GrowthAddonCard } from "./GrowthAddonCard";
 import { LeadershipCoachingCard } from "./LeadershipCoachingCard";
 import { LeadGenDetails } from "./LeadGenDetails";
 import { AddOnComparison } from "./AddOnComparison";
@@ -18,8 +17,8 @@ import { AddOnComparison } from "./AddOnComparison";
 /**
  * The done-for-you side of the business: managed CRM and the lead generation
  * add-on, both quoted separately from the app subscription, both gated behind a
- * demo call so nobody buys a service that does not fit. The paid Growth +
- * Strategy add-on lives here too, with the other add-ons.
+ * demo call so nobody buys a service that does not fit. Leadership coaching
+ * lives here too, with the other add-ons.
  */
 export const ManagedCrmSection = () => {
   const [leadGenOpen, setLeadGenOpen] = useState(false);
@@ -171,25 +170,22 @@ export const ManagedCrmSection = () => {
           </div>
         )}
 
-        {/* Paid add-ons — strategy and leadership coaching, kept together */}
+        {/* Paid add-on — leadership coaching for the people running it */}
         <div className="mt-10">
           <div className="mb-4 flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
             <div>
               <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-primary">
-                Optional add-ons
+                Optional add-on
               </p>
               <h3 className="mt-2 text-xl font-extrabold tracking-tight text-foreground">
-                Add strategy or leadership coaching to any plan
+                Add leadership coaching to any plan
               </h3>
             </div>
             <p className="text-xs font-semibold text-muted-foreground">
               Priced separately, on top of your subscription
             </p>
           </div>
-          <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
-            <GrowthAddonCard />
-            <LeadershipCoachingCard />
-          </div>
+          <LeadershipCoachingCard />
         </div>
 
         <AddOnComparison className="mt-12" />

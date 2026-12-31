@@ -224,7 +224,7 @@ export const SuitabilitySurvey = () => {
               </h2>
               <div className="mt-4 space-y-3">
                 {PROPOSAL_ADDONS.map((addOn, i) => {
-                  const signal = (i === 0 ? "strategy" : "meta") as AddOnSignal;
+                  const signal = (i === 0 ? "meta" : "coaching") as AddOnSignal;
                   const featured = result.addOns.includes(signal);
                   return (
                     <div

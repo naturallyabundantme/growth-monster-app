@@ -258,9 +258,8 @@ export const ManagedCrmProposalPage = () => (
               <span className="italic text-primary">more</span>
             </h2>
             <p className="mx-auto max-w-3xl text-lg leading-relaxed text-muted-foreground">
-              Add higher-level strategy, active lead generation or leadership
-              coaching whenever you are ready — they all sit on top of your
-              managed core.
+              Add active lead generation or leadership coaching whenever you are
+              ready — both sit on top of your managed core.
             </p>
           </div>
 

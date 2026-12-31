@@ -3,11 +3,11 @@ import type { AddOnId } from "./AddOnServices";
 export type PlanId = "tester" | "starter" | "professional" | "expert";
 
 /**
- * The six things someone can actually buy or use. The quiz's real output is a
+ * The five things someone can actually buy or use. The quiz's real output is a
  * solution, not a plan tier: the plan only matters once self-serve wins.
  */
 export type SolutionId =
-  "managed" | "leadgen" | "strategy" | "inhouse" | "selfserve" | "portal";
+  "managed" | "leadgen" | "inhouse" | "selfserve" | "portal";
 
 export interface AnswerOption {
   label: string;
@@ -61,14 +61,14 @@ export const QUESTIONS: Question[] = [
         label: "Business development manager",
         hint: "You are measured on pipeline",
         scores: { expert: 2, professional: 1 },
-        solutions: { selfserve: 2, strategy: 1 },
+        solutions: { selfserve: 2 },
         fit: 2,
       },
       {
         label: "Marketing manager",
         hint: "You need to prove campaign return",
         scores: { expert: 2, professional: 1 },
-        solutions: { selfserve: 2, strategy: 1 },
+        solutions: { selfserve: 2 },
         fit: 2,
       },
       {
@@ -107,7 +107,7 @@ export const QUESTIONS: Question[] = [
         label: "$1,000 – $10,000/mo",
         hint: "Real demand, but it leaks",
         scores: { starter: 2, professional: 2, expert: 1 },
-        solutions: { selfserve: 3, strategy: 1 },
+        solutions: { selfserve: 3 },
         stage: "stage-10k",
         fit: 3,
       },
@@ -133,7 +133,7 @@ export const QUESTIONS: Question[] = [
         label: "$100,000 – $200,000/mo",
         hint: "Growth depends on systems your team can run",
         scores: { professional: 3, expert: 2 },
-        solutions: { inhouse: 3, strategy: 1 },
+        solutions: { inhouse: 3 },
         stage: "stage-100k-200k",
         fit: 2,
       },
@@ -141,7 +141,7 @@ export const QUESTIONS: Question[] = [
         label: "$200,000+/mo",
         hint: "Marketing, sales and retention need one owner",
         scores: { professional: 3 },
-        solutions: { inhouse: 2, strategy: 3 },
+        solutions: { inhouse: 2 },
         stage: "stage-200k-plus",
         fit: 1,
       },
@@ -167,13 +167,13 @@ export const QUESTIONS: Question[] = [
       {
         label: "6 – 20 people",
         scores: { expert: 3 },
-        solutions: { selfserve: 2, inhouse: 2, strategy: 1 },
+        solutions: { selfserve: 2, inhouse: 2 },
         fit: 2,
       },
       {
         label: "More than 20",
         scores: { professional: 3, expert: 1 },
-        solutions: { selfserve: 1, inhouse: 3, strategy: 1 },
+        solutions: { selfserve: 1, inhouse: 3 },
         fit: 2,
       },
     ],
@@ -194,7 +194,7 @@ export const QUESTIONS: Question[] = [
         label: "A patchwork of 5+ tools",
         hint: "They do not talk to each other",
         scores: { expert: 3 },
-        solutions: { selfserve: 3, strategy: 1 },
+        solutions: { selfserve: 3 },
         fit: 3,
       },
       {
@@ -206,7 +206,7 @@ export const QUESTIONS: Question[] = [
       {
         label: "Mostly automated already",
         scores: { professional: 3 },
-        solutions: { selfserve: 2, strategy: 2 },
+        solutions: { selfserve: 2 },
         fit: 1,
       },
     ],
@@ -222,7 +222,7 @@ export const QUESTIONS: Question[] = [
         label: "Within 5 minutes",
         hint: "Automated, or someone watching the inbox",
         scores: { expert: 2, professional: 2 },
-        solutions: { selfserve: 2, strategy: 1 },
+        solutions: { selfserve: 2 },
         fit: 2,
       },
       {
@@ -251,7 +251,7 @@ export const QUESTIONS: Question[] = [
         label: "We do not know",
         hint: "Nobody measures it",
         scores: { expert: 2 },
-        solutions: { managed: 2, selfserve: 1, strategy: 1 },
+        solutions: { managed: 2, selfserve: 1 },
         fit: 2,
       },
     ],
@@ -327,7 +327,7 @@ export const QUESTIONS: Question[] = [
       {
         label: "No visibility into what is working",
         scores: { expert: 2, professional: 2 },
-        solutions: { strategy: 3, selfserve: 1 },
+        solutions: { selfserve: 1 },
         fit: 3,
       },
       {
@@ -410,19 +410,19 @@ export const QUESTIONS: Question[] = [
       {
         label: "$200 – $500",
         scores: { expert: 2, professional: 1 },
-        solutions: { selfserve: 3, strategy: 1 },
+        solutions: { selfserve: 3 },
         fit: 2,
       },
       {
         label: "$500 – $1,000",
         scores: { expert: 2, professional: 2 },
-        solutions: { selfserve: 2, strategy: 2 },
+        solutions: { selfserve: 2 },
         fit: 2,
       },
       {
         label: "$1,000 – $2,000",
         scores: { professional: 3 },
-        solutions: { selfserve: 2, strategy: 2, managed: 1 },
+        solutions: { selfserve: 2, managed: 1 },
         fit: 1,
       },
       {
@@ -455,7 +455,7 @@ export const QUESTIONS: Question[] = [
         label: "I want live group growth sessions",
         hint: "Professional plan, $197/mo",
         scores: { professional: 3 },
-        solutions: { selfserve: 2, strategy: 3 },
+        solutions: { selfserve: 2 },
         fit: 2,
       },
       {

@@ -26,7 +26,6 @@ import { GrowthPortalPaths } from "@/components/saas/GrowthPortalPaths";
 import { AddOnServices } from "@/components/saas/AddOnServices";
 import { UsageNote } from "@/components/saas/UsageDisclosure";
 import { SectionLink } from "@/components/saas/SectionLink";
-import { GrowthAddonCard } from "@/components/saas/GrowthAddonCard";
 import { PROPOSAL_PHASES } from "@/components/saas/managedCrmProposal";
 import { GROWTH_PORTAL_LINK } from "@/components/saas/portalLinks";
 import {
@@ -109,7 +108,7 @@ const DiagnosticQuiz = () => {
         ? "Select plan — collect payment"
         : "Start 30-day free trial";
 
-    const showsPlan = solution === "selfserve" || solution === "strategy";
+    const showsPlan = solution === "selfserve";
     const showsManaged = solution === "managed" || solution === "leadgen";
 
     const solutionCta = showsManaged
@@ -387,9 +386,9 @@ const DiagnosticQuiz = () => {
                 ))}
               </div>
               <p className="mt-3 text-center text-xs leading-relaxed text-muted-foreground">
-                All pricing in AUD. Optional on top: Growth + Strategy
-                +$1,000/mo · Consistent Lead Flow $2,997/mo for the first 90
-                days, then $1,997/mo, plus ad spend.{" "}
+                All pricing in AUD. Optional on top: Consistent Lead Flow
+                $2,997/mo for the first 90 days, then $1,997/mo, plus ad spend;
+                Leadership Performance Coaching $2,997/mo per leader.{" "}
                 <a
                   href={MANAGED_CRM_PROPOSAL_LINK}
                   className="font-semibold text-primary hover:underline"
@@ -481,8 +480,6 @@ const DiagnosticQuiz = () => {
             </div>
           )}
 
-          {solution === "strategy" && <GrowthAddonCard className="mb-6" />}
-
           {/* Free portal */}
           {solution === "portal" && <GrowthPortalPaths className="mb-6" />}
 
@@ -541,9 +538,7 @@ const DiagnosticQuiz = () => {
           </div>
 
           {/* Alternatives — one clear path, not a second menu */}
-          {(solution === "selfserve" || solution === "strategy") && (
-            <NextStepPaths recommended="none" />
-          )}
+          {solution === "selfserve" && <NextStepPaths recommended="none" />}
           {(solution === "managed" || solution === "leadgen") && (
             <p className="mb-6 text-center text-sm leading-relaxed text-muted-foreground">
               Prefer to own it?{" "}

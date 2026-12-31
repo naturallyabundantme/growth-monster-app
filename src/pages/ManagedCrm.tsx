@@ -5,7 +5,7 @@ import { DEFAULT_OG_IMAGE, webPageSchema } from "@/lib/seo";
 
 const TITLE = "Managed CRM & Growth Systems — Growth Monster";
 const DESCRIPTION =
-  "We build, launch and manage your lead-to-booked-job engine: CRM, speed-to-lead SMS, newsletters and reactivation. From $1,997/mo AUD ex GST.";
+  "We build, launch and manage your lead-to-booked-job engine: CRM, speed-to-lead SMS, newsletters and reactivation. From $1,997/mo.";
 
 const ManagedCrm = () => (
   <>
@@ -48,7 +48,7 @@ const ManagedCrm = () => (
               price: "1997",
               priceCurrency: "AUD",
               description:
-                "Months 4–15 on a 12-month term, a $12,000/year saving once the system is proven.",
+                "Months 4+ month-to-month, or a 12-month lock-in, a $12,000/year saving once the system is proven.",
             },
             {
               "@type": "Offer",
@@ -74,7 +74,7 @@ const ManagedCrm = () => (
               name: "Do I have to sign a 12-month contract?",
               acceptedAnswer: {
                 "@type": "Answer",
-                text: "No. Phase 1 is a flexible 90-day month-to-month launch — cancel at the end of any month. Once the system is booking jobs, you can lock in a $1,000/month discount on a 12-month term.",
+                text: "No. Phase 1 is a flexible 90-day month-to-month launch — cancel at the end of any month. Once the system is booking jobs, you can lock in the $1,000/month discount with a 12-month term — or stay month-to-month.",
               },
             },
             {
@@ -90,7 +90,7 @@ const ManagedCrm = () => (
               name: "What do the optional add-ons cost?",
               acceptedAnswer: {
                 "@type": "Answer",
-                text: "The Growth + Strategy Upgrade is +$1,000/mo. Meta Ads Management is $2,997/mo for the first 90 days, month-to-month, then $1,997/mo on a 12-month term, then month-to-month with 30 days' notice — plus ad spend, paid directly to Meta. All pricing is in AUD, ex GST.",
+                text: "The Growth + Strategy Upgrade is +$1,000/mo. Meta Ads Management is $2,997/mo for the first 90 days, month-to-month, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate — plus ad spend, paid directly to Meta. All pricing is in AUD.",
               },
             },
           ],

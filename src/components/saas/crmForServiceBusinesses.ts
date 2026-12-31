@@ -22,7 +22,7 @@ import { APP_PRICING_LINK } from "./appPricingLink";
 export const CRM_FOR_SERVICE_META = {
   title: "Best CRM for Small Business Australia | Growth Monster",
   description:
-    "CRM software Australia: what a service business actually needs — capture every enquiry, reply in seconds, chase quotes. Priced in AUD, ex GST, setup included.",
+    "CRM software Australia: what a service business actually needs — capture every enquiry, reply in seconds, chase quotes. Priced in AUD, setup included.",
   path: "/crm-for-service-businesses",
 };
 
@@ -39,14 +39,13 @@ export const CRM_FOR_SERVICE_HERO = {
     href: "/compare-crm",
   },
   heroNote:
-    "All pricing in AUD, ex GST. Lower-cost intro plans unlock after a quick opt-in.",
+    "All pricing in AUD. Lower-cost intro plans unlock after a quick opt-in.",
   heroCard: {
     title: "At a glance",
     facts: [
       {
         label: "Priced in",
-        value:
-          "Australian dollars, ex GST. No exchange rate, no per-contact surprise.",
+        value: "Australian dollars. No exchange rate, no per-contact surprise.",
       },
       {
         label: "Plans",
@@ -142,7 +141,7 @@ export const CRM_PLAN_ROWS: string[][] = [
 
 export const CRM_PLAN_HEAD = [
   "Plan",
-  "Monthly (AUD ex GST)",
+  "Monthly (AUD)",
   "Users & contacts",
   "Onboarding",
   "Best for",
@@ -172,7 +171,7 @@ export const CRM_FIT: CardItem[] = [
 export const CRM_FOR_SERVICE_FAQS: PageFaq[] = [
   {
     q: "What is the best CRM for a small business in Australia?",
-    a: "The best CRM is the one your team will actually use, priced in the currency you earn in. For an Australian service business that usually means one system that captures enquiries, replies in seconds, chases quotes, books jobs and reports on what produced the work — with setup included rather than sold back to you as a project. That is what the Growth Monster App is: every CRM, funnel, email, SMS, booking and automation feature from $167/mo, in AUD, ex GST.",
+    a: "The best CRM is the one your team will actually use, priced in the currency you earn in. For an Australian service business that usually means one system that captures enquiries, replies in seconds, chases quotes, books jobs and reports on what produced the work — with setup included rather than sold back to you as a project. That is what the Growth Monster App is: every CRM, funnel, email, SMS, booking and automation feature from $167/mo, in AUD.",
   },
   {
     q: "Is this built for tradies and clinics, or for sales teams?",
@@ -180,7 +179,7 @@ export const CRM_FOR_SERVICE_FAQS: PageFaq[] = [
   },
   {
     q: "How much does a CRM cost in Australia?",
-    a: "Growth Monster plans are $167 (Expert) and $197 (Professional) per month, in AUD, ex GST, with lower-cost intro plans unlocked after a quick opt-in. Email, SMS and AI usage is billed Pay As You Go at published rates, so you only pay for what you actually send. Expert and Professional include a 1-on-1 onboarding session and a custom website build — $1,994 of setup value — and carry a 30-day free trial.",
+    a: "Growth Monster plans are $167 (Expert) and $197 (Professional) per month, in AUD, with lower-cost intro plans unlocked after a quick opt-in. Email, SMS and AI usage is billed Pay As You Go at published rates, so you only pay for what you actually send. Expert and Professional include a 1-on-1 onboarding session and a custom website build — $1,994 of setup value — and carry a 30-day free trial.",
   },
   {
     q: "Do I need to be technical to use it?",
@@ -225,10 +224,10 @@ export const CRM_FOR_SERVICE_RELATED: PageLink[] = [
 
 export const CRM_FOR_SERVICE_CLOSING = {
   title: "See whether it fits your business",
-  body: "Take the suitability quiz for an instant read on your stage and the plan that matches it, or book a 60-minute growth audit and we will tell you honestly whether a CRM is the next thing to fix.",
+  body: "Take the suitability quiz for an instant read on your stage and the plan that matches it, or book a demo and we will tell you honestly whether a CRM is the next thing to fix.",
   primary: { label: "Take the suitability quiz", href: DIAGNOSTIC_LINK },
   secondary: {
-    label: "Book a 60-minute growth audit",
+    label: "Book a demo",
     href: GROWTH_AUDIT_LINK,
     external: true,
   },

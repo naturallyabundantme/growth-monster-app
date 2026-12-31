@@ -154,7 +154,7 @@ export const HomePage = () => (
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    Book a growth audit
+                    Book a demo
                     <ArrowRight className="ml-2 h-5 w-5" />
                   </a>
                 </Button>

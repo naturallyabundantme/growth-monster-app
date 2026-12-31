@@ -161,7 +161,7 @@ export const LeadGenDetails = ({
         className="h-12 rounded-full px-7 font-bold shadow-lg shadow-primary/20"
       >
         <a href={GROWTH_AUDIT_LINK} target="_blank" rel="noopener noreferrer">
-          Book a 60-minute growth audit
+          Book a demo
           <ArrowRight className="ml-2 h-4 w-4" />
         </a>
       </Button>

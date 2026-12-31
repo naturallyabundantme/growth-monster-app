@@ -67,7 +67,8 @@ export const COMPARE_TIERS: CompareTier[] = [
     eyebrow: "Option 2 · Done for you",
     name: "Reduce Marketing Overwhelm",
     price: "$2,997/mo",
-    priceNote: "First 90 days, then $1,997/mo on a 12-month term — AUD ex GST",
+    priceNote:
+      "First 90 days, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate — AUD",
     tagline: "We build it and run it for you",
     bestFor: "No internal marketing or admin team",
     bullets: [
@@ -87,7 +88,7 @@ export const COMPARE_TIERS: CompareTier[] = [
     eyebrow: "Option 3 · Done with you",
     name: "Built for you",
     price: "Scoped on your audit",
-    priceNote: "Build engagement + your app plan — AUD ex GST",
+    priceNote: "Build engagement + your app plan — AUD",
     tagline: "We build it inside your business, then hand you the keys",
     bestFor: "A team ready to own and run the system",
     bullets: [
@@ -234,7 +235,7 @@ export const COMPARE_ROWS: CompareRow[] = [
 ];
 
 export const COMPARE_NOTE =
-  "The managed CRM and the in-house build both run alongside a Growth Monster App plan — the app is the engine, the service is who builds and runs it. All pricing in AUD, ex GST. On self-serve plans, email, SMS and AI are billed Pay As You Go at published rates.";
+  "The managed CRM and the in-house build both run alongside a Growth Monster App plan — the app is the engine, the service is who builds and runs it. All pricing in AUD. On self-serve plans, email, SMS and AI are billed Pay As You Go at published rates.";
 
 export type CompareDecision = {
   icon: LucideIcon;
@@ -280,10 +281,10 @@ export const COMPARE_DECISION: CompareDecision[] = [
 export const COMPARE_CLOSING = {
   icon: Rocket,
   title: "Still not sure which one fits?",
-  body: "Take the suitability quiz for an instant recommendation, or book a 60-minute growth audit and we will tell you honestly which of the four makes sense for your business — including when the answer is the free portal.",
+  body: "Take the suitability quiz for an instant recommendation, or book a demo and we will tell you honestly which of the four makes sense for your business — including when the answer is the free portal.",
   primary: { label: "Take the suitability quiz", href: "/diagnostic" },
   secondary: {
-    label: "Book a 60-minute growth audit",
+    label: "Book a demo",
     href: GROWTH_AUDIT_LINK,
   },
 };

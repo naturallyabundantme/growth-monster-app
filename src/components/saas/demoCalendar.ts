@@ -1,6 +1,6 @@
 /**
  * The demo calendar behind the header "Book demo" button.
- * Same connected calendar used for growth-audit bookings.
+ * Same connected calendar used for every demo booking.
  */
 export const DEMO_CALENDAR_ID = "va3q63hRDonoLgp4AChu";
 

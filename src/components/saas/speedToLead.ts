@@ -51,7 +51,7 @@ export const SPEED_TO_LEAD_HERO = {
   sub: "The fastest business usually wins the job. If your enquiries sit in an inbox until knock-off, you are paying for marketing and then handing the leads to whoever answers first. Here is how to close the gap between “enquiry” and “booked” — in the app, with us running it, or built into your business.",
   primary: { label: "See the app plans", href: APP_PRICING_LINK },
   secondary: {
-    label: "Book a 60-minute growth audit",
+    label: "Book a demo",
     href: GROWTH_AUDIT_LINK,
     external: true,
   },
@@ -232,7 +232,7 @@ export const SPEED_TO_LEAD_RELATED: PageLink[] = [
   {
     label: "CRM pricing in AUD",
     href: "/crm-pricing-australia",
-    note: "Every plan in Australian dollars, ex GST, with setup included.",
+    note: "Every plan in Australian dollars, with setup included.",
   },
   {
     label: "Managed CRM",
@@ -248,9 +248,9 @@ export const SPEED_TO_LEAD_RELATED: PageLink[] = [
 
 export const SPEED_TO_LEAD_CLOSING = {
   title: "Find out how many leads you are losing",
-  body: "Book a 60-minute growth audit and we will look at your enquiry volume, your response time and your follow-up, then tell you what to fix first — including when the free option is the right one.",
+  body: "Book a demo and we will look at your enquiry volume, your response time and your follow-up, then tell you what to fix first — including when the free option is the right one.",
   primary: {
-    label: "Book a 60-minute growth audit",
+    label: "Book a demo",
     href: GROWTH_AUDIT_LINK,
     external: true,
   },

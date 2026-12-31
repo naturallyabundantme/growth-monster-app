@@ -2,7 +2,7 @@
  * The four-question "coach, consultant or CRO?" check on
  * `/business-growth-consultant`. It is deliberately short: the page has already
  * explained the difference, so this only has to place the visitor on one of the
- * three seats and hand them the growth audit.
+ * three seats and hand them the demo call.
  */
 
 export type CroQuizId = "coach" | "consultant" | "cro";
@@ -171,7 +171,8 @@ export const CRO_QUIZ_RESULTS: Record<
     label: "A consultant — systems and process",
     headline: "You need the machine fixed first",
     body: "Your answers point at the machine, not the mindset: enquiries arriving and going quiet, tools that do not talk to each other, and no scoreboard anyone trusts. That is a build, not a pep talk — and it is the work that makes any coaching afterwards land on something real.",
-    price: "Managed CRM from $2,997/mo · in-house build scoped on your audit",
+    price:
+      "Managed CRM from $2,997/mo · in-house build scoped on your demo call",
     bullets: [
       "Speed to lead, missed call text back and quote follow-up",
       "One CRM, one scoreboard, and the database reactivated",

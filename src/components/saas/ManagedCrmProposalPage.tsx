@@ -5,6 +5,7 @@ import { AppFooter } from "./AppFooter";
 import { GROWTH_AUDIT_LINK } from "./data";
 import { ManagedCrmComparison } from "./ManagedCrmComparison";
 import { AddOnComparison } from "./AddOnComparison";
+import { ServiceRungsSection } from "./ServiceRungsSection";
 import {
   PROPOSAL_ADDONS,
   PROPOSAL_AD_SPEND_NOTE,
@@ -22,7 +23,7 @@ import {
 
 /**
  * The managed CRM & growth systems proposal — the done-for-you offer for
- * Australian service-based businesses, priced in AUD ex GST.
+ * Australian service-based businesses, priced in AUD.
  */
 export const ManagedCrmProposalPage = () => (
   <div className="min-h-screen bg-background text-foreground">
@@ -49,7 +50,8 @@ export const ManagedCrmProposalPage = () => (
               Reduce Marketing Overwhelm is our managed CRM service — one name,
               one invoice. New clients pay{" "}
               <strong>$2,997/mo for the first 90 days</strong>, then $1,997/mo
-              on a 12-month term.
+              from month 4 — month-to-month, or lock in 12 months to hold the
+              rate. Nothing is forced.
             </p>
             <p className="mt-4 text-sm font-bold uppercase tracking-[0.16em] text-muted-foreground">
               Prepared for Australian service-based businesses ·{" "}
@@ -65,7 +67,7 @@ export const ManagedCrmProposalPage = () => (
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Book a 60-minute growth audit
+                  Book a demo
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </a>
               </Button>
@@ -311,6 +313,9 @@ export const ManagedCrmProposalPage = () => (
         </div>
       </section>
 
+      {/* The smaller rungs — weekly and per-member services */}
+      <ServiceRungsSection tone="plain" />
+
       {/* Getting started */}
       <section className="relative overflow-hidden bg-secondary py-20 text-secondary-foreground lg:py-28">
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_60%_at_85%_0%,hsl(var(--primary)/0.28),transparent)]" />
@@ -358,7 +363,7 @@ export const ManagedCrmProposalPage = () => (
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Book a 60-minute growth audit
+                  Book a demo
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </a>
               </Button>

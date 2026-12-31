@@ -12,7 +12,7 @@ const serviceSchema = {
   "@type": "Service",
   name: "Business growth consulting for founder-led service businesses",
   serviceType:
-    "Business growth consulting: growth audit, constraint diagnosis, growth system build, team training and a monthly revenue cadence",
+    "Business growth consulting: demo, constraint diagnosis, growth system build, team training and a monthly revenue cadence",
   provider: {
     "@type": "Organization",
     name: "Growth Monster",
@@ -28,12 +28,12 @@ const serviceSchema = {
   offers: [
     {
       "@type": "Offer",
-      name: "Growth audit",
+      name: "Demo call",
       price: "0",
       priceCurrency: "AUD",
       availability: "https://schema.org/InStock",
       description:
-        "A 60-minute growth audit on enquiry volume, response time, close rate, database and team. One constraint named, and the order to fix things in.",
+        "A 60-minute demo on enquiry volume, response time, close rate, database and team. One constraint named, and the order to fix things in.",
     },
     {
       "@type": "Offer",
@@ -50,7 +50,7 @@ const serviceSchema = {
       priceCurrency: "AUD",
       availability: "https://schema.org/InStock",
       description:
-        "We architect and engineer the growth system inside your own account, train your team and document every process as an SOP. Scoped after the growth audit and agreed in writing.",
+        "We architect and engineer the growth system inside your own account, train your team and document every process as an SOP. Scoped after the demo call and agreed in writing.",
     },
     {
       "@type": "Offer",

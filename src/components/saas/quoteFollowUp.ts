@@ -51,7 +51,7 @@ export const QUOTE_FOLLOW_UP_HERO = {
   sub: "You did the site visit, priced the job and sent the quote. Then nothing. Most service businesses lose more work to silence than to price — because nobody chased. Here is the follow-up that runs without you remembering, in the app or with us running it.",
   primary: { label: "See the app plans", href: APP_PRICING_LINK },
   secondary: {
-    label: "Book a 60-minute growth audit",
+    label: "Book a demo",
     href: GROWTH_AUDIT_LINK,
     external: true,
   },
@@ -285,9 +285,9 @@ export const QUOTE_FOLLOW_UP_RELATED: PageLink[] = [
 
 export const QUOTE_FOLLOW_UP_CLOSING = {
   title: "Find out what your open quotes are worth",
-  body: "Book a 60-minute growth audit and we will count the quotes sitting unanswered in your business, then tell you what to chase first — including when the free option is the right one.",
+  body: "Book a demo and we will count the quotes sitting unanswered in your business, then tell you what to chase first — including when the free option is the right one.",
   primary: {
-    label: "Book a 60-minute growth audit",
+    label: "Book a demo",
     href: GROWTH_AUDIT_LINK,
     external: true,
   },

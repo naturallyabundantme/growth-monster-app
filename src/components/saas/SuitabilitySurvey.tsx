@@ -128,7 +128,7 @@ export const SuitabilitySurvey = () => {
             self-serve points across business, location, team, enquiry volume,
             follow-up, challenge, desired future, budget and readiness.
             {result.closeCall &&
-              " This one is close — a 60-minute growth audit will settle it faster than another quiz."}
+              " This one is close — a demo call will settle it faster than another quiz."}
           </p>
         </div>
 
@@ -266,7 +266,7 @@ export const SuitabilitySurvey = () => {
             {/* CTA */}
             <div className="rounded-3xl border-2 border-primary/30 bg-gradient-to-br from-primary/5 to-transparent p-7 shadow-lg md:p-9">
               <h2 className="text-xl font-bold text-foreground md:text-2xl">
-                Book your 60-minute growth audit
+                Book your demo call
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 We will review your funnel, follow-up and numbers, then tell you
@@ -284,7 +284,7 @@ export const SuitabilitySurvey = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    Book a 60-minute growth audit
+                    Book a demo
                     <ArrowRight className="ml-2 h-5 w-5" />
                   </a>
                 </Button>
@@ -393,7 +393,7 @@ export const SuitabilitySurvey = () => {
                     {group.id === "starter" && (
                       <p className="mt-4 border-t border-border/60 pt-3 text-xs leading-relaxed text-muted-foreground">
                         {introAccess ? (
-                          "All pricing in AUD, ex GST."
+                          "All pricing in AUD."
                         ) : (
                           <>
                             Tester and Starter are intro plans —{" "}
@@ -403,7 +403,7 @@ export const SuitabilitySurvey = () => {
                             >
                               unlock intro pricing
                             </a>{" "}
-                            to see them. All pricing in AUD, ex GST.
+                            to see them. All pricing in AUD.
                           </>
                         )}
                       </p>
@@ -484,7 +484,7 @@ export const SuitabilitySurvey = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Book a 60-minute growth audit
+                  Book a demo
                 </a>
               </Button>
             )}

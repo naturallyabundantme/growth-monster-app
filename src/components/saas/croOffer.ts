@@ -51,7 +51,7 @@ export const CRO_INCLUDES = [
 export const CRO_CADENCE = [
   {
     step: "01",
-    title: "Growth audit",
+    title: "Demo call",
     body: "60 minutes on your funnel, follow-up, database and numbers. You get an honest read on whether a fractional CRO is warranted at all — and what to fix first if it is not.",
   },
   {
@@ -68,7 +68,7 @@ export const CRO_CADENCE = [
 
 export const CRO_PRICING = {
   price: "By engagement",
-  note: "Scoped after your growth audit and agreed in writing before we start — so the model fits the size of the job, not a generic retainer.",
+  note: "Scoped after your demo call and agreed in writing before we start — so the model fits the size of the job, not a generic retainer.",
   detail:
     "Only offered at $200,000+/mo revenue (≈$2.4M ARR) and above. Below that, the in-house build, Managed CRM or the app with coaching is almost always the better spend.",
 };
@@ -76,7 +76,7 @@ export const CRO_PRICING = {
 export const CRO_FAQS: { q: string; a: string }[] = [
   {
     q: "How is the fractional CRO priced?",
-    a: "By engagement. We scope it after your growth audit and agree the model and the number in writing before we start, so it matches the size of the job rather than a fixed retainer that ignores it.",
+    a: "By engagement. We scope it after your demo call and agree the model and the number in writing before we start, so it matches the size of the job rather than a fixed retainer that ignores it.",
   },
   {
     q: "Do we have to run the Growth Monster App?",
@@ -92,6 +92,6 @@ export const CRO_FAQS: { q: string; a: string }[] = [
   },
   {
     q: "What if we are not at $200,000 a month yet?",
-    a: "Then this is not the offer. Take the suitability quiz or book the growth audit — at your stage the in-house build, Managed CRM or the app with coaching will move the needle faster and cost far less.",
+    a: "Then this is not the offer. Take the suitability quiz or book the demo call — at your stage the in-house build, Managed CRM or the app with coaching will move the needle faster and cost far less.",
   },
 ];

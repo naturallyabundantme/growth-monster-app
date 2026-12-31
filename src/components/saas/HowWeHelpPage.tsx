@@ -5,6 +5,7 @@ import { AppFooter } from "./AppFooter";
 import { AscensionSection } from "./AscensionSection";
 import { SectionLink } from "./SectionLink";
 import { GROWTH_AUDIT_LINK } from "./data";
+import { ServiceRungsSection } from "./ServiceRungsSection";
 
 /**
  * The seven revenue stages, moved off the homepage onto their own page. The
@@ -30,7 +31,7 @@ export const HowWeHelpPage = () => (
               },
               {
                 label: "We run it",
-                body: "Reduce Marketing Overwhelm — $2,997/mo for the first 90 days, then $1,997/mo on a 12-month term. We build it and run it.",
+                body: "Reduce Marketing Overwhelm — $2,997/mo for the first 90 days, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate. We build it and run it.",
                 href: "/managed-crm",
                 cta: "See the managed proposal",
               },
@@ -67,10 +68,9 @@ export const HowWeHelpPage = () => (
               Not sure which stage you are at?
             </h2>
             <p className="mx-auto mt-2 max-w-xl text-sm leading-relaxed text-muted-foreground">
-              Book a 60-minute growth audit and we will look at your funnel,
-              your follow-up and your numbers, then name the stage and the
-              honest next step — including when the free option is the right
-              one.
+              Book a demo and we will look at your funnel, your follow-up and
+              your numbers, then name the stage and the honest next step —
+              including when the free option is the right one.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <Button
@@ -82,7 +82,7 @@ export const HowWeHelpPage = () => (
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Book a 60-minute growth audit
+                  Book a demo
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </a>
               </Button>
@@ -99,6 +99,8 @@ export const HowWeHelpPage = () => (
           </div>
         </div>
       </section>
+
+      <ServiceRungsSection tone="muted" />
     </main>
 
     <AppFooter />

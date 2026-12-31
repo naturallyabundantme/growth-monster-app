@@ -3,13 +3,14 @@
  * the hidden panel on the homepage and any future page stay identical.
  *
  * Pricing runs on the same ladder as Reduce Marketing Overwhelm: $2,997/mo for
- * the first 90 days month-to-month, then $1,997/mo on a 12-month term, then
+ * the first 90 days month-to-month, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate, then
  * month-to-month with 30 days' notice. Ad spend is always separate.
  */
 export const LEAD_GEN_OFFER = {
   name: "Consistent Lead Flow",
   price: "$2,997/mo",
-  priceNote: "First 90 days, then $1,997/mo on a 12-month term",
+  priceNote:
+    "First 90 days, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate",
   pricing: [
     {
       label: "Months 1–3",
@@ -17,7 +18,7 @@ export const LEAD_GEN_OFFER = {
     },
     {
       label: "Months 4–15",
-      value: "$1,997/mo — 12-month term, a $12,000/year saving",
+      value: "$1,997/mo from month 4 — month-to-month, or a 12-month lock-in",
     },
     {
       label: "Month 16+",
@@ -42,7 +43,7 @@ export const LEAD_GEN_OFFER = {
   },
   steps: [
     {
-      title: "Growth audit",
+      title: "Demo call",
       body: "We review your offer, margins and follow-up before a dollar is spent. If the numbers do not work, we say so.",
     },
     {
@@ -68,5 +69,5 @@ export const LEAD_GEN_OFFER = {
     "Your average job value is a few hundred dollars or less",
     "Nobody follows up on enquiries today",
   ],
-  note: "Consistent Lead Flow is priced in AUD, ex GST, separately from your app subscription and from Reduce Marketing Overwhelm: $2,997/mo for the first 90 days, month-to-month, then $1,997/mo on a 12-month term, then month-to-month with 30 days' notice. Ad spend is separate and paid directly to Meta — recommended $3,000/mo with a $2,000/mo minimum. Nothing starts without a signed scope after your growth audit.",
+  note: "Consistent Lead Flow is priced in AUD, separately from your app subscription and from Reduce Marketing Overwhelm: $2,997/mo for the first 90 days, month-to-month, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate. Ad spend is separate and paid directly to Meta — recommended $3,000/mo with a $2,000/mo minimum. Nothing starts without a signed scope after your demo call.",
 };

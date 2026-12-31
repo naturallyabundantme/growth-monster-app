@@ -42,7 +42,7 @@ const Survey = () => (
     <SuitabilitySurvey />
     <div className="border-t border-border/40 py-8 text-center text-xs text-muted-foreground">
       <p>
-        Managed CRM &amp; growth systems · All pricing in AUD, ex GST ·{" "}
+        Managed CRM &amp; growth systems · All pricing in AUD ·{" "}
         <SectionLink
           href="/app#pricing"
           className="font-semibold text-primary hover:underline"

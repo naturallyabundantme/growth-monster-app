@@ -14,7 +14,7 @@ export const CRM_COMPARE_INTRO =
   "You are probably weighing Growth Monster against HubSpot, Pipedrive, Zoho or a stack of small tools held together with Zapier. Here is the honest version of each comparison — including the cases where the other tool is the better buy.";
 
 export const CRM_PRICING_NOTE =
-  "Competitor pricing is indicative entry pricing in USD from publicly listed starting tiers, and changes with billing cycle, region, seats and contact volume. Growth Monster pricing is AUD, ex GST. Check each vendor for current rates before you decide.";
+  "Competitor pricing is indicative entry pricing in USD from publicly listed starting tiers, and changes with billing cycle, region, seats and contact volume. Growth Monster pricing is AUD. Check each vendor for current rates before you decide.";
 
 export const CRM_ROW_LABELS = [
   "Pricing model",
@@ -31,7 +31,7 @@ export const CRM_ROW_LABELS = [
 
 /** The Growth Monster column — identical in every comparison. */
 export const GROWTH_MONSTER_VALUES = [
-  "From $167/mo AUD ex GST. Every feature on every tier; email, SMS and AI billed PAYG at published rates.",
+  "From $167/mo AUD. Every feature on every tier; email, SMS and AI billed PAYG at published rates.",
   "From 1,500 contacts on the entry plan up to unlimited on Professional, with database reactivation built in.",
   "Newsletters, sequences and broadcasts included — PAYG per send, no separate email platform.",
   "Two-way SMS, missed-call textback and instant speed-to-lead included — PAYG per segment.",
@@ -517,10 +517,10 @@ export const STACK_WHEN_RIGHT =
 
 export const CRM_COMPARE_CLOSING = {
   title: "Still weighing it up?",
-  body: "Take the suitability quiz for an instant read on whether the app, the managed service or the free portal fits. Or book a 60-minute growth audit and we will tell you honestly which tool — including a competitor — makes sense for your business.",
+  body: "Take the suitability quiz for an instant read on whether the app, the managed service or the free portal fits. Or book a demo and we will tell you honestly which tool — including a competitor — makes sense for your business.",
   primary: { label: "Take the suitability quiz", href: "/diagnostic" },
   secondary: {
-    label: "Book a 60-minute growth audit",
+    label: "Book a demo",
     href: GROWTH_AUDIT_LINK,
   },
   tertiary: { label: "See the app plans", href: APP_PRICING_LINK },

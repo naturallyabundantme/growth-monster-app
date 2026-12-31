@@ -115,7 +115,7 @@ const DiagnosticQuiz = () => {
     const solutionCta = showsManaged
       ? {
           href: GROWTH_AUDIT_LINK,
-          label: "Book a 60-minute growth audit",
+          label: "Book a demo",
           external: true,
         }
       : solution === "inhouse"
@@ -387,7 +387,7 @@ const DiagnosticQuiz = () => {
                 ))}
               </div>
               <p className="mt-3 text-center text-xs leading-relaxed text-muted-foreground">
-                All pricing in AUD, ex GST. Optional on top: Growth + Strategy
+                All pricing in AUD. Optional on top: Growth + Strategy
                 +$1,000/mo · Consistent Lead Flow $2,997/mo for the first 90
                 days, then $1,997/mo, plus ad spend.{" "}
                 <a
@@ -571,8 +571,7 @@ const DiagnosticQuiz = () => {
             <p className="mx-auto mt-2 max-w-lg text-sm text-muted-foreground">
               The 90-second check routes you to the managed build we run for
               you, or the four self-serve plans your team runs itself — with the
-              pricing for that path and a 60-minute growth audit if it makes
-              sense.
+              pricing for that path and a demo call if it makes sense.
             </p>
             <Button
               asChild

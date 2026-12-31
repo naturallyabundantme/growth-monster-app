@@ -17,7 +17,7 @@ type AddOnServicesProps = {
 /**
  * Reduce Marketing Overwhelm and Consistent Lead Flow, shown at the end of the quiz so
  * people can see the services that sit on top of their plan — each one quoted
- * only after a growth audit.
+ * only after a demo call.
  */
 const AddOnServices = ({ recommended = [], className }: AddOnServicesProps) => {
   const anyRecommended = recommended.length > 0;
@@ -29,7 +29,7 @@ const AddOnServices = ({ recommended = [], className }: AddOnServicesProps) => {
       </h3>
       <p className="mx-auto mb-5 max-w-lg text-center text-sm text-muted-foreground">
         {anyRecommended
-          ? "Your answers point to help beyond the app. Both are priced separately from your plan — the managed core runs at $1,997/mo ongoing (Phase 1 is $2,997/mo for the first 90 days), plus optional add-ons — and only quoted after a growth audit."
+          ? "Your answers point to help beyond the app. Both are priced separately from your plan — the managed core runs at $1,997/mo ongoing (Phase 1 is $2,997/mo for the first 90 days), plus optional add-ons — and only quoted after a demo call."
           : "Optional extras, priced separately from your plan. Your answers say the app on its own is enough for now — you can add these whenever you want."}
       </p>
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
@@ -89,7 +89,7 @@ const AddOnServices = ({ recommended = [], className }: AddOnServicesProps) => {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Book a growth audit
+                  Book a demo
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </a>
               </Button>

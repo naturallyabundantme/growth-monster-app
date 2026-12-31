@@ -130,7 +130,7 @@ const CompetitorSection = ({
                   Growth Monster
                 </span>
                 <span className="mt-1 block text-[11px] font-semibold text-primary">
-                  From $167/mo · AUD ex GST
+                  From $167/mo · AUD
                 </span>
               </th>
               <th

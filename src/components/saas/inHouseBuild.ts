@@ -12,10 +12,10 @@ import {
 /**
  * "Build it in-house" — the done-with-you path. We architect and engineer the
  * self-improving growth machine inside the business, train the team, then coach
- * it month by month. Pricing is scoped on the growth audit, in AUD ex GST.
+ * it month by month. Pricing is scoped on the demo call, in AUD.
  */
 
-export const IN_HOUSE_AUD_NOTE = "All pricing in AUD, ex GST";
+export const IN_HOUSE_AUD_NOTE = "All pricing in AUD";
 
 export const IN_HOUSE_INTRO =
   "We architect and engineer the self-improving growth machine inside your business — your account, your data, your team trained to run it — then coach you month by month so it keeps getting better instead of quietly decaying.";
@@ -182,13 +182,13 @@ export const IN_HOUSE_COMPARISON: InHouseComparisonRow[] = [
   },
   {
     label: "Investment",
-    inHouse: "Scoped on your growth audit",
+    inHouse: "Scoped on your demo call",
     managed: "Phase 1 $2,997/mo, then $1,997/mo",
   },
 ];
 
 export const IN_HOUSE_PLAN_NOTE =
-  "The build runs alongside your Growth Monster App plan — Professional ($197/mo) includes one live group growth session every month. The build engagement itself is scoped on your 60-minute growth audit, and nothing is added to your plan without a signed scope.";
+  "The build runs alongside your Growth Monster App plan — Professional ($197/mo) includes one live group growth session every month. The build engagement itself is scoped on your demo call, and nothing is added to your plan without a signed scope.";
 
 export const IN_HOUSE_CLOSING =
-  "Book a 60-minute growth audit and we will tell you honestly whether building it in-house is the right call — or whether managed, or the app on its own, is the better answer for your business.";
+  "Book a demo and we will tell you honestly whether building it in-house is the right call — or whether managed, or the app on its own, is the better answer for your business.";

@@ -45,7 +45,7 @@ export const CONSISTENT_LEADS_HERO = {
     external: true,
   },
   secondary: {
-    label: "Book a 60-minute growth audit",
+    label: "Book a demo",
     href: GROWTH_AUDIT_LINK,
     external: true,
   },
@@ -264,9 +264,9 @@ export const CONSISTENT_LEADS_RELATED: PageLink[] = [
 
 export const CONSISTENT_LEADS_CLOSING = {
   title: "See what your pipeline is actually doing",
-  body: "Book a 60-minute growth audit and we will do the lead maths with your real numbers — enquiries, close rate and cost per booked job — then tell you what to fix first.",
+  body: "Book a demo and we will do the lead maths with your real numbers — enquiries, close rate and cost per booked job — then tell you what to fix first.",
   primary: {
-    label: "Book a 60-minute growth audit",
+    label: "Book a demo",
     href: GROWTH_AUDIT_LINK,
     external: true,
   },

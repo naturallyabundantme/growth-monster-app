@@ -47,7 +47,7 @@ const NEXT_STEPS = [
   {
     icon: Sparkles,
     title: "Managed CRM & growth systems",
-    desc: "Done-for-you CRM, speed-to-lead and reactivation — from $1,997/mo, AUD ex GST.",
+    desc: "Done-for-you CRM, speed-to-lead and reactivation — from $1,997/mo.",
     href: MANAGED_CRM_PROPOSAL_LINK,
     label: "Read the proposal",
   },
@@ -218,7 +218,7 @@ const NotFound = () => {
                   className="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-primary-foreground transition-opacity hover:opacity-90"
                 >
                   <CalendarClock className="h-4 w-4" />
-                  Book a growth audit
+                  Book a demo
                 </a>
               </div>
             </div>

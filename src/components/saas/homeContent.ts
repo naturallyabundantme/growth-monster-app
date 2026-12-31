@@ -123,7 +123,8 @@ export const ASCENSION_STAGES: AscensionStage[] = [
     helpDetail:
       "We build, launch and run the whole lead-to-booked-job engine: CRM, speed-to-lead, newsletters, reactivation and reporting, on one invoice. Month-to-month at $2,997 for the first 90 days, then $1,997 from month 4.",
     price: "$2,997/mo",
-    priceNote: "First 90 days, then $1,997/mo on a 12-month term",
+    priceNote:
+      "First 90 days, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate",
     bullets: [
       "Full CRM management and workflow maintenance",
       "Newsletters and reactivation written and scheduled for you",
@@ -143,7 +144,8 @@ export const ASCENSION_STAGES: AscensionStage[] = [
     helpDetail:
       "Meta lead-generation and retargeting campaigns built, written and managed for you, wired straight into your CRM so every lead lands in the pipeline and is followed up within seconds. Recommended ad spend $100/day, paid directly to Meta.",
     price: "$2,997/mo",
-    priceNote: "First 90 days, then $1,997/mo on a 12-month term",
+    priceNote:
+      "First 90 days, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate",
     bullets: [
       "Facebook and Instagram campaigns managed end to end",
       "Ad copy, static graphics and video captions",
@@ -163,7 +165,7 @@ export const ASCENSION_STAGES: AscensionStage[] = [
     helpDetail:
       "We audit and blueprint, build and wire, train your people and document every process as an SOP — then coach it month by month. You own the system, the data and the team that runs it, and it keeps improving without us.",
     price: "Scoped on your audit",
-    priceNote: "Build engagement + your app plan — AUD ex GST",
+    priceNote: "Build engagement + your app plan — AUD",
     bullets: [
       "Architecture, build and wiring inside your own account",
       "Team trained and every process written as an SOP",
@@ -183,7 +185,7 @@ export const ASCENSION_STAGES: AscensionStage[] = [
     helpDetail:
       "A fractional chief revenue officer in the room: owning the growth number across marketing, sales and retention, with your team running the systems we built. Board-ready reporting, forecasting and the accountability that comes with it.",
     price: "By engagement",
-    priceNote: "Scoped after your growth audit",
+    priceNote: "Scoped after your demo call",
     bullets: [
       "Owns the revenue number across marketing and sales",
       "Board-ready reporting, forecasting and pipeline audits",
@@ -196,7 +198,7 @@ export const ASCENSION_STAGES: AscensionStage[] = [
 ];
 
 export const ASCENSION_NOTE =
-  "Everything here runs on the same app. What changes is how much of the building and the running you hand over. Bands are monthly revenue; all pricing in AUD, ex GST.";
+  "Everything here runs on the same app. What changes is how much of the building and the running you hand over. Bands are monthly revenue; all pricing in AUD.";
 
 /** The consultancy promises — why founders stay. */
 export const CONSULTANCY_PROMISES: {
@@ -217,7 +219,7 @@ export const CONSULTANCY_PROMISES: {
   {
     icon: Handshake,
     title: "We tell you when it is not a fit",
-    body: "Every engagement starts with a 60-minute growth audit. If the honest answer is the free portal, a self-serve plan, or nothing at all, that is what you will hear.",
+    body: "Every engagement starts with a demo call. If the honest answer is the free portal, a self-serve plan, or nothing at all, that is what you will hear.",
   },
   {
     icon: Users,
@@ -233,7 +235,7 @@ export const HOME_HERO_STATS: {
 }[] = [
   { value: "$0 → $1M", label: "Monthly revenue covered", icon: TrendingUp },
   { value: "7 stages", label: "One team, all the way up", icon: Layers },
-  { value: "60 min", label: "Growth audit, no pitch", icon: Clock },
+  { value: "60 min", label: "Demo call, no pitch", icon: Clock },
 ];
 
 export const HOME_FAQS: { q: string; a: string }[] = [
@@ -254,7 +256,7 @@ export const HOME_FAQS: { q: string; a: string }[] = [
     a: "An agency sells you campaigns and retainers. We build the system that produces leads and bookings, then either hand you the keys or run it with you. You own the data, the automations and the process documentation — so the value stays in your business instead of leaving when the contract does.",
   },
   {
-    q: "What happens in the 60-minute growth audit?",
+    q: "What happens in the demo call?",
     a: "We review your funnel, follow-up, database and numbers, then tell you honestly which stage you are at and what would actually move the needle. You leave with a clear next step — a free portal, a self-serve plan, Managed CRM, an in-house build, or nothing at all if that is the honest answer.",
   },
   {
@@ -274,8 +276,8 @@ export const HOME_FAQS: { q: string; a: string }[] = [
 export const HOME_CLOSING = {
   icon: Compass,
   title: "Find out which stage you are at",
-  body: "Book a 60-minute growth audit and we will look at your funnel, your follow-up and your numbers, then tell you the honest next step — including when the free option is the right one.",
-  primary: { label: "Book a 60-minute growth audit", href: GROWTH_AUDIT_LINK },
+  body: "Book a demo and we will look at your funnel, your follow-up and your numbers, then tell you the honest next step — including when the free option is the right one.",
+  primary: { label: "Book a demo", href: GROWTH_AUDIT_LINK },
   secondary: { label: "Take the suitability quiz", href: "/diagnostic" },
 };
 

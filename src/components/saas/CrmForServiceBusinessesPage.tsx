@@ -104,7 +104,7 @@ export const CrmForServiceBusinessesPage = () => (
       <div className="container mx-auto px-4">
         <SectionHeading
           eyebrow="Pricing"
-          sub="Four plans, in Australian dollars, ex GST. The setup work is included on the two standard plans rather than sold back to you as a project."
+          sub="Four plans, in Australian dollars. The setup work is included on the two standard plans rather than sold back to you as a project."
         >
           Priced in AUD,{" "}
           <span className="italic text-primary">setup included</span>

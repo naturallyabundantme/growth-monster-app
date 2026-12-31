@@ -12,7 +12,7 @@ import { APP_PRICING_LINK } from "./appPricingLink";
 export const CRM_PRICING_META = {
   title: "CRM Pricing Australia — AUD, Setup Included | Growth Monster",
   description:
-    "CRM pricing in Australia, in AUD ex GST: $167 and $197 a month on the two standard plans, with setup included, plus lower-cost intro plans unlocked after a quick opt-in. No USD, no per-contact surprises.",
+    "CRM pricing in Australia, in AUD: $167 and $197 a month on the two standard plans, with setup included, plus lower-cost intro plans unlocked after a quick opt-in. No USD, no per-contact surprises.",
   path: "/crm-pricing-australia",
 };
 
@@ -22,22 +22,21 @@ export const CRM_PRICING_HERO = {
     lead: "CRM pricing in Australia,",
     accent: "in AUD, setup included",
   },
-  sub: "All-in-one CRM pricing in Australia — every price on this page is in Australian dollars, ex GST, with the setup work included rather than sold back to you as a project. Here is exactly what each plan costs, what is inside it, and what is billed separately.",
+  sub: "All-in-one CRM pricing in Australia — every price on this page is in Australian dollars, with the setup work included rather than sold back to you as a project. Here is exactly what each plan costs, what is inside it, and what is billed separately.",
   primary: { label: "See the app plans", href: APP_PRICING_LINK },
   secondary: {
-    label: "Book a 60-minute growth audit",
+    label: "Book a demo",
     href: GROWTH_AUDIT_LINK,
     external: true,
   },
   heroNote:
-    "All pricing in AUD, ex GST. Lower-cost intro plans unlock after a quick opt-in.",
+    "All pricing in AUD. Lower-cost intro plans unlock after a quick opt-in.",
   heroCard: {
     title: "The short version",
     facts: [
       {
         label: "Plans",
-        value:
-          "$167 · $197 per month, AUD ex GST, plus intro plans after opt-in.",
+        value: "$167 · $197 per month, AUD, plus intro plans after opt-in.",
       },
       {
         label: "Trial",
@@ -59,7 +58,7 @@ export const CRM_PRICING_HERO = {
 
 export const CRM_PRICING_HEAD = [
   "Plan",
-  "Monthly (AUD ex GST)",
+  "Monthly (AUD)",
   "What's included",
   "Onboarding",
   "Best for",
@@ -124,7 +123,7 @@ export const CRM_PRICING_MANAGED = {
   title: "Managed CRM — done for you",
   price: "$2,997/mo",
   priceNote:
-    "Phase 1 for the first 90 days, month-to-month. Then $1,997/mo on a 12-month term — a $12,000/year saving.",
+    "Phase 1 for the first 90 days, month-to-month. Then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate — a $12,000/year saving.",
   body: "We build, launch and run the whole lead-to-booked-job engine: CRM, speed-to-lead SMS and AI, newsletters, reactivation and reporting, on one invoice. Consistent Lead Flow adds managed Meta campaigns on the same ladder — $2,997/mo for the first 90 days, then $1,997/mo — plus ad spend.",
   bullets: [
     "Built and live inside your first 30 days",
@@ -138,7 +137,7 @@ export const CRM_PRICING_MANAGED = {
 export const CRM_PRICING_FAQS: PageFaq[] = [
   {
     q: "How much does the Growth Monster App cost in Australia?",
-    a: "Expert is $167/mo and Professional is $197/mo — all in Australian dollars, ex GST. Both include a 1-on-1 onboarding session and a custom website build ($1,994 of value) plus a 30-day free trial. Lower-cost intro plans are available, with pricing unlocked after a quick opt-in.",
+    a: "Expert is $167/mo and Professional is $197/mo — all in Australian dollars. Both include a 1-on-1 onboarding session and a custom website build ($1,994 of value) plus a 30-day free trial. Lower-cost intro plans are available, with pricing unlocked after a quick opt-in.",
   },
   {
     q: "Is there a free trial?",
@@ -154,7 +153,7 @@ export const CRM_PRICING_FAQS: PageFaq[] = [
   },
   {
     q: "Do I have to pay in US dollars?",
-    a: "No. Every Growth Monster plan is quoted and billed in Australian dollars, ex GST. There is no exchange rate on your invoice and no annual price that changes when the dollar moves.",
+    a: "No. Every Growth Monster plan is quoted and billed in Australian dollars. There is no exchange rate on your invoice and no annual price that changes when the dollar moves.",
   },
   {
     q: "Is setup really included?",
@@ -180,7 +179,7 @@ export const CRM_PRICING_RELATED: PageLink[] = [
   {
     label: "Managed CRM",
     href: MANAGED_CRM_LINK,
-    note: "The done-for-you option, with the 90-day launch and the lock-in discount.",
+    note: "The done-for-you option, with the 90-day launch and the optional lock-in discount.",
   },
   {
     label: "Speed to lead",
@@ -191,9 +190,9 @@ export const CRM_PRICING_RELATED: PageLink[] = [
 
 export const CRM_PRICING_CLOSING = {
   title: "Get the exact number for your business",
-  body: "Book a 60-minute growth audit and we will map your enquiry volume, usage and team size to the plan that fits — or tell you honestly that the free Growth Portal is the right next step.",
+  body: "Book a demo and we will map your enquiry volume, usage and team size to the plan that fits — or tell you honestly that the free Growth Portal is the right next step.",
   primary: {
-    label: "Book a 60-minute growth audit",
+    label: "Book a demo",
     href: GROWTH_AUDIT_LINK,
     external: true,
   },

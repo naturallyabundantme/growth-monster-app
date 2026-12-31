@@ -37,7 +37,7 @@ const Cro = () => (
             name: "Service businesses at $200,000+/mo revenue (≈$2.4M ARR)",
           },
           description:
-            "A fractional chief revenue officer owning the growth number across marketing, sales and retention: a 90-day revenue plan, monthly leadership cadence, board-ready reporting, forecasting and pipeline conversion audits. Scoped by engagement after a growth audit.",
+            "A fractional chief revenue officer owning the growth number across marketing, sales and retention: a 90-day revenue plan, monthly leadership cadence, board-ready reporting, forecasting and pipeline conversion audits. Scoped by engagement after a demo call.",
         },
         webPageSchema({
           name: TITLE,

@@ -5,7 +5,7 @@
 Canonical site: https://growthmonster.app
 App login: https://my.growthmonster.app
 Brand: black, white and yellow (#EEB913). Type: Montserrat for display, Roboto/Inter for body text.
-Market: Australian service-based businesses (trades, home services, professional services, coaches, consultants, product and service businesses). Pricing on the managed service is AUD, ex GST.
+Market: Australian service-based businesses (trades, home services, professional services, coaches, consultants, product and service businesses). Pricing on the managed service is AUD.
 
 ## Two sites, one business
 
@@ -25,7 +25,7 @@ Revenue stage is the spine; the level of help that fits that stage sits inside i
 - $1–$1,000/mo — Get online and automate. Growth Monster App from $167/mo (Expert), with lower-cost intro plans unlocked after a quick opt-in: forms, websites, funnels and a booking calendar plus so much more — CRM, speed-to-lead follow-up and tracking.
 - $1,000–$10,000/mo — Run it with coaching. $197/mo Professional plan plus one live group growth session every month, 1-on-1 onboarding and a custom website build.
 - $10,000–$50,000/mo — Take marketing off your plate. Reduce Marketing Overwhelm: $2,997/mo for the first 90 days, then $1,997/mo.
-- $50,000–$100,000/mo — Buy the pipeline. Managed ads (Consistent Lead Flow): $2,997/mo for the first 90 days, month-to-month, then $1,997/mo on a 12-month term, then month-to-month with 30 days' notice. Ad spend separate, recommended $100/day.
+- $50,000–$100,000/mo — Buy the pipeline. Managed ads (Consistent Lead Flow): $2,997/mo for the first 90 days, month-to-month, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate. Ad spend separate, recommended $100/day.
 - $100,000–$200,000/mo — Own the machine. Built for you — system + team: audit and blueprint, build and wire, train and document. Your team runs it, and it keeps improving.
 - $200,000+/mo — Fractional CRO (from $200,000 a month, and beyond $1M/m): owns the revenue number across marketing, sales and retention, with board-ready reporting and forecasting.
 
@@ -42,7 +42,7 @@ Revenue stage is the spine; the level of help that fits that stage sits inside i
 - Mobile app: check leads, reply to email and SMS, move deals and ask AI from a phone.
 - Learning Hub, Process Resource Library (SOPs and templates) and a 24/7 support portal on every plan.
 
-## Self-serve plans (AUD, ex GST)
+## Self-serve plans (AUD)
 
 - Intro plans — lower-cost plans whose pricing unlocks after a quick opt-in. Every CRM feature, self-paced onboarding guide, no trial.
 - Expert — $167/mo. 30-day free trial, 1-on-1 onboarding session (value $997) and a custom website build (value $997).
@@ -56,7 +56,7 @@ Optional add-on: Growth + Strategy Upgrade, +$1,000/mo — a monthly 1-on-1 grow
 
 ## Reduce Marketing Overwhelm (done for you)
 
-For Australian service businesses that want the engine built and run for them. The headline price is what a new client actually pays: **$2,997/mo for the first 90 days, then $1,997/mo on a 12-month term.**
+For Australian service businesses that want the engine built and run for them. The headline price is what a new client actually pays: **$2,997/mo for the first 90 days, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate.**
 
 - Phase 1 — Launch & Proof: $2,997/mo, months 1–3, month-to-month, cancel at the end of any month. CRM build or migration, dedicated AU phone number, domain authentication, speed-to-lead SMS and AI setup, first newsletter cycle, database reactivation blast.
 - Phase 2 — 12-Month Term (optional): $1,997/mo, months 4–15. Full ongoing management at a $12,000/year saving against the Phase 1 rate.
@@ -66,7 +66,19 @@ Why commit: Phase 1 is month-to-month at $2,997. From month 4 the rate drops to 
 
 Managed core: full CRM management, speed-to-lead SMS and email automations, email newsletters, SMS follow-ups and monthly database reactivation, plus one dedicated Australian phone number, standard call minutes, routine AI usage and up to 1,500 SMS segments a month.
 
-Optional add-ons: Growth + Strategy Upgrade +$1,000/mo; Consistent Lead Flow (Meta ads) on the same ladder — $2,997/mo for the first 90 days, then $1,997/mo on a 12-month term, then month-to-month with 30 days' notice — plus ad spend (recommended $3,000/mo, minimum $2,000/mo, paid directly to Meta).
+Optional add-ons: Growth + Strategy Upgrade +$1,000/mo; Consistent Lead Flow (Meta ads) on the same ladder — $2,997/mo for the first 90 days, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate — plus ad spend (recommended $3,000/mo, minimum $2,000/mo, paid directly to Meta).
+
+## Smaller rungs (start with one leak)
+
+Priced by the week or per member, so a business can fix one thing before buying the whole engine. All prices in AUD and the price shown is the total charged.
+
+- Follow-Up Management — $197/week (≈$854/mo), rolling weekly, no lock-in. One pipeline managed, core follow-up automations kept running, weekly check that nothing is stuck, monthly summary and up to 2 small tweaks a month.
+- CRO Audit & Testing — $197/week (≈$854/mo), rolling weekly, no lock-in. One page or funnel in scope, monthly audit, one prioritised test a month, results in plain numbers. No guaranteed lift.
+- Ads Management — entry — $100/week (≈$433/mo) with a 14-day free trial. One campaign, one offer, one destination, one audience or service area, static images only. $0 on day 7, first $100 on day 14; cancel in writing before day 14 for no management fee, then rolling weekly with 7 days' notice.
+- Ads Growth — creative director — $2,997/mo per platform, first 90 days, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate. Three campaigns per platform (offer, retargeting, awareness), generated video and static images, creative testing and editing. Meta and Google are separate units.
+- Performance Coaching & Accountability — $2,997/mo per member, first 90 days, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate. Owner and manager are two units.
+
+Ad spend is always separate and paid by the client directly to the platform — never marked up. Extra work is quoted before it starts.
 
 ## Build it in-house (done with you)
 
@@ -74,7 +86,7 @@ We architect and engineer the growth machine inside the client's own Growth Mons
 
 ## Fractional CRO (only at $200,000+/mo)
 
-A fractional chief revenue officer for businesses past $200,000 a month (≈$2.4M ARR): owns the revenue number across marketing, sales and retention, runs a 90-day revenue plan and a monthly leadership cadence, and delivers board-ready reporting, forecasting and pipeline conversion audits. Priced by engagement, scoped after a growth audit and agreed in writing. This is the only offer where the commercial model differs from the app plans — it is never the model for the $167–$197 plans.
+A fractional chief revenue officer for businesses past $200,000 a month (≈$2.4M ARR): owns the revenue number across marketing, sales and retention, runs a 90-day revenue plan and a monthly leadership cadence, and delivers board-ready reporting, forecasting and pipeline conversion audits. Priced by engagement, scoped after a demo call and agreed in writing. This is the only offer where the commercial model differs from the app plans — it is never the model for the $167–$197 plans.
 
 ## Free Growth Portal
 
@@ -104,7 +116,7 @@ Registered charities use the app free, including onboarding, training and suppor
 - [How to get more Google reviews](https://growthmonster.app/google-reviews-automation): ask at the moment the job is done, one-tap links, a private path for unhappy customers, and why fresh reviews beat old ones.
 - [Online booking system for small business Australia](https://growthmonster.app/booking-system): self-serve booking, availability rules, reminders, no-show follow-up and deposits.
 - [CRM software Australia](https://growthmonster.app/crm-for-service-businesses): what a service business needs from a CRM, and why most fail.
-- [CRM pricing Australia](https://growthmonster.app/crm-pricing-australia): every plan, every inclusion, and what is billed separately, in AUD ex GST.
+- [CRM pricing Australia](https://growthmonster.app/crm-pricing-australia): every plan, every inclusion, and what is billed separately, in AUD.
 - [Business growth consultant](https://growthmonster.app/business-growth-consultant): what a business growth consultant does versus a business coach, the five steps from audit to a business that improves itself, and the level of help that fits each revenue stage.
 - [Coaches & consultants](https://growthmonster.app/industries/coaches-consultants)
 - [Professional services](https://growthmonster.app/industries/professional-services)
@@ -155,5 +167,5 @@ Enterprise-scale teams with complex multi-team processes, deep multi-touch attri
 
 ## Contact
 
-Book a 60-minute growth audit: https://link.growthmonster.app/widget/booking/va3q63hRDonoLgp4AChu
+Book a demo: https://link.growthmonster.app/widget/booking/va3q63hRDonoLgp4AChu
 Support portal (every plan, 24/7): https://my.growthmonster.app

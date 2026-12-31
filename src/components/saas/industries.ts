@@ -291,7 +291,7 @@ export const INDUSTRIES: Industry[] = [
     sub: "Plumbers, electricians, builders, landscapers and mobile trades lose work in the gap between a missed call and a written quote. The app closes that gap — text-back in seconds, quote follow-up, job reminders and review requests.",
     metaTitle: "Digital Marketing for Tradies | Growth Monster",
     metaDescription:
-      "Marketing for tradies that books jobs: missed-call text-back, quote follow-up, job reminders and review requests in one app. Digital marketing, in AUD.",
+      "Marketing for tradies that books jobs: missed-call text-back, quote follow-up, job reminders and review requests in one app. Digital marketing priced in AUD.",
     quickFacts: [
       {
         label: "Best for",

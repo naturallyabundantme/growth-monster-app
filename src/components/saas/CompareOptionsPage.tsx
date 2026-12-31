@@ -256,7 +256,7 @@ export const CompareOptionsPage = () => (
                       What changes
                     </p>
                     <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
-                      All pricing in AUD, ex GST
+                      All pricing in AUD
                     </p>
                   </th>
                   {COMPARE_TIERS.map((tier) => (

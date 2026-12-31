@@ -58,7 +58,7 @@ export const CroPage = () => (
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Book a 60-minute growth audit
+                  Book a demo
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </a>
               </Button>
@@ -252,7 +252,7 @@ export const CroPage = () => (
               $200,000+/mo only
             </p>
             <h2 className="relative mb-4 text-3xl font-extrabold tracking-tight text-primary-foreground sm:text-4xl lg:text-5xl">
-              Start with the growth audit
+              Start with the demo call
             </h2>
             <p className="relative mx-auto mb-8 max-w-xl text-lg text-primary-foreground/80">
               We will look at your funnel, your follow-up and your numbers, then
@@ -270,7 +270,7 @@ export const CroPage = () => (
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Book a 60-minute growth audit
+                  Book a demo
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </a>
               </Button>

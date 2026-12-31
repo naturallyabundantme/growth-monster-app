@@ -20,11 +20,11 @@ import {
 
 /**
  * Managed CRM & Growth Systems proposal — Australian service-based businesses.
- * All pricing in AUD, ex GST. This is the managed service, priced separately
+ * All pricing in AUD. This is the managed service, priced separately
  * from the app subscription.
  */
 
-export const PROPOSAL_AUD_NOTE = "All pricing in AUD, ex GST";
+export const PROPOSAL_AUD_NOTE = "All pricing in AUD";
 
 export const PROPOSAL_INTRO =
   "We build, launch, and manage your complete Lead-to-Booked-Job engine — CRM, automated speed-to-lead SMS, email newsletters, and database reactivation — on one simple invoice with zero surprise rebilling.";
@@ -83,7 +83,7 @@ export const PROPOSAL_PHASES: ProposalPhase[] = [
     id: "lockin",
     phase: "Phase 2",
     name: "12-Month Term",
-    term: "Months 4–15 · 12-month term",
+    term: "Months 4+ · Month-to-month or 12-month lock-in",
     price: "$1,997",
     unit: "/mo",
     badge: "Save $12,000/yr",
@@ -93,7 +93,7 @@ export const PROPOSAL_PHASES: ProposalPhase[] = [
       "$1,000/mo lower rate from month 4",
       "Same inclusions — nothing removed to hit the price",
     ],
-    note: "A $12,000/year saving against the Phase 1 rate. The 12-month term simply holds that rate for the year.",
+    note: "A $12,000/year saving against the Phase 1 rate. Locking in for 12 months simply holds that rate for the year — month-to-month is fine too.",
   },
   {
     id: "ongoing",
@@ -153,7 +153,7 @@ export const PROPOSAL_COMPARISON_COLUMNS: ProposalComparisonColumn[] = [
     id: "lockin",
     phase: "Phase 2",
     name: "12-Month Term",
-    term: "Months 4–15 · 12-month term",
+    term: "Months 4+ · Month-to-month or 12-month lock-in",
     price: "$1,997",
     unit: "/mo",
     annual: "$23,964",
@@ -171,7 +171,7 @@ export const PROPOSAL_COMPARISON_COLUMNS: ProposalComparisonColumn[] = [
     unit: "/mo",
     annual: "$23,964",
     savings: "$12,000/year",
-    cta: "Book a 60-minute growth audit",
+    cta: "Book a demo",
   },
 ];
 
@@ -186,7 +186,7 @@ export const PROPOSAL_COMPARISON_ROWS: {
   },
   {
     label: "Commitment",
-    values: ["Month-to-month", "12-month term", "Month-to-month"],
+    values: ["Month-to-month", "Optional 12-month lock-in", "Month-to-month"],
   },
   {
     label: "Investment",
@@ -224,7 +224,7 @@ export const PROPOSAL_COMPARISON_ROWS: {
 ];
 
 export const PROPOSAL_COMPARISON_NOTE =
-  "Same core scope in every phase — nothing is removed to hit the lower rate. Annual equivalents are 12 × the monthly rate, in AUD ex GST.";
+  "Same core scope in every phase — nothing is removed to hit the lower rate. Annual equivalents are 12 × the monthly rate, in AUD.";
 
 export const PROPOSAL_CORE = [
   {
@@ -281,7 +281,7 @@ export const PROPOSAL_ADDONS = [
     name: "Meta Ads Management",
     price: "$2,997/mo",
     tagline: "Active lead generation",
-    desc: "Full lead-generation and retargeting campaigns on Facebook and Instagram, wired straight into your CRM. Same ladder as the managed core: $2,997/mo for the first 90 days, month-to-month, then $1,997/mo on a 12-month term, then month-to-month with 30 days' notice.",
+    desc: "Full lead-generation and retargeting campaigns on Facebook and Instagram, wired straight into your CRM. Same ladder as the managed core: $2,997/mo for the first 90 days, month-to-month, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate.",
     bullets: [
       "Campaign build, ad copy and static graphics",
       "Light video editing and captions from your raw phone clips",
@@ -318,8 +318,7 @@ export const PROPOSAL_GUARANTEE_POINTS = [
   "$1,000/mo discount once the system is proven",
 ];
 
-export const PROPOSAL_CLOSING =
-  "Questions? Reply directly or book a 60-minute growth audit.";
+export const PROPOSAL_CLOSING = "Questions? Reply directly or book a demo.";
 
 /** Small icon exports used by the proposal page. */
 export const PROPOSAL_ICONS = {

@@ -36,12 +36,12 @@ export const LEAD_GEN_HERO = {
   sub: "Three channels produce almost all the work in a service business: search, paid social and your own database. Each one has a different cost, a different speed and a different kind of lead. Here is what each actually does — and what we run when you would rather it was handled.",
   primary: { label: "Take the suitability quiz", href: DIAGNOSTIC_LINK },
   secondary: {
-    label: "Book a 60-minute growth audit",
+    label: "Book a demo",
     href: GROWTH_AUDIT_LINK,
     external: true,
   },
   heroNote:
-    "All pricing in AUD, ex GST. Ad spend is paid directly to Meta on your own account and is never marked up.",
+    "All pricing in AUD. Ad spend is paid directly to Meta on your own account and is never marked up.",
   heroCard: {
     title: "At a glance",
     facts: [
@@ -53,7 +53,7 @@ export const LEAD_GEN_HERO = {
       {
         label: "Managed ads",
         value:
-          "Consistent Lead Flow: $2,997/mo for the first 90 days, then $1,997/mo on a 12-month term, plus ad spend.",
+          "Consistent Lead Flow: $2,997/mo for the first 90 days, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate, plus ad spend.",
       },
       {
         label: "Minimum ad budget",
@@ -164,7 +164,7 @@ export const LEAD_GEN_COST_ROWS: string[][] = [
 ];
 
 export const LEAD_GEN_COST_CAPTION =
-  "All pricing in AUD, ex GST. Consistent Lead Flow runs on the same ladder as Reduce Marketing Overwhelm: $2,997/mo for the first 90 days, month-to-month, then $1,997/mo on a 12-month term, then month-to-month with 30 days' notice. Ad spend goes directly to Meta on your own ad account and is never marked up or charged as a percentage. We only start it once your follow-up engine can handle the volume, because paid leads without a follow-up engine just get wasted.";
+  "All pricing in AUD. Consistent Lead Flow runs on the same ladder as Reduce Marketing Overwhelm: $2,997/mo for the first 90 days, month-to-month, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate. Ad spend goes directly to Meta on your own ad account and is never marked up or charged as a percentage. We only start it once your follow-up engine can handle the volume, because paid leads without a follow-up engine just get wasted.";
 
 export const LEAD_GEN_FAQS: PageFaq[] = [
   {
@@ -177,7 +177,7 @@ export const LEAD_GEN_FAQS: PageFaq[] = [
   },
   {
     q: "How much does managed lead generation cost?",
-    a: "Consistent Lead Flow is $2,997/mo for the first 90 days, month-to-month, then $1,997/mo on a 12-month term, then month-to-month with 30 days' notice — in AUD ex GST. Ad spend is separate: the recommended budget is $100/day — about $3,000/mo — with a $2,000/mo minimum, because below that Meta cannot gather enough data to optimise. Ad spend is paid directly to Meta on your own account and is never marked up.",
+    a: "Consistent Lead Flow is $2,997/mo for the first 90 days, month-to-month, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate — in AUD. Ad spend is separate: the recommended budget is $100/day — about $3,000/mo — with a $2,000/mo minimum, because below that Meta cannot gather enough data to optimise. Ad spend is paid directly to Meta on your own account and is never marked up.",
   },
   {
     q: "How quickly will I get leads from Meta ads?",
@@ -193,7 +193,7 @@ export const LEAD_GEN_FAQS: PageFaq[] = [
   },
   {
     q: "What if the numbers do not work?",
-    a: "Then we say so on the growth audit, before a dollar is spent. If your average job value is a few hundred dollars, or you cannot take on more work in the next 90 days, ads are the wrong next move — local search, reviews and reactivation will do more for less.",
+    a: "Then we say so on the demo call, before a dollar is spent. If your average job value is a few hundred dollars, or you cannot take on more work in the next 90 days, ads are the wrong next move — local search, reviews and reactivation will do more for less.",
   },
 ];
 
@@ -222,10 +222,10 @@ export const LEAD_GEN_RELATED: PageLink[] = [
 
 export const LEAD_GEN_CLOSING = {
   title: "Find out whether paid leads will pay for themselves",
-  body: "Take the suitability quiz for an instant read on your stage, or book a 60-minute growth audit and we will run the numbers on your average job value, close rate and follow-up before recommending a dollar of ad spend.",
+  body: "Take the suitability quiz for an instant read on your stage, or book a demo and we will run the numbers on your average job value, close rate and follow-up before recommending a dollar of ad spend.",
   primary: { label: "Take the suitability quiz", href: DIAGNOSTIC_LINK },
   secondary: {
-    label: "Book a 60-minute growth audit",
+    label: "Book a demo",
     href: GROWTH_AUDIT_LINK,
     external: true,
   },

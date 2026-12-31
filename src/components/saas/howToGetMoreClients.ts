@@ -46,7 +46,7 @@ export const MORE_CLIENTS_HERO = {
     external: true,
   },
   secondary: {
-    label: "Book a 60-minute growth audit",
+    label: "Book a demo",
     href: GROWTH_AUDIT_LINK,
     external: true,
   },
@@ -266,9 +266,9 @@ export const MORE_CLIENTS_RELATED: PageLink[] = [
 
 export const MORE_CLIENTS_CLOSING = {
   title: "Find out which source to fix first",
-  body: "Book a 60-minute growth audit and we will look at where your last twenty clients came from, what is leaking, and what to fix first — including when the free option is the right one.",
+  body: "Book a demo and we will look at where your last twenty clients came from, what is leaking, and what to fix first — including when the free option is the right one.",
   primary: {
-    label: "Book a 60-minute growth audit",
+    label: "Book a demo",
     href: GROWTH_AUDIT_LINK,
     external: true,
   },

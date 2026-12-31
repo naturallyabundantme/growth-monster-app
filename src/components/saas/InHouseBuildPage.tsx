@@ -53,7 +53,7 @@ export const InHouseBuildPage = () => (
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Book a 60-minute growth audit
+                  Book a demo
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </a>
               </Button>
@@ -288,7 +288,7 @@ export const InHouseBuildPage = () => (
             </div>
             <h2 className="text-3xl font-extrabold tracking-tight sm:text-4xl">
               Start with the{" "}
-              <span className="italic text-primary">growth audit</span>
+              <span className="italic text-primary">demo call</span>
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-secondary-foreground/75">
               {IN_HOUSE_CLOSING}
@@ -303,7 +303,7 @@ export const InHouseBuildPage = () => (
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Book a 60-minute growth audit
+                  Book a demo
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </a>
               </Button>

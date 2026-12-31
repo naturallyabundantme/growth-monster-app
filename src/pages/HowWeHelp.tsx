@@ -15,11 +15,11 @@ const HELP_FAQS = [
   },
   {
     q: "What fits a business between $10,000 and $50,000 a month?",
-    a: "Reduce Marketing Overwhelm — our managed service. $2,997/mo for the first 90 days, month-to-month, then $1,997/mo on a 12-month term. We build, launch and run the whole lead-to-booked-job engine for you.",
+    a: "Reduce Marketing Overwhelm — our managed service. $2,997/mo for the first 90 days, month-to-month, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate. We build, launch and run the whole lead-to-booked-job engine for you.",
   },
   {
     q: "What fits a business above $50,000 a month?",
-    a: "From $50,000 to $100,000 a month, Consistent Lead Flow adds managed Meta ads at $2,997/mo for the first 90 days, then $1,997/mo on a 12-month term, plus ad spend. From $100,000 to $200,000 a month, Built for you puts the system and the team inside your business. Past $200,000 a month, fractional CRO owns the revenue number.",
+    a: "From $50,000 to $100,000 a month, Consistent Lead Flow adds managed Meta ads at $2,997/mo for the first 90 days, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate, plus ad spend. From $100,000 to $200,000 a month, Built for you puts the system and the team inside your business. Past $200,000 a month, fractional CRO owns the revenue number.",
   },
   {
     q: "Do I have to move up a stage as I grow?",
@@ -31,7 +31,7 @@ const HowWeHelp = () => (
   <>
     <SEOHead
       title="What Fits at Each Revenue Stage | Growth Monster"
-      description="The level of help that fits each revenue stage, from a free Growth Portal at $0 to a fractional CRO past $200,000 a month. One team, seven stages, AUD ex GST."
+      description="The level of help that fits each revenue stage, from a free Growth Portal at $0 to a fractional CRO past $200,000 a month. One team, seven stages."
       canonical={PATH}
       breadcrumbs={[
         { name: "Home", path: "/" },

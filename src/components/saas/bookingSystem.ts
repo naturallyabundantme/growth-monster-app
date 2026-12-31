@@ -52,7 +52,7 @@ export const BOOKING_SYSTEM_HERO = {
   sub: "A warm lead who has to ring you during business hours is a lead you are asking to do admin. Self-serve booking, reminders and no-show follow-up turn interest into appointments — including at 9pm on a Sunday when your competitors are closed.",
   primary: { label: "See the app plans", href: APP_PRICING_LINK },
   secondary: {
-    label: "Book a 60-minute growth audit",
+    label: "Book a demo",
     href: GROWTH_AUDIT_LINK,
     external: true,
   },
@@ -210,7 +210,7 @@ export const BOOKING_SYSTEM_OPTIONS: OptionItem[] = [
   {
     eyebrow: "Option 3 · Done with you",
     name: "Built for you — in-house",
-    price: "Scoped on your audit",
+    price: "Scoped on your demo call",
     body: "We architect the booking and scheduling system inside your own account, train your team and document it as an SOP. You own the system and your team runs it.",
     bullets: [
       "Built in your account, not ours",
@@ -280,15 +280,15 @@ export const BOOKING_SYSTEM_RELATED: PageLink[] = [
   {
     label: "CRM pricing in AUD",
     href: "/crm-pricing-australia",
-    note: "Every plan in Australian dollars, ex GST, with setup included.",
+    note: "Every plan in Australian dollars, with setup included.",
   },
 ];
 
 export const BOOKING_SYSTEM_CLOSING = {
   title: "Find out where your bookings leak",
-  body: "Book a 60-minute growth audit and we will walk your enquiry-to-appointment flow, count the no-shows and the after-hours losses, then tell you what to fix first — including when the free option is the right one.",
+  body: "Book a demo and we will walk your enquiry-to-appointment flow, count the no-shows and the after-hours losses, then tell you what to fix first — including when the free option is the right one.",
   primary: {
-    label: "Book a 60-minute growth audit",
+    label: "Book a demo",
     href: GROWTH_AUDIT_LINK,
     external: true,
   },

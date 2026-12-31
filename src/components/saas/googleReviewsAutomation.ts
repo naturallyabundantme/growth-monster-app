@@ -51,7 +51,7 @@ export const GOOGLE_REVIEWS_HERO = {
   sub: "You do good work and nobody hears about it. Reviews are the cheapest marketing a service business has — they win the map pack, they win the click, and they win the quote. Here is how to collect them without asking awkwardly at the end of a job.",
   primary: { label: "See the app plans", href: APP_PRICING_LINK },
   secondary: {
-    label: "Book a 60-minute growth audit",
+    label: "Book a demo",
     href: GROWTH_AUDIT_LINK,
     external: true,
   },
@@ -279,15 +279,15 @@ export const GOOGLE_REVIEWS_RELATED: PageLink[] = [
   {
     label: "CRM pricing in AUD",
     href: "/crm-pricing-australia",
-    note: "Every plan in Australian dollars, ex GST, with setup included.",
+    note: "Every plan in Australian dollars, with setup included.",
   },
 ];
 
 export const GOOGLE_REVIEWS_CLOSING = {
   title: "Find out what your reputation is costing you",
-  body: "Book a 60-minute growth audit and we will look at your review flow, your rating and your map visibility, then tell you what to fix first — including when the free option is the right one.",
+  body: "Book a demo and we will look at your review flow, your rating and your map visibility, then tell you what to fix first — including when the free option is the right one.",
   primary: {
-    label: "Book a 60-minute growth audit",
+    label: "Book a demo",
     href: GROWTH_AUDIT_LINK,
     external: true,
   },

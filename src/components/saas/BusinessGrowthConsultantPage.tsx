@@ -74,7 +74,7 @@ export const BusinessGrowthConsultantPage = () => (
             </h3>
             <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
               Answer four questions and we will name the seat that fits — then
-              you can book the growth audit and check it with us.
+              you can book the demo call and check it with us.
             </p>
           </div>
           <CoachConsultantCroQuiz />

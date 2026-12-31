@@ -33,7 +33,7 @@ export const ADDON_COMPARISON_COLUMNS: AddOnComparisonColumn[] = [
     worksWith:
       "Any Growth Monster App plan, on its own or alongside Reduce Marketing Overwhelm",
     cta: {
-      label: "Book a growth audit",
+      label: "Book a demo",
       href: GROWTH_AUDIT_LINK,
       external: true,
     },
@@ -42,7 +42,8 @@ export const ADDON_COMPARISON_COLUMNS: AddOnComparisonColumn[] = [
     id: "managed",
     name: "Reduce Marketing Overwhelm",
     price: "$2,997/mo",
-    billing: "First 90 days, then $1,997/mo on a 12-month term",
+    billing:
+      "First 90 days, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate",
     badge: "Done for you",
     highlight: true,
     included: [
@@ -65,7 +66,7 @@ export const ADDON_COMPARISON_COLUMNS: AddOnComparisonColumn[] = [
     name: LEAD_GEN_OFFER.name,
     price: LEAD_GEN_OFFER.price,
     billing:
-      "First 90 days, then $1,997/mo on a 12-month term, then month-to-month — plus ad spend paid directly to Meta",
+      "First 90 days, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate, then month-to-month — plus ad spend paid directly to Meta",
     badge: "Managed ads",
     included: [
       "Campaign strategy, account setup and audience research",
@@ -78,7 +79,7 @@ export const ADDON_COMPARISON_COLUMNS: AddOnComparisonColumn[] = [
     worksWith:
       "Runs alongside Reduce Marketing Overwhelm — paid leads without a follow-up engine just get wasted",
     cta: {
-      label: "Book a growth audit",
+      label: "Book a demo",
       href: GROWTH_AUDIT_LINK,
       external: true,
     },
@@ -86,4 +87,4 @@ export const ADDON_COMPARISON_COLUMNS: AddOnComparisonColumn[] = [
 ];
 
 export const ADDON_COMPARISON_NOTE =
-  "All three are priced in AUD, ex GST, separately from your app subscription. Nothing is added to your account without a signed scope after a growth audit.";
+  "All three are priced in AUD, separately from your app subscription. Nothing is added to your account without a signed scope after a demo call.";

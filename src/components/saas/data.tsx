@@ -24,6 +24,7 @@ import {
   Trees,
 } from "lucide-react";
 import { buildUtmUrl } from "@/lib/utm";
+import { BOOK_DEMO_LINK } from "./demoCalendar";
 
 /* Plan payment links live in ./paymentLinks and are re-exported here so the
    rest of the site keeps importing them from one place. */
@@ -126,9 +127,11 @@ export const GIVING_BACK_CARDS = [
  * Managed CRM — done-for-you service, quoted separately from the app
  * ------------------------------------------------------------------ */
 
-/** Booking calendar for growth-audit calls. */
-export const GROWTH_AUDIT_LINK =
-  "https://link.growthmonster.app/widget/booking/va3q63hRDonoLgp4AChu";
+/**
+ * Every "talk to us" CTA books the demo calendar — there is no separate audit
+ * call. Kept under the old name so existing CTAs keep working.
+ */
+export const GROWTH_AUDIT_LINK = BOOK_DEMO_LINK;
 
 /** The full managed CRM proposal page. */
 export const MANAGED_CRM_PROPOSAL_LINK = "/managed-crm";
@@ -139,7 +142,8 @@ export const MANAGED_CRM_OFFERS = [
     icon: Briefcase,
     name: "Reduce Marketing Overwhelm",
     price: "$2,997/mo",
-    priceNote: "First 90 days, then $1,997/mo on a 12-month term",
+    priceNote:
+      "First 90 days, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate",
     tagline: "We build it and run it",
     desc: "Our team builds, launches and manages your complete lead-to-booked-job engine — CRM, speed-to-lead SMS, newsletters and database reactivation — on one invoice with no surprise rebilling.",
     bullets: [
@@ -154,7 +158,8 @@ export const MANAGED_CRM_OFFERS = [
     icon: Megaphone,
     name: "Consistent Lead Flow",
     price: "$2,997/mo",
-    priceNote: "First 90 days, then $1,997/mo on a 12-month term",
+    priceNote:
+      "First 90 days, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate",
     tagline: "More of the right conversations",
     desc: "Full Meta lead-generation and retargeting campaigns, wired straight into your CRM so every lead lands in the pipeline. Priced on the same ladder as Reduce Marketing Overwhelm, plus ad spend paid directly to Meta.",
     bullets: [
@@ -167,10 +172,10 @@ export const MANAGED_CRM_OFFERS = [
 ];
 
 export const MANAGED_CRM_NOTE =
-  "Reduce Marketing Overwhelm is our managed CRM service — one name, one invoice. It is priced separately from your app subscription, in AUD ex GST: $2,997/mo for the first 90 days, month-to-month, then $1,997/mo on a 12-month term, then month-to-month with 30 days' notice. Consistent Lead Flow runs on the same ladder, plus ad spend. Nothing is added to your plan without a signed scope.";
+  "Reduce Marketing Overwhelm is our managed CRM service — one name, one invoice. It is priced separately from your app subscription, in AUD: $2,997/mo for the first 90 days, month-to-month, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate. Consistent Lead Flow runs on the same ladder, plus ad spend. Nothing is added to your plan without a signed scope.";
 
 export const GROWTH_AUDIT_NOTE =
-  "Reduce Marketing Overwhelm is not right for every business, so we never quote it cold. Book a growth audit and we will review your funnel, follow-up and numbers, then tell you honestly whether Reduce Marketing Overwhelm — and Consistent Lead Flow — genuinely makes sense for you, or whether the app on its own is the better answer.";
+  "Reduce Marketing Overwhelm is not right for every business, so we never quote it cold. Book a demo and we will review your funnel, follow-up and numbers, then tell you honestly whether Reduce Marketing Overwhelm — and Consistent Lead Flow — genuinely makes sense for you, or whether the app on its own is the better answer.";
 
 /** Included on every plan — no upsell, no unlock fee. */
 export const INCLUDED_EVERY_PLAN = [

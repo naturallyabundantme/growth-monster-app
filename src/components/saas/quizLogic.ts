@@ -58,7 +58,7 @@ export const SOLUTION_COPY: Record<
   leadgen: {
     label: "Reduce Marketing Overwhelm + Consistent Lead Flow",
     headline: "You need the engine and more enquiries",
-    body: "Your answers point to the managed engine plus active lead generation: build the follow-up machine first, then feed it with Meta campaigns. Both are quoted together after a growth audit, so you never pay for leads your follow-up cannot handle.",
+    body: "Your answers point to the managed engine plus active lead generation: build the follow-up machine first, then feed it with Meta campaigns. Both are quoted together after a demo call, so you never pay for leads your follow-up cannot handle.",
   },
   strategy: {
     label: "App plan + Growth + Strategy",
@@ -243,7 +243,7 @@ export const scoreQuiz = (answers: Record<string, number>): QuizResult => {
     (solution === "selfserve" || solution === "strategy")
   ) {
     notes.push(
-      `At ${stage.range} most businesses this size hand the running of it over. Worth a growth audit before you commit to running it yourself — the audit carries no obligation either way.`,
+      `At ${stage.range} most businesses this size hand the running of it over. Worth a demo call before you commit to running it yourself — the demo carries no obligation either way.`,
     );
   }
 

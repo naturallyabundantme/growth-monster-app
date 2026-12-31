@@ -39,7 +39,7 @@ export const CONSULTANT_HERO = {
   },
   sub: "Most owners do not need another strategy deck or a weekly accountability call. They need the constraint found, the system installed and the team trained to run it — so growth stops depending on how many hours the owner works. Here is how we do it, what it costs at each stage, and when a business coach is the better call.",
   primary: {
-    label: "Book a 60-minute growth audit",
+    label: "Book a demo",
     href: GROWTH_AUDIT_LINK,
     external: true,
   },
@@ -97,7 +97,7 @@ export const CONSULTANT_ROLES_NOTE =
 export const CONSULTANT_STEPS: StepItem[] = [
   {
     title: "Start with the constraint, not the wish list",
-    body: "A 60-minute growth audit on your enquiry volume, response time, close rate, database and team. We leave with one constraint named — the thing actually capping revenue — not a list of fourteen improvements with no order to them.",
+    body: "A demo call on your enquiry volume, response time, close rate, database and team. We leave with one constraint named — the thing actually capping revenue — not a list of fourteen improvements with no order to them.",
   },
   {
     title: "Fix the leak before you buy the traffic",
@@ -218,11 +218,11 @@ export const CONSULTANT_FAQS: PageFaq[] = [
   },
   {
     q: "How do I know whether I need a coach, a consultant or a fractional CRO?",
-    a: "Take the four-question check on this page. In short: if every decision still comes back to you, you need the cadence of a coach; if enquiries and quotes are going quiet, you need a consultant to fix the machine; and past $200,000 a month, if marketing, sales and retention each report somewhere different, you need a fractional CRO to own the revenue number. The growth audit confirms it either way.",
+    a: "Take the four-question check on this page. In short: if every decision still comes back to you, you need the cadence of a coach; if enquiries and quotes are going quiet, you need a consultant to fix the machine; and past $200,000 a month, if marketing, sales and retention each report somewhere different, you need a fractional CRO to own the revenue number. The demo call confirms it either way.",
   },
   {
     q: "How much does a business growth consultant cost?",
-    a: "At Growth Monster it depends on your stage rather than a day rate: the app from $167/mo, Managed CRM from $2,997/mo for the first 90 days then $1,997/mo, an in-house build scoped on your audit, and fractional CRO by engagement at $200,000+/mo. The 60-minute growth audit is where the number gets specific.",
+    a: "At Growth Monster it depends on your stage rather than a day rate: the app from $167/mo, Managed CRM from $2,997/mo for the first 90 days then $1,997/mo, an in-house build scoped on your audit, and fractional CRO by engagement at $200,000+/mo. The demo call is where the number gets specific.",
   },
   {
     q: "How long before we see results?",
@@ -234,7 +234,7 @@ export const CONSULTANT_FAQS: PageFaq[] = [
   },
   {
     q: "Do you only work with Australian businesses?",
-    a: "Australia is home and most clients are here, so the advice is built around Australian conditions: AUD pricing ex GST, local phone numbers, and how tradies, clinics and professional services actually buy. We also work with service businesses in New Zealand, the UK and the US.",
+    a: "Australia is home and most clients are here, so the advice is built around Australian conditions: AUD pricing, local phone numbers, and how tradies, clinics and professional services actually buy. We also work with service businesses in New Zealand, the UK and the US.",
   },
   {
     q: "What if we cannot afford a consultant yet?",
@@ -261,15 +261,15 @@ export const CONSULTANT_RELATED: PageLink[] = [
   {
     label: "CRM pricing Australia",
     href: "/crm-pricing-australia",
-    note: "Every plan in AUD, ex GST, with setup included.",
+    note: "Every plan in AUD, with setup included.",
   },
 ];
 
 export const CONSULTANT_CLOSING = {
   title: "Find the one thing capping growth",
-  body: "Book a 60-minute growth audit. We will look at your enquiry volume, follow-up, database and numbers, name the constraint, and tell you what to fix first — including when the free option is the right one.",
+  body: "Book a demo. We will look at your enquiry volume, follow-up, database and numbers, name the constraint, and tell you what to fix first — including when the free option is the right one.",
   primary: {
-    label: "Book a 60-minute growth audit",
+    label: "Book a demo",
     href: GROWTH_AUDIT_LINK,
     external: true,
   },

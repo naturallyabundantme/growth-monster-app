@@ -28,7 +28,7 @@ const serviceSchema = {
       priceCurrency: "AUD",
       availability: "https://schema.org/InStock",
       description:
-        "Meta lead generation and retargeting, built and managed for you and wired into your CRM: campaign strategy, ad copy, graphics and captions, lead forms, retargeting, speed-to-lead and monthly cost-per-booked-job reporting. $2,997/mo for the first 90 days, month-to-month, then $1,997/mo on a 12-month term, then month-to-month with 30 days' notice. Ad spend is paid directly to Meta, recommended $100/day with a $2,000/mo minimum.",
+        "Meta lead generation and retargeting, built and managed for you and wired into your CRM: campaign strategy, ad copy, graphics and captions, lead forms, retargeting, speed-to-lead and monthly cost-per-booked-job reporting. $2,997/mo for the first 90 days, month-to-month, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate. Ad spend is paid directly to Meta, recommended $100/day with a $2,000/mo minimum.",
     },
     {
       "@type": "Offer",
@@ -37,7 +37,7 @@ const serviceSchema = {
       priceCurrency: "AUD",
       availability: "https://schema.org/InStock",
       description:
-        "CRM, forms, funnels, booking calendar, SMS and email automation with speed-to-lead and missed call text back, from $167/mo in AUD, ex GST.",
+        "CRM, forms, funnels, booking calendar, SMS and email automation with speed-to-lead and missed call text back, from $167/mo in AUD.",
     },
   ],
 };

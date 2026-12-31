@@ -17,7 +17,7 @@ import { AddOnComparison } from "./AddOnComparison";
 /**
  * The done-for-you side of the business: managed CRM and the lead generation
  * add-on, both quoted separately from the app subscription, both gated behind a
- * growth audit so nobody buys a service that does not fit. The paid Growth +
+ * demo call so nobody buys a service that does not fit. The paid Growth +
  * Strategy add-on lives here too, with the other add-ons.
  */
 export const ManagedCrmSection = () => {
@@ -139,7 +139,7 @@ export const ManagedCrmSection = () => {
                     rel="noopener noreferrer"
                     className="mt-3 flex items-center justify-center gap-1.5 text-sm font-bold text-primary hover:underline"
                   >
-                    Book a growth audit
+                    Book a demo
                     <ArrowRight className="h-4 w-4" />
                   </a>
                 </div>
@@ -154,7 +154,7 @@ export const ManagedCrmSection = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    Book a growth audit
+                    Book a demo
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </a>
                 </Button>
@@ -242,7 +242,7 @@ export const ManagedCrmSection = () => {
             drops to $1,997 — a $12,000 annual saving. You can take that rate
             month-to-month or lock it in for 12 months; the term protects the
             rate rather than buying a discount you would otherwise lose. All
-            pricing in AUD, ex GST.
+            pricing in AUD.
           </p>
         </div>
 
@@ -254,7 +254,7 @@ export const ManagedCrmSection = () => {
                 Step one
               </div>
               <h3 className="mt-4 text-2xl font-extrabold tracking-tight text-foreground sm:text-3xl">
-                Book a growth audit first
+                Book a demo first
               </h3>
               <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
                 {GROWTH_AUDIT_NOTE}
@@ -276,7 +276,7 @@ export const ManagedCrmSection = () => {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Book a growth audit
+                Book a demo
                 <ArrowRight className="ml-2 h-5 w-5" />
               </a>
             </Button>

@@ -11,7 +11,7 @@ import {
 /**
  * The four-question check that sits under the consultant / coach / CRO cards.
  * One question per screen, no welcome step, and the result always ends on the
- * growth audit — the same call whichever seat the visitor lands on.
+ * demo call — the same call whichever seat the visitor lands on.
  */
 export const CoachConsultantCroQuiz = () => {
   const [answers, setAnswers] = useState<Record<string, number>>({});
@@ -136,7 +136,7 @@ export const CoachConsultantCroQuiz = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  Book a 60-minute growth audit
+                  Book a demo
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </a>
               </Button>
@@ -151,7 +151,7 @@ export const CoachConsultantCroQuiz = () => {
 
             <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-border/60 pt-4">
               <p className="text-xs leading-relaxed text-muted-foreground">
-                The audit is the same call whichever seat you land on — we will
+                The demo is the same call whichever seat you land on — we will
                 tell you if the answer is a cheaper one.
               </p>
               <button

@@ -17,6 +17,7 @@ import {
   Users,
   Zap,
 } from "lucide-react";
+import { LEADERSHIP_COACHING } from "./leadershipCoaching";
 
 /**
  * Managed CRM & Growth Systems proposal — Australian service-based businesses.
@@ -288,6 +289,14 @@ export const PROPOSAL_ADDONS = [
       "Direct CRM integration — every lead lands in the pipeline",
       "Recommended ad spend: $100/day ($3,000/mo) paid directly to Meta",
     ],
+  },
+  {
+    icon: Users,
+    name: LEADERSHIP_COACHING.name,
+    price: LEADERSHIP_COACHING.price,
+    tagline: "Coaching for the leaders",
+    desc: "Coaching and accountability for the owner and leaders who carry the growth number. Priced per leader: $2,997/mo for the first 90 days, then $1,997/mo on a 12-month term, then $1,997/mo month-to-month.",
+    bullets: LEADERSHIP_COACHING.bullets,
   },
 ];
 

@@ -85,20 +85,20 @@ export const SERVICE_RUNGS: ServiceRung[] = [
   },
   {
     id: "coaching",
-    name: "Performance Coaching & Accountability",
+    name: "Leadership Performance Coaching",
     price: "$2,997/mo",
     priceNote:
-      "Per member · first 90 days, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate",
+      "Per leader · first 90 days, then $1,997/mo on a 12-month term, then $1,997/mo month-to-month",
     tagline: "For the people who run it",
-    desc: "Coaching and accountability for the owner and managers who carry the growth number — client communication, present execution, team skills and follow-through.",
+    desc: "Coaching and accountability for the owner and leaders who carry the growth number — client communication, present execution, team skills and follow-through.",
     bullets: [
-      "One member per unit — owner and manager are two units",
+      "One leader per unit — owner and manager are two units",
       "Client communication and mindful, present execution",
       "Team skills and commitments reviewed",
       "Follow-through held to, not just discussed",
     ],
     notIncluded:
-      "Not strategy (that is already inside Reduce Marketing Overwhelm), not therapy or clinical services, and not doing the member's job for them.",
+      "Not strategy (that is already inside Reduce Marketing Overwhelm), not therapy or clinical services, and not doing the leader's job for them.",
   },
 ];
 

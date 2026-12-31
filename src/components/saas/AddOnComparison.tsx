@@ -8,9 +8,9 @@ const ROW_LABEL =
   "w-[112px] border-b border-border/60 bg-muted/40 p-4 align-top text-[10px] font-bold uppercase tracking-[0.14em] text-muted-foreground sm:w-[190px] sm:p-5 sm:text-[11px] sm:tracking-[0.16em]";
 
 /**
- * Side-by-side comparison of the three paid add-ons — Growth + Strategy,
- * Reduce Marketing Overwhelm and Consistent Lead Flow — showing price, what is
- * included and who each one is for.
+ * Side-by-side comparison of the four paid add-ons — Growth + Strategy,
+ * Reduce Marketing Overwhelm, Consistent Lead Flow and Leadership Performance
+ * Coaching — showing price, what is included and who each one is for.
  */
 export const AddOnComparison = ({ className = "" }: { className?: string }) => (
   <div id="addon-comparison" className={`scroll-mt-28 ${className}`}>
@@ -20,7 +20,7 @@ export const AddOnComparison = ({ className = "" }: { className?: string }) => (
           Compare the add-ons
         </p>
         <h3 className="mt-2 text-2xl font-extrabold tracking-tight text-foreground">
-          Three add-ons,{" "}
+          Four add-ons,{" "}
           <span className="italic text-primary">side by side</span>
         </h3>
       </div>
@@ -30,7 +30,7 @@ export const AddOnComparison = ({ className = "" }: { className?: string }) => (
     </div>
 
     <div className="overflow-x-auto rounded-3xl border border-border/60 bg-card shadow-sm">
-      <table className="w-full min-w-[900px] border-collapse text-left align-top">
+      <table className="w-full min-w-[1120px] border-collapse text-left align-top">
         <caption className="sr-only">
           Growth Monster add-ons compared by price, what is included and who
           each one is for

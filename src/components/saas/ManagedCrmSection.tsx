@@ -11,6 +11,7 @@ import {
 } from "./data";
 import { PROPOSAL_PHASES } from "./managedCrmProposal";
 import { GrowthAddonCard } from "./GrowthAddonCard";
+import { LeadershipCoachingCard } from "./LeadershipCoachingCard";
 import { LeadGenDetails } from "./LeadGenDetails";
 import { AddOnComparison } from "./AddOnComparison";
 
@@ -170,7 +171,7 @@ export const ManagedCrmSection = () => {
           </div>
         )}
 
-        {/* Paid add-ons — the strategy layer, kept with the other add-ons */}
+        {/* Paid add-ons — strategy and leadership coaching, kept together */}
         <div className="mt-10">
           <div className="mb-4 flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
             <div>
@@ -178,14 +179,17 @@ export const ManagedCrmSection = () => {
                 Optional add-ons
               </p>
               <h3 className="mt-2 text-xl font-extrabold tracking-tight text-foreground">
-                Add the strategy layer to any plan
+                Add strategy or leadership coaching to any plan
               </h3>
             </div>
             <p className="text-xs font-semibold text-muted-foreground">
               Priced separately, on top of your subscription
             </p>
           </div>
-          <GrowthAddonCard />
+          <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
+            <GrowthAddonCard />
+            <LeadershipCoachingCard />
+          </div>
         </div>
 
         <AddOnComparison className="mt-12" />

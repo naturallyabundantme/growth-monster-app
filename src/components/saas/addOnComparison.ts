@@ -1,9 +1,10 @@
 import { GROWTH_AUDIT_LINK, MANAGED_CRM_PROPOSAL_LINK } from "./data";
 import { GROWTH_ADDON } from "./growthAddon";
+import { LEADERSHIP_COACHING } from "./leadershipCoaching";
 import { LEAD_GEN_OFFER } from "./leadGenOffer";
 
 /**
- * The three paid add-ons, side by side: price, what is included and who each
+ * The four paid add-ons, side by side: price, what is included and who each
  * one is actually for. Composed from the single-source offer data so the table
  * can never drift from the cards above it.
  */
@@ -84,7 +85,25 @@ export const ADDON_COMPARISON_COLUMNS: AddOnComparisonColumn[] = [
       external: true,
     },
   },
+  {
+    id: "leadership-coaching",
+    name: LEADERSHIP_COACHING.name,
+    price: LEADERSHIP_COACHING.price,
+    billing:
+      "Per leader · first 90 days, then $1,997/mo on a 12-month term, then $1,997/mo month-to-month",
+    badge: "Coaching",
+    included: LEADERSHIP_COACHING.bullets,
+    bestFor:
+      "The owner and managers carry the growth number and want someone in their corner holding them to it.",
+    worksWith:
+      "Any app plan, and it pairs naturally with Reduce Marketing Overwhelm — the system runs, the people run it better",
+    cta: {
+      label: "Book a demo",
+      href: GROWTH_AUDIT_LINK,
+      external: true,
+    },
+  },
 ];
 
 export const ADDON_COMPARISON_NOTE =
-  "All three are priced in AUD, separately from your app subscription. Nothing is added to your account without a signed scope after a demo call.";
+  "All four are priced in AUD, separately from your app subscription. Nothing is added to your account without a signed scope after a demo call.";

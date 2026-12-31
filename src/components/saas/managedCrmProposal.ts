@@ -279,9 +279,9 @@ export const PROPOSAL_ADDONS = [
   {
     icon: Megaphone,
     name: "Meta Ads Management",
-    price: "+$2,000/mo (+ ad spend)",
+    price: "$2,997/mo",
     tagline: "Active lead generation",
-    desc: "Full lead-generation and retargeting campaigns on Facebook and Instagram, wired straight into your CRM.",
+    desc: "Full lead-generation and retargeting campaigns on Facebook and Instagram, wired straight into your CRM. Same ladder as the managed core: $2,997/mo for the first 90 days, month-to-month, then $1,997/mo on a 12-month term, then month-to-month with 30 days' notice.",
     bullets: [
       "Campaign build, ad copy and static graphics",
       "Light video editing and captions from your raw phone clips",

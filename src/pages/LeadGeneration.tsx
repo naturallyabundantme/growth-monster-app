@@ -24,11 +24,11 @@ const serviceSchema = {
     {
       "@type": "Offer",
       name: "Consistent Lead Flow — managed Meta ads",
-      price: "2000",
+      price: "2997",
       priceCurrency: "AUD",
       availability: "https://schema.org/InStock",
       description:
-        "Meta lead generation and retargeting, built and managed for you and wired into your CRM: campaign strategy, ad copy, graphics and captions, lead forms, retargeting, speed-to-lead and monthly cost-per-booked-job reporting. Ad spend is paid directly to Meta, recommended $100/day with a $2,000/mo minimum.",
+        "Meta lead generation and retargeting, built and managed for you and wired into your CRM: campaign strategy, ad copy, graphics and captions, lead forms, retargeting, speed-to-lead and monthly cost-per-booked-job reporting. $2,997/mo for the first 90 days, month-to-month, then $1,997/mo on a 12-month term, then month-to-month with 30 days' notice. Ad spend is paid directly to Meta, recommended $100/day with a $2,000/mo minimum.",
     },
     {
       "@type": "Offer",

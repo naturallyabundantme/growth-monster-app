@@ -388,7 +388,8 @@ const DiagnosticQuiz = () => {
               </div>
               <p className="mt-3 text-center text-xs leading-relaxed text-muted-foreground">
                 All pricing in AUD, ex GST. Optional on top: Growth + Strategy
-                +$1,000/mo · Consistent Lead Flow +$2,000/mo + ad spend.{" "}
+                +$1,000/mo · Consistent Lead Flow $2,997/mo for the first 90
+                days, then $1,997/mo, plus ad spend.{" "}
                 <a
                   href={MANAGED_CRM_PROPOSAL_LINK}
                   className="font-semibold text-primary hover:underline"

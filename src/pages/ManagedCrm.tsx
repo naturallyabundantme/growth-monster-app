@@ -90,7 +90,7 @@ const ManagedCrm = () => (
               name: "What do the optional add-ons cost?",
               acceptedAnswer: {
                 "@type": "Answer",
-                text: "The Growth + Strategy Upgrade is +$1,000/mo and Meta Ads Management is +$2,000/mo plus ad spend, paid directly to Meta. All pricing is in AUD, ex GST.",
+                text: "The Growth + Strategy Upgrade is +$1,000/mo. Meta Ads Management is $2,997/mo for the first 90 days, month-to-month, then $1,997/mo on a 12-month term, then month-to-month with 30 days' notice — plus ad spend, paid directly to Meta. All pricing is in AUD, ex GST.",
               },
             },
           ],

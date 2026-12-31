@@ -27,7 +27,7 @@ export const LeadGenDetails = ({
           Consistent Lead Flow — the detail
         </p>
         <h3 className="mt-2 text-2xl font-extrabold tracking-tight text-foreground sm:text-3xl">
-          What the lead generation add-on actually includes
+          What Consistent Lead Flow actually includes
         </h3>
         <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
           {LEAD_GEN_OFFER.intro}
@@ -63,12 +63,20 @@ export const LeadGenDetails = ({
           <Wallet className="h-5 w-5" />
         </div>
         <h4 className="mt-4 text-sm font-bold uppercase tracking-wider text-foreground">
-          Ad spend, in plain numbers
+          Management and ad spend
         </h4>
         <dl className="mt-4 space-y-3 text-sm">
+          {LEAD_GEN_OFFER.pricing.map((phase) => (
+            <div key={phase.label}>
+              <dt className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
+                {phase.label}
+              </dt>
+              <dd className="font-bold text-foreground">{phase.value}</dd>
+            </div>
+          ))}
           <div>
             <dt className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
-              Recommended
+              Ad spend — recommended
             </dt>
             <dd className="font-bold text-foreground">
               {LEAD_GEN_OFFER.adSpend.recommended}
@@ -76,18 +84,10 @@ export const LeadGenDetails = ({
           </div>
           <div>
             <dt className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
-              Minimum floor
+              Ad spend — minimum floor
             </dt>
             <dd className="font-bold text-foreground">
               {LEAD_GEN_OFFER.adSpend.minimum}
-            </dd>
-          </div>
-          <div>
-            <dt className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">
-              Management fee
-            </dt>
-            <dd className="font-bold text-foreground">
-              {LEAD_GEN_OFFER.price}
             </dd>
           </div>
         </dl>

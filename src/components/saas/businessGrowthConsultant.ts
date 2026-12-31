@@ -164,7 +164,7 @@ export const CONSULTANT_STAGE_ROWS: string[][] = [
   [
     "$50,000–$100,000/mo",
     "Buy the pipeline: managed Meta ads wired into the CRM",
-    "+$2,000/mo plus ad spend",
+    "$2,997/mo, then $1,997/mo, plus ad spend",
     "Consistent Lead Flow",
   ],
   [

@@ -125,10 +125,10 @@ export const CrmPricingAustraliaPage = () => (
             </p>
             <CheckList
               items={[
-                "Consistent Lead Flow from +$2,000/mo plus ad spend",
+                "Consistent Lead Flow: $2,997/mo for the first 90 days, then $1,997/mo",
                 "Recommended ad spend $100/day, paid directly to Meta",
                 "No percentage-of-spend fee, no rebilling surprises",
-                "Pause or stop campaigns without renegotiating a contract",
+                "Ad spend stays in your own Meta account, under your control",
               ]}
               className="mt-4"
             />

@@ -64,8 +64,9 @@ export const ADDON_COMPARISON_COLUMNS: AddOnComparisonColumn[] = [
     id: "leadgen",
     name: LEAD_GEN_OFFER.name,
     price: LEAD_GEN_OFFER.price,
-    billing: "Monthly management, plus ad spend paid directly to Meta",
-    badge: "Add-on to managed",
+    billing:
+      "First 90 days, then $1,997/mo on a 12-month term, then month-to-month — plus ad spend paid directly to Meta",
+    badge: "Managed ads",
     included: [
       "Campaign strategy, account setup and audience research",
       "Ad copy, static graphics and light video editing",
@@ -75,7 +76,7 @@ export const ADDON_COMPARISON_COLUMNS: AddOnComparisonColumn[] = [
     bestFor:
       "Your follow-up engine already works and the calendar needs more of the right enquiries coming in.",
     worksWith:
-      "Only with Reduce Marketing Overwhelm — paid leads without a follow-up engine just get wasted",
+      "Runs alongside Reduce Marketing Overwhelm — paid leads without a follow-up engine just get wasted",
     cta: {
       label: "Book a growth audit",
       href: GROWTH_AUDIT_LINK,

@@ -153,10 +153,10 @@ export const MANAGED_CRM_OFFERS = [
     id: "leadgen",
     icon: Megaphone,
     name: "Consistent Lead Flow",
-    price: "+$2,000/mo",
-    priceNote: "+ ad spend, paid directly to Meta",
+    price: "$2,997/mo",
+    priceNote: "First 90 days, then $1,997/mo on a 12-month term",
     tagline: "More of the right conversations",
-    desc: "An optional add-on to Reduce Marketing Overwhelm: full Meta lead-generation and retargeting campaigns, wired straight into your CRM so every lead lands in the pipeline.",
+    desc: "Full Meta lead-generation and retargeting campaigns, wired straight into your CRM so every lead lands in the pipeline. Priced on the same ladder as Reduce Marketing Overwhelm, plus ad spend paid directly to Meta.",
     bullets: [
       "Facebook and Instagram campaigns built and managed",
       "Ad copy, static graphics and light video editing",
@@ -167,7 +167,7 @@ export const MANAGED_CRM_OFFERS = [
 ];
 
 export const MANAGED_CRM_NOTE =
-  "Reduce Marketing Overwhelm is our managed CRM service — one name, one invoice. It is priced separately from your app subscription, in AUD ex GST: $2,997/mo for the first 90 days, month-to-month, then $1,997/mo on a 12-month term. Consistent Lead Flow is an optional add-on to it. Nothing is added to your plan without a signed scope.";
+  "Reduce Marketing Overwhelm is our managed CRM service — one name, one invoice. It is priced separately from your app subscription, in AUD ex GST: $2,997/mo for the first 90 days, month-to-month, then $1,997/mo on a 12-month term, then month-to-month with 30 days' notice. Consistent Lead Flow runs on the same ladder, plus ad spend. Nothing is added to your plan without a signed scope.";
 
 export const GROWTH_AUDIT_NOTE =
   "Reduce Marketing Overwhelm is not right for every business, so we never quote it cold. Book a growth audit and we will review your funnel, follow-up and numbers, then tell you honestly whether Reduce Marketing Overwhelm — and Consistent Lead Flow — genuinely makes sense for you, or whether the app on its own is the better answer.";

@@ -53,7 +53,7 @@ export const LEAD_GEN_HERO = {
       {
         label: "Managed ads",
         value:
-          "Consistent Lead Flow: +$2,000/mo plus ad spend, recommended $100/day.",
+          "Consistent Lead Flow: $2,997/mo for the first 90 days, then $1,997/mo on a 12-month term, plus ad spend.",
       },
       {
         label: "Minimum ad budget",
@@ -151,20 +151,20 @@ export const LEAD_GEN_COST_ROWS: string[][] = [
   ],
   [
     "Consistent Lead Flow (managed ads)",
-    "+$2,000/mo",
+    "$2,997/mo, then $1,997/mo",
     "$2,000–$3,000/mo, paid to Meta",
     "Us — strategy, creative, optimisation",
   ],
   [
     "Managed CRM + Consistent Lead Flow",
-    "$2,997/mo, then $1,997/mo, plus $2,000/mo",
+    "$5,994/mo, then $3,994/mo",
     "$2,000–$3,000/mo, paid to Meta",
     "Us, end to end — follow-up included",
   ],
 ];
 
 export const LEAD_GEN_COST_CAPTION =
-  "All pricing in AUD, ex GST. Ad spend goes directly to Meta on your own ad account and is never marked up or charged as a percentage. Consistent Lead Flow is an add-on to Reduce Marketing Overwhelm — we do not sell it on its own, because paid leads without a follow-up engine just get wasted.";
+  "All pricing in AUD, ex GST. Consistent Lead Flow runs on the same ladder as Reduce Marketing Overwhelm: $2,997/mo for the first 90 days, month-to-month, then $1,997/mo on a 12-month term, then month-to-month with 30 days' notice. Ad spend goes directly to Meta on your own ad account and is never marked up or charged as a percentage. We only start it once your follow-up engine can handle the volume, because paid leads without a follow-up engine just get wasted.";
 
 export const LEAD_GEN_FAQS: PageFaq[] = [
   {
@@ -177,7 +177,7 @@ export const LEAD_GEN_FAQS: PageFaq[] = [
   },
   {
     q: "How much does managed lead generation cost?",
-    a: "Consistent Lead Flow is +$2,000/mo plus ad spend, in AUD ex GST. The recommended ad budget is $100/day — about $3,000/mo — with a $2,000/mo minimum, because below that Meta cannot gather enough data to optimise. Ad spend is paid directly to Meta on your own account and is never marked up.",
+    a: "Consistent Lead Flow is $2,997/mo for the first 90 days, month-to-month, then $1,997/mo on a 12-month term, then month-to-month with 30 days' notice — in AUD ex GST. Ad spend is separate: the recommended budget is $100/day — about $3,000/mo — with a $2,000/mo minimum, because below that Meta cannot gather enough data to optimise. Ad spend is paid directly to Meta on your own account and is never marked up.",
   },
   {
     q: "How quickly will I get leads from Meta ads?",
@@ -189,7 +189,7 @@ export const LEAD_GEN_FAQS: PageFaq[] = [
   },
   {
     q: "Can you run ads without managing my CRM?",
-    a: "We can, but we would rather not. Paid leads without a follow-up engine get wasted, so Consistent Lead Flow is sold as an add-on to Reduce Marketing Overwhelm rather than on its own. If you already have a CRM and a follow-up system that works, we will happily run the ads alongside it.",
+    a: "We can, but we would rather not. Paid leads without a follow-up engine get wasted, so we only start Consistent Lead Flow once follow-up is proven — usually alongside Reduce Marketing Overwhelm. If you already have a CRM and a follow-up system that works, we will happily run the ads alongside it.",
   },
   {
     q: "What if the numbers do not work?",

@@ -484,7 +484,7 @@ export const QUESTIONS: Question[] = [
       },
       {
         label: "Yes — we need more qualified leads",
-        hint: "Meta ads add-on, +$2,000/mo + ad spend",
+        hint: "Managed Meta ads, $2,997/mo for 90 days then $1,997/mo + ad spend",
         scores: { expert: 1, professional: 1 },
         addOns: { leadgen: 3 },
         solutions: { leadgen: 3 },

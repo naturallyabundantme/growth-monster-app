@@ -67,7 +67,7 @@ export const CONSISTENT_LEADS_HERO = {
       {
         label: "What it costs",
         value:
-          "Free to start in the Growth Portal. The app is from $167/mo. Managed lead generation is +$2,000/mo plus ad spend.",
+          "Free to start in the Growth Portal. The app is from $167/mo. Managed lead generation is $2,997/mo for the first 90 days, then $1,997/mo, plus ad spend.",
       },
       {
         label: "How long it takes",

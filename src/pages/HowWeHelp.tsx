@@ -19,7 +19,7 @@ const HELP_FAQS = [
   },
   {
     q: "What fits a business above $50,000 a month?",
-    a: "From $50,000 to $100,000 a month, Consistent Lead Flow adds managed Meta ads at +$2,000/mo plus ad spend. From $100,000 to $200,000 a month, Built for you puts the system and the team inside your business. Past $200,000 a month, fractional CRO owns the revenue number.",
+    a: "From $50,000 to $100,000 a month, Consistent Lead Flow adds managed Meta ads at $2,997/mo for the first 90 days, then $1,997/mo on a 12-month term, plus ad spend. From $100,000 to $200,000 a month, Built for you puts the system and the team inside your business. Past $200,000 a month, fractional CRO owns the revenue number.",
   },
   {
     q: "Do I have to move up a stage as I grow?",

@@ -125,7 +125,7 @@ export const CRM_PRICING_MANAGED = {
   price: "$2,997/mo",
   priceNote:
     "Phase 1 for the first 90 days, month-to-month. Then $1,997/mo on a 12-month term — a $12,000/year saving.",
-  body: "We build, launch and run the whole lead-to-booked-job engine: CRM, speed-to-lead SMS and AI, newsletters, reactivation and reporting, on one invoice. Optional Consistent Lead Flow adds managed Meta campaigns from +$2,000/mo plus ad spend.",
+  body: "We build, launch and run the whole lead-to-booked-job engine: CRM, speed-to-lead SMS and AI, newsletters, reactivation and reporting, on one invoice. Consistent Lead Flow adds managed Meta campaigns on the same ladder — $2,997/mo for the first 90 days, then $1,997/mo — plus ad spend.",
   bullets: [
     "Built and live inside your first 30 days",
     "AU phone number, call minutes, AI usage and 1,500 SMS/mo included",

@@ -75,10 +75,10 @@ const Index = () => (
               {
                 "@type": "Offer",
                 name: "Consistent Lead Flow — managed ads",
-                price: "2000",
+                price: "2997",
                 priceCurrency: "AUD",
                 description:
-                  "Meta lead-generation and retargeting campaigns built, written and managed for you, wired into your CRM. Plus ad spend, recommended $100/day.",
+                  "Meta lead-generation and retargeting campaigns built, written and managed for you, wired into your CRM. $2,997/mo for the first 90 days, month-to-month, then $1,997/mo on a 12-month term, then month-to-month with 30 days' notice. Plus ad spend, recommended $100/day.",
               },
               {
                 "@type": "Offer",

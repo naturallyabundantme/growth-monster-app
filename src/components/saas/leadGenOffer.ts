@@ -1,12 +1,31 @@
 /**
- * The full breakdown of the Consistent Lead Flow add-on. Kept in one place so
+ * The full breakdown of the Consistent Lead Flow offer. Kept in one place so
  * the hidden panel on the homepage and any future page stay identical.
+ *
+ * Pricing runs on the same ladder as Reduce Marketing Overwhelm: $2,997/mo for
+ * the first 90 days month-to-month, then $1,997/mo on a 12-month term, then
+ * month-to-month with 30 days' notice. Ad spend is always separate.
  */
 export const LEAD_GEN_OFFER = {
   name: "Consistent Lead Flow",
-  price: "+$2,000/mo + ad spend",
+  price: "$2,997/mo",
+  priceNote: "First 90 days, then $1,997/mo on a 12-month term",
+  pricing: [
+    {
+      label: "Months 1–3",
+      value: "$2,997/mo — month-to-month, no lock-in",
+    },
+    {
+      label: "Months 4–15",
+      value: "$1,997/mo — 12-month term, a $12,000/year saving",
+    },
+    {
+      label: "Month 16+",
+      value: "$1,997/mo — month-to-month, 30 days' notice",
+    },
+  ],
   intro:
-    "Meta lead generation and retargeting, built and managed for you, wired straight into your CRM. It is an add-on to Reduce Marketing Overwhelm — we do not sell it on its own, because paid leads without a follow-up engine just get wasted.",
+    "Meta lead generation and retargeting, built and managed for you, wired straight into your CRM. It runs on the same pricing ladder as Reduce Marketing Overwhelm, and we only start it once your follow-up engine can handle the volume — paid leads without a follow-up engine just get wasted.",
   included: [
     "Campaign strategy, account setup and audience research",
     "Ad copy written for your offer — not a template",
@@ -49,5 +68,5 @@ export const LEAD_GEN_OFFER = {
     "Your average job value is a few hundred dollars or less",
     "Nobody follows up on enquiries today",
   ],
-  note: "Consistent Lead Flow is priced in AUD, ex GST, separately from your app subscription and from Reduce Marketing Overwhelm. Management is $2,000/mo plus ad spend; the recommended ad budget is $3,000/mo with a $2,000/mo minimum. Nothing starts without a signed scope after your growth audit.",
+  note: "Consistent Lead Flow is priced in AUD, ex GST, separately from your app subscription and from Reduce Marketing Overwhelm: $2,997/mo for the first 90 days, month-to-month, then $1,997/mo on a 12-month term, then month-to-month with 30 days' notice. Ad spend is separate and paid directly to Meta — recommended $3,000/mo with a $2,000/mo minimum. Nothing starts without a signed scope after your growth audit.",
 };

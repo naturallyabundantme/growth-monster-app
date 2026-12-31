@@ -142,8 +142,8 @@ export const ASCENSION_STAGES: AscensionStage[] = [
     help: "Ads — Consistent Lead Flow",
     helpDetail:
       "Meta lead-generation and retargeting campaigns built, written and managed for you, wired straight into your CRM so every lead lands in the pipeline and is followed up within seconds. Recommended ad spend $100/day, paid directly to Meta.",
-    price: "+$2,000/mo",
-    priceNote: "+ ad spend — recommended $100/day",
+    price: "$2,997/mo",
+    priceNote: "First 90 days, then $1,997/mo on a 12-month term",
     bullets: [
       "Facebook and Instagram campaigns managed end to end",
       "Ad copy, static graphics and video captions",

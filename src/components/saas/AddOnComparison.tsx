@@ -149,7 +149,7 @@ export const AddOnComparison = ({ className = "" }: { className?: string }) => (
                   {...(column.cta.external
                     ? { target: "_blank", rel: "noopener noreferrer" }
                     : {})}
-                  className="inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:underline"
+                  className="inline-flex items-center gap-1.5 text-sm font-bold text-primary-bright hover:underline"
                 >
                   {column.cta.label}
                   <ArrowRight className="h-4 w-4" />

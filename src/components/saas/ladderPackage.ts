@@ -137,6 +137,29 @@ export const LADDER_OPTION_MAP: Record<string, LadderOption> =
     return map;
   }, {});
 
+/**
+ * Bigger rungs already cover smaller ones, so picking the bigger one takes the
+ * smaller one out of the package instead of charging for it twice:
+ * the managed growth system includes the follow-up and CRO rungs, and the
+ * creative-director ads rung includes the single managed lead campaign.
+ */
+export const LADDER_INCLUDES: Record<string, string[]> = {
+  managed: ["follow-up", "cro-testing"],
+  "ads-creative": ["lead-gen"],
+};
+
+/** The name of the selected option that already covers this one, if any. */
+export const includedBy = (
+  id: string,
+  selected: Record<string, boolean>,
+): string | undefined => {
+  const parentId = Object.keys(LADDER_INCLUDES).find(
+    (candidate) =>
+      selected[candidate] && LADDER_INCLUDES[candidate].includes(id),
+  );
+  return parentId ? LADDER_OPTION_MAP[parentId]?.name : undefined;
+};
+
 /** The order the blocks appear in inside a stage card. */
 export const TIER_ORDER: LadderTier[] = [
   "free",
@@ -199,6 +222,7 @@ export const LADDER_BUILDER_COPY = {
   clear: "Clear selection",
   stageLabel: "Pick what fits this stage",
   includedLabel: "Included",
+  includedIn: "Included in",
   starterNote: "Lower-cost starter plans unlock after the intro opt-in.",
   starterNoteCta: "Unlock starter pricing",
   starterNoteHref: "/intro-pricing-optin",

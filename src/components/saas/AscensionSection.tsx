@@ -21,11 +21,13 @@ import {
 } from "./homeContent";
 import {
   LADDER_BUILDER_COPY,
+  LADDER_INCLUDES,
   LADDER_OPTIONS,
   LADDER_OPTION_MAP,
   STAGE_PACKAGES,
   TIER_LABELS,
   TIER_ORDER,
+  includedBy,
   type LadderOption,
 } from "./ladderPackage";
 
@@ -40,43 +42,63 @@ const priceLabel = (option: LadderOption) =>
 const OptionRow = ({
   option,
   selected,
+  includedIn,
   onToggle,
 }: {
   option: LadderOption;
   selected: boolean;
+  /** Set when a bigger rung already covers this one. */
+  includedIn?: string;
   onToggle: () => void;
 }) => (
   <button
     type="button"
     onClick={onToggle}
     aria-pressed={selected}
+    disabled={Boolean(includedIn)}
     className={`flex w-full items-start gap-2.5 rounded-xl border px-3 py-2.5 text-left transition-colors ${
-      selected
-        ? "border-primary bg-primary/10"
-        : "border-border/60 bg-card hover:border-primary/40 hover:bg-primary/5"
+      includedIn
+        ? "cursor-not-allowed border-border/40 bg-muted/40"
+        : selected
+          ? "border-primary bg-primary/10"
+          : "border-border/60 bg-card hover:border-primary/40 hover:bg-primary/5"
     }`}
   >
     <span
       className={`mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded border ${
-        selected
-          ? "border-primary bg-primary text-primary-foreground"
-          : "border-border bg-background"
+        includedIn
+          ? "border-muted-foreground/40 bg-muted text-muted-foreground"
+          : selected
+            ? "border-primary bg-primary text-primary-foreground"
+            : "border-border bg-background"
       }`}
     >
-      {selected && <Check className="h-3 w-3" strokeWidth={3} />}
+      {(selected || includedIn) && (
+        <Check className="h-3 w-3" strokeWidth={3} />
+      )}
     </span>
     <span className="min-w-0 flex-1">
       <span className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
         <span className="text-xs font-bold leading-snug text-foreground">
           {option.name}
         </span>
-        <span className="text-xs font-black text-primary">
+        <span
+          className={`text-xs font-black ${
+            includedIn ? "text-muted-foreground line-through" : "text-primary"
+          }`}
+        >
           {priceLabel(option)}
         </span>
-        {option.badge && (
-          <span className="rounded-full bg-primary/15 px-2 py-0.5 text-[9px] font-black uppercase tracking-[0.1em] text-primary">
-            {option.badge}
+        {includedIn ? (
+          <span className="rounded-full bg-muted px-2 py-0.5 text-[9px] font-black uppercase tracking-[0.1em] text-muted-foreground">
+            {LADDER_BUILDER_COPY.includedIn} {includedIn}
           </span>
+        ) : (
+          option.badge && (
+            <span className="rounded-full bg-primary/15 px-2 py-0.5 text-[9px] font-black uppercase tracking-[0.1em] text-primary">
+              {option.badge}
+            </span>
+          )
         )}
       </span>
       <span className="mt-1 block text-[11px] leading-relaxed text-muted-foreground">
@@ -278,18 +300,25 @@ export const AscensionSection = () => {
 
   const toggle = (option: LadderOption) => {
     if (option.locked) return;
+    // Already covered by a bigger rung in the package — nothing to add.
+    if (includedBy(option.id, selected)) return;
     setSelected((current) => {
+      const next = { ...current };
       if (option.group) {
-        const next = { ...current };
         LADDER_OPTIONS.forEach((other) => {
           if (other.group === option.group) delete next[other.id];
         });
-        if (!current[option.id]) next[option.id] = true;
+      }
+      if (current[option.id]) {
+        delete next[option.id];
         return next;
       }
-      const next = { ...current };
-      if (next[option.id]) delete next[option.id];
-      else next[option.id] = true;
+      next[option.id] = true;
+      // A bigger rung takes the smaller ones it already covers out of the
+      // package, so nobody is charged twice for the same work.
+      (LADDER_INCLUDES[option.id] ?? []).forEach((includedId) => {
+        delete next[includedId];
+      });
       return next;
     });
   };
@@ -463,6 +492,10 @@ export const AscensionSection = () => {
                                           option={option}
                                           selected={Boolean(
                                             selected[option.id],
+                                          )}
+                                          includedIn={includedBy(
+                                            option.id,
+                                            selected,
                                           )}
                                           onToggle={() => toggle(option)}
                                         />

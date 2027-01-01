@@ -7,8 +7,10 @@ import { BOOK_DEMO_LINK } from "./demoCalendar";
 import {
   PACKAGE_COPY,
   PACKAGE_GROUPS,
+  PACKAGE_INCLUDES,
   PACKAGE_ITEMS,
   PACKAGE_NOTE,
+  packageIncludedBy,
   type PackageGroup,
   type PackageItem,
 } from "./packageBuilder";
@@ -19,38 +21,54 @@ const money = (value: number) =>
 const PackageRow = ({
   item,
   selected,
+  includedIn,
   onToggle,
 }: {
   item: PackageItem;
   selected: boolean;
+  /** Set when a bigger rung already covers this one. */
+  includedIn?: string;
   onToggle: () => void;
 }) => (
   <button
     type="button"
     onClick={onToggle}
     aria-pressed={selected}
+    disabled={Boolean(includedIn)}
     className={`w-full rounded-xl border px-3 py-3 text-left transition-colors ${
-      selected
-        ? "border-primary bg-primary/10"
-        : "border-border/60 bg-card hover:border-primary/40 hover:bg-primary/5"
+      includedIn
+        ? "cursor-not-allowed border-border/40 bg-muted/40"
+        : selected
+          ? "border-primary bg-primary/10"
+          : "border-border/60 bg-card hover:border-primary/40 hover:bg-primary/5"
     }`}
   >
     <span className="flex items-start justify-between gap-2">
       <span className="flex min-w-0 items-start gap-2">
         <span
           className={`mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded border ${
-            selected
-              ? "border-primary bg-primary text-primary-foreground"
-              : "border-border bg-background"
+            includedIn
+              ? "border-muted-foreground/40 bg-muted text-muted-foreground"
+              : selected
+                ? "border-primary bg-primary text-primary-foreground"
+                : "border-border bg-background"
           }`}
         >
-          {selected && <Check className="h-3 w-3" strokeWidth={3} />}
+          {(selected || includedIn) && (
+            <Check className="h-3 w-3" strokeWidth={3} />
+          )}
         </span>
         <span className="min-w-0">
           <span className="block text-xs font-bold leading-snug text-foreground">
             {item.name}
           </span>
-          <span className="mt-0.5 block text-[11px] font-semibold text-muted-foreground">
+          <span
+            className={`mt-0.5 block text-[11px] font-semibold ${
+              includedIn
+                ? "text-muted-foreground line-through"
+                : "text-muted-foreground"
+            }`}
+          >
             {item.price}
             {item.priceAfter && item.priceAfter !== item.price
               ? ` → ${item.priceAfter}`
@@ -58,10 +76,16 @@ const PackageRow = ({
           </span>
         </span>
       </span>
-      {item.badge && (
-        <span className="shrink-0 rounded-full bg-primary/15 px-2 py-0.5 text-[9px] font-black uppercase tracking-[0.1em] text-primary">
-          {item.badge}
+      {includedIn ? (
+        <span className="shrink-0 rounded-full bg-muted px-2 py-0.5 text-[9px] font-black uppercase tracking-[0.1em] text-muted-foreground">
+          {PACKAGE_COPY.includedIn} {includedIn}
         </span>
+      ) : (
+        item.badge && (
+          <span className="shrink-0 rounded-full bg-primary/15 px-2 py-0.5 text-[9px] font-black uppercase tracking-[0.1em] text-primary">
+            {item.badge}
+          </span>
+        )
       )}
     </span>
     <span className="mt-2 block text-[11px] leading-relaxed text-muted-foreground">
@@ -95,6 +119,7 @@ const PackageColumn = ({
           key={item.id}
           item={item}
           selected={Boolean(selected[item.id])}
+          includedIn={packageIncludedBy(item.id, selected)}
           onToggle={() => onToggle(group, item)}
         />
       ))}
@@ -114,18 +139,25 @@ export const PackageBuilder = () => {
   });
 
   const toggle = (group: PackageGroup, item: PackageItem) => {
+    // Already covered by a bigger rung in the package — nothing to add.
+    if (packageIncludedBy(item.id, selected)) return;
     setSelected((current) => {
-      if (group.single) {
-        const cleared = { ...current };
-        group.items.forEach((option) => {
-          delete cleared[option.id];
-        });
-        if (!current[item.id]) cleared[item.id] = true;
-        return cleared;
-      }
       const next = { ...current };
-      if (next[item.id]) delete next[item.id];
-      else next[item.id] = true;
+      if (group.single) {
+        group.items.forEach((option) => {
+          delete next[option.id];
+        });
+      }
+      if (current[item.id]) {
+        delete next[item.id];
+        return next;
+      }
+      next[item.id] = true;
+      // A bigger rung takes the smaller ones it already covers out of the
+      // package, so nobody is charged twice for the same work.
+      (PACKAGE_INCLUDES[item.id] ?? []).forEach((includedId) => {
+        delete next[includedId];
+      });
       return next;
     });
   };

@@ -146,6 +146,31 @@ export const PACKAGE_ITEMS: PackageItem[] = PACKAGE_GROUPS.flatMap(
   (group) => group.items,
 );
 
+/**
+ * A bigger rung already covers the smaller ones, so picking it takes them out
+ * of the package rather than charging for the same work twice: the managed
+ * growth system includes the automation and CRO rungs, and the per-platform
+ * ads rung includes the single managed lead campaign.
+ */
+export const PACKAGE_INCLUDES: Record<string, string[]> = {
+  "managed-core": ["automations", "cro"],
+  "ads-platform": ["lead-gen"],
+};
+
+/** The name of the selected item that already covers this one, if any. */
+export const packageIncludedBy = (
+  id: string,
+  selected: Record<string, boolean>,
+): string | undefined => {
+  const parentId = Object.keys(PACKAGE_INCLUDES).find(
+    (candidate) =>
+      selected[candidate] && PACKAGE_INCLUDES[candidate].includes(id),
+  );
+  return parentId
+    ? PACKAGE_ITEMS.find((item) => item.id === parentId)?.name
+    : undefined;
+};
+
 export const PACKAGE_COPY = {
   eyebrow: "Build your own package",
   lead: "Pick what you need.",
@@ -157,6 +182,7 @@ export const PACKAGE_COPY = {
   quoteCta: "Get this package quoted",
   signupCta: "Sign up for the software",
   emptyNote: "Tick anything above to see an estimate.",
+  includedIn: "Included in",
 };
 
 export const PACKAGE_NOTE =

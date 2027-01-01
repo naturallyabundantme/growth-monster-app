@@ -166,9 +166,9 @@ export const CLF_COMPARE_HEAD = ["Option", "Management", "What you get"];
 
 export const CLF_COMPARE_ROWS: string[][] = [
   [
-    "Ads Management — entry",
+    "Lead Generation — one campaign",
     "$100/week (about $433/mo), 14-day free trial",
-    "One campaign, one offer, one destination, one audience or service area. Static images only; your own video can run as supplied.",
+    "One Meta lead campaign managed end to end: one offer, one destination, one audience or service area. Static images only; your own video can run as supplied.",
   ],
   [
     "Consistent Lead Flow",
@@ -202,7 +202,7 @@ export const CLF_FAQS: PageFaq[] = [
   },
   {
     q: "How much does a Meta ads agency cost in Australia?",
-    a: "Consistent Lead Flow is $2,997/mo for the first 90 days, month-to-month, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate — in AUD. Ad spend is separate and paid directly to Meta: recommended $100/day (about $3,000/mo), with a $66/day (about $2,000/mo) minimum floor. Our entry ads option is $100/week with a 14-day free trial for one campaign.",
+    a: "Consistent Lead Flow is $2,997/mo for the first 90 days, month-to-month, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate — in AUD. Ad spend is separate and paid directly to Meta: recommended $100/day (about $3,000/mo), with a $66/day (about $2,000/mo) minimum floor. Our lead generation option is $100/week with a 14-day free trial for one Meta lead campaign.",
   },
   {
     q: "What is the minimum ad spend for Facebook ads to work?",

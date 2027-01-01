@@ -26,14 +26,14 @@ export type ServiceRung = {
 export const SERVICE_RUNGS: ServiceRung[] = [
   {
     id: "follow-up",
-    name: "Follow-Up Management",
+    name: "Follow-Up & Nurturing",
     price: "$197/week",
     priceNote: "≈ $854/mo · rolling weekly, no lock-in",
     tagline: "One pipeline, kept moving",
-    desc: "For businesses that already have a pipeline but keep finding leads stuck in it. We watch one pipeline, keep the core follow-up automations running and tell you what is stuck.",
+    desc: "For businesses that already have a pipeline but keep finding leads stuck in it. We watch one pipeline, keep the follow-up and nurture automations running and tell you what is stuck.",
     bullets: [
       "One pipeline managed end to end",
-      "New enquiry, quote follow-up and missed-call text-back checked and kept running",
+      "New enquiry, quote follow-up, nurture sequence and missed-call text-back checked and kept running",
       "Weekly check that nothing is sitting unanswered",
       "Monthly summary, plus up to 2 small tweaks a month (wording, timing, tags)",
     ],
@@ -59,14 +59,14 @@ export const SERVICE_RUNGS: ServiceRung[] = [
     fitsStages: ["stage-10k", "stage-50k"],
   },
   {
-    id: "ads-entry",
-    name: "Ads Management — entry",
+    id: "lead-gen",
+    name: "Lead Generation — one campaign",
     price: "$100/week",
     priceNote: "≈ $433/mo · 14-day free trial, then rolling weekly",
-    tagline: "One campaign, run properly",
-    desc: "The cheapest way to find out whether paid traffic works for you. One campaign, one offer, one destination, one audience or service area — set up, written and watched.",
+    tagline: "One Meta lead campaign, managed",
+    desc: "The cheapest way to find out whether paid traffic works for you. We manage one Meta lead campaign end to end — one offer, one destination, one audience or service area — and watch it weekly.",
     bullets: [
-      "Setup and tidy, ad copy, targeting, pixel and lead-form checks",
+      "One Meta lead campaign: setup, ad copy, targeting, lead form and pixel checks",
       "Static images only; your own video can run as supplied, unedited",
       "Nothing launches without your written approval",
       "$0 on day 7, first $100 on day 14 — cancel in writing before day 14 and pay no management fee",

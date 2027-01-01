@@ -14,6 +14,13 @@ export type ServiceRung = {
   bullets: string[];
   notIncluded: string;
   badge?: string;
+  /** The step up from fixing one leak — highlighted in the grid. */
+  featured?: boolean;
+  /** Optional CTA on the card itself. */
+  cta?: string;
+  href?: string;
+  /** Ladder stage ids this rung fits, used by the diagram on /how-we-help. */
+  fitsStages: string[];
 };
 
 export const SERVICE_RUNGS: ServiceRung[] = [
@@ -32,6 +39,7 @@ export const SERVICE_RUNGS: ServiceRung[] = [
     ],
     notIncluded:
       "Not a new build, extra pipelines, content, ads, website work or daily inbox management — that is Reduce Marketing Overwhelm.",
+    fitsStages: ["stage-1k", "stage-10k"],
   },
   {
     id: "cro-testing",
@@ -48,6 +56,7 @@ export const SERVICE_RUNGS: ServiceRung[] = [
     ],
     notIncluded:
       "Not a full website rebuild, a new funnel build, ad spend or ads management — and no guaranteed lift.",
+    fitsStages: ["stage-10k", "stage-50k"],
   },
   {
     id: "ads-entry",
@@ -65,6 +74,7 @@ export const SERVICE_RUNGS: ServiceRung[] = [
     notIncluded:
       "Not video editing, extra campaigns or platforms, landing-page rebuilds, and no results guarantee. Ad spend is separate, paid by you directly to Meta.",
     badge: "14-day free trial",
+    fitsStages: ["stage-1k", "stage-10k"],
   },
   {
     id: "ads-creative",
@@ -82,6 +92,7 @@ export const SERVICE_RUNGS: ServiceRung[] = [
     ],
     notIncluded:
       "Not ad spend, unlimited edits, new offer creation, and no results guarantee. Ad spend is separate, paid by you directly to Meta or Google.",
+    fitsStages: ["stage-50k", "stage-100k"],
   },
   {
     id: "coaching",
@@ -99,8 +110,35 @@ export const SERVICE_RUNGS: ServiceRung[] = [
     ],
     notIncluded:
       "Not strategy (that is already inside Reduce Marketing Overwhelm), not therapy or clinical services, and not doing the leader's job for them.",
+    fitsStages: ["stage-50k", "stage-100k-200k"],
+  },
+  {
+    id: "managed",
+    name: "Managed Growth Systems",
+    price: "$2,997/mo",
+    priceNote:
+      "First 90 days, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate",
+    tagline: "We run the automations. We train your team to use them.",
+    desc: "Fixing one leak is a start. This is the whole engine: our team builds and manages your automations end to end, then trains your people on how to use them profitably — so the system keeps working when we are not in the room.",
+    bullets: [
+      "Managed automations — built, launched and maintained by our team",
+      "Team training on how to use them profitably, not just how to click them",
+      "Speed-to-lead, quote follow-up, newsletters and reactivation all running",
+      "One invoice, one team, no surprise rebilling",
+    ],
+    notIncluded:
+      "Not ad spend, not ads management (that is Consistent Lead Flow), and not unlimited strategy time.",
+    badge: "The whole engine",
+    featured: true,
+    cta: "See the managed proposal",
+    href: "/managed-crm",
+    fitsStages: ["stage-10k"],
   },
 ];
+
+/** Rungs that fit a given ladder stage, for the diagram on /how-we-help. */
+export const rungsForStage = (stageId: string): ServiceRung[] =>
+  SERVICE_RUNGS.filter((rung) => rung.fitsStages.includes(stageId));
 
 export const SERVICE_RUNGS_NOTE =
   "Every price is in AUD and is the total charged. Ad spend is always separate and paid by you directly to the platform — we never mark it up. Extra work is quoted before it starts, so there are no surprise invoices.";
@@ -110,27 +148,4 @@ export const SERVICE_RUNGS_HEADING = {
   lead: "Start with the one leak",
   accent: "that is costing you jobs",
   sub: "You do not have to buy the whole engine to fix one thing. These are priced by the week or per member, so you can start where the pain actually is and add the next rung when it earns its place.",
-};
-
-/**
- * The step up from fixing one leak: we take the whole engine — the automations
- * and the training that makes them profitable. Shown as a band inside the
- * smaller-rungs section.
- */
-export const MANAGED_GROWTH_SYSTEMS = {
-  eyebrow: "When the leaks are everywhere",
-  name: "Managed Growth Systems",
-  price: "$2,997/mo",
-  priceNote:
-    "First 90 days, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate",
-  tagline: "We run the automations. We train your team to use them.",
-  desc: "Fixing one leak is a start. This is the whole engine: our team builds and manages your automations end to end, then trains your people on how to use them profitably — so the system keeps working when we are not in the room.",
-  bullets: [
-    "Managed automations — built, launched and maintained by our team",
-    "Team training on how to use them profitably, not just how to click them",
-    "Speed-to-lead, quote follow-up, newsletters and reactivation all running",
-    "One invoice, one team, no surprise rebilling",
-  ],
-  cta: "See the managed proposal",
-  href: "/managed-crm",
 };

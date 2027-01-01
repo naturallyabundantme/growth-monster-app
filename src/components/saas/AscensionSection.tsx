@@ -8,6 +8,7 @@ import {
   ASCENSION_NOTE,
   ASCENSION_STAGES,
 } from "./homeContent";
+import { rungsForStage } from "./serviceRungs";
 
 /**
  * Revenue stage is the spine, and the level of help that fits that stage sits
@@ -43,6 +44,7 @@ export const AscensionSection = () => (
           const externalProps = stage.external
             ? { target: "_blank", rel: "noopener noreferrer" }
             : {};
+          const stageRungs = rungsForStage(stage.id);
 
           return (
             <li key={stage.id} id={stage.id} className="relative scroll-mt-28">
@@ -114,6 +116,28 @@ export const AscensionSection = () => (
                       </li>
                     ))}
                   </ul>
+
+                  {stageRungs.length > 0 ? (
+                    <div className="mt-5 rounded-2xl border border-dashed border-primary/30 bg-primary/5 p-4">
+                      <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-primary">
+                        Smaller rungs that fit this stage
+                      </p>
+                      <div className="mt-2.5 flex flex-wrap gap-2">
+                        {stageRungs.map((rung) => (
+                          <SectionLink
+                            key={rung.id}
+                            href="#smaller-rungs"
+                            className="inline-flex items-center gap-1.5 rounded-full border border-primary/25 bg-background px-3 py-1.5 text-xs font-bold text-foreground transition-colors hover:border-primary/50 hover:text-primary"
+                          >
+                            {rung.name}
+                            <span className="font-black text-primary">
+                              {rung.price}
+                            </span>
+                          </SectionLink>
+                        ))}
+                      </div>
+                    </div>
+                  ) : null}
 
                   <Button
                     asChild

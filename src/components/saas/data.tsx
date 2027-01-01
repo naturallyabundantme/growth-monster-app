@@ -433,12 +433,16 @@ export type ClientLogo = {
   src: string;
   /** Force the mark to a solid dark tone (for white-on-transparent logos). */
   dark?: boolean;
+  /** Wide lockups need more room than a square-ish mark before they vanish. */
+  wide?: boolean;
 };
 
 export const CLIENT_LOGOS: ClientLogo[] = [
   {
-    name: "First National",
-    src: "https://assets.cdn.filesafe.space/uDrkCUWr9CIY1iBpi0Qc/media/69ba0c67dac584656fb41454.png",
+    name: "First National Real Estate Moreton",
+    src: "https://vibe.filesafe.space/1797392340012962990/assets/774c8856-b19f-4c0f-8ad2-ec99500f95f5.png",
+    dark: true,
+    wide: true,
   },
   {
     name: "Entice Digital Marketing",

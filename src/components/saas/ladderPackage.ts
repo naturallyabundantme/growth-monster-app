@@ -1,13 +1,18 @@
 /**
  * The selectable options inside the "From your first dollar to $1M a month"
- * ladder. Each revenue stage offers the pieces that actually fit it; ticking
- * them builds a package with a running monthly estimate.
+ * ladder. Every stage lists the pieces that actually fit it:
  *
- * Only priced options are selectable — "built for you" and the fractional CRO
- * are scoped on a call, so they keep their CTA instead of a tick box.
+ * - two app plans (with or without coaching), starter pricing behind the opt-in
+ * - three done-for-you starter rungs, priced by the week
+ * - three full managed rungs at $2,997 → $1,997
+ *
+ * The free Growth Portal is in every package by default: it is shown, never
+ * ticked, and cannot be removed.
  *
  * All prices are AUD and are the total charged. Ad spend is always separate.
  */
+
+export type LadderTier = "free" | "software" | "starter" | "managed";
 
 export type LadderOption = {
   id: string;
@@ -23,7 +28,11 @@ export type LadderOption = {
   monthlyAfter?: number;
   /** Options sharing a group are mutually exclusive (one app plan at a time). */
   group?: "software";
+  /** Which block the option is listed under inside a stage. */
+  tier: LadderTier;
   badge?: string;
+  /** Always in the package — shown, never tickable or removable. */
+  locked?: boolean;
 };
 
 export const LADDER_OPTIONS: LadderOption[] = [
@@ -32,8 +41,10 @@ export const LADDER_OPTIONS: LadderOption[] = [
     name: "Free Growth Portal",
     price: "$0",
     detail:
-      "Templates, SOPs, workflow blueprints, training and a place to ask questions. No card.",
+      "Templates, SOPs, workflow blueprints, training and a place to ask questions. In every package, no card.",
     monthly: 0,
+    tier: "free",
+    locked: true,
   },
   {
     id: "app",
@@ -43,6 +54,7 @@ export const LADDER_OPTIONS: LadderOption[] = [
       "Every CRM, funnel, email, SMS, booking and automation feature, with a self-paced onboarding guide.",
     monthly: 167,
     group: "software",
+    tier: "software",
   },
   {
     id: "app-coaching",
@@ -52,6 +64,7 @@ export const LADDER_OPTIONS: LadderOption[] = [
       "Everything in the app, plus one live group growth session every month and a monthly performance audit.",
     monthly: 197,
     group: "software",
+    tier: "software",
     badge: "Most popular",
   },
   {
@@ -61,6 +74,7 @@ export const LADDER_OPTIONS: LadderOption[] = [
     detail:
       "One Meta lead campaign managed end to end: one offer, one destination, one audience. 14-day free trial.",
     monthly: 433,
+    tier: "starter",
     badge: "14-day free trial",
   },
   {
@@ -70,6 +84,7 @@ export const LADDER_OPTIONS: LadderOption[] = [
     detail:
       "One pipeline kept moving: new enquiry, quote follow-up, nurture and missed-call text-back checked weekly.",
     monthly: 854,
+    tier: "starter",
   },
   {
     id: "cro-testing",
@@ -78,6 +93,7 @@ export const LADDER_OPTIONS: LadderOption[] = [
     detail:
       "One page or funnel audited monthly, one prioritised test a month, results reported in plain numbers.",
     monthly: 854,
+    tier: "starter",
   },
   {
     id: "managed",
@@ -88,6 +104,7 @@ export const LADDER_OPTIONS: LadderOption[] = [
       "We build, launch and run the whole lead-to-booked-job engine — CRM, speed-to-lead, newsletters, reactivation and reporting.",
     monthly: 2997,
     monthlyAfter: 1997,
+    tier: "managed",
     badge: "The whole engine",
   },
   {
@@ -99,6 +116,7 @@ export const LADDER_OPTIONS: LadderOption[] = [
       "Three campaigns per platform with tested creative. Meta and Google are separate units.",
     monthly: 2997,
     monthlyAfter: 1997,
+    tier: "managed",
   },
   {
     id: "coaching",
@@ -109,6 +127,7 @@ export const LADDER_OPTIONS: LadderOption[] = [
       "Per leader. Client communication, present execution, team skills and follow-through held to.",
     monthly: 2997,
     monthlyAfter: 1997,
+    tier: "managed",
   },
 ];
 
@@ -118,15 +137,49 @@ export const LADDER_OPTION_MAP: Record<string, LadderOption> =
     return map;
   }, {});
 
-/** Which options are tickable at each revenue stage. */
-export const STAGE_OPTIONS: Record<string, string[]> = {
-  "stage-0": ["portal"],
-  "stage-1k": ["app", "app-coaching"],
-  "stage-10k": ["app-coaching", "follow-up", "lead-gen"],
-  "stage-50k": ["managed", "cro-testing", "ads-creative"],
-  "stage-100k": ["ads-creative", "coaching"],
-  "stage-100k-200k": ["coaching"],
-  "stage-200k-plus": [],
+/** The order the blocks appear in inside a stage card. */
+export const TIER_ORDER: LadderTier[] = [
+  "free",
+  "software",
+  "starter",
+  "managed",
+];
+
+export const TIER_LABELS: Record<LadderTier, string> = {
+  free: "Always included",
+  software: "Software — with or without coaching",
+  starter: "Done for you (starter)",
+  managed: "Full managed growth system",
+};
+
+export type StagePackage = {
+  /** Option ids listed in this stage, in tier order. */
+  options: string[];
+  /** Show the "starter pricing needs the opt-in" line under the app plans. */
+  starterNote?: boolean;
+};
+
+/** Which options each revenue stage offers. */
+export const STAGE_PACKAGES: Record<string, StagePackage> = {
+  "stage-0": { options: ["portal"] },
+  "stage-1k": { options: ["app", "app-coaching"], starterNote: true },
+  "stage-10k": {
+    options: ["app", "app-coaching", "lead-gen", "follow-up", "cro-testing"],
+    starterNote: true,
+  },
+  "stage-50k": {
+    options: [
+      "lead-gen",
+      "follow-up",
+      "cro-testing",
+      "managed",
+      "ads-creative",
+      "coaching",
+    ],
+  },
+  "stage-100k": { options: ["managed", "ads-creative", "coaching"] },
+  "stage-100k-200k": { options: ["managed", "ads-creative", "coaching"] },
+  "stage-200k-plus": { options: ["coaching"] },
 };
 
 export const LADDER_BUILDER_COPY = {
@@ -136,8 +189,8 @@ export const LADDER_BUILDER_COPY = {
   prompt:
     "Tick the options that fit your stage — your package and its total build as you tick.",
   empty:
-    "Nothing ticked yet. Pick the options that match where your business leaks and the estimate appears here.",
-  emptyShort: "Nothing ticked yet — tap to open",
+    "The free Growth Portal is already in your package. Tick a paid option above and the estimate appears here.",
+  emptyShort: "Free portal included — tick options",
   estimateLabel: "Estimate",
   estimateNote:
     "A rough monthly figure, not a quote. Ad spend is always separate and paid by you directly to the platform. All prices in AUD.",
@@ -145,4 +198,8 @@ export const LADDER_BUILDER_COPY = {
   signupCta: "Sign up for the software",
   clear: "Clear selection",
   stageLabel: "Pick what fits this stage",
+  includedLabel: "Included",
+  starterNote: "Lower-cost starter plans unlock after the intro opt-in.",
+  starterNoteCta: "Unlock starter pricing",
+  starterNoteHref: "/intro-pricing-optin",
 };

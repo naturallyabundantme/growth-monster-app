@@ -23,7 +23,9 @@ import {
   LADDER_BUILDER_COPY,
   LADDER_OPTIONS,
   LADDER_OPTION_MAP,
-  STAGE_OPTIONS,
+  STAGE_PACKAGES,
+  TIER_LABELS,
+  TIER_ORDER,
   type LadderOption,
 } from "./ladderPackage";
 
@@ -84,6 +86,29 @@ const OptionRow = ({
   </button>
 );
 
+/** The free Growth Portal: always in the package, never tickable. */
+const LockedRow = ({ option }: { option: LadderOption }) => (
+  <div className="flex items-start gap-2.5 rounded-xl border border-primary/25 bg-primary/10 px-3 py-2.5">
+    <span className="mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded border border-primary bg-primary text-primary-foreground">
+      <Check className="h-3 w-3" strokeWidth={3} />
+    </span>
+    <span className="min-w-0 flex-1">
+      <span className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
+        <span className="text-xs font-bold leading-snug text-foreground">
+          {option.name}
+        </span>
+        <span className="text-xs font-black text-primary">{option.price}</span>
+        <span className="rounded-full bg-primary/15 px-2 py-0.5 text-[9px] font-black uppercase tracking-[0.1em] text-primary">
+          {LADDER_BUILDER_COPY.includedLabel}
+        </span>
+      </span>
+      <span className="mt-1 block text-[11px] leading-relaxed text-muted-foreground">
+        {option.detail}
+      </span>
+    </span>
+  </div>
+);
+
 const PackageSummary = ({
   chosen,
   first,
@@ -98,6 +123,7 @@ const PackageSummary = ({
   onClear: () => void;
 }) => {
   const stepsDown = Math.round(after) !== Math.round(first);
+  const paid = chosen.filter((option) => !option.locked);
   // Collapsed by default on phones so the basket never pushes the ladder down.
   const [open, setOpen] = useState(false);
 
@@ -123,9 +149,9 @@ const PackageSummary = ({
           className="flex w-full items-center justify-between gap-2 rounded-xl border border-border/60 bg-muted/30 px-3 py-2 text-left lg:hidden"
         >
           <span className="text-xs font-black text-foreground">
-            {chosen.length === 0
+            {paid.length === 0
               ? LADDER_BUILDER_COPY.emptyShort
-              : `≈ ${money(first)}/mo · ${chosen.length} item${chosen.length === 1 ? "" : "s"}`}
+              : `≈ ${money(first)}/mo · ${paid.length} item${paid.length === 1 ? "" : "s"}`}
           </span>
           <ChevronDown
             className={`h-4 w-4 shrink-0 text-muted-foreground transition-transform ${
@@ -135,45 +161,53 @@ const PackageSummary = ({
         </button>
 
         <div className={`mt-3 lg:mt-0 ${open ? "" : "hidden"} lg:block`}>
-          {chosen.length === 0 ? (
-            <p className="text-xs leading-relaxed text-muted-foreground">
+          <ul className="space-y-2">
+            {chosen.map((option) => (
+              <li
+                key={option.id}
+                className="flex items-start justify-between gap-2 rounded-xl border border-border/60 bg-muted/30 px-3 py-2"
+              >
+                <span className="min-w-0">
+                  <span className="block text-[11px] font-bold leading-snug text-foreground">
+                    {option.name}
+                  </span>
+                  <span className="mt-0.5 block text-[11px] font-semibold text-muted-foreground">
+                    {option.locked
+                      ? LADDER_BUILDER_COPY.includedLabel
+                      : priceLabel(option)}
+                  </span>
+                </span>
+                {option.locked ? (
+                  <span className="shrink-0 rounded-full bg-primary/15 px-2 py-0.5 text-[9px] font-black uppercase tracking-[0.1em] text-primary">
+                    {LADDER_BUILDER_COPY.includedLabel}
+                  </span>
+                ) : (
+                  <button
+                    type="button"
+                    onClick={() => onRemove(option.id)}
+                    aria-label={`Remove ${option.name}`}
+                    className="shrink-0 rounded-full p-1 text-muted-foreground transition-colors hover:bg-background hover:text-foreground"
+                  >
+                    <X className="h-3.5 w-3.5" />
+                  </button>
+                )}
+              </li>
+            ))}
+          </ul>
+
+          {paid.length === 0 ? (
+            <p className="mt-4 text-xs leading-relaxed text-muted-foreground">
               {LADDER_BUILDER_COPY.empty}
             </p>
           ) : (
             <>
-              <ul className="space-y-2">
-                {chosen.map((option) => (
-                  <li
-                    key={option.id}
-                    className="flex items-start justify-between gap-2 rounded-xl border border-border/60 bg-muted/30 px-3 py-2"
-                  >
-                    <span className="min-w-0">
-                      <span className="block text-[11px] font-bold leading-snug text-foreground">
-                        {option.name}
-                      </span>
-                      <span className="mt-0.5 block text-[11px] font-semibold text-muted-foreground">
-                        {priceLabel(option)}
-                      </span>
-                    </span>
-                    <button
-                      type="button"
-                      onClick={() => onRemove(option.id)}
-                      aria-label={`Remove ${option.name}`}
-                      className="shrink-0 rounded-full p-1 text-muted-foreground transition-colors hover:bg-background hover:text-foreground"
-                    >
-                      <X className="h-3.5 w-3.5" />
-                    </button>
-                  </li>
-                ))}
-              </ul>
-
               <div className="mt-4 flex items-center gap-2">
                 <span className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
                   <Receipt className="h-3.5 w-3.5" />
                 </span>
                 <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-muted-foreground">
-                  {LADDER_BUILDER_COPY.estimateLabel} · {chosen.length} item
-                  {chosen.length === 1 ? "" : "s"}
+                  {LADDER_BUILDER_COPY.estimateLabel} · {paid.length} item
+                  {paid.length === 1 ? "" : "s"}
                 </p>
               </div>
               <p className="mt-1.5 text-xl font-black tracking-tight text-foreground">
@@ -190,15 +224,16 @@ const PackageSummary = ({
                   then ≈ {money(after)}/mo from month 4
                 </p>
               )}
-              <button
-                type="button"
-                onClick={onClear}
-                className="mt-2 text-[11px] font-semibold text-primary underline decoration-dotted underline-offset-4 hover:decoration-solid"
-              >
-                {LADDER_BUILDER_COPY.clear}
-              </button>
             </>
           )}
+
+          <button
+            type="button"
+            onClick={onClear}
+            className="mt-2 text-[11px] font-semibold text-primary underline decoration-dotted underline-offset-4 hover:decoration-solid"
+          >
+            {LADDER_BUILDER_COPY.clear}
+          </button>
 
           <p className="mt-3 text-[10px] leading-relaxed text-muted-foreground">
             {LADDER_BUILDER_COPY.estimateNote}
@@ -232,13 +267,17 @@ const PackageSummary = ({
 
 /**
  * Revenue stage is the spine, and the level of help that fits that stage sits
- * inside it. Every priced option is tickable, so the visitor builds their own
- * package as they read and sees the monthly estimate update beside it.
+ * inside it: two app plans, three done-for-you starter rungs, three full
+ * managed rungs. Every priced option is tickable, so the visitor builds their
+ * own package as they read and sees the monthly estimate update beside it. The
+ * free Growth Portal is always in the package and cannot be removed.
  */
 export const AscensionSection = () => {
+  // The free Growth Portal is in every package and cannot be removed.
   const [selected, setSelected] = useState<Record<string, boolean>>({});
 
   const toggle = (option: LadderOption) => {
+    if (option.locked) return;
     setSelected((current) => {
       if (option.group) {
         const next = { ...current };
@@ -255,15 +294,19 @@ export const AscensionSection = () => {
     });
   };
 
-  const remove = (id: string) =>
+  const remove = (id: string) => {
+    if (LADDER_OPTION_MAP[id]?.locked) return;
     setSelected((current) => {
       const next = { ...current };
       delete next[id];
       return next;
     });
+  };
 
   const { chosen, first, after } = useMemo(() => {
-    const picked = LADDER_OPTIONS.filter((option) => selected[option.id]);
+    const picked = LADDER_OPTIONS.filter(
+      (option) => option.locked || selected[option.id],
+    );
     return {
       chosen: picked,
       first: picked.reduce((total, option) => total + option.monthly, 0),
@@ -309,9 +352,17 @@ export const AscensionSection = () => {
                 const externalProps = stage.external
                   ? { target: "_blank", rel: "noopener noreferrer" }
                   : {};
-                const stageOptions = (STAGE_OPTIONS[stage.id] ?? [])
+                const stagePackage = STAGE_PACKAGES[stage.id] ?? {
+                  options: [],
+                };
+                const stageOptions = stagePackage.options
                   .map((id) => LADDER_OPTION_MAP[id])
                   .filter(Boolean);
+                const optionGroups = TIER_ORDER.map((tier) => ({
+                  tier,
+                  label: TIER_LABELS[tier],
+                  items: stageOptions.filter((option) => option.tier === tier),
+                })).filter((group) => group.items.length > 0);
 
                 return (
                   <li
@@ -388,19 +439,51 @@ export const AscensionSection = () => {
                           ))}
                         </ul>
 
-                        {stageOptions.length > 0 ? (
+                        {optionGroups.length > 0 ? (
                           <div className="mt-5 rounded-2xl border border-dashed border-primary/30 bg-primary/5 p-4">
                             <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-primary">
                               {LADDER_BUILDER_COPY.stageLabel}
                             </p>
-                            <div className="mt-2.5 space-y-2">
-                              {stageOptions.map((option) => (
-                                <OptionRow
-                                  key={option.id}
-                                  option={option}
-                                  selected={Boolean(selected[option.id])}
-                                  onToggle={() => toggle(option)}
-                                />
+                            <div className="mt-3 space-y-3">
+                              {optionGroups.map((group) => (
+                                <div key={group.tier}>
+                                  <p className="mb-1.5 text-[10px] font-bold uppercase tracking-[0.14em] text-muted-foreground">
+                                    {group.label}
+                                  </p>
+                                  <div className="space-y-2">
+                                    {group.items.map((option) =>
+                                      option.locked ? (
+                                        <LockedRow
+                                          key={option.id}
+                                          option={option}
+                                        />
+                                      ) : (
+                                        <OptionRow
+                                          key={option.id}
+                                          option={option}
+                                          selected={Boolean(
+                                            selected[option.id],
+                                          )}
+                                          onToggle={() => toggle(option)}
+                                        />
+                                      ),
+                                    )}
+                                  </div>
+                                  {group.tier === "software" &&
+                                  stagePackage.starterNote ? (
+                                    <p className="mt-2 text-[11px] leading-relaxed text-muted-foreground">
+                                      {LADDER_BUILDER_COPY.starterNote}{" "}
+                                      <a
+                                        href={
+                                          LADDER_BUILDER_COPY.starterNoteHref
+                                        }
+                                        className="font-bold text-primary underline decoration-dotted underline-offset-4 hover:decoration-solid"
+                                      >
+                                        {LADDER_BUILDER_COPY.starterNoteCta}
+                                      </a>
+                                    </p>
+                                  ) : null}
+                                </div>
                               ))}
                             </div>
                           </div>

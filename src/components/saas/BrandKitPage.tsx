@@ -3,6 +3,7 @@ import {
   ArrowRight,
   ArrowUpRight,
   Download,
+  FileText,
   Sparkles,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -19,6 +20,7 @@ import {
   BRAND_UPDATED,
   BRAND_YEAR,
   CSS_TOKENS,
+  STYLE_GUIDE_URL,
 } from "./brandKit";
 import { WAVING_MONSTER } from "./data";
 
@@ -74,6 +76,16 @@ export const BrandKitPage = () => {
                     onCopy={copy}
                     className="h-11 justify-center rounded-full border-2 border-border px-6 text-sm"
                   />
+                  <Button
+                    asChild
+                    variant="outline"
+                    className="h-12 rounded-full border-2 border-border px-6 text-sm font-bold"
+                  >
+                    <a href={STYLE_GUIDE_URL} download="">
+                      <FileText className="mr-2 h-4 w-4" />
+                      Style guide
+                    </a>
+                  </Button>
                 </div>
                 <p className="mt-6 font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
                   Updated {BRAND_UPDATED} · HEX, RGB and HSL included

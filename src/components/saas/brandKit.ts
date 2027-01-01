@@ -283,6 +283,9 @@ export const ICON_SET: { icon: LucideIcon; label: string }[] = [
 
 export const WORDMARK_SVG = "/brand/growth-monster-wordmark.svg";
 
+/** The written rulebook — voice, colour ratios, type, layout, do/don't. */
+export const STYLE_GUIDE_URL = "/brand/growth-monster-brand-style-guide.md";
+
 export const OG_IMAGE =
   "https://vibe.filesafe.space/1797392340012962990/assets/d93a02a8-8d9a-4eaa-b0e7-996f44e95da0.png";
 

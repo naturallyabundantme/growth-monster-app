@@ -314,7 +314,7 @@ export const ManagedCrmProposalPage = () => (
       </section>
 
       {/* The smaller rungs — weekly and per-member services */}
-      <ServiceRungsSection tone="plain" />
+      <ServiceRungsSection tone="plain" showManaged={false} />
 
       {/* Getting started */}
       <section className="relative overflow-hidden bg-secondary py-20 text-secondary-foreground lg:py-28">

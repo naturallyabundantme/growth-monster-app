@@ -111,3 +111,26 @@ export const SERVICE_RUNGS_HEADING = {
   accent: "that is costing you jobs",
   sub: "You do not have to buy the whole engine to fix one thing. These are priced by the week or per member, so you can start where the pain actually is and add the next rung when it earns its place.",
 };
+
+/**
+ * The step up from fixing one leak: we take the whole engine — the automations
+ * and the training that makes them profitable. Shown as a band inside the
+ * smaller-rungs section.
+ */
+export const MANAGED_GROWTH_SYSTEMS = {
+  eyebrow: "When the leaks are everywhere",
+  name: "Managed Growth Systems",
+  price: "$2,997/mo",
+  priceNote:
+    "First 90 days, then $1,997/mo from month 4 — month-to-month, or lock in 12 months to hold the rate",
+  tagline: "We run the automations. We train your team to use them.",
+  desc: "Fixing one leak is a start. This is the whole engine: our team builds and manages your automations end to end, then trains your people on how to use them profitably — so the system keeps working when we are not in the room.",
+  bullets: [
+    "Managed automations — built, launched and maintained by our team",
+    "Team training on how to use them profitably, not just how to click them",
+    "Speed-to-lead, quote follow-up, newsletters and reactivation all running",
+    "One invoice, one team, no surprise rebilling",
+  ],
+  cta: "See the managed proposal",
+  href: "/managed-crm",
+};

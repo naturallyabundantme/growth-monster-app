@@ -1,7 +1,9 @@
-import { ArrowRight, CircleCheck, Minus } from "lucide-react";
+import { ArrowRight, CircleCheck, Minus, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { DIAGNOSTIC_LINK, GROWTH_AUDIT_LINK } from "./data";
+import { SectionLink } from "./SectionLink";
 import {
+  MANAGED_GROWTH_SYSTEMS,
   SERVICE_RUNGS,
   SERVICE_RUNGS_HEADING,
   SERVICE_RUNGS_NOTE,
@@ -14,9 +16,12 @@ import {
 export const ServiceRungsSection = ({
   className = "",
   tone = "muted",
+  showManaged = true,
 }: {
   className?: string;
   tone?: "muted" | "plain";
+  /** The managed band is redundant on the managed proposal page itself. */
+  showManaged?: boolean;
 }) => (
   <section
     id="smaller-rungs"
@@ -83,6 +88,55 @@ export const ServiceRungsSection = ({
           </div>
         ))}
       </div>
+
+      {showManaged ? (
+        <div className="mt-8 overflow-hidden rounded-3xl bg-secondary text-secondary-foreground shadow-xl">
+          <div className="grid grid-cols-1 gap-8 p-7 sm:p-9 lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
+            <div>
+              <p className="inline-flex items-center gap-2 rounded-full bg-primary/15 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.16em] text-primary">
+                <Sparkles className="h-3 w-3" />
+                {MANAGED_GROWTH_SYSTEMS.eyebrow}
+              </p>
+              <h3 className="mt-4 text-2xl font-extrabold tracking-tight sm:text-3xl">
+                {MANAGED_GROWTH_SYSTEMS.name}
+              </h3>
+              <p className="mt-2 text-sm font-bold uppercase tracking-[0.14em] text-primary">
+                {MANAGED_GROWTH_SYSTEMS.tagline}
+              </p>
+              <p className="mt-4 text-sm leading-relaxed text-secondary-foreground/80">
+                {MANAGED_GROWTH_SYSTEMS.desc}
+              </p>
+              <div className="mt-6 flex flex-wrap items-center gap-4">
+                <div>
+                  <p className="text-3xl font-black tracking-tight">
+                    {MANAGED_GROWTH_SYSTEMS.price}
+                  </p>
+                  <p className="mt-1 max-w-sm text-xs font-semibold leading-relaxed text-secondary-foreground/70">
+                    {MANAGED_GROWTH_SYSTEMS.priceNote}
+                  </p>
+                </div>
+              </div>
+              <Button
+                asChild
+                className="mt-6 h-12 rounded-full px-7 text-sm font-bold shadow-lg shadow-primary/25"
+              >
+                <SectionLink href={MANAGED_GROWTH_SYSTEMS.href}>
+                  {MANAGED_GROWTH_SYSTEMS.cta}
+                  <ArrowRight className="ml-2 h-4 w-4" />
+                </SectionLink>
+              </Button>
+            </div>
+            <ul className="space-y-3 rounded-2xl border border-secondary-foreground/15 bg-secondary-foreground/5 p-5">
+              {MANAGED_GROWTH_SYSTEMS.bullets.map((bullet) => (
+                <li key={bullet} className="flex items-start gap-2 text-sm">
+                  <CircleCheck className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                  <span className="text-secondary-foreground/90">{bullet}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      ) : null}
 
       <div className="mx-auto mt-10 max-w-3xl rounded-3xl border-2 border-primary/25 bg-primary/5 p-7 text-center sm:p-9">
         <h3 className="text-xl font-extrabold tracking-tight text-foreground sm:text-2xl">

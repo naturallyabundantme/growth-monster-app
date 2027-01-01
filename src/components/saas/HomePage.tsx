@@ -13,6 +13,7 @@ import { Testimonials } from "./Testimonials";
 import { GrowthLeaksSection } from "./GrowthLeaksSection";
 import { Reveal } from "./Reveal";
 import { HeroWaysCard } from "./HeroWaysCard";
+import { PackageBuilder } from "./PackageBuilder";
 import { ResultsNumbers } from "./ResultsNumbers";
 import { ManagedCrmSection } from "./ManagedCrmSection";
 import { IndustriesSection } from "./IndustriesSection";
@@ -305,6 +306,8 @@ export const HomePage = () => (
               </div>
             </div>
           </div>
+
+          <PackageBuilder />
 
           <p className="mt-6 text-center">
             <a
